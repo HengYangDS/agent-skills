@@ -237,8 +237,11 @@ def tree_hash(root):
     """The Manager's content_hash of a package tree: sorted paths, file bytes, executable bits.
 
     Mirrors content_hash.rs so a live tree can be compared with the recorded hash.
+    Rust sorts PathBufs by components, not by the joined string: `a/b.md` sorts
+    before `a-b.md`, and `x/y.md` before `x.md`. Sorting the relative paths as
+    plain strings misorders such siblings and reports a false content change.
     """
-    paths = []
+    entries = []
     for folder, folders, files in os.walk(root):
         folders[:] = [name for name in folders if name not in IGNORED]
         for name in files:
@@ -246,11 +249,11 @@ def tree_hash(root):
                 continue
             path = os.path.join(folder, name)
             if os.path.isfile(path) and not os.path.islink(path):
-                paths.append(path)
-    paths.sort()
+                relative = os.path.relpath(path, root).replace(os.sep, "/")
+                entries.append((tuple(relative.split("/")), relative, path))
+    entries.sort()
     digest = hashlib.sha256()
-    for path in paths:
-        relative = os.path.relpath(path, root).replace(os.sep, "/")
+    for _, relative, path in entries:
         digest.update(relative.encode("utf-8", "surrogateescape"))
         with open(path, "rb") as handle:
             digest.update(handle.read())

@@ -385,6 +385,19 @@ class Hashes(unittest.TestCase):
             stream += rel.encode() + data + pack.pack("<I", bits)
         self.assertEqual(check.tree_hash(self.root), check.hashlib.sha256(stream).hexdigest())
 
+    def test_hash_orders_paths_by_component_like_rust(self):
+        import struct as pack
+        # PathBuf order: references/a.md before references.md, and x/y.md before x.md.
+        (self.root / "references.md").write_text("sibling\n")
+        (self.root / "x").mkdir()
+        (self.root / "x.md").write_text("dot\n")
+        (self.root / "x" / "y.md").write_text("nested\n")
+        order = ("SKILL.md", "references/a.md", "references.md", "scripts/run.sh", "x/y.md", "x.md")
+        data = {"SKILL.md": (b"body\n", 0), "references/a.md": (b"ref\n", 0), "references.md": (b"sibling\n", 0),
+                "scripts/run.sh": (b"#!/bin/sh\n", 0o111), "x/y.md": (b"nested\n", 0), "x.md": (b"dot\n", 0)}
+        stream = b"".join(rel.encode() + data[rel][0] + pack.pack("<I", data[rel][1]) for rel in order)
+        self.assertEqual(check.tree_hash(self.root), check.hashlib.sha256(stream).hexdigest())
+
 
 class Drift(unittest.TestCase):
     """Content, pin, evidence and candidate checks."""
