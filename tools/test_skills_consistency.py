@@ -8,6 +8,8 @@ import importlib.util
 import io
 import json
 import os
+import shutil
+import sqlite3
 import tempfile
 import time
 import unittest
@@ -169,6 +171,44 @@ class Reading(unittest.TestCase):
         with contextlib.redirect_stderr(io.StringIO()):
             self.assertEqual(check.main(["--config", handle.name, "--no-updates"]), 1)
 
+
+class Revisions(unittest.TestCase):
+    def setUp(self):
+        self.folder = Path(os.path.realpath(tempfile.mkdtemp()))
+        self.addCleanup(shutil.rmtree, self.folder)
+        self.db_path = self.folder / "skills-manager.db"
+        db = sqlite3.connect(self.db_path)
+        db.execute("create table skills(name, remote_revision)")
+        db.execute("insert into skills values ('gh', 'r1')")
+        db.commit(); db.close()
+
+    def test_reads_revisions(self):
+        self.assertEqual(check.read_revisions(str(self.db_path)), {"gh": "r1"})
+        with self.assertRaises(sqlite3.OperationalError):
+            check.read_revisions(str(self.folder / "absent.db"))
+
+    def test_falls_back_to_immutable_when_read_only_open_fails(self):
+        real = sqlite3.connect
+        opened = []
+
+        class FailingExecute:
+            def __init__(self, conn):
+                self.conn = conn
+            def execute(self, *args):
+                raise sqlite3.OperationalError("unable to open database file")
+            def close(self):
+                self.conn.close()
+
+        def connect(path, uri=False):
+            opened.append(path)
+            conn = real(path, uri=uri)
+            return conn if "immutable=1" in path else FailingExecute(conn)
+
+        original = check.sqlite3.connect
+        check.sqlite3.connect = connect
+        self.addCleanup(setattr, check.sqlite3, "connect", original)
+        self.assertEqual(check.read_revisions(str(self.db_path)), {"gh": "r1"})
+        self.assertEqual([p.rsplit("?", 1)[1] for p in opened], ["mode=ro", "mode=ro&immutable=1"])
 
 if __name__ == "__main__":
     unittest.main()

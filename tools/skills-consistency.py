@@ -194,11 +194,24 @@ def read_hub(run):
     return rows
 
 
+def read_revisions(db_path):
+    """Name -> remote_revision. Older SQLite refuses mode=ro on a WAL file with no -shm beside it; retry as immutable."""
+    for query in ("mode=ro", "mode=ro&immutable=1"):
+        try:
+            db = sqlite3.connect(f"file:{db_path}?{query}", uri=True)
+            try:
+                return dict(db.execute("select name, remote_revision from skills"))
+            finally:
+                db.close()
+        except sqlite3.OperationalError:
+            if query.endswith("immutable=1"):
+                raise
+
+
 def read_updates(run, db_path):
     """The Manager's upstream check, with the remote revision from its own database."""
     checked = json.loads(run([SM, "--json", "skills", "check", "--all"], UPDATE_TIMEOUT))
-    with sqlite3.connect(f"file:{db_path}?mode=ro", uri=True) as db:
-        revisions = dict(db.execute("select name, remote_revision from skills"))
+    revisions = read_revisions(db_path)
     return [(c["name"], c.get("update_status"), revisions.get(c["name"]), c.get("last_check_error"))
             for c in checked if not c.get("skipped")]
 
