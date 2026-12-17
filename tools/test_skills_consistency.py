@@ -62,8 +62,8 @@ class Journey(unittest.TestCase):
                        {"name": "creative-ideation", "dir": "ideation", "deployed_to": ["hermes", "claude_code"]},
                        {"name": "pdf", "dir": "pdf-2", "deployed_to": ["claude_code"]},
                        {"name": "notion-meeting-prep", "dir": "notion-meeting-intelligence", "deployed_to": ["opencode"]}],
-            "roots": {"claude_code": check.scan(claude, self.library), "hermes": check.scan(hermes, self.library),
-                      "grok": check.scan(other, self.library)},
+            "roots": {"claude_code": check.scan(claude, self.library)[0], "hermes": check.scan(hermes, self.library)[0],
+                      "grok": check.scan(other, self.library)[0]},
             "hermes_native": ({"seeded"}, {"research/from-hub"}),
             "opencode": {"rules": [("*", "deny"), ("gh", "allow"), ("notion-meeting-prep", "allow"), ("old", "allow"),
                                    ("customize-opencode", "allow")],
@@ -153,6 +153,37 @@ class Reading(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             check.read_hub(lambda cmd, timeout=None, env=None: table.format(7))
 
+    def test_managed_harnesses_come_from_intent(self):
+        self.assertEqual(check.managed_harnesses(), ["claude_code", "codex", "hermes", "opencode"])
+
+    def test_unreadable_folder_is_reported(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(os.path.realpath(tmp))
+            locked = root / "hermes" / "cats"
+            (locked / "x").mkdir(parents=True)
+            os.chmod(locked, 0)
+            try:
+                entries, errors = check.scan(root / "hermes", root / "lib")
+            finally:
+                os.chmod(locked, 0o755)
+            self.assertEqual(entries, [])
+            self.assertTrue(any(path.endswith("cats") for path, _ in errors))
+
+    def test_scan_error_becomes_read_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(os.path.realpath(tmp))
+            locked = base / "claude" / "locked"
+            locked.mkdir(parents=True)
+            os.chmod(locked, 0)
+            canned = {"repo": {"skills_dir": str(base / "lib"), "db_path": "-"},
+                      "skills": [], "agents": [{"key": "claude_code", "skills_dir": str(base / "claude")}]}
+            fake = lambda cmd, timeout=None, env=None: (json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]")
+            try:
+                state = check.read_state({"agents": ["claude_code"], "plugins": []}, run=fake, updates=False)
+            finally:
+                os.chmod(locked, 0o755)
+            self.assertTrue(any(name == "claude_code scan" for name, _ in state["errors"]))
+
     def test_timeout_kills_the_whole_group(self):
         marker = Path(tempfile.mkdtemp()) / "late"
         self.addCleanup(lambda: (marker.unlink(missing_ok=True), marker.parent.rmdir()))
@@ -172,6 +203,106 @@ class Reading(unittest.TestCase):
             self.assertEqual(check.main(["--config", handle.name, "--no-updates"]), 1)
 
 
+class Parsers(unittest.TestCase):
+    """Canned output of the native commands the check reads."""
+
+    def test_read_plugins_per_agent(self):
+        outputs = {
+            "claude": [{"id": "superpowers@market", "version": "7.1.0", "enabled": True},
+                       {"id": "ponytail@market", "version": "5.4.0", "enabled": False}],
+            "codex": {"installed": [{"name": "superpowers", "version": "7.1.0", "enabled": True}]},
+            "hermes": [{"name": "superpowers", "version": "7.1.0", "status": "enabled"}],
+        }
+        run = lambda cmd, timeout=None, env=None: json.dumps(outputs[cmd[0]])
+        self.assertEqual(check.read_plugins("claude_code", run),
+                         {"superpowers": ("7.1.0", True), "ponytail": ("5.4.0", False)})
+        self.assertEqual(check.read_plugins("codex", run), {"superpowers": ("7.1.0", True)})
+        self.assertEqual(check.read_plugins("hermes", run), {"superpowers": ("7.1.0", True)})
+        opencode = {"enabled": {"superpowers"},
+                    "packages": {"superpowers": ("7.1.0", Path(".")), "ponytail": ("5.4.0", Path("."))}}
+        self.assertEqual(check.read_plugins("opencode", run, opencode),
+                         {"superpowers": ("7.1.0", True), "ponytail": ("5.4.0", False)})
+
+    def test_read_opencode_rules_plugins_and_newest_package_copies(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = Path(tmp)
+            for rel, name, version in (
+                ("npm/git-superpowers-abc/111/node_modules/superpowers/package.json", "superpowers", "7.0.0"),
+                ("npm/git-superpowers-abc/222/node_modules/superpowers/package.json", "superpowers", "7.1.0"),
+                ("npm/@scope/ponytail@latest/333/node_modules/@scope/ponytail/package.json", "@scope/ponytail", "5.4.0"),
+            ):
+                path = cache / rel
+                path.parent.mkdir(parents=True)
+                path.write_text(json.dumps({"name": name, "version": version}))
+            config = [{"info": {
+                "permissions": [{"action": "skill", "resource": "*", "effect": "deny"},
+                                {"action": "skill", "resource": "gh", "effect": "allow"},
+                                {"action": "read", "resource": "x", "effect": "allow"}],
+                "plugins": ["superpowers@git+https://example/superpowers.git#v7.1.0", "@scope/ponytail@2"]}}]
+            outputs = {"paths": f"cache {cache}\nconfig /x\n", "config": json.dumps(config)}
+            run = lambda cmd, timeout=None, env=None: outputs[cmd[2]]
+            state = check.read_opencode(run)
+            self.assertEqual(state["rules"], [("*", "deny"), ("gh", "allow")])
+            self.assertEqual(state["enabled"], {"superpowers", "ponytail"})
+            self.assertEqual(state["packages"]["superpowers"],
+                             ("7.1.0", cache / "npm/git-superpowers-abc/222/node_modules/superpowers"))
+            self.assertEqual(state["packages"]["ponytail"][0], "5.4.0")
+
+    def test_read_updates_joins_revisions_and_drops_skipped(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db = Path(tmp) / "skills-manager.db"
+            conn = sqlite3.connect(db)
+            conn.execute("create table skills(name, remote_revision)")
+            conn.execute("insert into skills values ('gh', 'r1')")
+            conn.commit()
+            conn.close()
+            rows = [{"name": "gh", "update_status": "update_available"},
+                    {"name": "x", "update_status": "up_to_date", "skipped": True}]
+            run = lambda cmd, timeout=None, env=None: json.dumps(rows)
+            self.assertEqual(check.read_updates(run, str(db)), [("gh", "update_available", "r1", None)])
+
+
+class ExitCodes(unittest.TestCase):
+    """main's exit codes drive the daily audit's alerting."""
+
+    def run_main(self, state, *extra):
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as handle:
+            json.dump(CONFIG, handle)
+        self.addCleanup(os.unlink, handle.name)
+        original = check.read_state
+        check.read_state = lambda config, updates=True: state
+        self.addCleanup(setattr, check, "read_state", original)
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            code = check.main(["--config", handle.name, "--no-updates", *extra])
+        return code, out.getvalue()
+
+    def test_new_finding_exits_two_with_json_shape(self):
+        state = {"errors": [], "skills": [], "roots": {"claude_code": [("hand", "folder", None)]}, "plugins": {}}
+        code, out = self.run_main(state, "--json")
+        self.assertEqual(code, 2)
+        data = json.loads(out)
+        self.assertEqual(set(data), {"new", "accepted", "unseen"})
+        self.assertEqual(data["new"][0]["kind"], "unmanaged")
+
+    def test_clean_state_exits_zero(self):
+        state = {"errors": [], "skills": [], "roots": {"claude_code": []}, "plugins": {}}
+        self.assertEqual(self.run_main(state)[0], 0)
+
+
+class FailingExecute:
+    """A connection whose execute fails as SQLite 3.54 does on a WAL file with no -shm."""
+
+    def __init__(self, conn):
+        self.conn = conn
+
+    def execute(self, *args):
+        raise sqlite3.OperationalError("unable to open database file")
+
+    def close(self):
+        self.conn.close()
+
+
 class Revisions(unittest.TestCase):
     def setUp(self):
         self.folder = Path(os.path.realpath(tempfile.mkdtemp()))
@@ -187,17 +318,9 @@ class Revisions(unittest.TestCase):
         with self.assertRaises(sqlite3.OperationalError):
             check.read_revisions(str(self.folder / "absent.db"))
 
-    def test_falls_back_to_immutable_when_read_only_open_fails(self):
+    def fail_read_only(self):
         real = sqlite3.connect
         opened = []
-
-        class FailingExecute:
-            def __init__(self, conn):
-                self.conn = conn
-            def execute(self, *args):
-                raise sqlite3.OperationalError("unable to open database file")
-            def close(self):
-                self.conn.close()
 
         def connect(path, uri=False):
             opened.append(path)
@@ -207,8 +330,21 @@ class Revisions(unittest.TestCase):
         original = check.sqlite3.connect
         check.sqlite3.connect = connect
         self.addCleanup(setattr, check.sqlite3, "connect", original)
+        return opened
+
+    def test_falls_back_to_immutable_when_read_only_open_fails(self):
+        opened = self.fail_read_only()
         self.assertEqual(check.read_revisions(str(self.db_path)), {"gh": "r1"})
         self.assertEqual([p.rsplit("?", 1)[1] for p in opened], ["mode=ro", "mode=ro&immutable=1"])
+
+    def test_pending_wal_blocks_immutable_fallback(self):
+        wal = Path(str(self.db_path) + "-wal")
+        self.addCleanup(wal.unlink, missing_ok=True)
+        wal.write_bytes(b"x")
+        opened = self.fail_read_only()
+        with self.assertRaises(sqlite3.OperationalError):
+            check.read_revisions(str(self.db_path))
+        self.assertEqual(len(opened), 1)
 
 if __name__ == "__main__":
     unittest.main()

@@ -12,7 +12,6 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DEFAULT = HERE.parent / "intent.toml"
-HARNESSES = ("claude_code", "codex", "hermes", "opencode")
 KINDS = ("bound", "no_facility", "acceptance_failed", "withdrawn")
 FIELDS = ("package", "harness", "kind", "reason", "since")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -32,7 +31,6 @@ def problems(text):
     if not isinstance(harnesses, list) or not harnesses:
         out.append("managed.harnesses must list the managed harnesses")
         harnesses = []
-    out += [f"managed.harnesses: unknown harness {name!r}" for name in harnesses if name not in HARNESSES]
     if len(set(harnesses)) != len(harnesses):
         out.append("managed.harnesses lists a harness twice")
     if managed.get("default") != "symmetric":

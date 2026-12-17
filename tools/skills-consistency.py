@@ -52,6 +52,7 @@ from datetime import datetime
 from pathlib import Path
 
 CONFIG = Path(__file__).resolve().with_name("skills-consistency.json")
+INTENT = Path(__file__).resolve().parent.parent / "intent.toml"
 SM = "skills-manager-cli"
 TIMEOUT = 60
 UPDATE_TIMEOUT = 900
@@ -75,14 +76,34 @@ def run(cmd, timeout=TIMEOUT, env=None):
     return out
 
 
+def managed_harnesses(intent_path=INTENT):
+    """The harnesses declared in intent.toml (the audit's Python 3.9 has no tomllib)."""
+    text = Path(intent_path).read_text()
+    managed = re.search(r"^\[managed\]\s*$(.*?)(?=^\[|\Z)", text, re.M | re.S)
+    match = managed and re.search(r"^\s*harnesses\s*=\s*\[([^\]]*)\]", managed[1], re.M)
+    names = re.findall(r'"([^"]+)"', match[1]) if match else []
+    if not names:
+        raise RuntimeError(f"{intent_path}: no managed.harnesses list")
+    return names
+
+
+def load_config(path=CONFIG):
+    """The check's config; without its own agent list, the managed harnesses come from intent.toml."""
+    config = json.loads(Path(path).read_text())
+    if "agents" not in config:
+        config["agents"] = managed_harnesses()
+    return config
+
+
 def scan(root, library):
-    """Each skill entry under root as (relative path, kind, library folder or target)."""
-    entries = []
+    """(Each skill entry under root as (relative path, kind, library folder or target), folders not listed)."""
+    entries, errors = [], []
 
     def walk(folder, level):
         try:
             children = sorted(folder.iterdir())
-        except OSError:
+        except OSError as error:
+            errors.append((str(folder), str(error)))
             return
         for child in children:
             if child.name.startswith("."):
@@ -103,7 +124,7 @@ def scan(root, library):
                     walk(child, level + 1)
 
     walk(root, 1)
-    return entries
+    return entries, errors
 
 
 def hermes_native(root):
@@ -204,7 +225,8 @@ def read_revisions(db_path):
             finally:
                 db.close()
         except sqlite3.OperationalError:
-            if query.endswith("immutable=1"):
+            wal = Path(f"{db_path}-wal")
+            if query.endswith("immutable=1") or (wal.is_file() and wal.stat().st_size):
                 raise
 
 
@@ -232,7 +254,12 @@ def read_state(config, run=run, updates=True):
     state["skills"] = [{"name": s["name"], "dir": Path(s["path"]).name, "deployed_to": s["deployed_to"]}
                        for s in json.loads(run([SM, "--json", "skills", "list"]))]
     roots = {a["key"]: Path(a["skills_dir"]) for a in json.loads(run([SM, "--json", "agents", "list"]))}
-    state["roots"] = {key: scan(root, library) for key, root in roots.items() if root.is_dir()}
+    state["roots"] = {}
+    for key, root in roots.items():
+        if root.is_dir():
+            entries, scan_errors = scan(root, library)
+            state["roots"][key] = entries
+            state["errors"] += [(f"{key} scan", f"{folder}: {error}") for folder, error in scan_errors]
     state["errors"] += [(f"{agent} root", "not found") for agent in config["agents"] if agent not in state["roots"]]
     if "hermes" in roots:
         state["hermes_native"] = guard("hermes native files", lambda: hermes_native(roots["hermes"]))
@@ -255,8 +282,9 @@ def effect(rules, name):
 def expected_opencode_skills(state, config):
     """Skill folder names opencode's rules should allow: deployed, plugin and declared extra."""
     opencode = state.get("opencode") or {}
+    enabled = opencode.get("enabled", set())
     plugin_skills = {f.parent.name for name, (_, folder) in opencode.get("packages", {}).items()
-                     if name in config["plugins"] for f in folder.glob("skills/*/SKILL.md")}
+                     if name in config["plugins"] and name in enabled for f in folder.glob("skills/*/SKILL.md")}
     return ({s["dir"] for s in state["skills"] if "opencode" in s["deployed_to"]} | plugin_skills
             | set(config.get("opencode_allow_extra", {})))
 
@@ -331,7 +359,11 @@ def main(argv):
     parser.add_argument("--no-updates", action="store_true", help="skip the upstream check")
     parser.add_argument("--config", type=Path, default=CONFIG)
     args = parser.parse_args(argv)
-    config = json.loads(args.config.read_text())
+    try:
+        config = load_config(args.config)
+    except Exception as error:  # noqa: BLE001 -- without a config nothing can be checked
+        print(f"技能一致性：读不到配置：{error}", file=sys.stderr)
+        return 1
     try:
         state = read_state(config, updates=not args.no_updates)
     except Exception as error:  # noqa: BLE001 -- without the Manager's records nothing can be judged

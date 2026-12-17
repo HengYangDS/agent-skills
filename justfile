@@ -1,8 +1,8 @@
 test:
     python3 -I -B -m unittest discover -s tools -p 'test_*.py'
 
-intent:
-    python3 -I -B tools/intent.py
+intent *args:
+    python3 -I -B tools/intent.py {{args}}
 
-allowlist:
-    python3 -I -B tools/derive-opencode-allowlist.py
+allowlist *args:
+    python3 -I -B tools/derive-opencode-allowlist.py {{args}}

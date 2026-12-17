@@ -128,3 +128,32 @@ Order: findings 5-10 and 1-4 are small and go first in stream 2/3; the tag
 pin trial goes before any pin declaration in streams 1 and 3; streams 4 and
 5 are independent and can run in parallel. The owner's two earlier items
 (remote/backup settings, Manager configuration) sit in stream 6.
+
+## Fixes (2026-12-17, same day)
+
+Findings 1-11 were fixed after the review:
+
+- 1: `expected_opencode_skills` requires the plugin to be in
+  `opencode["enabled"]`; a disabled-plugin test was added.
+- 2-4: `changes()` reports same rules in another order; `current_rules()`
+  rejects a missing `permission` object and treats a string shorthand as
+  empty in both modes; `--apply` writes a temp file beside the target,
+  `os.replace`s it and uses `encoding="utf-8"`.
+- 5: `scan()` returns folders it could not list; `read_state` records each
+  as a `read_error` named `<agent> scan`.
+- 6: managed harnesses come only from `intent.toml` (`managed_harnesses` in
+  `skills-consistency.py`); `skills-consistency.json` has no `agents` key and
+  `intent.py` has no hard-coded harness tuple.
+- 7-8: canned-output tests for `read_plugins`, `read_opencode`,
+  `newest_packages` and `read_updates`; `main` exit codes 0 and 2 and the
+  `--json` shape are tested.
+- 9: `just allowlist --apply` and `just intent <file>` forward arguments.
+- 10: registry history moved to `records/standard-registry-history.md`;
+  `STANDARD.md` keeps the rules and a pointer.
+- 11: `read_revisions` refuses the immutable fallback while a non-empty
+  `-wal` file is present.
+
+Tests: 43 pass on Python 3.14; the three scripts compile on
+`/usr/bin/python3` (3.9); the daily `--no-updates --json` run prints new 0,
+accepted 8, unseen []; `derive-opencode-allowlist.py` dry run reports 110
+allowed names and "already matches".

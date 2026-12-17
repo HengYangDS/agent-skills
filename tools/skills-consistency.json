@@ -1,10 +1,4 @@
 {
- "agents": [
-  "claude_code",
-  "codex",
-  "hermes",
-  "opencode"
- ],
  "plugins": [
   "superpowers",
   "ponytail"

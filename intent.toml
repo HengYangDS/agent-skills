@@ -1,7 +1,7 @@
 # Deployment intent for the workstation's agent-Skills library.
-# Stage 1 (2026-12-17): this file records intent only; no tool acts on it yet.
-# tools/intent.py validates it, and tools/test_intent.py rejects an exception
-# that does not say why it exists.
+# tools/skills-consistency.py reads managed.harnesses from here; exceptions
+# are validated but not yet evaluated. tools/intent.py validates the file,
+# and tools/test_intent.py rejects an exception that does not say why it exists.
 
 schema_version = 1
 

@@ -63,9 +63,10 @@ class Contract(unittest.TestCase):
         text = BASE + GOOD + GOOD
         self.assertTrue(any("duplicate exception" in p for p in intent.problems(text)))
 
-    def test_unknown_managed_harness_is_rejected(self):
-        text = BASE.replace('"opencode"', '"grok"')
-        self.assertTrue(any("unknown harness" in p for p in intent.problems(text)))
+    def test_harness_list_is_not_limited_to_a_hard_coded_tuple(self):
+        base = BASE.replace('"opencode"', '"grok"')
+        self.assertEqual(intent.problems(base), [])
+        self.assertEqual(intent.problems(base + GOOD.replace('"opencode"', '"grok"')), [])
 
     def test_missing_managed_block_is_rejected(self):
         text = 'schema_version = 1\n'
