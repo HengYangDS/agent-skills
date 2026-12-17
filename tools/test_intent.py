@@ -1,0 +1,76 @@
+"""Tests for intent.py. Run with any Python 3.11 or later:
+  python3 -I -B -m unittest discover -s tools -p 'test_*.py'
+"""
+
+import importlib.util
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+spec = importlib.util.spec_from_file_location("intent_contract", HERE / "intent.py")
+intent = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(intent)
+
+BASE = """schema_version = 1
+
+[managed]
+harnesses = ["claude_code", "codex", "hermes", "opencode"]
+default = "symmetric"
+"""
+
+GOOD = """
+[[exception]]
+package = "x"
+harness = "opencode"
+kind = "no_facility"
+reason = "body needs a facility opencode lacks; records/example.md"
+since = "2026-12-17"
+"""
+
+
+def with_exception(**fields):
+    values = {"package": '"x"', "harness": '"opencode"', "kind": '"no_facility"',
+              "reason": '"evidence"', "since": '"2026-12-17"'}
+    values.update(fields)
+    lines = ["", "[[exception]]"] + [f"{key} = {value}" for key, value in values.items() if value is not None]
+    return BASE + "\n".join(lines) + "\n"
+
+
+class Contract(unittest.TestCase):
+    def test_repository_intent_is_valid(self):
+        self.assertEqual(intent.problems((HERE.parent / "intent.toml").read_text()), [])
+
+    def test_valid_exception_passes(self):
+        self.assertEqual(intent.problems(BASE + GOOD), [])
+
+    def test_exception_without_reason_is_rejected(self):
+        self.assertEqual(intent.problems(with_exception(reason=None)),
+                         ["exception 1: missing reason"])
+
+    def test_blank_reason_is_rejected(self):
+        self.assertTrue(any("reason is empty" in p for p in intent.problems(with_exception(reason='"  "'))))
+
+    def test_unknown_kind_is_rejected(self):
+        self.assertTrue(any("kind must be one of" in p for p in intent.problems(with_exception(kind='"whatever"'))))
+
+    def test_harness_outside_managed_is_rejected(self):
+        self.assertTrue(any("is not managed" in p for p in intent.problems(with_exception(harness='"grok"'))))
+
+    def test_bad_date_is_rejected(self):
+        self.assertTrue(any("YYYY-MM-DD" in p for p in intent.problems(with_exception(since='"2026-12-17x"'))))
+
+    def test_duplicate_package_and_harness_is_rejected(self):
+        text = BASE + GOOD + GOOD
+        self.assertTrue(any("duplicate exception" in p for p in intent.problems(text)))
+
+    def test_unknown_managed_harness_is_rejected(self):
+        text = BASE.replace('"opencode"', '"grok"')
+        self.assertTrue(any("unknown harness" in p for p in intent.problems(text)))
+
+    def test_missing_managed_block_is_rejected(self):
+        text = 'schema_version = 1\n'
+        self.assertTrue(any("managed.harnesses" in p for p in intent.problems(text)))
+
+
+if __name__ == "__main__":
+    unittest.main()

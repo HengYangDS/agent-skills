@@ -1,0 +1,23 @@
+# Deployment intent for the workstation's agent-Skills library.
+# Stage 1 (2026-12-17): this file records intent only; no tool acts on it yet.
+# tools/intent.py validates it, and tools/test_intent.py rejects an exception
+# that does not say why it exists.
+
+schema_version = 1
+
+[managed]
+# The harnesses this workstation manages; deployment never targets another.
+harnesses = ["claude_code", "codex", "hermes", "opencode"]
+# Every portable package is expected on all four unless an exception below says why not.
+default = "symmetric"
+
+# Exceptions to the symmetric default: one [[exception]] block per package x harness,
+# with every field present:
+#   package = library folder name
+#   harness = one of the managed harnesses
+#   kind    = "bound"             the package itself is bound to another harness
+#             "no_facility"       the harness lacks a facility the body needs
+#             "acceptance_failed" acceptance failed on that harness (cite the record)
+#             "withdrawn"         budget or the owner withdrew it (cite date and reason)
+#   reason  = the evidence: a record path, or the owner's words with their date
+#   since   = YYYY-MM-DD
