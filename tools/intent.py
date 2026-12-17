@@ -14,7 +14,9 @@ HERE = Path(__file__).resolve().parent
 DEFAULT = HERE.parent / "intent.toml"
 KINDS = ("bound", "no_facility", "acceptance_failed", "withdrawn")
 FIELDS = ("package", "harness", "kind", "reason", "since")
+PIN_FIELDS = ("package", "branch", "revision", "since")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+COMMIT = re.compile(r"^[0-9a-f]{40}$")
 
 
 def problems(text):
@@ -57,6 +59,27 @@ def problems(text):
         if pair in seen:
             out.append(f"{label}: duplicate exception for {name} on {entry['harness']}")
         seen.add(pair)
+    pinned = set()
+    for index, entry in enumerate(data.get("pin", []), 1):
+        label = f"pin {index}"
+        missing = [field for field in PIN_FIELDS if field not in entry]
+        if missing:
+            out.append(f"{label}: missing {', '.join(missing)}")
+            continue
+        name = str(entry["package"]).strip()
+        if not name:
+            out.append(f"{label}: package is empty")
+        if not isinstance(entry["branch"], str) or not entry["branch"].strip():
+            out.append(f"{label}: branch is empty")
+        elif entry["branch"] in ("main", "master", "trunk", "develop", "dev", "HEAD"):
+            out.append(f"{label}: branch {entry['branch']!r} is a moving branch, not a pin")
+        if not isinstance(entry["revision"], str) or not COMMIT.match(entry["revision"]):
+            out.append(f"{label}: revision must be a 40-character lowercase commit")
+        if not isinstance(entry["since"], str) or not DATE.match(entry["since"]):
+            out.append(f"{label}: since must be YYYY-MM-DD")
+        if name in pinned:
+            out.append(f"{label}: duplicate pin for {name}")
+        pinned.add(name)
     return out
 
 

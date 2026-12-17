@@ -1,7 +1,8 @@
 # Deployment intent for the workstation's agent-Skills library.
-# tools/skills-consistency.py reads managed.harnesses from here; exceptions
-# are validated but not yet evaluated. tools/intent.py validates the file,
-# and tools/test_intent.py rejects an exception that does not say why it exists.
+# tools/skills-consistency.py reads managed.harnesses and [[pin]] from here;
+# exceptions are validated but not yet evaluated. tools/intent.py validates
+# the file, and tools/test_intent.py rejects an exception that does not say
+# why it exists.
 
 schema_version = 1
 
@@ -21,3 +22,249 @@ default = "symmetric"
 #             "withdrawn"         budget or the owner withdrew it (cite date and reason)
 #   reason  = the evidence: a record path, or the owner's words with their date
 #   since   = YYYY-MM-DD
+
+# Pins: a package whose source is pinned to a tag at this commit.
+# tools/skills-consistency.py reports pin_drift when the Manager holds another
+# branch or revision, or the remote tag moved. The 32 entries pinned in the
+# 2026-12-17 batch carry that date; the 8 pinned earlier carry the date their
+# Manager record was last written.
+
+[[pin]]
+package = "ai-sdk"
+branch = "ai@7.1.10"
+revision = "478ce7f153a529dd656a92d732ae43407502bcef"
+since = "2026-12-17"
+
+[[pin]]
+package = "api-and-interface-design"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "baoyu-infographic"
+branch = "v2.5.2"
+revision = "f490f7e5e347a356cbce30fee193766b7de792cf"
+since = "2026-12-17"
+
+[[pin]]
+package = "browser-testing-with-devtools"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "ci-cd-and-automation"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "code-review-and-quality"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "code-simplification"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "codebase-onboarding"
+branch = "v2.14.20"
+revision = "40b19f35dbeb989f87fae219f700cbc7af635a61"
+since = "2026-12-17"
+
+[[pin]]
+package = "constraint-driven-development"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "context-engineering"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "data-department-work"
+branch = "v11.0.0"
+revision = "0ca7994313b7998391b816b918f881bb1c3e3f84"
+since = "2026-12-12"
+
+[[pin]]
+package = "deprecation-and-migration"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "documentation-and-adrs"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "documenting-legacy-codebases"
+branch = "v1.9.0"
+revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
+since = "2026-12-17"
+
+[[pin]]
+package = "doubt-driven-development"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "find-skills"
+branch = "v1.7.2"
+revision = "671e8c320810d36fed80fac5f1a2c1bf7e82d812"
+since = "2026-10-17"
+
+[[pin]]
+package = "fireworks-tech-graph"
+branch = "v1.2.0"
+revision = "ea534c2d2817d43e4c02fe0ea9f67dfced6dece3"
+since = "2026-11-20"
+
+[[pin]]
+package = "frontend-ui-engineering"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "gh"
+branch = "v2.108.0"
+revision = "2f28d66fec4786d7e0fe6e549407932b73435b81"
+since = "2026-12-17"
+
+[[pin]]
+package = "git-workflow-and-versioning"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "humanizer"
+branch = "v4.0.0"
+revision = "b48c832f0f809c1b5658edbb838c2521b72f2413"
+since = "2026-11-13"
+
+[[pin]]
+package = "idea-refine"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "incremental-implementation"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "interview-me"
+branch = "0.6.13"
+revision = "aeac41d4d005999432bb7312f7ff06383a91d59d"
+since = "2026-10-17"
+
+[[pin]]
+package = "literature-search-arxiv"
+branch = "v1.4.0"
+revision = "370f8f33e5bb27dffe8289ea9bdec436686613ce"
+since = "2026-12-17"
+
+[[pin]]
+package = "manage-skills"
+branch = "v1.44.0"
+revision = "172ba80bf2fba235be32a5ee508c7e2556a1da8c"
+since = "2026-11-19"
+
+[[pin]]
+package = "observability-and-instrumentation"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "performance-optimization"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "planning-and-task-breakdown"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "security-and-hardening"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "shipping-and-launch"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "source-driven-development"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "source-grounded-research"
+branch = "v0.2.1"
+revision = "bc796e5dd87eeedcdf589f235c956bfe4c8ce215"
+since = "2026-10-17"
+
+[[pin]]
+package = "spec-driven-development"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "technical-writing"
+branch = "v1.9.0"
+revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
+since = "2026-12-17"
+
+[[pin]]
+package = "using-agent-skills"
+branch = "0.6.19"
+revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
+since = "2026-12-17"
+
+[[pin]]
+package = "writing-changelogs"
+branch = "v1.9.0"
+revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
+since = "2026-12-17"
+
+[[pin]]
+package = "writing-issues"
+branch = "v1.9.0"
+revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
+since = "2026-12-17"
+
+[[pin]]
+package = "writing-postmortems"
+branch = "v1.9.0"
+revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
+since = "2026-12-17"
+
+[[pin]]
+package = "writing-runbooks"
+branch = "v1.9.0"
+revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
+since = "2026-12-17"

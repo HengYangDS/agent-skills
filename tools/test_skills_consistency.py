@@ -252,8 +252,9 @@ class Parsers(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             db = Path(tmp) / "skills-manager.db"
             conn = sqlite3.connect(db)
-            conn.execute("create table skills(name, remote_revision)")
-            conn.execute("insert into skills values ('gh', 'r1')")
+            conn.execute("create table skills(name, central_path, content_hash, source_branch,"
+                         " source_revision, remote_revision, update_status)")
+            conn.execute("insert into skills values ('gh', '/x/gh', 'h', null, 'r1', 'r1', 'up_to_date')")
             conn.commit()
             conn.close()
             rows = [{"name": "gh", "update_status": "update_available"},
@@ -309,14 +310,17 @@ class Revisions(unittest.TestCase):
         self.addCleanup(shutil.rmtree, self.folder)
         self.db_path = self.folder / "skills-manager.db"
         db = sqlite3.connect(self.db_path)
-        db.execute("create table skills(name, remote_revision)")
-        db.execute("insert into skills values ('gh', 'r1')")
+        db.execute("create table skills(name, central_path, content_hash, source_branch,"
+                   " source_revision, remote_revision, update_status)")
+        db.execute("insert into skills values ('gh', '/x/gh', 'h1', 'v1.0.0', 'c1', 'c1', 'up_to_date')")
         db.commit(); db.close()
 
-    def test_reads_revisions(self):
-        self.assertEqual(check.read_revisions(str(self.db_path)), {"gh": "r1"})
+    def test_reads_skill_rows(self):
+        self.assertEqual(check.read_db_skills(str(self.db_path)), {"gh": {
+            "name": "gh", "central_path": "/x/gh", "content_hash": "h1", "source_branch": "v1.0.0",
+            "source_revision": "c1", "remote_revision": "c1", "update_status": "up_to_date"}})
         with self.assertRaises(sqlite3.OperationalError):
-            check.read_revisions(str(self.folder / "absent.db"))
+            check.read_db_skills(str(self.folder / "absent.db"))
 
     def fail_read_only(self):
         real = sqlite3.connect
@@ -334,7 +338,7 @@ class Revisions(unittest.TestCase):
 
     def test_falls_back_to_immutable_when_read_only_open_fails(self):
         opened = self.fail_read_only()
-        self.assertEqual(check.read_revisions(str(self.db_path)), {"gh": "r1"})
+        self.assertEqual(check.read_db_skills(str(self.db_path))["gh"]["remote_revision"], "c1")
         self.assertEqual([p.rsplit("?", 1)[1] for p in opened], ["mode=ro", "mode=ro&immutable=1"])
 
     def test_pending_wal_blocks_immutable_fallback(self):
@@ -343,8 +347,123 @@ class Revisions(unittest.TestCase):
         wal.write_bytes(b"x")
         opened = self.fail_read_only()
         with self.assertRaises(sqlite3.OperationalError):
-            check.read_revisions(str(self.db_path))
+            check.read_db_skills(str(self.db_path))
         self.assertEqual(len(opened), 1)
+
+
+class Hashes(unittest.TestCase):
+    """tree_hash must match the Manager's content_hash byte stream."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(os.path.realpath(self.tmp.name))
+        (self.root / "references").mkdir()
+        (self.root / "SKILL.md").write_text("body\n")
+        (self.root / "references" / "a.md").write_text("ref\n")
+        (self.root / "scripts").mkdir()
+        (self.root / "scripts" / "run.sh").write_text("#!/bin/sh\n")
+        os.chmod(self.root / "scripts" / "run.sh", 0o755)
+
+    def test_hash_covers_files_modes_and_ignores_caches(self):
+        before = check.tree_hash(self.root)
+        (self.root / "__pycache__").mkdir()
+        (self.root / "__pycache__" / "x.pyc").write_bytes(b"x")
+        (self.root / ".DS_Store").write_bytes(b"x")
+        self.assertEqual(check.tree_hash(self.root), before)
+        os.chmod(self.root / "scripts" / "run.sh", 0o644)
+        self.assertNotEqual(check.tree_hash(self.root), before)
+        os.chmod(self.root / "scripts" / "run.sh", 0o755)
+        (self.root / "references" / "a.md").write_text("ref changed\n")
+        self.assertNotEqual(check.tree_hash(self.root), before)
+
+    def test_hash_matches_the_manager_stream(self):
+        import struct as pack
+        stream = b""
+        for rel, data, bits in (("SKILL.md", b"body\n", 0), ("references/a.md", b"ref\n", 0),
+                                ("scripts/run.sh", b"#!/bin/sh\n", 0o111)):
+            stream += rel.encode() + data + pack.pack("<I", bits)
+        self.assertEqual(check.tree_hash(self.root), check.hashlib.sha256(stream).hexdigest())
+
+
+class Drift(unittest.TestCase):
+    """Content, pin, evidence and candidate checks."""
+
+    LIB = {"gh": {"name": "gh", "central_path": "/x/gh", "content_hash": "a" * 64, "source_branch": "v1.0.0",
+                  "source_revision": "1" * 40, "remote_revision": "1" * 40, "update_status": "up_to_date"},
+           "pdf": {"name": "pdf", "central_path": "/x/pdf", "content_hash": "b" * 64, "source_branch": None,
+                   "source_revision": "2" * 40, "remote_revision": "2" * 40, "update_status": "up_to_date"}}
+    CONFIG = {"agents": [], "plugins": []}
+
+    def state(self, **over):
+        base = {"errors": [], "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["claude_code"]},
+                                         {"name": "pdf", "dir": "pdf-2", "deployed_to": []}],
+                "roots": {}, "library": self.LIB, "live_hashes": {"gh": "a" * 64, "pdf": "b" * 64},
+                "pins": [{"package": "gh", "branch": "v1.0.0", "revision": "1" * 40}],
+                "evidence": ([{"package": "gh", "harness": "claude_code", "revision": "1" * 40,
+                               "state": "pending"}], [])}
+        base.update(over)
+        return base
+
+    def kinds(self, state, today="2026-12-18"):
+        return {(kind, key) for kind, key, _ in check.findings(state, self.CONFIG, today=today)}
+
+    def test_clean_drift_state_has_no_finding(self):
+        self.assertEqual(self.kinds(self.state()), set())
+
+    def test_content_change_keeps_the_recorded_hash_as_baseline(self):
+        got = self.kinds(self.state(live_hashes={"gh": "f" * 64, "pdf": "b" * 64}))
+        self.assertEqual(got, {("content_changed", "gh")})
+
+    def test_pin_drift_on_revision_branch_or_moved_remote(self):
+        moved = dict(self.LIB["gh"], source_revision="9" * 40)
+        self.assertIn(("pin_drift", "gh"), self.kinds(self.state(library={"gh": moved, "pdf": self.LIB["pdf"]})))
+        branch = dict(self.LIB["gh"], source_branch="main")
+        self.assertIn(("pin_drift", "gh"), self.kinds(self.state(library={"gh": branch, "pdf": self.LIB["pdf"]})))
+        remote = dict(self.LIB["gh"], remote_revision="8" * 40)
+        self.assertIn(("pin_drift", "gh"), self.kinds(self.state(library={"gh": remote, "pdf": self.LIB["pdf"]})))
+        gone = self.kinds(self.state(library={"pdf": self.LIB["pdf"]}))
+        self.assertIn(("pin_drift", "gh"), gone)
+
+    def test_evidence_missing_and_expired(self):
+        got = self.kinds(self.state(evidence=([], [])))
+        self.assertEqual(got, {("evidence_missing", "gh:claude_code")})
+        got = self.kinds(self.state(evidence=([{"package": "gh", "harness": "claude_code",
+                                                "revision": "0" * 40, "state": "pending"}], [])))
+        self.assertIn(("evidence_expired", "gh:claude_code"), got)
+        got = self.kinds(self.state(evidence=([{"package": "old", "harness": "claude_code",
+                                                "revision": "0" * 40, "state": "pending"}], [])))
+        self.assertIn(("evidence_expired", "old:claude_code"), got)
+
+    def test_candidate_is_overdue_only_without_conclusion_past_its_date(self):
+        cand = [{"package": "idea-refine", "conclusion": None, "by": "2026-12-20"},
+                {"package": "baoyu-infographic", "conclusion": "kept", "by": "2026-12-20"}]
+        self.assertEqual(self.kinds(self.state(evidence=([{"package": "gh", "harness": "claude_code",
+                                                           "revision": "1" * 40, "state": "pending"}], cand)),
+                                    today="2026-12-18"), set())
+        got = self.kinds(self.state(evidence=([{"package": "gh", "harness": "claude_code",
+                                                "revision": "1" * 40, "state": "pending"}], cand)),
+                         today="2026-12-21")
+        self.assertEqual(got, {("candidate_overdue", "idea-refine")})
+
+
+class IntentPins(unittest.TestCase):
+    def test_reads_pin_blocks(self):
+        with tempfile.NamedTemporaryFile("w", suffix=".toml", delete=False) as handle:
+            handle.write('schema_version = 1\n\n[managed]\nharnesses = ["a"]\n\n'
+                         '[[pin]]\npackage = "gh"\nbranch = "v1.0.0"\nrevision = "' + "1" * 40 + '"\nsince = "2026-12-17"\n')
+        self.addCleanup(os.unlink, handle.name)
+        self.assertEqual(check.read_pins(handle.name),
+                         [{"package": "gh", "branch": "v1.0.0", "revision": "1" * 40, "since": "2026-12-17"}])
+        self.assertEqual(check.read_pins(), check.read_pins())
+
+    def test_incomplete_pin_block_is_an_error(self):
+        with tempfile.NamedTemporaryFile("w", suffix=".toml", delete=False) as handle:
+            handle.write('[[pin]]\npackage = "gh"\n')
+        self.addCleanup(os.unlink, handle.name)
+        with self.assertRaises(RuntimeError):
+            check.read_pins(handle.name)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -3,4 +3,38 @@
 Evaluation definitions and results by package, harness and revision. L0 static
 and fidelity checks run in `tools/`; L1 trigger and L2 real-task records join
 when a package is admitted, first deployed to a harness, or its description
-changes.
+changes. L3 usage counts are read on demand from session logs and are never
+scheduled or stored here.
+
+## Evidence ledger
+
+`evidence.json` (schema version 1) is the ledger the daily consistency check
+reads. It is a derived snapshot: its rows list every deployed
+package × harness pair in the Manager library, and its candidates list the
+library packages that are not deployed.
+
+- `rows[]`: `package` (Manager skill name), `harness` (one of `claude_code`,
+  `codex`, `hermes`, `opencode`), `revision` (`source_revision`, or
+  `content_hash` for local packages), `state` (`pending`, `passed` or
+  `failed`), `since` (date the row was recorded). Rows of the packages that
+  were admitted, or joined the library, after the last review also carry
+  `layer` (`L2`) and `due` (the date the review is due).
+- `candidates[]`: `package`, `by` (date by which a decision is due),
+  `conclusion` (`null` while open, otherwise the decision), `note` (why the
+  package is kept but not deployed).
+
+`pending` is the 待验 state: the pair is deployed and no acceptance has been
+recorded at this revision yet. The daily check reports `evidence_missing`
+for a deployed pair with no row and `evidence_expired` when a row's
+`revision` no longer matches the library (an update or content change voids
+the old acceptance), and `candidate_overdue` for a candidate past its `by`
+date with no conclusion.
+
+## Layers
+
+- **L0**: static and fidelity checks that run in `tools/` (consistency,
+  intent, allowlist derivation). No per-package record.
+- **L1**: trigger check at a decision point (admission, description change).
+- **L2**: a real task with its outcome, at admission, first deployment to a
+  harness, or an update. This is the layer `evidence.json` records.
+- **L3**: usage snapshot, on demand only, diagnostic; not stored.

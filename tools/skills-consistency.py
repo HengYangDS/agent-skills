@@ -26,6 +26,18 @@ Kinds:
   update         the Manager's upstream check finds a newer revision
                  (keyed name@revision, so a later revision is new again)
   check_error    the Manager's upstream check failed for a skill
+  content_changed a library package's files or executable bits no longer hash
+                 to the content_hash the Manager recorded; the recorded hash
+                 stays as it was, so the finding repeats until someone reviews
+                 the change and the Manager records it
+  pin_drift      a package pinned in intent.toml (`[[pin]]`) is at another
+                 branch or revision in the Manager, or its remote moved
+  evidence_missing  a deployed package x harness pair has no row in
+                 evals/evidence.json
+  evidence_expired  a row in evals/evidence.json names a revision (or package)
+                 the library no longer holds; old evidence awaits re-review
+  candidate_overdue a candidate in evals/evidence.json is past its date with
+                 no conclusion
   read_error     a source could not be read, or a declared agent has no root;
                  the other sources are still checked
 
@@ -41,24 +53,30 @@ Exit codes: 0 no new finding; 2 a new finding; 1 a source could not be read.
 
 import argparse
 import fnmatch
+import hashlib
 import json
 import os
 import re
 import signal
 import sqlite3
+import struct
 import subprocess
 import sys
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 
 CONFIG = Path(__file__).resolve().with_name("skills-consistency.json")
 INTENT = Path(__file__).resolve().parent.parent / "intent.toml"
+EVIDENCE = Path(__file__).resolve().parent.parent / "evals" / "evidence.json"
 SM = "skills-manager-cli"
 TIMEOUT = 60
 UPDATE_TIMEOUT = 900
 DEPTH = 3  # Hermes keeps skills in category folders, e.g. mlops/inference/llama-cpp
 PLAIN = {"TERM": "dumb", "NO_COLOR": "1", "COLUMNS": "200"}
 ANSI = re.compile(r"\x1b\[[0-9;]*m")
+# The Manager's content_hash scope: same names, same walk, same byte stream.
+IGNORED = {".git", ".DS_Store", "Thumbs.db", ".gitignore", "__pycache__"}
+MOVING_BRANCHES = {"main", "master", "trunk", "develop", "dev", "HEAD"}
 
 
 def run(cmd, timeout=TIMEOUT, env=None):
@@ -215,25 +233,75 @@ def read_hub(run):
     return rows
 
 
-def read_revisions(db_path):
-    """Name -> remote_revision. Older SQLite refuses mode=ro on a WAL file with no -shm beside it; retry as immutable."""
+def tree_hash(root):
+    """The Manager's content_hash of a package tree: sorted paths, file bytes, executable bits.
+
+    Mirrors content_hash.rs so a live tree can be compared with the recorded hash.
+    """
+    paths = []
+    for folder, folders, files in os.walk(root):
+        folders[:] = [name for name in folders if name not in IGNORED]
+        for name in files:
+            if name in IGNORED or name.endswith(".pyc"):
+                continue
+            path = os.path.join(folder, name)
+            if os.path.isfile(path) and not os.path.islink(path):
+                paths.append(path)
+    paths.sort()
+    digest = hashlib.sha256()
+    for path in paths:
+        relative = os.path.relpath(path, root).replace(os.sep, "/")
+        digest.update(relative.encode("utf-8", "surrogateescape"))
+        with open(path, "rb") as handle:
+            digest.update(handle.read())
+        digest.update(struct.pack("<I", os.stat(path).st_mode & 0o111))
+    return digest.hexdigest()
+
+
+def read_db_skills(db_path):
+    """name -> the Manager's record of each skill. Older SQLite refuses mode=ro on a WAL file
+    with no -shm beside it; retry as immutable."""
+    columns = "name, central_path, content_hash, source_branch, source_revision, remote_revision, update_status"
     for query in ("mode=ro", "mode=ro&immutable=1"):
         try:
             db = sqlite3.connect(f"file:{db_path}?{query}", uri=True)
             try:
-                return dict(db.execute("select name, remote_revision from skills"))
+                rows = db.execute(f"select {columns} from skills").fetchall()
             finally:
                 db.close()
+            keys = ("name", "central_path", "content_hash", "source_branch", "source_revision",
+                    "remote_revision", "update_status")
+            return {row[0]: dict(zip(keys, row)) for row in rows}
         except sqlite3.OperationalError:
             wal = Path(f"{db_path}-wal")
             if query.endswith("immutable=1") or (wal.is_file() and wal.stat().st_size):
                 raise
 
 
+def read_pins(intent_path=INTENT):
+    """[[pin]] blocks from intent.toml: the packages whose source is pinned to a tag."""
+    text = Path(intent_path).read_text()
+    pins = []
+    for block in re.finditer(r"^\[\[pin\]\]\s*$(.*?)(?=^\[|\Z)", text, re.M | re.S):
+        fields = dict(re.findall(r'^\s*(\w+)\s*=\s*"([^"]*)"', block[1], re.M))
+        if not all(fields.get(key) for key in ("package", "branch", "revision")):
+            raise RuntimeError(f"incomplete [[pin]] block: {fields}")
+        pins.append(fields)
+    return pins
+
+
+def read_evidence(path=EVIDENCE):
+    """(rows, candidates) from evals/evidence.json."""
+    data = json.loads(Path(path).read_text())
+    if data.get("schema_version") != 1:
+        raise RuntimeError(f"{path}: schema_version must be 1")
+    return data.get("rows", []), data.get("candidates", [])
+
+
 def read_updates(run, db_path):
     """The Manager's upstream check, with the remote revision from its own database."""
     checked = json.loads(run([SM, "--json", "skills", "check", "--all"], UPDATE_TIMEOUT))
-    revisions = read_revisions(db_path)
+    revisions = {name: row["remote_revision"] for name, row in read_db_skills(db_path).items()}
     return [(c["name"], c.get("update_status"), revisions.get(c["name"]), c.get("last_check_error"))
             for c in checked if not c.get("skipped")]
 
@@ -271,6 +339,15 @@ def read_state(config, run=run, updates=True):
         state["hub"] = guard("hermes skills check", lambda: read_hub(run))
     if updates:
         state["updates"] = guard("skills check --all", lambda: read_updates(run, repo["db_path"]))
+    state["library"] = guard("library rows", lambda: read_db_skills(repo["db_path"]))
+    state["live_hashes"] = {}
+    for name, row in (state["library"] or {}).items():
+        try:
+            state["live_hashes"][name] = tree_hash(row["central_path"])
+        except OSError as error:
+            state["errors"].append((f"hash {name}", str(error)))
+    state["pins"] = guard("intent pins", read_pins)
+    state["evidence"] = guard("evals evidence", read_evidence)
     return state
 
 
@@ -289,9 +366,45 @@ def expected_opencode_skills(state, config):
             | set(config.get("opencode_allow_extra", {})))
 
 
-def findings(state, config):
+def findings(state, config, today=None):
     """All findings as (kind, key, detail); pure, so the tests can feed it a state."""
     out = [("read_error", name, error) for name, error in state["errors"]]
+    library = state.get("library") or {}
+    for name, live in sorted((state.get("live_hashes") or {}).items()):
+        recorded = (library.get(name) or {}).get("content_hash")
+        if recorded and live != recorded:
+            out.append(("content_changed", name,
+                        f"live {live[:12]} != recorded {recorded[:12]}; needs re-review"))
+    for pin in state.get("pins") or []:
+        row = library.get(pin["package"])
+        if not row:
+            out.append(("pin_drift", pin["package"], "pinned in intent, not in the library"))
+        elif row["source_branch"] != pin["branch"] or row["source_revision"] != pin["revision"]:
+            out.append(("pin_drift", pin["package"],
+                        f"at {row['source_branch'] or 'default branch'} {(row['source_revision'] or '')[:12]}, "
+                        f"pinned {pin['branch']} {pin['revision'][:12]}"))
+        elif row["remote_revision"] and row["remote_revision"] != pin["revision"]:
+            out.append(("pin_drift", pin["package"],
+                        f"remote {row['remote_revision'][:12]} != pinned {pin['revision'][:12]}"))
+    evidence = state.get("evidence")
+    if evidence is not None:
+        rows, candidates = evidence
+        deployed = {(s["name"], harness) for s in state["skills"] for harness in s["deployed_to"]}
+        recorded_pairs = set()
+        for row in rows:
+            pair = f"{row['package']}:{row['harness']}"
+            recorded_pairs.add((row["package"], row["harness"]))
+            current = library.get(row["package"])
+            if not current:
+                out.append(("evidence_expired", pair, "package not in the library"))
+            elif (current["source_revision"] or current["content_hash"]) != row["revision"]:
+                now = current["source_revision"] or current["content_hash"] or ""
+                out.append(("evidence_expired", pair, f"recorded at {row['revision'][:12]}, now {now[:12]}"))
+        out += [("evidence_missing", f"{package}:{harness}", "deployed, no evidence row")
+                for package, harness in sorted(deployed - recorded_pairs)]
+        today = today or date.today().isoformat()
+        out += [("candidate_overdue", c["package"], f"due {c['by']}, no conclusion") for c in candidates
+                if not c.get("conclusion") and c.get("by") and c["by"] < today]
     declared = config["agents"]
     native_names, native_paths = state.get("hermes_native") or (set(), set())
     for agent, entries in state["roots"].items():

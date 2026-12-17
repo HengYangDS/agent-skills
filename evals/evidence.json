@@ -1,0 +1,4038 @@
+{
+  "schema_version": 1,
+  "rows": [
+    {
+      "package": "accessibility-audit",
+      "harness": "claude_code",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "accessibility-audit",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "accessibility-audit",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "agent-merge-conflict-arbiter",
+      "harness": "hermes",
+      "revision": "35ee9b9acefe61751292a3fc3383c2a4f710fbce",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "agent-reach",
+      "harness": "claude_code",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "agent-reach",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "agent-reach",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "agent-reach",
+      "harness": "opencode",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "agent-swarm",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "agentic-actions-auditor",
+      "harness": "claude_code",
+      "revision": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "agentic-actions-auditor",
+      "harness": "codex",
+      "revision": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "agentic-actions-auditor",
+      "harness": "hermes",
+      "revision": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "agentic-actions-auditor",
+      "harness": "opencode",
+      "revision": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "ai-sdk",
+      "harness": "hermes",
+      "revision": "478ce7f153a529dd656a92d732ae43407502bcef",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "analysis-memo-writer",
+      "harness": "claude_code",
+      "revision": "bfbe835868b8c6292920934e4a32f6a1056389a5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "analysis-memo-writer",
+      "harness": "codex",
+      "revision": "bfbe835868b8c6292920934e4a32f6a1056389a5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "analysis-memo-writer",
+      "harness": "hermes",
+      "revision": "bfbe835868b8c6292920934e4a32f6a1056389a5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "animate",
+      "harness": "claude_code",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "animate",
+      "harness": "codex",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "animate",
+      "harness": "hermes",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "animate",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "animate-expo",
+      "harness": "claude_code",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "animate-expo",
+      "harness": "codex",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "animate-expo",
+      "harness": "hermes",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "animate-expo",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "animation-vocabulary",
+      "harness": "hermes",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "animation-vocabulary",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "answer-me-with-html",
+      "harness": "claude_code",
+      "revision": "954545c7b6b8fefb18890be5bc8dfe65ce8882e6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "answer-me-with-html",
+      "harness": "codex",
+      "revision": "954545c7b6b8fefb18890be5bc8dfe65ce8882e6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "api-and-interface-design",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "api-and-interface-design",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "api-and-interface-design",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "api-contract-guard",
+      "harness": "codex",
+      "revision": "885378974a3947d854c58a2f195a18e44cb561c6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "api-contract-guard",
+      "harness": "hermes",
+      "revision": "885378974a3947d854c58a2f195a18e44cb561c6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "api-integration-specialist",
+      "harness": "codex",
+      "revision": "f03154597224a79e3f1cc19b83858800702f60d2",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "api-integration-specialist",
+      "harness": "hermes",
+      "revision": "f03154597224a79e3f1cc19b83858800702f60d2",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "apple-design",
+      "harness": "hermes",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "apple-design",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "apple-notes",
+      "harness": "claude_code",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "apple-notes",
+      "harness": "codex",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "apple-notes",
+      "harness": "hermes",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "apple-notes",
+      "harness": "opencode",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "apple-reminders",
+      "harness": "claude_code",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "apple-reminders",
+      "harness": "codex",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "apple-reminders",
+      "harness": "hermes",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "apple-reminders",
+      "harness": "opencode",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "archify",
+      "harness": "claude_code",
+      "revision": "694919b8b402137380e97b4f65f0f9ae244cf622",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "archify",
+      "harness": "codex",
+      "revision": "694919b8b402137380e97b4f65f0f9ae244cf622",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "archify",
+      "harness": "hermes",
+      "revision": "694919b8b402137380e97b4f65f0f9ae244cf622",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "archify-pr",
+      "harness": "claude_code",
+      "revision": "694919b8b402137380e97b4f65f0f9ae244cf622",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "archify-pr",
+      "harness": "codex",
+      "revision": "694919b8b402137380e97b4f65f0f9ae244cf622",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "archify-pr",
+      "harness": "hermes",
+      "revision": "694919b8b402137380e97b4f65f0f9ae244cf622",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "archify-review",
+      "harness": "claude_code",
+      "revision": "694919b8b402137380e97b4f65f0f9ae244cf622",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "archify-review",
+      "harness": "codex",
+      "revision": "694919b8b402137380e97b4f65f0f9ae244cf622",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "archify-review",
+      "harness": "hermes",
+      "revision": "694919b8b402137380e97b4f65f0f9ae244cf622",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "architecture-decision-records",
+      "harness": "claude_code",
+      "revision": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "architecture-decision-records",
+      "harness": "codex",
+      "revision": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "architecture-decision-records",
+      "harness": "hermes",
+      "revision": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "architecture-designer",
+      "harness": "claude_code",
+      "revision": "1baa9a2c0193cbaf955a175e8415380d41f3803e",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "architecture-designer",
+      "harness": "codex",
+      "revision": "1baa9a2c0193cbaf955a175e8415380d41f3803e",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "architecture-designer",
+      "harness": "hermes",
+      "revision": "1baa9a2c0193cbaf955a175e8415380d41f3803e",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "architecture-designer",
+      "harness": "opencode",
+      "revision": "1baa9a2c0193cbaf955a175e8415380d41f3803e",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "ask-sonner",
+      "harness": "hermes",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ask-sonner",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "attach-db",
+      "harness": "claude_code",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "attach-db",
+      "harness": "codex",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "attach-db",
+      "harness": "hermes",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "automation-governance",
+      "harness": "claude_code",
+      "revision": "3cf1f1df123af031009f3e2a0c41dafbe6bbc590",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "automation-governance",
+      "harness": "codex",
+      "revision": "3cf1f1df123af031009f3e2a0c41dafbe6bbc590",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "automation-governance",
+      "harness": "hermes",
+      "revision": "3cf1f1df123af031009f3e2a0c41dafbe6bbc590",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "backup-and-restore-verification",
+      "harness": "claude_code",
+      "revision": "32f8d3a97683b9cbde0be19124dc6fab306369334000f88cc1be6470e21ea551",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "backup-and-restore-verification",
+      "harness": "codex",
+      "revision": "32f8d3a97683b9cbde0be19124dc6fab306369334000f88cc1be6470e21ea551",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "backup-and-restore-verification",
+      "harness": "hermes",
+      "revision": "32f8d3a97683b9cbde0be19124dc6fab306369334000f88cc1be6470e21ea551",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "backup-and-restore-verification",
+      "harness": "opencode",
+      "revision": "32f8d3a97683b9cbde0be19124dc6fab306369334000f88cc1be6470e21ea551",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "birdview",
+      "harness": "codex",
+      "revision": "5dfc2d31b98a30491207a606f89ea790e80eec69",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "birdview",
+      "harness": "hermes",
+      "revision": "5dfc2d31b98a30491207a606f89ea790e80eec69",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "birdview",
+      "harness": "opencode",
+      "revision": "5dfc2d31b98a30491207a606f89ea790e80eec69",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "blogwatcher",
+      "harness": "claude_code",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "blogwatcher",
+      "harness": "codex",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "blogwatcher",
+      "harness": "hermes",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "blogwatcher",
+      "harness": "opencode",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "browser-testing-with-devtools",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "browser-testing-with-devtools",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "browser-testing-with-devtools",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "canvas-design",
+      "harness": "codex",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "canvas-design",
+      "harness": "hermes",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "capability-admission",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "capability-admission",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ce-handoff",
+      "harness": "claude_code",
+      "revision": "febc3805e2daaaf00bc994b21528555fbeef3c38",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ce-handoff",
+      "harness": "codex",
+      "revision": "febc3805e2daaaf00bc994b21528555fbeef3c38",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ce-handoff",
+      "harness": "hermes",
+      "revision": "febc3805e2daaaf00bc994b21528555fbeef3c38",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ci-cd-and-automation",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ci-cd-and-automation",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ci-cd-and-automation",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "cli-anything",
+      "harness": "claude_code",
+      "revision": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "cli-anything",
+      "harness": "codex",
+      "revision": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "cli-creator",
+      "harness": "codex",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "cli-hub-meta-skill",
+      "harness": "claude_code",
+      "revision": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "cli-hub-meta-skill",
+      "harness": "codex",
+      "revision": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "code-review",
+      "harness": "claude_code",
+      "revision": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "code-review",
+      "harness": "codex",
+      "revision": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "code-review",
+      "harness": "hermes",
+      "revision": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "code-review-and-quality",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "code-review-and-quality",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "code-review-and-quality",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "code-simplification",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "code-simplification",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "code-simplification",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "codebase-design",
+      "harness": "claude_code",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "codebase-design",
+      "harness": "codex",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "codebase-design",
+      "harness": "hermes",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "codebase-design",
+      "harness": "opencode",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "codebase-onboarding",
+      "harness": "hermes",
+      "revision": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "codex-memory-curator",
+      "harness": "codex",
+      "revision": "c0bf792a9e040cb936bcf1b977d3ff7118d7dc7a",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "codex-thread-messaging",
+      "harness": "claude_code",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "config-doctor",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "config-doctor",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "constraint-driven-development",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "constraint-driven-development",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "constraint-driven-development",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "context-engineering",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "context-engineering",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "context-engineering",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "convergence-engine",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "convert-file",
+      "harness": "claude_code",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "convert-file",
+      "harness": "codex",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "convert-file",
+      "harness": "hermes",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "creative-ideation",
+      "harness": "hermes",
+      "revision": "35ee9b9acefe61751292a3fc3383c2a4f710fbce",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "cua-driver",
+      "harness": "claude_code",
+      "revision": "2afa50dc61564ebc4ea2c7cdb273303c52044c7b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "cua-driver",
+      "harness": "codex",
+      "revision": "2afa50dc61564ebc4ea2c7cdb273303c52044c7b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "cua-driver",
+      "harness": "hermes",
+      "revision": "2afa50dc61564ebc4ea2c7cdb273303c52044c7b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "data-cleaner",
+      "harness": "claude_code",
+      "revision": "145342ceff6318d2f5ffe8f95473fecc8b27d1e9",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "data-cleaner",
+      "harness": "codex",
+      "revision": "145342ceff6318d2f5ffe8f95473fecc8b27d1e9",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "data-cleaner",
+      "harness": "hermes",
+      "revision": "145342ceff6318d2f5ffe8f95473fecc8b27d1e9",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "data-context-setup",
+      "harness": "codex",
+      "revision": "edf0420f40fb7f5889f846e93740d8cfea813ccf",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "data-context-setup",
+      "harness": "hermes",
+      "revision": "edf0420f40fb7f5889f846e93740d8cfea813ccf",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "data-department-work",
+      "harness": "claude_code",
+      "revision": "0ca7994313b7998391b816b918f881bb1c3e3f84",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "data-department-work",
+      "harness": "codex",
+      "revision": "0ca7994313b7998391b816b918f881bb1c3e3f84",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "data-lineage",
+      "harness": "codex",
+      "revision": "bee4cfce58544ee4cb602cd12a4be61ee8956886",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "data-lineage",
+      "harness": "hermes",
+      "revision": "bee4cfce58544ee4cb602cd12a4be61ee8956886",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "define-goal",
+      "harness": "codex",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "dependency-guard",
+      "harness": "claude_code",
+      "revision": "885378974a3947d854c58a2f195a18e44cb561c6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "dependency-guard",
+      "harness": "codex",
+      "revision": "885378974a3947d854c58a2f195a18e44cb561c6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "dependency-guard",
+      "harness": "hermes",
+      "revision": "885378974a3947d854c58a2f195a18e44cb561c6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "dependency-guard",
+      "harness": "opencode",
+      "revision": "885378974a3947d854c58a2f195a18e44cb561c6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "deprecation-and-migration",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "deprecation-and-migration",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "deprecation-and-migration",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "diagnose-ci-failures",
+      "harness": "claude_code",
+      "revision": "9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "diagnose-ci-failures",
+      "harness": "codex",
+      "revision": "9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "diagnose-ci-failures",
+      "harness": "hermes",
+      "revision": "9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "diagram-design",
+      "harness": "claude_code",
+      "revision": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "diagram-design",
+      "harness": "codex",
+      "revision": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "diagram-design",
+      "harness": "hermes",
+      "revision": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "differential-review",
+      "harness": "claude_code",
+      "revision": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "differential-review",
+      "harness": "opencode",
+      "revision": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "documentation-and-adrs",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "documentation-and-adrs",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "documentation-and-adrs",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "documenting-legacy-codebases",
+      "harness": "claude_code",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "documenting-legacy-codebases",
+      "harness": "codex",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "documenting-legacy-codebases",
+      "harness": "hermes",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "docx",
+      "harness": "hermes",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "domain-modeling",
+      "harness": "claude_code",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "domain-modeling",
+      "harness": "codex",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "domain-modeling",
+      "harness": "hermes",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "domain-modeling",
+      "harness": "opencode",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "doubt-driven-development",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "doubt-driven-development",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "doubt-driven-development",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "duckdb-docs",
+      "harness": "claude_code",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "duckdb-docs",
+      "harness": "codex",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "duckdb-docs",
+      "harness": "hermes",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "emil-design-eng",
+      "harness": "hermes",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "emil-design-eng",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "evaluation-methodology",
+      "harness": "hermes",
+      "revision": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "figma",
+      "harness": "claude_code",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "figma",
+      "harness": "codex",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "figma",
+      "harness": "hermes",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "figma",
+      "harness": "opencode",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "find-animation-opportunities",
+      "harness": "claude_code",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "find-animation-opportunities",
+      "harness": "codex",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "find-animation-opportunities",
+      "harness": "hermes",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "find-animation-opportunities",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "find-skills",
+      "harness": "claude_code",
+      "revision": "671e8c320810d36fed80fac5f1a2c1bf7e82d812",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "find-skills",
+      "harness": "codex",
+      "revision": "671e8c320810d36fed80fac5f1a2c1bf7e82d812",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "find-skills",
+      "harness": "hermes",
+      "revision": "671e8c320810d36fed80fac5f1a2c1bf7e82d812",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "find-skills",
+      "harness": "opencode",
+      "revision": "671e8c320810d36fed80fac5f1a2c1bf7e82d812",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "fireworks-tech-graph",
+      "harness": "codex",
+      "revision": "ea534c2d2817d43e4c02fe0ea9f67dfced6dece3",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "fireworks-tech-graph",
+      "harness": "hermes",
+      "revision": "ea534c2d2817d43e4c02fe0ea9f67dfced6dece3",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "framework-builder",
+      "harness": "codex",
+      "revision": "2fa7dbd93f091819b8dbb5d31c77e2ece83fb1ea",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "framework-builder",
+      "harness": "hermes",
+      "revision": "2fa7dbd93f091819b8dbb5d31c77e2ece83fb1ea",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "frontend-design",
+      "harness": "codex",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "frontend-design",
+      "harness": "hermes",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "frontend-design",
+      "harness": "opencode",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "frontend-ui-engineering",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "frontend-ui-engineering",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "frontend-ui-engineering",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "gh",
+      "harness": "claude_code",
+      "revision": "2f28d66fec4786d7e0fe6e549407932b73435b81",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "gh",
+      "harness": "codex",
+      "revision": "2f28d66fec4786d7e0fe6e549407932b73435b81",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "gh",
+      "harness": "hermes",
+      "revision": "2f28d66fec4786d7e0fe6e549407932b73435b81",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "gh",
+      "harness": "opencode",
+      "revision": "2f28d66fec4786d7e0fe6e549407932b73435b81",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "gh-address-comments",
+      "harness": "codex",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "gh-address-comments",
+      "harness": "hermes",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "git-history-backup",
+      "harness": "claude_code",
+      "revision": "a361ea7ab403a63570cf78193bbe63e0bf3c90e89c30443352863f52b26a8a10",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "git-history-backup",
+      "harness": "codex",
+      "revision": "a361ea7ab403a63570cf78193bbe63e0bf3c90e89c30443352863f52b26a8a10",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "git-history-backup",
+      "harness": "hermes",
+      "revision": "a361ea7ab403a63570cf78193bbe63e0bf3c90e89c30443352863f52b26a8a10",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "git-history-backup",
+      "harness": "opencode",
+      "revision": "a361ea7ab403a63570cf78193bbe63e0bf3c90e89c30443352863f52b26a8a10",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "git-workflow-and-versioning",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "git-workflow-and-versioning",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "git-workflow-and-versioning",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "github",
+      "harness": "claude_code",
+      "revision": "e9fd92cb100efd09e5e84262576ce481f482e198",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "github",
+      "harness": "codex",
+      "revision": "e9fd92cb100efd09e5e84262576ce481f482e198",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "github",
+      "harness": "opencode",
+      "revision": "e9fd92cb100efd09e5e84262576ce481f482e198",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "gpt-image-2-style-library",
+      "harness": "hermes",
+      "revision": "1622bb6547f7044acfcc7391af548e72d1b47029",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "gpt-image-2-style-library",
+      "harness": "opencode",
+      "revision": "1622bb6547f7044acfcc7391af548e72d1b47029",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "grilling",
+      "harness": "claude_code",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "grilling",
+      "harness": "hermes",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "grilling",
+      "harness": "opencode",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hallmark",
+      "harness": "claude_code",
+      "revision": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hallmark",
+      "harness": "codex",
+      "revision": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hallmark",
+      "harness": "hermes",
+      "revision": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hallmark",
+      "harness": "opencode",
+      "revision": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hermes-agent",
+      "harness": "claude_code",
+      "revision": "35ee9b9acefe61751292a3fc3383c2a4f710fbce",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hermes-agent",
+      "harness": "codex",
+      "revision": "35ee9b9acefe61751292a3fc3383c2a4f710fbce",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hermes-agent",
+      "harness": "opencode",
+      "revision": "35ee9b9acefe61751292a3fc3383c2a4f710fbce",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hermes-local-maintenance",
+      "harness": "claude_code",
+      "revision": "1de380a0eedaa3e46561a1b89012408d3704b0e6f1c722de941a6aa7acb22ab1",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "hermes-local-maintenance",
+      "harness": "codex",
+      "revision": "1de380a0eedaa3e46561a1b89012408d3704b0e6f1c722de941a6aa7acb22ab1",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "hermes-local-maintenance",
+      "harness": "hermes",
+      "revision": "1de380a0eedaa3e46561a1b89012408d3704b0e6f1c722de941a6aa7acb22ab1",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "hermes-local-maintenance",
+      "harness": "opencode",
+      "revision": "1de380a0eedaa3e46561a1b89012408d3704b0e6f1c722de941a6aa7acb22ab1",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "hf-cli",
+      "harness": "claude_code",
+      "revision": "9f90ad98fa0fdf1a5086af084146cc79bffc9220",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hf-cli",
+      "harness": "codex",
+      "revision": "9f90ad98fa0fdf1a5086af084146cc79bffc9220",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hf-cli",
+      "harness": "hermes",
+      "revision": "9f90ad98fa0fdf1a5086af084146cc79bffc9220",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "himalaya",
+      "harness": "claude_code",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "himalaya",
+      "harness": "codex",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "himalaya",
+      "harness": "hermes",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "himalaya",
+      "harness": "opencode",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hindsight-server-operations",
+      "harness": "claude_code",
+      "revision": "98436200936cc4a0d34f772d389e95261ada2eafe4d5586ddee4a515dc079e3b",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "hindsight-server-operations",
+      "harness": "codex",
+      "revision": "98436200936cc4a0d34f772d389e95261ada2eafe4d5586ddee4a515dc079e3b",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "hindsight-server-operations",
+      "harness": "hermes",
+      "revision": "98436200936cc4a0d34f772d389e95261ada2eafe4d5586ddee4a515dc079e3b",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "hindsight-server-operations",
+      "harness": "opencode",
+      "revision": "98436200936cc4a0d34f772d389e95261ada2eafe4d5586ddee4a515dc079e3b",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "humanizer",
+      "harness": "claude_code",
+      "revision": "b48c832f0f809c1b5658edbb838c2521b72f2413",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "humanizer",
+      "harness": "codex",
+      "revision": "b48c832f0f809c1b5658edbb838c2521b72f2413",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "humanizer",
+      "harness": "hermes",
+      "revision": "b48c832f0f809c1b5658edbb838c2521b72f2413",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "humanizer-zh",
+      "harness": "claude_code",
+      "revision": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "humanizer-zh",
+      "harness": "codex",
+      "revision": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "humanizer-zh",
+      "harness": "hermes",
+      "revision": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes",
+      "harness": "claude_code",
+      "revision": "def139f28beaa2579065c2faa1f8782db0d73f77",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes",
+      "harness": "codex",
+      "revision": "def139f28beaa2579065c2faa1f8782db0d73f77",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes",
+      "harness": "hermes",
+      "revision": "def139f28beaa2579065c2faa1f8782db0d73f77",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes",
+      "harness": "opencode",
+      "revision": "def139f28beaa2579065c2faa1f8782db0d73f77",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes-cli",
+      "harness": "claude_code",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes-cli",
+      "harness": "codex",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes-cli",
+      "harness": "hermes",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes-cli",
+      "harness": "opencode",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes-registry",
+      "harness": "claude_code",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes-registry",
+      "harness": "codex",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes-registry",
+      "harness": "hermes",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "hyperframes-registry",
+      "harness": "opencode",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "i-have-adhd",
+      "harness": "claude_code",
+      "revision": "658a9d0ff51e087300d864d8fa3569426337f997",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "i-have-adhd",
+      "harness": "codex",
+      "revision": "658a9d0ff51e087300d864d8fa3569426337f997",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "i-have-adhd",
+      "harness": "opencode",
+      "revision": "658a9d0ff51e087300d864d8fa3569426337f997",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "improve-animations",
+      "harness": "claude_code",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "improve-animations",
+      "harness": "codex",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "improve-animations",
+      "harness": "hermes",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "improve-animations",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "improve-codebase-architecture",
+      "harness": "claude_code",
+      "revision": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "improve-skill",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "incremental-implementation",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "incremental-implementation",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "incremental-implementation",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "install-duckdb",
+      "harness": "claude_code",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "install-duckdb",
+      "harness": "codex",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "install-duckdb",
+      "harness": "hermes",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "internal-comms",
+      "harness": "hermes",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "interview-me",
+      "harness": "codex",
+      "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "interview-me",
+      "harness": "hermes",
+      "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "interview-me",
+      "harness": "opencode",
+      "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "jupyter-notebook",
+      "harness": "codex",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "knowledge-base",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "knowledge-distillation-writer",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "knowledge-distillation-writer",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "literature-search-arxiv",
+      "harness": "claude_code",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "literature-search-arxiv",
+      "harness": "codex",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "literature-search-arxiv",
+      "harness": "hermes",
+      "revision": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "local-model-ops",
+      "harness": "claude_code",
+      "revision": "ad0b2d2cf7683f825e724ea04ba7120392686c03b284f7c7819a3912d3a907c8",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "local-model-ops",
+      "harness": "codex",
+      "revision": "ad0b2d2cf7683f825e724ea04ba7120392686c03b284f7c7819a3912d3a907c8",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "local-model-ops",
+      "harness": "hermes",
+      "revision": "ad0b2d2cf7683f825e724ea04ba7120392686c03b284f7c7819a3912d3a907c8",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "local-model-ops",
+      "harness": "opencode",
+      "revision": "ad0b2d2cf7683f825e724ea04ba7120392686c03b284f7c7819a3912d3a907c8",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "manage-skills",
+      "harness": "claude_code",
+      "revision": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "manage-skills",
+      "harness": "codex",
+      "revision": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "manage-skills",
+      "harness": "hermes",
+      "revision": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "market-data-contract-test",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "market-data-contract-test",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "marketplace-inventory-router",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "mcp-builder",
+      "harness": "hermes",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "mcporter",
+      "harness": "claude_code",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "mcporter",
+      "harness": "codex",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "mcporter",
+      "harness": "hermes",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "mcporter",
+      "harness": "opencode",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "media-use",
+      "harness": "claude_code",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "media-use",
+      "harness": "codex",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "media-use",
+      "harness": "hermes",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "media-use",
+      "harness": "opencode",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "meeting-recap",
+      "harness": "codex",
+      "revision": "10605ba267c18dfd725a3507f4cf14b607a64e9a",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "meeting-recap",
+      "harness": "hermes",
+      "revision": "10605ba267c18dfd725a3507f4cf14b607a64e9a",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "mermaid-design-review",
+      "harness": "claude_code",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "mermaid-design-review",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "migrate-to-codex",
+      "harness": "codex",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "migration-buddy",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "mobile-native",
+      "harness": "hermes",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "mobile-native",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "node-inspect-debugger",
+      "harness": "claude_code",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "node-inspect-debugger",
+      "harness": "codex",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "node-inspect-debugger",
+      "harness": "hermes",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "node-inspect-debugger",
+      "harness": "opencode",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-knowledge-capture",
+      "harness": "claude_code",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-knowledge-capture",
+      "harness": "codex",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-knowledge-capture",
+      "harness": "hermes",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-knowledge-capture",
+      "harness": "opencode",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-meeting-prep",
+      "harness": "claude_code",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-meeting-prep",
+      "harness": "codex",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-meeting-prep",
+      "harness": "hermes",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-meeting-prep",
+      "harness": "opencode",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-research-documentation",
+      "harness": "claude_code",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-research-documentation",
+      "harness": "codex",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-research-documentation",
+      "harness": "hermes",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-research-documentation",
+      "harness": "opencode",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-spec-to-implementation",
+      "harness": "claude_code",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-spec-to-implementation",
+      "harness": "codex",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-spec-to-implementation",
+      "harness": "hermes",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "notion-spec-to-implementation",
+      "harness": "opencode",
+      "revision": "a3d66fab75473c3bb94e10875e4a0bca7052b916",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "observability-and-instrumentation",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "observability-and-instrumentation",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "observability-and-instrumentation",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-bases",
+      "harness": "claude_code",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-bases",
+      "harness": "codex",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-bases",
+      "harness": "hermes",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-bases",
+      "harness": "opencode",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-cli",
+      "harness": "claude_code",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-cli",
+      "harness": "codex",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-cli",
+      "harness": "hermes",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-cli",
+      "harness": "opencode",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-markdown",
+      "harness": "claude_code",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-markdown",
+      "harness": "codex",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-markdown",
+      "harness": "hermes",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "obsidian-markdown",
+      "harness": "opencode",
+      "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "omh-memory-curation",
+      "harness": "hermes",
+      "revision": "ee3f046397c6bd1e1a61bd90a78507abcdb2f1af5d06c555b354ff2354b4ba42",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "open-code-review",
+      "harness": "codex",
+      "revision": "814bc27283301154d6cc056709fe1df8de157870",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "open-code-review",
+      "harness": "hermes",
+      "revision": "814bc27283301154d6cc056709fe1df8de157870",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "open-code-review",
+      "harness": "opencode",
+      "revision": "814bc27283301154d6cc056709fe1df8de157870",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "open-code-review-delegate",
+      "harness": "codex",
+      "revision": "814bc27283301154d6cc056709fe1df8de157870",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "open-code-review-delegate",
+      "harness": "hermes",
+      "revision": "814bc27283301154d6cc056709fe1df8de157870",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "open-code-review-delegate",
+      "harness": "opencode",
+      "revision": "814bc27283301154d6cc056709fe1df8de157870",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "openhue",
+      "harness": "claude_code",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "openhue",
+      "harness": "codex",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "openhue",
+      "harness": "hermes",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "openhue",
+      "harness": "opencode",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "openmontage",
+      "harness": "claude_code",
+      "revision": "c7de7a4a0cce0a8510014eda082221fb37b392243b605c09b28eaff573e7d81d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "openmontage",
+      "harness": "codex",
+      "revision": "c7de7a4a0cce0a8510014eda082221fb37b392243b605c09b28eaff573e7d81d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "openmontage",
+      "harness": "hermes",
+      "revision": "c7de7a4a0cce0a8510014eda082221fb37b392243b605c09b28eaff573e7d81d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "openmontage",
+      "harness": "opencode",
+      "revision": "c7de7a4a0cce0a8510014eda082221fb37b392243b605c09b28eaff573e7d81d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "owner-intent",
+      "harness": "claude_code",
+      "revision": "0b55d2f69130cd6670abd77f2e0fb00306218d4db30fec4a67f1b0c0b117704d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "pdf",
+      "harness": "hermes",
+      "revision": "35ee9b9acefe61751292a3fc3383c2a4f710fbce",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "performance-optimization",
+      "harness": "claude_code",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "performance-optimization",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "performance-optimization",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "performance-optimization",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "pick-ui-library",
+      "harness": "claude_code",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "pick-ui-library",
+      "harness": "codex",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "pick-ui-library",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "planning-and-task-breakdown",
+      "harness": "claude_code",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "planning-and-task-breakdown",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "planning-and-task-breakdown",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "planning-and-task-breakdown",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "planning-with-files",
+      "harness": "codex",
+      "revision": "5ccd672eb06a2cfd339b477bbf65803029127c42",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "playwright-cli",
+      "harness": "claude_code",
+      "revision": "d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "playwright-cli",
+      "harness": "codex",
+      "revision": "d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "playwright-cli",
+      "harness": "hermes",
+      "revision": "d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "pptx",
+      "harness": "hermes",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "pptx-generator",
+      "harness": "hermes",
+      "revision": "02853d885acb1abc157477ce00c4d98a8ed14a71",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "promptfoo-evals",
+      "harness": "codex",
+      "revision": "6260a04d67f56f3f509023d2f088f87428e965d5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "promptfoo-evals",
+      "harness": "hermes",
+      "revision": "6260a04d67f56f3f509023d2f088f87428e965d5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "promptfoo-provider-setup",
+      "harness": "hermes",
+      "revision": "6260a04d67f56f3f509023d2f088f87428e965d5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "promptfoo-redteam-run",
+      "harness": "hermes",
+      "revision": "6260a04d67f56f3f509023d2f088f87428e965d5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "promptfoo-redteam-setup",
+      "harness": "hermes",
+      "revision": "6260a04d67f56f3f509023d2f088f87428e965d5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "prototype",
+      "harness": "claude_code",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "prototype",
+      "harness": "codex",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "prototype",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "public-market-data-ingestion",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "public-market-data-ingestion",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "python-debugpy",
+      "harness": "claude_code",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "python-debugpy",
+      "harness": "codex",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "python-debugpy",
+      "harness": "hermes",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "python-debugpy",
+      "harness": "opencode",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "quant-experiment-admission",
+      "harness": "claude_code",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "quant-experiment-admission",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "quant-experiment-admission",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "quant-research-writer",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "quant-research-writer",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "query",
+      "harness": "claude_code",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "query",
+      "harness": "codex",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "query",
+      "harness": "hermes",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "read-file",
+      "harness": "claude_code",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "read-file",
+      "harness": "codex",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "read-file",
+      "harness": "hermes",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "read-memories",
+      "harness": "claude_code",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "refactor-plan",
+      "harness": "codex",
+      "revision": "66ba5f9707b703ba5e699f5361e29ec86040b580",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "refactor-plan",
+      "harness": "hermes",
+      "revision": "66ba5f9707b703ba5e699f5361e29ec86040b580",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "remotion-best-practices",
+      "harness": "claude_code",
+      "revision": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "remotion-best-practices",
+      "harness": "codex",
+      "revision": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "remotion-best-practices",
+      "harness": "hermes",
+      "revision": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "remotion-to-hyperframes",
+      "harness": "claude_code",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "remotion-to-hyperframes",
+      "harness": "codex",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "remotion-to-hyperframes",
+      "harness": "hermes",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "remotion-to-hyperframes",
+      "harness": "opencode",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "repo-cartographer",
+      "harness": "claude_code",
+      "revision": "f72ebcadffda10e90b71a85e461ae3ea15afc24e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "repo-cartographer",
+      "harness": "codex",
+      "revision": "f72ebcadffda10e90b71a85e461ae3ea15afc24e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "repo-cartographer",
+      "harness": "hermes",
+      "revision": "f72ebcadffda10e90b71a85e461ae3ea15afc24e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "research-synthesis",
+      "harness": "codex",
+      "revision": "10605ba267c18dfd725a3507f4cf14b607a64e9a",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "research-synthesis",
+      "harness": "hermes",
+      "revision": "10605ba267c18dfd725a3507f4cf14b607a64e9a",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "reverse-any-video",
+      "harness": "claude_code",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "reverse-any-video",
+      "harness": "codex",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "reverse-any-video",
+      "harness": "hermes",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "reverse-any-video",
+      "harness": "opencode",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "reverse-engineer-anything",
+      "harness": "claude_code",
+      "revision": "152543b181019ac5e13d6af9e91610c9b06398d05f4c28e4079dacbea770f791",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "reverse-engineer-anything",
+      "harness": "codex",
+      "revision": "152543b181019ac5e13d6af9e91610c9b06398d05f4c28e4079dacbea770f791",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "review-animations",
+      "harness": "claude_code",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "review-animations",
+      "harness": "codex",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "review-router",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "review-router",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "risk-aging-review",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "risk-aging-review",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "risk-register",
+      "harness": "codex",
+      "revision": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "risk-register",
+      "harness": "hermes",
+      "revision": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "run-provenance",
+      "harness": "codex",
+      "revision": "2401c9f165320fb0c1fdd879b3fb63e264f138d5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "run-provenance",
+      "harness": "hermes",
+      "revision": "2401c9f165320fb0c1fdd879b3fb63e264f138d5",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "s3-explore",
+      "harness": "claude_code",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "s3-explore",
+      "harness": "codex",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "s3-explore",
+      "harness": "hermes",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "screenshot",
+      "harness": "codex",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "screenshot-qa",
+      "harness": "claude_code",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "screenshot-qa",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "screenshot-qa",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "security-and-hardening",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "security-and-hardening",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "security-and-hardening",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "security-best-practices",
+      "harness": "hermes",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "security-ownership-map",
+      "harness": "hermes",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ship-checklist",
+      "harness": "codex",
+      "revision": "e768a69bc995688d4acb9d66b223101f2805110c",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ship-checklist",
+      "harness": "hermes",
+      "revision": "e768a69bc995688d4acb9d66b223101f2805110c",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "shipping-and-launch",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "shipping-and-launch",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "shipping-and-launch",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "show-me",
+      "harness": "claude_code",
+      "revision": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "show-me",
+      "harness": "codex",
+      "revision": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "skill-stack-doctor",
+      "harness": "claude_code",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "skill-stack-doctor",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "skill-stack-doctor",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "slideshow",
+      "harness": "claude_code",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "slideshow",
+      "harness": "codex",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "slideshow",
+      "harness": "hermes",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "slideshow",
+      "harness": "opencode",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "songsee",
+      "harness": "claude_code",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "songsee",
+      "harness": "codex",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "songsee",
+      "harness": "hermes",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "songsee",
+      "harness": "opencode",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "source-driven-development",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "source-driven-development",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "source-driven-development",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "source-grounded-research",
+      "harness": "claude_code",
+      "revision": "bc796e5dd87eeedcdf589f235c956bfe4c8ce215",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "source-grounded-research",
+      "harness": "codex",
+      "revision": "bc796e5dd87eeedcdf589f235c956bfe4c8ce215",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "source-grounded-research",
+      "harness": "hermes",
+      "revision": "bc796e5dd87eeedcdf589f235c956bfe4c8ce215",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "spatial",
+      "harness": "claude_code",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "spatial",
+      "harness": "codex",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "spatial",
+      "harness": "hermes",
+      "revision": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "spec-aligner",
+      "harness": "claude_code",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "spec-aligner",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "spec-aligner",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "spec-driven-development",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "spec-driven-development",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "spec-driven-development",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "spike",
+      "harness": "claude_code",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "spike",
+      "harness": "codex",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "spike",
+      "harness": "hermes",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "spike",
+      "harness": "opencode",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "stride-analysis-patterns",
+      "harness": "codex",
+      "revision": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "stride-analysis-patterns",
+      "harness": "hermes",
+      "revision": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "style-sampling",
+      "harness": "claude_code",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "style-sampling",
+      "harness": "codex",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "style-sampling",
+      "harness": "hermes",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "style-sampling",
+      "harness": "opencode",
+      "revision": "4c3fd517fdddbf89507d4b527ede8c5d081bc52e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "supply-chain-risk-auditor",
+      "harness": "claude_code",
+      "revision": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "supply-chain-risk-auditor",
+      "harness": "opencode",
+      "revision": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "technical-writing",
+      "harness": "claude_code",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "technical-writing",
+      "harness": "codex",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "technical-writing",
+      "harness": "hermes",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "terminal-sense",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "test-pilot",
+      "harness": "claude_code",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "test-pilot",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "test-pilot",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "theme-factory",
+      "harness": "hermes",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "threat-mitigation-mapping",
+      "harness": "codex",
+      "revision": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "threat-mitigation-mapping",
+      "harness": "hermes",
+      "revision": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ui-ux-pro-max",
+      "harness": "claude_code",
+      "revision": "b8120d26abb98dd435d8fdc47f780e44475b357b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ui-ux-pro-max",
+      "harness": "codex",
+      "revision": "b8120d26abb98dd435d8fdc47f780e44475b357b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "ui-ux-pro-max",
+      "harness": "hermes",
+      "revision": "b8120d26abb98dd435d8fdc47f780e44475b357b",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "using-agent-skills",
+      "harness": "codex",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "using-agent-skills",
+      "harness": "hermes",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "using-agent-skills",
+      "harness": "opencode",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "web-design-reviewer",
+      "harness": "codex",
+      "revision": "66ba5f9707b703ba5e699f5361e29ec86040b580",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "web-design-reviewer",
+      "harness": "hermes",
+      "revision": "66ba5f9707b703ba5e699f5361e29ec86040b580",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "weekly-review-planning",
+      "harness": "hermes",
+      "revision": "35ee9b9acefe61751292a3fc3383c2a4f710fbce",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "worktree-guardian",
+      "harness": "claude_code",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "worktree-guardian",
+      "harness": "codex",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "worktree-guardian",
+      "harness": "hermes",
+      "revision": "be7b04883e2e622baf365e92a0660a8bf66d73d6",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "write-pr-description",
+      "harness": "claude_code",
+      "revision": "9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "write-pr-description",
+      "harness": "codex",
+      "revision": "9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "write-pr-description",
+      "harness": "hermes",
+      "revision": "9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "write-swift",
+      "harness": "hermes",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "write-swift",
+      "harness": "opencode",
+      "revision": "ea0f5d899893ac08b4ca2e6d7742366844f86882",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-changelogs",
+      "harness": "claude_code",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-changelogs",
+      "harness": "codex",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-changelogs",
+      "harness": "hermes",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-clearly-and-concisely",
+      "harness": "claude_code",
+      "revision": "05fc4f0d2b97b7c042dd9949ad658568e4a1324e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-clearly-and-concisely",
+      "harness": "codex",
+      "revision": "05fc4f0d2b97b7c042dd9949ad658568e4a1324e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-clearly-and-concisely",
+      "harness": "hermes",
+      "revision": "05fc4f0d2b97b7c042dd9949ad658568e4a1324e",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-issues",
+      "harness": "claude_code",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-issues",
+      "harness": "codex",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-issues",
+      "harness": "hermes",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-postmortems",
+      "harness": "claude_code",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-postmortems",
+      "harness": "codex",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-postmortems",
+      "harness": "hermes",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-runbooks",
+      "harness": "claude_code",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-runbooks",
+      "harness": "codex",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "writing-runbooks",
+      "harness": "hermes",
+      "revision": "d6c17be81adad54ee9b0fc90af54e3817846011d",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "xlsx",
+      "harness": "hermes",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "state": "pending",
+      "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "xurl",
+      "harness": "claude_code",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "xurl",
+      "harness": "codex",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "xurl",
+      "harness": "hermes",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    },
+    {
+      "package": "xurl",
+      "harness": "opencode",
+      "revision": "38e265d26544e53264c01dbaf517653d911f1126",
+      "state": "pending",
+      "since": "2026-12-18"
+    }
+  ],
+  "candidates": [
+    {
+      "package": "baoyu-infographic",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "12-15 改为可移植、跟上游；部署与否由你定；12-17 复查仍成立"
+    },
+    {
+      "package": "blocked-page-recovery",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "抓取被 403/429/付费墙挡住时的处置；研究类会话用得上"
+    },
+    {
+      "package": "claude-design",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "一次性 HTML 与 1920x1080 幻灯片规则；hallmark 不讲幻灯片"
+    },
+    {
+      "package": "competitor-news-monitor",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "盯公司新闻出带引用的摘要；依赖 Hermes web_search、cronjob"
+    },
+    {
+      "package": "document-to-action-items",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "从文档抽义务、期限、任务；用 web_extract"
+    },
+    {
+      "package": "dogfood",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "网页应用的探索式测试；依赖 Hermes browser 工具集"
+    },
+    {
+      "package": "email-inbox-triage",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "邮件分诊；要等 himalaya 配好账号"
+    },
+    {
+      "package": "grounded-citations",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "带逐条引文校验脚本的来源台账；source-grounded-research 只有方法说明"
+    },
+    {
+      "package": "hermes-agent-skill-authoring",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "Hermes 仓库内的技能写法；依赖 Hermes 工具"
+    },
+    {
+      "package": "idea-refine",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "12-15 你定：留库不部署，正文是 Claude 专用"
+    },
+    {
+      "package": "inspecting-hermes-desktop-dom",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "经 CDP 读 Hermes 桌面的界面，排障用"
+    },
+    {
+      "package": "llm-wiki",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "互链 Markdown 知识库的做法；用 web_extract"
+    },
+    {
+      "package": "meeting-action-items",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "会议记录转决定和任务，带去重、批准后写入、回读"
+    },
+    {
+      "package": "opencode",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "Hermes 把活委托给 opencode 的那层；依赖 Hermes 工具"
+    },
+    {
+      "package": "popular-web-designs",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "54 套真实设计系统的 CSS 语料；用 browser_exec"
+    },
+    {
+      "package": "product-price-monitor",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "盯价格到目标提醒；依赖 Hermes web_search、cronjob"
+    },
+    {
+      "package": "sdlc-review",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "看板交接评审；依赖 Hermes kanban 工具集"
+    },
+    {
+      "package": "songwriting-and-ai-music",
+      "by": "2027-01-17",
+      "conclusion": null,
+      "note": "作词与 Suno 提示"
+    }
+  ]
+}
