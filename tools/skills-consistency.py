@@ -105,7 +105,8 @@ def managed_harnesses(intent_path=INTENT):
     text = Path(intent_path).read_text()
     managed = re.search(r"^\[managed\]\s*$(.*?)(?=^\[|\Z)", text, re.M | re.S)
     match = managed and re.search(r"^\s*harnesses\s*=\s*\[([^\]]*)\]", managed[1], re.M)
-    names = re.findall(r'"([^"]+)"', match[1]) if match else []
+    body = re.sub(r"#[^\n]*", "", match[1]) if match else ""
+    names = re.findall(r'"([^"]+)"', body)
     if not names:
         raise RuntimeError(f"{intent_path}: no managed.harnesses list")
     return names
@@ -308,11 +309,16 @@ def read_db_skills(db_path):
 
 
 def read_blocks(table, required, intent_path=INTENT):
-    """[[table]] blocks from intent.toml as dicts of their string fields."""
+    """[[table]] blocks from intent.toml as dicts of their single-line string fields.
+
+    Python 3.9 has no tomllib; a test checks this reader against tomllib on the
+    repository's own file, so a layout it cannot read fails there, not silently.
+    """
     text = Path(intent_path).read_text()
     blocks = []
-    for block in re.finditer(rf"^\[\[{table}\]\]\s*$(.*?)(?=^\[|\Z)", text, re.M | re.S):
-        fields = dict(re.findall(r'^\s*(\w+)\s*=\s*"([^"]*)"', block[1], re.M))
+    header = rf"^[ \t]*\[\[[ \t]*{table}[ \t]*\]\][ \t]*(?:#[^\n]*)?$"
+    for block in re.finditer(header + r"(.*?)(?=^[ \t]*\[|\Z)", text, re.M | re.S):
+        fields = dict(re.findall(r'^[ \t]*(\w+)[ \t]*=[ \t]*"([^"\n]*)"[ \t]*(?:#[^\n]*)?$', block[1], re.M))
         if not all(fields.get(key) for key in required):
             raise RuntimeError(f"incomplete [[{table}]] block: {fields}")
         blocks.append(fields)
@@ -337,7 +343,10 @@ def read_intent(skills, candidates, intent_path=INTENT, provenance=None):
     intent, roster = load_tool("intent"), load_tool("roster")
     data = {"managed": {"harnesses": managed_harnesses(intent_path)},
             "exception": read_blocks("exception", ("package", "harness", "kind"), intent_path)}
-    lineage = roster.read_lineage(provenance or roster.PROVENANCE)
+    provenance = Path(provenance or roster.PROVENANCE)
+    if not provenance.is_dir():
+        raise RuntimeError(f"{provenance}: no lineage records to judge scope by")
+    lineage = roster.read_lineage(provenance)
     deployed = {s["name"]: s["deployed_to"] for s in skills}
     return intent.evaluate(data, intent.scopes(lineage), deployed, intent.open_candidates(candidates))
 
@@ -358,7 +367,7 @@ def read_updates(run, db_path):
             for c in checked if not c.get("skipped")]
 
 
-def read_state(config, run=run, updates=True):
+def read_state(config, run=run, updates=True, provenance=None):
     """Every fact the checks need, read once; a failed source becomes a read_error."""
     state = {"errors": []}
 
@@ -408,7 +417,8 @@ def read_state(config, run=run, updates=True):
     state["pins"] = guard("intent pins", read_pins)
     state["evidence"] = guard("evals evidence", read_evidence)
     if state["evidence"] is not None:
-        state["intent"] = guard("intent evaluation", lambda: read_intent(state["skills"], state["evidence"][1]))
+        state["intent"] = guard("intent evaluation", lambda: read_intent(state["skills"], state["evidence"][1],
+                                                                        provenance=provenance))
     return state
 
 

@@ -143,3 +143,29 @@ nothing), and a missing intent file still exits 1 with a traceback
   exits 0 with new 0, accepted 8; through the audit's link the intent
   evaluation reads evaluated 97, conform 97, missing/unexpected/unused 0.
   Tests: 98 pass in `tools/`; 23 pass in personal-agent-skills.
+
+## Independent review of the audit wiring (`63866ae`)
+
+A reviewer that had not seen the change read a copy of `63866ae` and ran the
+tests there (3.14) and the imports on 3.9. Its findings and the answers:
+
+1. The three existing `read_state` tests reached the real home's lineage
+   through the new intent read. `read_state` now takes `provenance`, and the
+   tests pass an empty temporary folder.
+2. The wiring had no test through `read_state`, and the 3.9 import path
+   (`intent.py` without `tomllib`) had none on a 3.14 test run. Added
+   `test_read_state_wires_the_intent_evaluation` and
+   `test_intent_imports_on_a_python_without_tomllib`.
+3. The line reader dropped a block headed `[[ exception ]]` or followed by a
+   comment, and a quoted word in a comment inside `managed.harnesses` read as
+   a harness. The header and field patterns now allow spacing and a trailing
+   one-line comment, comments are stripped from the harness array, and
+   `test_header_with_spacing_or_comment_is_read` covers it. Multi-line
+   strings stay unsupported; the existing test against `tomllib` on the
+   repository's file catches a layout the reader cannot read.
+4. A missing provenance folder made every exception read as unused instead
+   of an error. `read_intent` now raises, which the daily check reports as a
+   `read_error` (exit 1).
+
+After: 102 tests pass; `/usr/bin/python3 -I -m py_compile` passes for both
+tools; the daily check on 3.9 exits 0 with new 0, accepted 8.

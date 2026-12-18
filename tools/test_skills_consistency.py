@@ -23,6 +23,9 @@ SPEC.loader.exec_module(check)
 CONFIG = {"agents": ["claude_code", "hermes"], "plugins": ["superpowers"]}
 
 
+EMPTY_PROVENANCE = tempfile.mkdtemp(prefix="provenance-")  # read_state never reads the real home's lineage
+
+
 def write_skill(folder, name):
     folder.mkdir(parents=True)
     (folder / "SKILL.md").write_text(f"---\nname: {name}\n---\nbody\n")
@@ -116,7 +119,7 @@ class Reading(unittest.TestCase):
                   "skills": [{"name": "gh", "path": str(tmp / "lib" / "gh"), "deployed_to": ["claude_code"]}],
                   "agents": [{"key": "claude_code", "skills_dir": str(tmp / "absent")}]}
         fake = lambda cmd, timeout=None, env=None: (json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]")
-        state = check.read_state({"agents": ["claude_code"], "plugins": []}, run=fake, updates=False)
+        state = check.read_state({"agents": ["claude_code"], "plugins": []}, run=fake, updates=False, provenance=EMPTY_PROVENANCE)
         self.assertIn(("claude_code root", "not found"), state["errors"])
 
     def test_hub_table_with_colour_and_wrong_count(self):
@@ -153,7 +156,7 @@ class Reading(unittest.TestCase):
                       "skills": [], "agents": [{"key": "claude_code", "skills_dir": str(base / "claude")}]}
             fake = lambda cmd, timeout=None, env=None: (json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]")
             try:
-                state = check.read_state({"agents": ["claude_code"], "plugins": []}, run=fake, updates=False)
+                state = check.read_state({"agents": ["claude_code"], "plugins": []}, run=fake, updates=False, provenance=EMPTY_PROVENANCE)
             finally:
                 os.chmod(locked, 0o755)
             self.assertTrue(any(name == "claude_code scan" for name, _ in state["errors"]))
@@ -305,7 +308,7 @@ class NativeWiring(unittest.TestCase):
                     return "[]"
                 raise RuntimeError("undeclared harness was queried: " + " ".join(cmd))
 
-            state = check.read_state({"agents": ["claude_code"], "plugins": []}, run=fake, updates=False)
+            state = check.read_state({"agents": ["claude_code"], "plugins": []}, run=fake, updates=False, provenance=EMPTY_PROVENANCE)
             self.assertEqual(state["native"], {})
             self.assertEqual(state["errors"], [])
             self.assertFalse([cmd for cmd in called if cmd[0] in ("codex", "hermes")])
@@ -566,6 +569,55 @@ class IntentEvaluation(unittest.TestCase):
             (self.provenance / name).mkdir(parents=True)
             (self.provenance / name / "lineage.json").write_text(
                 json.dumps({"package": name, "state": "Owned", "scope": scope}))
+
+    def test_missing_provenance_is_an_error(self):
+        with self.assertRaises(RuntimeError):
+            check.read_intent([], [], self.intent, Path(self.tmp.name) / "absent")
+
+    def test_read_state_wires_the_intent_evaluation(self):
+        library = Path(self.tmp.name) / "lib"
+        library.mkdir()
+        db = Path(self.tmp.name) / "skills-manager.db"
+        conn = sqlite3.connect(db)
+        conn.execute("create table skills(name, central_path, content_hash, source_branch,"
+                     " source_revision, remote_revision, update_status)")
+        conn.commit()
+        conn.close()
+        canned = {"repo": {"skills_dir": str(library), "db_path": str(db)},
+                  "skills": [{"name": "q", "path": str(library / "q"), "deployed_to": ["claude_code"]}],
+                  "agents": []}
+        fake = lambda cmd, timeout=None, env=None: json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]"
+        original = check.INTENT
+        check.read_intent.__defaults__ = (self.intent, None)
+        self.addCleanup(setattr, check.read_intent, "__defaults__", (original, None))
+        state = check.read_state({"agents": [], "plugins": []}, run=fake, updates=False, provenance=self.provenance)
+        self.assertEqual([(m["package"], m["harness"]) for m in state["intent"]["missing"]], [("q", "codex")])
+        keys = {key for kind, key, _ in check.findings(state, {"agents": [], "plugins": []}) if kind == "intent"}
+        self.assertIn("missing:q:codex", keys)
+
+    def test_header_with_spacing_or_comment_is_read(self):
+        text = self.intent.read_text().replace("[[exception]]\npackage = \"p\"",
+                                               "[[ exception ]]  # spaced\npackage = \"p\"  # note")
+        self.intent.write_text(text)
+        read = check.read_blocks("exception", ("package", "harness", "kind"), self.intent)
+        self.assertEqual([e["package"] for e in read], ["p", "gone"])
+
+    def test_intent_imports_on_a_python_without_tomllib(self):
+        import builtins
+        real = builtins.__import__
+
+        def no_tomllib(name, *args, **kwargs):
+            if name == "tomllib":
+                raise ModuleNotFoundError(name)
+            return real(name, *args, **kwargs)
+
+        builtins.__import__ = no_tomllib
+        try:
+            module = check.load_tool("intent")
+        finally:
+            builtins.__import__ = real
+        self.assertIsNone(module.tomllib)
+        self.assertTrue(callable(module.evaluate))
 
     def test_reuses_intent_evaluate_on_this_checks_inputs(self):
         skills = [{"name": "p", "deployed_to": ["claude_code", "codex"]},
