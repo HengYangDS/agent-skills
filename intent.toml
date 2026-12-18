@@ -26,6 +26,81 @@ default = "symmetric"
 #   reason  = the evidence: a record path, or the owner's words with their date
 #   since   = YYYY-MM-DD
 
+# Exceptions recorded on 2026-12-18 from the records cited in each reason.
+# where the closest kind is "withdrawn", the reason says what was withdrawn or
+# deliberately left undeployed (a harness-bundled copy, an official plugin, or
+# the publisher's installer).
+
+[[exception]]
+package = "github"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Hermes bundles its own software-development/github skill; the library link on hermes collided with it and was withdrawn on 2026-12-15, and Hermes shows its builtin github (handover.md entry 43; skills-audit/remaining-gaps-20261216.md A1)"
+since = "2026-12-15"
+
+[[exception]]
+package = "hermes-agent"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Hermes runs its own bundled hermes-agent 3.3.0; the library copy is deployed to claude_code and codex only (handover.md entry 57, 2026-12-16, owner「agent agnostic 然后部署给各个 agents」)"
+since = "2026-12-16"
+
+[[exception]]
+package = "hindsight-coding-agent"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
+since = "2026-12-17"
+
+[[exception]]
+package = "hindsight-coding-agent"
+harness = "codex"
+kind = "withdrawn"
+reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
+since = "2026-12-17"
+
+[[exception]]
+package = "hindsight-coding-agent"
+harness = "hermes"
+kind = "withdrawn"
+reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
+since = "2026-12-17"
+
+[[exception]]
+package = "hindsight-coding-agent-setup"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
+since = "2026-12-17"
+
+[[exception]]
+package = "hindsight-coding-agent-setup"
+harness = "codex"
+kind = "withdrawn"
+reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
+since = "2026-12-17"
+
+[[exception]]
+package = "hindsight-coding-agent-setup"
+harness = "hermes"
+kind = "withdrawn"
+reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
+since = "2026-12-17"
+
+[[exception]]
+package = "improve-codebase-architecture"
+harness = "codex"
+kind = "no_facility"
+reason = "body calls the Skill tool in 3 places; Codex has none; the codex deployment was withdrawn on 2026-12-15 (skills-audit/review-per-spec-20261215.md L153; handover.md entry 85, D batch)"
+since = "2026-12-15"
+
+[[exception]]
+package = "improve-skill"
+harness = "codex"
+kind = "withdrawn"
+reason = "Codex is already served by the official plugin-eval plugin; the library copy is deployed to hermes only (skills-audit/own44-handling-20261215.md, group C)"
+since = "2026-12-15"
+
 # Pins: a package whose source is pinned to a tag at this commit.
 # tools/skills-consistency.py reports pin_drift when the Manager holds another
 # branch or revision, or the remote tag moved. The 32 entries pinned in the
