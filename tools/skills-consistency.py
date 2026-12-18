@@ -36,6 +36,9 @@ Kinds:
   native_missing a skill the Manager deploys to codex or hermes is not in that
                  agent's own skill list (`codex debug prompt-input`,
                  `hermes skills list`)
+  intent         the Manager's deployments disagree with intent.toml: keyed
+                 missing:, unexpected:, unmanaged: or unused: then
+                 package:harness, as `tools/intent.py --evaluate` reports them
   read_error     a source could not be read, or a declared agent has no root;
                  the other sources are still checked
 
@@ -53,6 +56,7 @@ Exit codes: 0 no new finding; 2 a new finding; 1 a source could not be read.
 import argparse
 import fnmatch
 import hashlib
+import importlib.util
 import json
 import os
 import re
@@ -303,16 +307,39 @@ def read_db_skills(db_path):
                 raise
 
 
+def read_blocks(table, required, intent_path=INTENT):
+    """[[table]] blocks from intent.toml as dicts of their string fields."""
+    text = Path(intent_path).read_text()
+    blocks = []
+    for block in re.finditer(rf"^\[\[{table}\]\]\s*$(.*?)(?=^\[|\Z)", text, re.M | re.S):
+        fields = dict(re.findall(r'^\s*(\w+)\s*=\s*"([^"]*)"', block[1], re.M))
+        if not all(fields.get(key) for key in required):
+            raise RuntimeError(f"incomplete [[{table}]] block: {fields}")
+        blocks.append(fields)
+    return blocks
+
+
 def read_pins(intent_path=INTENT):
     """[[pin]] blocks from intent.toml: the packages whose source is pinned to a tag."""
-    text = Path(intent_path).read_text()
-    pins = []
-    for block in re.finditer(r"^\[\[pin\]\]\s*$(.*?)(?=^\[|\Z)", text, re.M | re.S):
-        fields = dict(re.findall(r'^\s*(\w+)\s*=\s*"([^"]*)"', block[1], re.M))
-        if not all(fields.get(key) for key in ("package", "branch", "revision")):
-            raise RuntimeError(f"incomplete [[pin]] block: {fields}")
-        pins.append(fields)
-    return pins
+    return read_blocks("pin", ("package", "branch", "revision"), intent_path)
+
+
+def load_tool(name):
+    """A sibling tool by file name; intent.py and roster.py own the logic this check reuses."""
+    spec = importlib.util.spec_from_file_location(name.replace("-", "_"), Path(__file__).resolve().with_name(f"{name}.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def read_intent(skills, candidates, intent_path=INTENT, provenance=None):
+    """intent.py's evaluation of the Manager's deployments, from inputs this check already read."""
+    intent, roster = load_tool("intent"), load_tool("roster")
+    data = {"managed": {"harnesses": managed_harnesses(intent_path)},
+            "exception": read_blocks("exception", ("package", "harness", "kind"), intent_path)}
+    lineage = roster.read_lineage(provenance or roster.PROVENANCE)
+    deployed = {s["name"]: s["deployed_to"] for s in skills}
+    return intent.evaluate(data, intent.scopes(lineage), deployed, intent.open_candidates(candidates))
 
 
 def read_evidence(path=EVIDENCE):
@@ -380,6 +407,8 @@ def read_state(config, run=run, updates=True):
             state["errors"].append((f"hash {name}", str(error)))
     state["pins"] = guard("intent pins", read_pins)
     state["evidence"] = guard("evals evidence", read_evidence)
+    if state["evidence"] is not None:
+        state["intent"] = guard("intent evaluation", lambda: read_intent(state["skills"], state["evidence"][1]))
     return state
 
 
@@ -445,6 +474,13 @@ def findings(state, config, today=None):
         want = {s["dir"] for s in state["skills"] if agent in s["deployed_to"]}
         out += [("native_missing", f"{agent}:{name}", "deployed, not in the harness's own skill list")
                 for name in sorted(want - listed - manual)]
+    intent = state.get("intent") or {}
+    for group, detail in (("missing", "expected by intent.toml, not deployed"),
+                          ("unexpected", "deployed, intent.toml does not expect it"),
+                          ("unmanaged", "deployed to a harness intent.toml does not manage"),
+                          ("unused_exceptions", "exception removes nothing")):
+        out += [("intent", f"{group.split('_')[0]}:{item['package']}:{item['harness']}", item.get("detail") or detail)
+                for item in intent.get(group) or []]
     plugins = state.get("plugins") or {}
     for plugin in config["plugins"]:
         seen = {agent: (found or {}).get(plugin) for agent, found in plugins.items() if found is not None}

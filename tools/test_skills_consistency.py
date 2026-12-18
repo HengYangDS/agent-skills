@@ -541,6 +541,42 @@ class IntentPins(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             check.read_pins(handle.name)
 
+    def test_exception_blocks_match_the_toml_parser(self):
+        import tomllib
+        parsed = tomllib.loads(check.INTENT.read_text())
+        read = check.read_blocks("exception", ("package", "harness", "kind"))
+        self.assertEqual([(e["package"], e["harness"], e["kind"]) for e in read],
+                         [(e["package"], e["harness"], e["kind"]) for e in parsed.get("exception", [])])
+        self.assertEqual(check.managed_harnesses(), parsed["managed"]["harnesses"])
+
+
+class IntentEvaluation(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        base = Path(self.tmp.name)
+        self.intent = base / "intent.toml"
+        self.intent.write_text('schema_version = 1\n\n[managed]\nharnesses = ["claude_code", "codex"]\n'
+                               'default = "symmetric"\n\n[[exception]]\npackage = "p"\nharness = "codex"\n'
+                               'kind = "elsewhere"\nreason = "r"\nsince = "2026-12-19"\n\n'
+                               '[[exception]]\npackage = "gone"\nharness = "codex"\nkind = "withdrawn"\n'
+                               'reason = "r"\nsince = "2026-12-19"\n')
+        self.provenance = base / "provenance"
+        for name, scope in (("p", "portable"), ("q", "portable"), ("cand", "portable")):
+            (self.provenance / name).mkdir(parents=True)
+            (self.provenance / name / "lineage.json").write_text(
+                json.dumps({"package": name, "state": "Owned", "scope": scope}))
+
+    def test_reuses_intent_evaluate_on_this_checks_inputs(self):
+        skills = [{"name": "p", "deployed_to": ["claude_code", "codex"]},
+                  {"name": "q", "deployed_to": ["claude_code"]},
+                  {"name": "cand", "deployed_to": []}]
+        result = check.read_intent(skills, [{"package": "cand", "conclusion": None}],
+                                   self.intent, self.provenance)
+        state = {"errors": [], "skills": [], "roots": {}, "intent": result}
+        got = sorted(key for kind, key, _ in check.findings(state, {"agents": [], "plugins": []}) if kind == "intent")
+        self.assertEqual(got, ["missing:q:codex", "unexpected:p:codex", "unused:gone:codex"])
+
 
 if __name__ == "__main__":
     unittest.main()

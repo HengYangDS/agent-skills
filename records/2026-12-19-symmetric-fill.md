@@ -113,3 +113,33 @@ nothing), and a missing intent file still exits 1 with a traceback
   `publisher_url` = NousResearch/hermes-agent while the Manager source is
   openclaw/openclaw since 2026-12-15; aligning them needs the openclaw pin and
   subpath and is left open.
+
+## Follow-up (2026-12-19 04:2x CST, owner 「继续」)
+
+- Native catalogs: `hermes skills list --enabled-only` lists all 11 new
+  hermes pairs (212 enabled shown); `codex debug prompt-input` lists
+  `gpt-image-2-style-library` and `migration-buddy`. Claude Code has no list
+  command; its 37 links resolve. No real task was run on any new pair.
+- Evidence ledger: 50 `pending` rows added for the new pairs (`layer` L2,
+  `due` 2026-12-24, `since` 2026-12-19); the two pending
+  `answer-me-with-html` rows were re-bound to the new `content_hash`
+  `98529ff7bb17`. The Manager updated that package at 2026-12-18 21:59:09
+  (audit_log 6285, `update`, "git; content changed"; library backup commit
+  `6784f66`): the only change is `scripts/am.mjs` `VERSION` 0.6.4 → 0.6.5.
+  Rows were pending, so no accepted evidence went stale.
+- Lineage: the 12 openclaw-source records now carry `publisher_url`
+  openclaw/openclaw, `publisher_subpath` `skills/<name>` and `publisher_pin`
+  `f344db3c` (personal-agent-skills `f117a091`). Before the write, every file
+  of each installed package was compared by git blob id with the openclaw
+  tree at that commit (`gh api git/trees`): 12 of 12 equal. The earlier
+  Hermes-distribution fields stay as history inside each record.
+- Daily audit: `skills-consistency.py` now reports `intent` findings by
+  calling `intent.evaluate()` on the deployments, candidates and lineage it
+  already reads. It runs on the audit's Python 3.9 (`intent.py` imports
+  without `tomllib`; `[[exception]]` is read by the `[[pin]]` line reader, and
+  a test checks that reader against `tomllib` on the repository's file). The
+  audit's prompt is unchanged: step 9 already runs this script.
+- Result: `/usr/bin/python3 -I tools/skills-consistency.py --no-updates`
+  exits 0 with new 0, accepted 8; through the audit's link the intent
+  evaluation reads evaluated 97, conform 97, missing/unexpected/unused 0.
+  Tests: 98 pass in `tools/`; 23 pass in personal-agent-skills.

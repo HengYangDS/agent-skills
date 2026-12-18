@@ -57,3 +57,8 @@ hermes with those harnesses' own skill lists (`codex debug prompt-input`,
 `hermes skills list --enabled-only`) and reports `native_missing`. It reads no
 such list from Claude Code, which has none. opencode was withdrawn from the
 managed set on 2026-12-18 (`decisions/2026-12-18-withdraw-opencode.md`).
+It also reports `intent` findings: it loads `intent.py` and `roster.py` and
+calls `intent.evaluate()` on what it already read, so the daily audit carries
+the intent check without a second evaluator; on Python 3.9 it reads the
+`[[exception]]` blocks with the same line reader it uses for `[[pin]]`, and a
+test checks that reader against `tomllib`.

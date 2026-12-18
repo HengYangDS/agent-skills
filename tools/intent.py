@@ -17,8 +17,12 @@ import importlib.util
 import json
 import re
 import sys
-import tomllib
 from pathlib import Path
+
+try:
+    import tomllib
+except ModuleNotFoundError:  # the daily audit's Python 3.9 imports evaluate() only
+    tomllib = None
 
 HERE = Path(__file__).resolve().parent
 DEFAULT = HERE.parent / "intent.toml"
@@ -187,15 +191,20 @@ def live(data, provenance=None):
     library = roster.read_library(consistency, consistency.run)
     _rows, candidates = consistency.read_evidence()
     lineage = roster.read_lineage(provenance or roster.PROVENANCE)
-    packages = {
-        name: {"scope": record.get("scope") if record.get("state") else None,
-               "scope_harness": record.get("scope_harness")}
-        for name, record in lineage.items()
-    }
     deployed = {name: item["deployed_to"] for name, item in library.items()}
-    open_candidates = {candidate["package"] for candidate in candidates
-                       if not candidate.get("conclusion")}
-    return evaluate(data, packages, deployed, open_candidates)
+    return evaluate(data, scopes(lineage), deployed, open_candidates(candidates))
+
+
+def scopes(lineage):
+    """Lineage records -> the scope input of evaluate(); a record without a state has no scope."""
+    return {name: {"scope": record.get("scope") if record.get("state") else None,
+                   "scope_harness": record.get("scope_harness")}
+            for name, record in lineage.items()}
+
+
+def open_candidates(candidates):
+    """Evidence-ledger candidates still waiting for a conclusion."""
+    return {candidate["package"] for candidate in candidates if not candidate.get("conclusion")}
 
 
 def grouped(items, value):
