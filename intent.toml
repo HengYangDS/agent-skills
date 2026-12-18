@@ -15,7 +15,7 @@ default = "symmetric"
 
 # Exceptions to the symmetric default: one [[exception]] block per package x harness,
 # with every field present:
-#   package = library folder name
+#   package = the Manager's package name, which deployment uses (the library folder can differ)
 #   harness = one of the managed harnesses
 #   kind    = "bound"             the package is bound to another harness; needed only while
 #                                   its lineage does not yet say scope = "bound" (a package
@@ -104,13 +104,6 @@ reason = "body calls the Skill tool in 3 places; Hermes has no Skill tool (it us
 since = "2026-12-18"
 
 [[exception]]
-package = "improve-skill"
-harness = "codex"
-kind = "elsewhere"
-reason = "Codex is already served by the official plugin-eval plugin; the library copy is deployed to claude_code and hermes only (skills-audit/own44-handling-20261215.md, group C)"
-since = "2026-12-15"
-
-[[exception]]
 package = "code-review-and-quality"
 harness = "claude_code"
 kind = "elsewhere"
@@ -130,6 +123,114 @@ harness = "claude_code"
 kind = "elsewhere"
 reason = "superpowers:using-superpowers is the enabled Claude Code meta-skill that already governs skill discovery on every conversation (skills-audit/duplicates-tradeoff-20261215.md section 4; ~/.claude/settings.json enabledPlugins)"
 since = "2026-12-18"
+
+# Exceptions added on 2026-12-19 with the scope backfill of the 109 unscoped library packages
+# (records/2026-12-19-scope-backfill.md).
+
+[[exception]]
+package = "docx"
+harness = "claude_code"
+kind = "elsewhere"
+reason = "Claude Code's bundled anthropic-skills plugin ships the anthropics/skills docx package as anthropic-skills:docx (this session's skill catalog, 2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
+since = "2026-12-19"
+
+[[exception]]
+package = "docx"
+harness = "codex"
+kind = "elsewhere"
+reason = "Codex's enabled documents plugin (documents@openai-primary-runtime, ~/.codex/config.toml) lists documents:documents in `codex debug prompt-input` (2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
+since = "2026-12-19"
+
+[[exception]]
+package = "pptx"
+harness = "claude_code"
+kind = "elsewhere"
+reason = "Claude Code's bundled anthropic-skills plugin ships the anthropics/skills pptx package as anthropic-skills:pptx (this session's skill catalog, 2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
+since = "2026-12-19"
+
+[[exception]]
+package = "pptx"
+harness = "codex"
+kind = "elsewhere"
+reason = "Codex's enabled presentations plugin (presentations@openai-primary-runtime, ~/.codex/config.toml) lists presentations:Presentations in `codex debug prompt-input` (2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
+since = "2026-12-19"
+
+[[exception]]
+package = "xlsx"
+harness = "claude_code"
+kind = "elsewhere"
+reason = "Claude Code's bundled anthropic-skills plugin ships the anthropics/skills xlsx package as anthropic-skills:xlsx (this session's skill catalog, 2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
+since = "2026-12-19"
+
+[[exception]]
+package = "xlsx"
+harness = "codex"
+kind = "elsewhere"
+reason = "Codex's enabled spreadsheets plugin (spreadsheets@openai-primary-runtime, ~/.codex/config.toml) lists spreadsheets:Spreadsheets in `codex debug prompt-input` (2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
+since = "2026-12-19"
+
+[[exception]]
+package = "pdf"
+harness = "claude_code"
+kind = "elsewhere"
+reason = "Claude Code's bundled anthropic-skills plugin ships the anthropics/skills pdf package as anthropic-skills:pdf (this session's skill catalog, 2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
+since = "2026-12-19"
+
+[[exception]]
+package = "pdf"
+harness = "codex"
+kind = "elsewhere"
+reason = "Codex's enabled pdf plugin (pdf@openai-primary-runtime, ~/.codex/config.toml) lists pdf:pdf in `codex debug prompt-input` (2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
+since = "2026-12-19"
+
+[[exception]]
+package = "pptx-generator"
+harness = "claude_code"
+kind = "elsewhere"
+reason = "the job, building a PowerPoint deck, is already served on Claude Code by the bundled anthropic-skills:pptx (this session's skill catalog, 2026-12-19); this MiniMax package stays on Hermes beside the library pptx"
+since = "2026-12-19"
+
+[[exception]]
+package = "pptx-generator"
+harness = "codex"
+kind = "elsewhere"
+reason = "the job, building a PowerPoint deck, is already served on Codex by the enabled presentations plugin (presentations:Presentations in `codex debug prompt-input`, 2026-12-19)"
+since = "2026-12-19"
+
+[[exception]]
+package = "frontend-design"
+harness = "claude_code"
+kind = "elsewhere"
+reason = "Claude Code's bundled anthropic-skills plugin ships the same anthropics/skills frontend-design package as anthropic-skills:frontend-design (this session's skill catalog, 2026-12-19); the library copy went to Codex and Hermes on 2026-12-16 for that reason (handover.md entry 257)"
+since = "2026-12-19"
+
+[[exception]]
+package = "mcp-builder"
+harness = "claude_code"
+kind = "elsewhere"
+reason = "Claude Code's enabled mcp-server-dev plugin (Anthropic) has build-mcp-server, build-mcpb and build-mcp-app for the same job (this session's skill catalog, 2026-12-19)"
+since = "2026-12-19"
+
+[[exception]]
+package = "i-have-adhd"
+harness = "hermes"
+kind = "no_facility"
+reason = "the body is manual-only (frontmatter `disable-model-invocation: true`, run by /i-have-adhd); Hermes has no such control: its source at ~/.hermes/hermes-agent has no reader for that field (rg, 2026-12-19), so the model could start it unasked and it stays on until 'stop adhd mode'"
+since = "2026-12-19"
+
+[[exception]]
+package = "show-me"
+harness = "hermes"
+kind = "no_facility"
+reason = "the body is manual-only (frontmatter `disable-model-invocation: true`, run by /show-me); Hermes has no such control: its source at ~/.hermes/hermes-agent has no reader for that field (rg, 2026-12-19), so the model could start it unasked"
+since = "2026-12-19"
+
+[[exception]]
+package = "differential-review"
+harness = "codex"
+kind = "elsewhere"
+reason = "the enabled codex-security plugin (installed, enabled, b81fd9eb in `codex plugin list`, 2026-12-19) has security-diff-scan for the same job: a security review of a pull request, commit, branch diff or working-tree patch"
+since = "2026-12-19"
 
 # Pins: a package whose source is pinned to a tag at this commit.
 # tools/skills-consistency.py reports pin_drift when the Manager holds another

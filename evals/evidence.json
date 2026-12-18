@@ -24,6 +24,24 @@
     },
     {
       "package": "agent-merge-conflict-arbiter",
+      "harness": "claude_code",
+      "revision": "3b938f7700fa7c778d8cfed96d26f9725c217171b49b10f1b2f58dd005688f8b",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "agent-merge-conflict-arbiter",
+      "harness": "codex",
+      "revision": "3b938f7700fa7c778d8cfed96d26f9725c217171b49b10f1b2f58dd005688f8b",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "agent-merge-conflict-arbiter",
       "harness": "hermes",
       "revision": "3b938f7700fa7c778d8cfed96d26f9725c217171b49b10f1b2f58dd005688f8b",
       "state": "pending",
@@ -104,6 +122,24 @@
     },
     {
       "package": "ai-sdk",
+      "harness": "claude_code",
+      "revision": "1cf6b21fc1cfbaddba7188f21cea3bd41735ef81b0ef23836c1c8eafda17f3c7",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "ai-sdk",
+      "harness": "codex",
+      "revision": "1cf6b21fc1cfbaddba7188f21cea3bd41735ef81b0ef23836c1c8eafda17f3c7",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "ai-sdk",
       "harness": "hermes",
       "revision": "1cf6b21fc1cfbaddba7188f21cea3bd41735ef81b0ef23836c1c8eafda17f3c7",
       "state": "pending",
@@ -174,6 +210,24 @@
     },
     {
       "package": "animation-vocabulary",
+      "harness": "claude_code",
+      "revision": "8f3764550b6eb68a67158858adfc349a94f8aa2a2f29bc726dd2de8608d11458",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "animation-vocabulary",
+      "harness": "codex",
+      "revision": "8f3764550b6eb68a67158858adfc349a94f8aa2a2f29bc726dd2de8608d11458",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "animation-vocabulary",
       "harness": "hermes",
       "revision": "8f3764550b6eb68a67158858adfc349a94f8aa2a2f29bc726dd2de8608d11458",
       "state": "pending",
@@ -227,6 +281,15 @@
     },
     {
       "package": "api-contract-guard",
+      "harness": "claude_code",
+      "revision": "4f641f97bfbf148da386e08f921539f2822eabb09b15983ecd48274ab9bc65e3",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "api-contract-guard",
       "harness": "codex",
       "revision": "4f641f97bfbf148da386e08f921539f2822eabb09b15983ecd48274ab9bc65e3",
       "state": "pending",
@@ -241,6 +304,15 @@
     },
     {
       "package": "api-integration-specialist",
+      "harness": "claude_code",
+      "revision": "c5d7db5dc0a04be2a37ecbc9aea82af4cfc0e66f87a790a5149e6dc715dcce6c",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "api-integration-specialist",
       "harness": "codex",
       "revision": "c5d7db5dc0a04be2a37ecbc9aea82af4cfc0e66f87a790a5149e6dc715dcce6c",
       "state": "pending",
@@ -252,6 +324,24 @@
       "revision": "c5d7db5dc0a04be2a37ecbc9aea82af4cfc0e66f87a790a5149e6dc715dcce6c",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "apple-design",
+      "harness": "claude_code",
+      "revision": "be6ac50121b64535783c51aa51c56238fb130f15440207d3293694003b2ad2dd",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "apple-design",
+      "harness": "codex",
+      "revision": "be6ac50121b64535783c51aa51c56238fb130f15440207d3293694003b2ad2dd",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "apple-design",
@@ -415,6 +505,24 @@
     },
     {
       "package": "ask-sonner",
+      "harness": "claude_code",
+      "revision": "703410187b46ee8a736f7b6e1ffaaa2bd561aceed12b8a79719462f72aed5311",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "ask-sonner",
+      "harness": "codex",
+      "revision": "703410187b46ee8a736f7b6e1ffaaa2bd561aceed12b8a79719462f72aed5311",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "ask-sonner",
       "harness": "hermes",
       "revision": "703410187b46ee8a736f7b6e1ffaaa2bd561aceed12b8a79719462f72aed5311",
       "state": "pending",
@@ -561,6 +669,15 @@
       "revision": "526e0bbdcf4430a11b2b3ff940b1ab0a4c1cf29d4514d5c69c15705ba4d95038",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "canvas-design",
+      "harness": "claude_code",
+      "revision": "6ee3dffb644fa52963a6487dabe9d281055ffbfe10d28be4485b92f2b546f4d7",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "canvas-design",
@@ -768,6 +885,24 @@
     },
     {
       "package": "codebase-onboarding",
+      "harness": "claude_code",
+      "revision": "90be3ae9bc777697e69fc28533f05ad4a25cac258d347d5cf043685b8adebe94",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "codebase-onboarding",
+      "harness": "codex",
+      "revision": "90be3ae9bc777697e69fc28533f05ad4a25cac258d347d5cf043685b8adebe94",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "codebase-onboarding",
       "harness": "hermes",
       "revision": "90be3ae9bc777697e69fc28533f05ad4a25cac258d347d5cf043685b8adebe94",
       "state": "pending",
@@ -904,6 +1039,24 @@
     },
     {
       "package": "creative-ideation",
+      "harness": "claude_code",
+      "revision": "4b7cab7ba87bf9ba83edc25ca1be78f7a7becf1a0f4f4471c88dc8b2981790e5",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "creative-ideation",
+      "harness": "codex",
+      "revision": "4b7cab7ba87bf9ba83edc25ca1be78f7a7becf1a0f4f4471c88dc8b2981790e5",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "creative-ideation",
       "harness": "hermes",
       "revision": "4b7cab7ba87bf9ba83edc25ca1be78f7a7becf1a0f4f4471c88dc8b2981790e5",
       "state": "pending",
@@ -953,6 +1106,15 @@
     },
     {
       "package": "data-context-setup",
+      "harness": "claude_code",
+      "revision": "8f281e3e1a40f89dc1d4cd0a92f77844c6131d51f6cb53ffd20818272a28d7ac",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "data-context-setup",
       "harness": "codex",
       "revision": "8f281e3e1a40f89dc1d4cd0a92f77844c6131d51f6cb53ffd20818272a28d7ac",
       "state": "pending",
@@ -978,6 +1140,15 @@
       "revision": "5a2e98e4603774a1fbe8e364427b9d6a2aa6ff7caa178cd0955460476169a1c6",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "data-department-work",
+      "harness": "hermes",
+      "revision": "5a2e98e4603774a1fbe8e364427b9d6a2aa6ff7caa178cd0955460476169a1c6",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "data-lineage",
@@ -1101,6 +1272,15 @@
       "revision": "23f468707b95b3b1abc27e5ee936109f9422fcbe8f42dd051cf5865766324cec",
       "state": "pending",
       "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "differential-review",
+      "harness": "hermes",
+      "revision": "23f468707b95b3b1abc27e5ee936109f9422fcbe8f42dd051cf5865766324cec",
+      "state": "pending",
+      "since": "2026-12-19",
       "layer": "L2",
       "due": "2026-12-24"
     },
@@ -1230,10 +1410,46 @@
     },
     {
       "package": "emil-design-eng",
+      "harness": "claude_code",
+      "revision": "6ff5ca115e7bdd2239fb0d257e2c056b7fe6bff5382578cec99d44017a056250",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "emil-design-eng",
+      "harness": "codex",
+      "revision": "6ff5ca115e7bdd2239fb0d257e2c056b7fe6bff5382578cec99d44017a056250",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "emil-design-eng",
       "harness": "hermes",
       "revision": "6ff5ca115e7bdd2239fb0d257e2c056b7fe6bff5382578cec99d44017a056250",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "evaluation-methodology",
+      "harness": "claude_code",
+      "revision": "5d86e394da37578b04891657844b0eecd8082a3e8e1aaa62589f312d8a2d148d",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "evaluation-methodology",
+      "harness": "codex",
+      "revision": "5d86e394da37578b04891657844b0eecd8082a3e8e1aaa62589f312d8a2d148d",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "evaluation-methodology",
@@ -1307,6 +1523,15 @@
     },
     {
       "package": "fireworks-tech-graph",
+      "harness": "claude_code",
+      "revision": "861f0d847bfc1e7bc9099ed4213230c1e5a8f653c075a00326d4044df489ab87",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "fireworks-tech-graph",
       "harness": "codex",
       "revision": "861f0d847bfc1e7bc9099ed4213230c1e5a8f653c075a00326d4044df489ab87",
       "state": "pending",
@@ -1318,6 +1543,15 @@
       "revision": "861f0d847bfc1e7bc9099ed4213230c1e5a8f653c075a00326d4044df489ab87",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "framework-builder",
+      "harness": "claude_code",
+      "revision": "b46fe1a845916bf20655f374bccbd167e9ac3a13478a12c73cb8b495271dd24b",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "framework-builder",
@@ -1398,6 +1632,15 @@
       "revision": "77b002973b341146fb58ce776616047e2a176fc0946a10f01db755e207cd6dc5",
       "state": "pending",
       "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "gh-address-comments",
+      "harness": "claude_code",
+      "revision": "30c74d22e00ead488da9b9fbf6513fa42f457569131d7bc400ec8c8fddbb9783",
+      "state": "pending",
+      "since": "2026-12-19",
       "layer": "L2",
       "due": "2026-12-24"
     },
@@ -1510,6 +1753,15 @@
       "revision": "7cc990614bdd474bd8d540a908adaefc05e696e3f471dcd9be31fe0c2cdacc00",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "grilling",
+      "harness": "codex",
+      "revision": "7cc990614bdd474bd8d540a908adaefc05e696e3f471dcd9be31fe0c2cdacc00",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "grilling",
@@ -1807,6 +2059,15 @@
     },
     {
       "package": "improve-skill",
+      "harness": "codex",
+      "revision": "ec69a7942cd35b8f9a6160a4c9c7e1e6987007cb8b6502988b716912956aea89",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "improve-skill",
       "harness": "hermes",
       "revision": "ec69a7942cd35b8f9a6160a4c9c7e1e6987007cb8b6502988b716912956aea89",
       "state": "pending",
@@ -1864,10 +2125,37 @@
     },
     {
       "package": "internal-comms",
+      "harness": "claude_code",
+      "revision": "1d486c17a4bd101850fca10d33504ef879cad0e183483da441e0464c1be49468",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "internal-comms",
+      "harness": "codex",
+      "revision": "1d486c17a4bd101850fca10d33504ef879cad0e183483da441e0464c1be49468",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "internal-comms",
       "harness": "hermes",
       "revision": "1d486c17a4bd101850fca10d33504ef879cad0e183483da441e0464c1be49468",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "interview-me",
+      "harness": "claude_code",
+      "revision": "a2f469c89eececb4512e861556391fad51c1da85e0483546e6c489cc072b5690",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "interview-me",
@@ -2039,6 +2327,15 @@
     },
     {
       "package": "mcp-builder",
+      "harness": "codex",
+      "revision": "8566af05d45dc81aadb69024dfc4530498766ec7e0a47fd5ee3bed062bcbc1a5",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "mcp-builder",
       "harness": "hermes",
       "revision": "8566af05d45dc81aadb69024dfc4530498766ec7e0a47fd5ee3bed062bcbc1a5",
       "state": "pending",
@@ -2085,6 +2382,15 @@
       "revision": "affc8309aa12158bbc97ffb3f7ece7625a1af8a0fcb47223b02960292feea27d",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "meeting-recap",
+      "harness": "claude_code",
+      "revision": "4ea8ed9b1511b3b5cca730f8158b10a1b236fa22b61ba588035b67142d55b551",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "meeting-recap",
@@ -2154,6 +2460,24 @@
       "revision": "e3abb8d838813e1f36b376f37e29e70f8cd940a3d1e9f97e59ce19bdfe701684",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "mobile-native",
+      "harness": "claude_code",
+      "revision": "f09975a0c614f2d562688ca86e32900acca915521ac9364bc39d89b48b40019e",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "mobile-native",
+      "harness": "codex",
+      "revision": "f09975a0c614f2d562688ca86e32900acca915521ac9364bc39d89b48b40019e",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "mobile-native",
@@ -2458,6 +2782,24 @@
       "since": "2026-12-18"
     },
     {
+      "package": "owner-intent",
+      "harness": "codex",
+      "revision": "0b55d2f69130cd6670abd77f2e0fb00306218d4db30fec4a67f1b0c0b117704d",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "owner-intent",
+      "harness": "hermes",
+      "revision": "0b55d2f69130cd6670abd77f2e0fb00306218d4db30fec4a67f1b0c0b117704d",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
       "package": "pdf",
       "harness": "hermes",
       "revision": "dd21eaa254f090d10f9d18fa217894dd157f5e45dc8d7898d39562e53dc32cc0",
@@ -2599,6 +2941,15 @@
     },
     {
       "package": "promptfoo-evals",
+      "harness": "claude_code",
+      "revision": "5e754accabf2093adf9f4c8e20ec8c9ad65e8358c87adaa5c41b7cce3e6f0930",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "promptfoo-evals",
       "harness": "codex",
       "revision": "5e754accabf2093adf9f4c8e20ec8c9ad65e8358c87adaa5c41b7cce3e6f0930",
       "state": "pending",
@@ -2613,6 +2964,24 @@
     },
     {
       "package": "promptfoo-provider-setup",
+      "harness": "claude_code",
+      "revision": "2fdd15e13c2cdc6281f30ac05cae85c8c1f50fc1c90de5f07b88354db482749c",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "promptfoo-provider-setup",
+      "harness": "codex",
+      "revision": "2fdd15e13c2cdc6281f30ac05cae85c8c1f50fc1c90de5f07b88354db482749c",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "promptfoo-provider-setup",
       "harness": "hermes",
       "revision": "2fdd15e13c2cdc6281f30ac05cae85c8c1f50fc1c90de5f07b88354db482749c",
       "state": "pending",
@@ -2620,10 +2989,46 @@
     },
     {
       "package": "promptfoo-redteam-run",
+      "harness": "claude_code",
+      "revision": "722aa8e4656a063eb548ac9c7fd4d9f177f15534a45658c709a27510853e5abb",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "promptfoo-redteam-run",
+      "harness": "codex",
+      "revision": "722aa8e4656a063eb548ac9c7fd4d9f177f15534a45658c709a27510853e5abb",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "promptfoo-redteam-run",
       "harness": "hermes",
       "revision": "722aa8e4656a063eb548ac9c7fd4d9f177f15534a45658c709a27510853e5abb",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "promptfoo-redteam-setup",
+      "harness": "claude_code",
+      "revision": "c4a68701ffbdf1d0309012598d831085a18f80746e079749c49c05100a6d6f65",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "promptfoo-redteam-setup",
+      "harness": "codex",
+      "revision": "c4a68701ffbdf1d0309012598d831085a18f80746e079749c49c05100a6d6f65",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "promptfoo-redteam-setup",
@@ -2808,6 +3213,15 @@
     },
     {
       "package": "refactor-plan",
+      "harness": "claude_code",
+      "revision": "091f870500552fe9b839632049e4133046a118a94baf379000b7a5d13a0f0245",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "refactor-plan",
       "harness": "codex",
       "revision": "091f870500552fe9b839632049e4133046a118a94baf379000b7a5d13a0f0245",
       "state": "pending",
@@ -2885,6 +3299,15 @@
     },
     {
       "package": "research-synthesis",
+      "harness": "claude_code",
+      "revision": "160be1dfd53ff92b75e6cb4df3f47f6b4d8627b49b7a10d8613158d56450712e",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "research-synthesis",
       "harness": "codex",
       "revision": "160be1dfd53ff92b75e6cb4df3f47f6b4d8627b49b7a10d8613158d56450712e",
       "state": "pending",
@@ -2933,6 +3356,15 @@
       "since": "2026-12-18"
     },
     {
+      "package": "reverse-engineer-anything",
+      "harness": "hermes",
+      "revision": "152543b181019ac5e13d6af9e91610c9b06398d05f4c28e4079dacbea770f791",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
       "package": "review-animations",
       "harness": "claude_code",
       "revision": "5e8151b4d45d93e13d433abdec7cf783e5bfa3ad5950cc4ab85c751e18da1e78",
@@ -3023,6 +3455,15 @@
       "revision": "009ca4bfdb77fb81b76164dd3a2c6fd7842f372fb231aa22bf0234413de7e5b6",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "run-provenance",
+      "harness": "claude_code",
+      "revision": "904abdbc9195a78a3742961e0290da9e79b018799e7a37daea888ace9178f898",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "run-provenance",
@@ -3067,10 +3508,28 @@
     },
     {
       "package": "screenshot",
+      "harness": "claude_code",
+      "revision": "54222b23d4ecdab7690b3692abae9f273ccdaf0849cd25d611c50941cd06d931",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "screenshot",
       "harness": "codex",
       "revision": "54222b23d4ecdab7690b3692abae9f273ccdaf0849cd25d611c50941cd06d931",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "screenshot",
+      "harness": "hermes",
+      "revision": "54222b23d4ecdab7690b3692abae9f273ccdaf0849cd25d611c50941cd06d931",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "screenshot-qa",
@@ -3118,10 +3577,46 @@
     },
     {
       "package": "security-best-practices",
+      "harness": "claude_code",
+      "revision": "fc0bd1b9686ea884374f344778f8ccd6b6dc06fb62c07eacb4646218116010fb",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "security-best-practices",
+      "harness": "codex",
+      "revision": "fc0bd1b9686ea884374f344778f8ccd6b6dc06fb62c07eacb4646218116010fb",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "security-best-practices",
       "harness": "hermes",
       "revision": "fc0bd1b9686ea884374f344778f8ccd6b6dc06fb62c07eacb4646218116010fb",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "security-ownership-map",
+      "harness": "claude_code",
+      "revision": "31177cd4c4397327552502a15d865a6fd0810d17e1794e7812e4f3bdeae8dc5f",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "security-ownership-map",
+      "harness": "codex",
+      "revision": "31177cd4c4397327552502a15d865a6fd0810d17e1794e7812e4f3bdeae8dc5f",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "security-ownership-map",
@@ -3391,6 +3886,15 @@
     },
     {
       "package": "stride-analysis-patterns",
+      "harness": "claude_code",
+      "revision": "8c31ecfea5c79d8d89f28b08b0cbbac133ce95c8333344fa32cebffd2fa8465b",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "stride-analysis-patterns",
       "harness": "codex",
       "revision": "8c31ecfea5c79d8d89f28b08b0cbbac133ce95c8333344fa32cebffd2fa8465b",
       "state": "pending",
@@ -3430,6 +3934,24 @@
       "revision": "b223417749880e94282bcba61e4c1769d3b947c1096ea55f058b06ecbf8da041",
       "state": "pending",
       "since": "2026-12-18",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "supply-chain-risk-auditor",
+      "harness": "codex",
+      "revision": "b223417749880e94282bcba61e4c1769d3b947c1096ea55f058b06ecbf8da041",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "supply-chain-risk-auditor",
+      "harness": "hermes",
+      "revision": "b223417749880e94282bcba61e4c1769d3b947c1096ea55f058b06ecbf8da041",
+      "state": "pending",
+      "since": "2026-12-19",
       "layer": "L2",
       "due": "2026-12-24"
     },
@@ -3484,10 +4006,37 @@
     },
     {
       "package": "theme-factory",
+      "harness": "claude_code",
+      "revision": "015e9b6461e6f945d732ee6a2328b756c9af30d3a81a695b1a69fab6af03b515",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "theme-factory",
+      "harness": "codex",
+      "revision": "015e9b6461e6f945d732ee6a2328b756c9af30d3a81a695b1a69fab6af03b515",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "theme-factory",
       "harness": "hermes",
       "revision": "015e9b6461e6f945d732ee6a2328b756c9af30d3a81a695b1a69fab6af03b515",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "threat-mitigation-mapping",
+      "harness": "claude_code",
+      "revision": "76adcf2c33f6f34bf7feb7c881bcd3ac0c6999cb08b1a572ba9fa76d5b591e23",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "threat-mitigation-mapping",
@@ -3537,6 +4086,15 @@
       "revision": "32b26b4b61d1e1c4d4f0ce0824c64e31f0b56b1c5d58be9061f6e6da523fe05c",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "web-design-reviewer",
+      "harness": "claude_code",
+      "revision": "ee482516a2ad0ef3e63d8f5ffe4adb5f2259e605a2712f3485aa27fb093043c1",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "web-design-reviewer",
@@ -3600,6 +4158,24 @@
       "revision": "e47c039cfc7195e497f3562b7528117d5b1307a5d8a0289d81c6114babf22e0f",
       "state": "pending",
       "since": "2026-12-18"
+    },
+    {
+      "package": "write-swift",
+      "harness": "claude_code",
+      "revision": "d4cc6f142ba1ebe51857b5dae7cceec7d8441c7f19e039563985830138cdf5df",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
+    },
+    {
+      "package": "write-swift",
+      "harness": "codex",
+      "revision": "d4cc6f142ba1ebe51857b5dae7cceec7d8441c7f19e039563985830138cdf5df",
+      "state": "pending",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "due": "2026-12-24"
     },
     {
       "package": "write-swift",
