@@ -49,7 +49,8 @@ intent does not expect, unmanaged harnesses, and exceptions that remove
 nothing. Open candidates in the evidence ledger, packages without a scope and
 bound packages whose `scope_harness` is not managed are counted as not
 evaluated. It exits 0 when the report ran, whatever it found; `--json`
-requires `--evaluate`.
+requires `--evaluate`. `--check` with `--evaluate` exits 1 while any missing,
+unexpected, unmanaged or unused exception remains, so a gate can call it.
 
 `skills-consistency.py` also compares what the Manager deploys to codex and
 hermes with those harnesses' own skill lists (`codex debug prompt-input`,

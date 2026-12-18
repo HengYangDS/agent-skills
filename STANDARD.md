@@ -28,6 +28,13 @@ by the publishing repository's name alone. When evidence is insufficient to
 establish a binding judgment, classify as portable and let acceptance
 determine harness fit; record the outcome in the registry.
 
+Scope is judged on the installed library copy that the harnesses read, never
+on a copy in a source repository; where the two differ, the installed copy is
+the evidence. A product named in frontmatter that is not a managed harness
+(for example `metadata.openclaw`) does not bind the package to a managed
+harness; it is portable for the managed harnesses unless its body requires a
+facility only one of them has.
+
 Owned packages are written portable by default (owner's rule of 2026-12-15).
 An Owned package may be bound only when the need itself is bound to one
 harness; its lineage states that bound need, and it deploys only to that

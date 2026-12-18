@@ -59,6 +59,9 @@ class Contract(unittest.TestCase):
     def test_unknown_kind_is_rejected(self):
         self.assertTrue(any("kind must be one of" in p for p in intent.problems(with_exception(kind='"whatever"'))))
 
+    def test_elsewhere_kind_is_accepted(self):
+        self.assertEqual(intent.problems(with_exception(kind='"elsewhere"')), [])
+
     def test_harness_outside_managed_is_rejected(self):
         self.assertTrue(any("is not managed" in p for p in intent.problems(with_exception(harness='"grok"'))))
 
@@ -334,6 +337,23 @@ class Command(unittest.TestCase):
                 intent.main([str(self.intent_file), "--json"])
         self.assertEqual(raised.exception.code, 2)
         self.assertIn("--json requires --evaluate", err.getvalue())
+
+    def test_check_exits_one_when_findings_remain(self):
+        finding = intent.evaluate(three(), {"p": {"scope": "portable"}}, {"p": ["claude_code"]}, set())
+        code, _, _, _ = self.run_main([str(self.intent_file), "--evaluate", "--check"],
+                                      live=mock.Mock(return_value=finding))
+        self.assertEqual(code, 1)
+
+    def test_check_exits_zero_when_clean(self):
+        code, _, _, _ = self.run_main([str(self.intent_file), "--evaluate", "--check"])
+        self.assertEqual(code, 0)
+
+    def test_check_without_evaluate_is_refused(self):
+        with contextlib.redirect_stderr(io.StringIO()) as err:
+            with self.assertRaises(SystemExit) as raised:
+                intent.main([str(self.intent_file), "--check"])
+        self.assertEqual(raised.exception.code, 2)
+        self.assertIn("--check requires --evaluate", err.getvalue())
 
 
 if __name__ == "__main__":

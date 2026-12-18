@@ -6,9 +6,10 @@ With --evaluate it compares the symmetric default and the recorded exceptions
 with the Skills Manager library's deployment pairs and each package's lineage
 scope. Read-only; nothing is stored. The evaluation is a report: it exits 0
 when it ran, whether or not it found discrepancies, and 1 when the contract or
-a source cannot be read.
+a source cannot be read. With --check it also exits 1 when any missing,
+unexpected, unmanaged or unused exception remains.
 
-Run with any Python 3.11 or later (tomllib): python3 -I tools/intent.py [FILE] [--evaluate] [--json] [--provenance DIR]
+Run with any Python 3.11 or later (tomllib): python3 -I tools/intent.py [FILE] [--evaluate] [--check] [--json] [--provenance DIR]
 """
 
 import argparse
@@ -21,7 +22,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DEFAULT = HERE.parent / "intent.toml"
-KINDS = ("bound", "no_facility", "acceptance_failed", "withdrawn")
+KINDS = ("bound", "no_facility", "acceptance_failed", "withdrawn", "elsewhere")
 FIELDS = ("package", "harness", "kind", "reason", "since")
 PIN_FIELDS = ("package", "branch", "revision", "since")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -243,11 +244,15 @@ def main(argv):
     parser.add_argument("--evaluate", action="store_true",
                         help="compare the intent with the live Skills Manager library and lineage scope")
     parser.add_argument("--json", action="store_true", help="machine-readable evaluation output")
+    parser.add_argument("--check", action="store_true",
+                        help="with --evaluate, exit 1 when any finding remains")
     parser.add_argument("--provenance", type=Path, default=None,
                         help="personal-agent-skills provenance folder")
     args = parser.parse_args(argv)
     if args.json and not args.evaluate:
         parser.error("--json requires --evaluate")
+    if args.check and not args.evaluate:
+        parser.error("--check requires --evaluate")
     text = args.path.read_text()
     found = problems(text)
     if found:
@@ -262,6 +267,8 @@ def main(argv):
         print(f"intent: {error}", file=sys.stderr)
         return 1
     print(json.dumps(result, ensure_ascii=False, indent=1) if args.json else report(result))
+    if args.check and any(result[key] for key in ("missing", "unexpected", "unmanaged", "unused_exceptions")):
+        return 1
     return 0
 
 
