@@ -27,8 +27,12 @@ Homebrew on this host and had said it would check the words against this
 session's transcript before installing. `chrome-devtools-mcp` 1.17.0 was
 installed from homebrew/core at 05:57:07 (install receipt: on request,
 poured from bottle); `/opt/homebrew/bin/chrome-devtools-mcp --version` prints
-1.17.0. That session's own report of the install had not arrived when this
-record was written.
+1.17.0. That session reported afterwards that it had found the owner's
+words at 05:46:02 in this session's transcript (origin human) before
+installing; it ran with HOMEBREW_NO_AUTO_UPDATE, NO_INSTALL_UPGRADE and
+NO_INSTALL_CLEANUP, `brew list --versions` differed by that one line only,
+node stayed 26.15.1, and it adds the formula to the toolchain repository's
+`tools.toml`.
 
 ## Registration
 
