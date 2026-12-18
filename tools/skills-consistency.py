@@ -38,13 +38,19 @@ Kinds:
                  package) the library no longer holds; old evidence awaits re-review
   candidate_overdue a candidate in evals/evidence.json is past its date with
                  no conclusion
+  native_missing a skill the Manager deploys to codex or hermes is not in that
+                 agent's own skill list (`codex debug prompt-input`,
+                 `hermes skills list`)
   read_error     a source could not be read, or a declared agent has no root;
                  the other sources are still checked
 
 It installs, deploys and deletes nothing. Two native commands write their own
 state as they do when the apps run them: the Manager's list commands take its
 lock and touch a timestamp in its database, and `skills check --all` stores
-what it found. That check reuses results younger than a few hours (on 12-17 a
+what it found. It reads no list from Claude Code, which has no command that
+lists its skills, or from opencode, whose list comes from its background
+service: on 2026-12-18 that list went from 175 entries to 27 within 36 minutes
+with no configuration change, and a private server listed no user skill at all. That check reuses results younger than a few hours (on 12-17 a
 cold run took 283 s and a repeat 42 minutes later under 10 s), so a daily run
 reads upstream afresh. `--no-updates` skips it.
 
@@ -222,6 +228,59 @@ def read_plugins(agent, run, opencode=None):
     return found
 
 
+def skill_name(path):
+    """The `name` in a SKILL.md front matter, or None."""
+    try:
+        with open(path, encoding="utf-8", errors="replace") as handle:
+            head = handle.read(4096)
+    except OSError:
+        return None
+    block = re.match(r"^---\s*\n(.*?)\n---", head, re.S)
+    match = block and re.search(r"^name:\s*(.+?)\s*$", block[1], re.M)
+    return match.group(1).strip("'\"") if match else None
+
+
+def codex_catalog(run, root):
+    """(Packages Codex's own prompt lists under its skills root, those it leaves out on purpose).
+
+    Codex leaves a skill out when its `agents/openai.yaml` sets `allow_implicit_invocation:
+    false` (measured in an isolated CODEX_HOME on 2026-12-18); it stays invocable by name.
+    """
+    items = json.loads(run(["codex", "debug", "prompt-input"]))
+    text = next((str(part.get("text")) for item in items if isinstance(item, dict)
+                 for part in item.get("content") or [] if isinstance(part, dict)
+                 and "<skills_instructions>" in str(part.get("text"))), "")
+    roots = dict(re.findall(r"^- `(r\d+)` = `([^`]+)`$", text, re.M))
+    entries = re.findall(r"^- \S+: \(file: (r\d+)/(.+)\)$", text, re.M)
+    if not entries:
+        raise RuntimeError("codex debug prompt-input lists no skills")
+    listed = {rel.split("/", 1)[0] for alias, rel in entries
+              if roots.get(alias) in (str(root), os.path.realpath(root))}
+    manual = set()
+    for name in os.listdir(root):
+        try:
+            policy = (root / name / "agents" / "openai.yaml").read_text()
+        except OSError:
+            continue
+        if re.search(r"^\s*allow_implicit_invocation:\s*false\s*$", policy, re.M):
+            manual.add(name)
+    return listed, manual
+
+
+def hermes_catalog(run, root, entries):
+    """(Library packages `hermes skills list` shows, matched by the `name` in each SKILL.md)."""
+    text = ANSI.sub("", run(["hermes", "skills", "list", "--enabled-only"], env=PLAIN))
+    rows = [[cell.strip() for cell in line.split("│")[1:-1]] for line in text.splitlines()]
+    names = [cells[0] for cells in rows if len(cells) == 5 and cells[0] and cells[0] != "Name"]
+    total = re.search(r"(\d+) enabled shown", text)
+    if not total or int(total[1]) != len(names):
+        raise RuntimeError(f"hermes skills list: read {len(names)} names, its summary says {total and total[1]}")
+    if any("…" in name for name in names):
+        raise RuntimeError("hermes skills list truncates names; raise COLUMNS")
+    return {target for rel, kind, target in entries
+            if kind == "library" and skill_name(root / rel / "SKILL.md") in names}, set()
+
+
 def read_hub(run):
     """Rows of `hermes skills check` as (name, status), checked against its own count."""
     text = ANSI.sub("", run(["hermes", "skills", "check"], env=PLAIN))
@@ -343,6 +402,14 @@ def read_state(config, run=run, updates=True):
                         for agent in config["agents"] if agent != "opencode" or state.get("opencode")}
     if "hermes" in config["agents"]:
         state["hub"] = guard("hermes skills check", lambda: read_hub(run))
+    state["native"] = {}
+    for agent, read in {"codex": lambda: codex_catalog(run, roots["codex"]),
+                        "hermes": lambda: hermes_catalog(run, roots["hermes"],
+                                                         state["roots"].get("hermes", []))}.items():
+        if agent in state["roots"]:
+            listed = guard(f"{agent} skill list", read)
+            if listed is not None:
+                state["native"][agent] = listed
     if updates:
         state["updates"] = guard("skills check --all", lambda: read_updates(run, repo["db_path"]))
     state["library"] = guard("library rows", lambda: read_db_skills(repo["db_path"]))
@@ -437,6 +504,10 @@ def findings(state, config, today=None):
         out += [("allow_missing", name, "not allowed") for name in sorted(expected) if effect(rules, name) != "allow"]
         out += [("allow_stale", pattern, "matches no deployed, plugin or declared skill") for pattern, verdict in rules
                 if verdict == "allow" and pattern != "*" and not any(fnmatch.fnmatchcase(n, pattern) for n in expected)]
+    for agent, (listed, manual) in (state.get("native") or {}).items():
+        want = {s["dir"] for s in state["skills"] if agent in s["deployed_to"]}
+        out += [("native_missing", f"{agent}:{name}", "deployed, not in the harness's own skill list")
+                for name in sorted(want - listed - manual)]
     plugins = state.get("plugins") or {}
     for plugin in config["plugins"]:
         seen = {agent: (found or {}).get(plugin) for agent, found in plugins.items() if found is not None}

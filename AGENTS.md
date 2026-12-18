@@ -42,3 +42,9 @@ and the evidence ledger and prints one row per package, or one package's
 details (`roster.py <name>`, `--harness`, `--json`, or `just roster *args`).
 The ledger's `revision` is the package's `content_hash`, not `source_revision`;
 a Manager check advances `source_revision` without changing content.
+
+`skills-consistency.py` also compares what the Manager deploys to codex and
+hermes with those harnesses' own skill lists (`codex debug prompt-input`,
+`hermes skills list --enabled-only`) and reports `native_missing`. It reads no
+such list from Claude Code, which has none, or from opencode, whose list is
+not stable enough to judge by; `records/2026-12-18-stage3.md` has the readings.

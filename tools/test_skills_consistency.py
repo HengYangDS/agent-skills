@@ -263,6 +263,53 @@ class Parsers(unittest.TestCase):
             self.assertEqual(check.read_updates(run, str(db)), [("gh", "update_available", "r1", None)])
 
 
+class NativeCatalog(unittest.TestCase):
+    """Each harness's own skill list, from canned output of its command."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(os.path.realpath(self.tmp.name)) / "skills"
+        for folder, name in (("gh", "gh"), ("hidden", "hidden"), ("renamed", "other")):
+            write_skill(self.root / folder, name)
+        (self.root / "hidden" / "agents").mkdir()
+        (self.root / "hidden" / "agents" / "openai.yaml").write_text("policy:\n  allow_implicit_invocation: false\n")
+        self.entries = [("gh", "library", "gh"), ("hidden", "library", "hidden"), ("renamed", "library", "renamed"),
+                        ("cats/seeded", "folder", None)]
+
+    def test_codex_lists_by_path_and_excuses_manual_only_packages(self):
+        block = ("<skills_instructions>\n### Skill roots\n- `r0` = `{root}`\n- `r1` = `/elsewhere`\n"
+                 "### Available skills\n- gh: (file: r0/gh/SKILL.md)\n- other: (file: r0/renamed/SKILL.md)\n"
+                 "- bird: (file: r0/bird/nested/SKILL.md)\n- far: (file: r1/far/SKILL.md)\n</skills_instructions>")
+        items = [{"role": "developer", "content": [{"type": "input_text", "text": block.format(root=self.root)}]}]
+        run = lambda cmd, timeout=None, env=None: json.dumps(items)
+        self.assertEqual(check.codex_catalog(run, self.root), ({"gh", "renamed", "bird"}, {"hidden"}))
+        with self.assertRaises(RuntimeError):
+            check.codex_catalog(lambda cmd, timeout=None, env=None: "[]", self.root)
+
+    def test_hermes_lists_by_front_matter_name_and_checks_its_own_count(self):
+        table = ("┃ Name ┃ Category ┃ Source ┃ Trust ┃ Status ┃\n"
+                 "│ gh │ │ local │ local │ enabled │\n"
+                 "│ other │ │ local │ local │ enabled │\n"
+                 "│ seeded │ │ builtin │ local │ enabled │\n"
+                 "│ far │ │ external │ local │ enabled │\n"
+                 "1 hub-installed, 1 builtin, 2 local — 4 enabled shown\n")
+        run = lambda cmd, timeout=None, env=None: table
+        self.assertEqual(check.hermes_catalog(run, self.root, self.entries), ({"gh", "renamed"}, set()))
+        for broken in (table.replace("4 enabled shown", "7 enabled shown"), table.replace("other", "oth…")):
+            with self.assertRaises(RuntimeError):
+                check.hermes_catalog(lambda cmd, timeout=None, env=None: broken, self.root, self.entries)
+
+    def test_deployed_but_not_listed_is_a_finding(self):
+        state = {"errors": [], "roots": {}, "native": {"codex": ({"gh"}, {"hidden"})},
+                 "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["codex"]},
+                            {"name": "hidden", "dir": "hidden", "deployed_to": ["codex"]},
+                            {"name": "gone", "dir": "gone", "deployed_to": ["codex"]},
+                            {"name": "pdf", "dir": "pdf-2", "deployed_to": ["hermes"]}]}
+        self.assertEqual(check.findings(state, {"agents": ["codex"], "plugins": []}),
+                         [("native_missing", "codex:gone", "deployed, not in the harness's own skill list")])
+
+
 class ExitCodes(unittest.TestCase):
     """main's exit codes drive the daily audit's alerting."""
 
@@ -289,6 +336,7 @@ class ExitCodes(unittest.TestCase):
     def test_clean_state_exits_zero(self):
         state = {"errors": [], "skills": [], "roots": {"claude_code": []}, "plugins": {}}
         self.assertEqual(self.run_main(state)[0], 0)
+
 
 
 class FailingExecute:
