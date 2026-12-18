@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
-"""Validate intent.toml: managed harnesses, symmetric default, and every recorded exception.
+"""Validate intent.toml and evaluate it against live deployments.
 
-Run with any Python 3.11 or later (tomllib): python3 -I tools/intent.py [FILE]
-Exit 0 when valid; 1 with one line per problem.
+Without flags it checks the contract and exits 1 with one line per problem.
+With --evaluate it compares the symmetric default and the recorded exceptions
+with the Skills Manager library's deployment pairs and each package's lineage
+scope. Read-only; nothing is stored.
+
+Run with any Python 3.11 or later (tomllib): python3 -I tools/intent.py [FILE] [--evaluate] [--json]
 """
 
+import argparse
+import importlib.util
+import json
 import re
 import sys
 import tomllib
@@ -83,12 +90,163 @@ def problems(text):
     return out
 
 
+def evaluate(data, packages, deployed, candidates):
+    """Compare recorded intent with live deployments.
+
+    data: parsed intent.toml
+    packages: {name: {"scope": "portable" | "bound" | None, "scope_harness": str | None}}
+      for every package with a lineage record
+    deployed: {name: [harness, ...]} for every package in the Manager library
+    candidates: names of packages whose deployment waits for a dated review
+
+    A package is expected on every managed harness, or only on the harness
+    its lineage binds it to, less each recorded exception for it. Only
+    library packages with a known scope and no open candidate entry are
+    evaluated.
+    """
+    harnesses = list(data["managed"]["harnesses"])
+    managed = set(harnesses)
+    exceptions = {(str(entry["package"]).strip(), entry["harness"]): entry["kind"]
+                  for entry in data.get("exception", [])}
+    excluded = {"candidate": 0, "no_scope": 0, "outside_library": 0, "bound_without_harness": 0}
+    missing, unexpected, unmanaged = [], [], []
+    conform, used = [], set()
+    evaluated = {"portable": 0, "bound": 0}
+    for name in sorted(set(packages) | set(deployed)):
+        if name not in deployed:
+            excluded["outside_library"] += 1
+            continue
+        info = packages.get(name) or {}
+        scope = info.get("scope")
+        if scope not in ("portable", "bound"):
+            excluded["no_scope"] += 1
+            continue
+        if name in candidates:
+            excluded["candidate"] += 1
+            continue
+        target = info.get("scope_harness") if scope == "bound" else None
+        if scope == "bound" and not target:
+            excluded["bound_without_harness"] += 1
+            continue
+        evaluated[scope] += 1
+        baseline = managed if scope == "portable" else ({target} & managed)
+        shrink = {harness for (package, harness) in exceptions
+                  if package == name and harness in baseline}
+        used.update((name, harness) for harness in shrink)
+        expected = baseline - shrink
+        actual = set(deployed[name] or [])
+        here = actual & managed
+        pkg_missing = [harness for harness in harnesses if harness in expected and harness not in here]
+        pkg_unexpected = [harness for harness in harnesses if harness in here and harness not in expected]
+        pkg_unmanaged = sorted(actual - managed)
+        missing += [{"package": name, "harness": harness} for harness in pkg_missing]
+        for harness in pkg_unexpected:
+            if harness in shrink:
+                reason, detail = "exception", f"exception removes it (kind {exceptions[(name, harness)]})"
+            else:
+                reason, detail = "bound", f"bound to {target}"
+            unexpected.append({"package": name, "harness": harness, "reason": reason, "detail": detail})
+        unmanaged += [{"package": name, "harness": harness} for harness in pkg_unmanaged]
+        if not (pkg_missing or pkg_unexpected or pkg_unmanaged):
+            conform.append(name)
+    unused = [{"package": package, "harness": harness, "kind": kind}
+              for (package, harness), kind in sorted(exceptions.items())
+              if (package, harness) not in used]
+    return {
+        "managed": harnesses,
+        "exceptions": len(exceptions),
+        "evaluated": sum(evaluated.values()),
+        "by_scope": evaluated,
+        "conform": conform,
+        "missing": missing,
+        "unexpected": unexpected,
+        "unmanaged": unmanaged,
+        "unused_exceptions": unused,
+        "excluded": excluded,
+    }
+
+
+def live(data, provenance=None):
+    """Evaluate against the live Skills Manager library and the lineage records."""
+    spec = importlib.util.spec_from_file_location("roster", HERE / "roster.py")
+    roster = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(roster)
+    consistency = roster.load()
+    library = roster.read_library(consistency, consistency.run)
+    _rows, candidates = consistency.read_evidence()
+    lineage = roster.read_lineage(provenance or roster.PROVENANCE)
+    packages = {
+        name: {"scope": record.get("scope") if record.get("state") else None,
+               "scope_harness": record.get("scope_harness")}
+        for name, record in lineage.items()
+    }
+    deployed = {name: item["deployed_to"] for name, item in library.items()}
+    open_candidates = {candidate["package"] for candidate in candidates
+                       if candidate.get("conclusion") is None}
+    return evaluate(data, packages, deployed, open_candidates)
+
+
+def grouped(items, value):
+    out = {}
+    for item in items:
+        out.setdefault(item["package"], []).append(value(item))
+    return out
+
+
+def report(result):
+    """Human-readable evaluation output."""
+    excluded = result["excluded"]
+    lines = [
+        f"managed: {', '.join(result['managed'])} (default symmetric); exceptions recorded: {result['exceptions']}",
+        f"evaluated: {result['evaluated']} packages (portable {result['by_scope']['portable']}, "
+        f"bound {result['by_scope']['bound']}); conform {len(result['conform'])}; "
+        f"missing {len(result['missing'])} pairs; unexpected {len(result['unexpected'])} pairs; "
+        f"unmanaged {len(result['unmanaged'])} pairs",
+        f"not evaluated: candidate {excluded['candidate']}, no scope {excluded['no_scope']}, "
+        f"bound without scope_harness {excluded['bound_without_harness']}, "
+        f"outside library {excluded['outside_library']}",
+    ]
+    if result["missing"]:
+        lines += ["", "missing (expected, not deployed):"]
+        lines += [f"  {package}: {', '.join(harnesses)}"
+                  for package, harnesses in grouped(result["missing"], lambda i: i["harness"]).items()]
+    if result["unexpected"]:
+        lines += ["", "unexpected (deployed where the intent does not expect it):"]
+        by_package = grouped(result["unexpected"], lambda i: f"{i['harness']} ({i['detail']})")
+        lines += [f"  {package}: {', '.join(items)}" for package, items in by_package.items()]
+    if result["unmanaged"]:
+        lines += ["", "unmanaged (deployed to a harness outside managed.harnesses):"]
+        lines += [f"  {item['package']}: {item['harness']}" for item in result["unmanaged"]]
+    if result["unused_exceptions"]:
+        lines += ["", "exceptions that remove nothing:"]
+        lines += [f"  {item['package']}: {item['harness']} (kind {item['kind']})"
+                  for item in result["unused_exceptions"]]
+    return "\n".join(lines)
+
+
 def main(argv):
-    path = Path(argv[0]) if argv else DEFAULT
-    found = problems(path.read_text())
-    for line in found:
-        print(f"{path}: {line}", file=sys.stderr)
-    return 1 if found else 0
+    parser = argparse.ArgumentParser(
+        description="Validate intent.toml and evaluate it against live deployments.")
+    parser.add_argument("path", nargs="?", type=Path, default=DEFAULT, help="intent file (default: intent.toml)")
+    parser.add_argument("--evaluate", action="store_true",
+                        help="compare the intent with the live Skills Manager library and lineage scope")
+    parser.add_argument("--json", action="store_true", help="machine-readable evaluation output")
+    args = parser.parse_args(argv)
+    text = args.path.read_text()
+    found = problems(text)
+    if found:
+        for line in found:
+            print(f"{args.path}: {line}", file=sys.stderr)
+        return 1
+    if not args.evaluate:
+        return 0
+    try:
+        result = live(tomllib.loads(text))
+    except Exception as error:  # noqa: BLE001 -- without the sources nothing can be evaluated
+        print(f"intent: {error}", file=sys.stderr)
+        return 1
+    print(json.dumps(result, ensure_ascii=False, indent=1) if args.json else report(result))
+    return 0
 
 
 if __name__ == "__main__":

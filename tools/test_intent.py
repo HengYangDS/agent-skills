@@ -3,6 +3,7 @@
 """
 
 import importlib.util
+import tomllib
 import unittest
 from pathlib import Path
 
@@ -100,6 +101,112 @@ class Pins(unittest.TestCase):
 
     def test_repository_pins_are_valid(self):
         self.assertEqual(intent.problems((HERE.parent / "intent.toml").read_text()), [])
+
+
+THREE = """schema_version = 1
+
+[managed]
+harnesses = ["claude_code", "codex", "hermes"]
+default = "symmetric"
+"""
+
+
+def three(blocks=""):
+    return tomllib.loads(THREE + blocks)
+
+
+def exception(package, harness, kind="no_facility"):
+    return f"""
+[[exception]]
+package = "{package}"
+harness = "{harness}"
+kind = "{kind}"
+reason = "evidence"
+since = "2026-12-18"
+"""
+
+
+class Evaluation(unittest.TestCase):
+    def test_portable_defaults_to_every_managed_harness(self):
+        packages = {"p-full": {"scope": "portable"}, "p-part": {"scope": "portable"},
+                    "p-none": {"scope": "portable"}}
+        deployed = {"p-full": ["claude_code", "codex", "hermes"],
+                    "p-part": ["claude_code", "codex"], "p-none": []}
+        result = intent.evaluate(three(), packages, deployed, set())
+        self.assertEqual(result["evaluated"], 3)
+        self.assertEqual(result["by_scope"], {"portable": 3, "bound": 0})
+        self.assertEqual(result["conform"], ["p-full"])
+        self.assertEqual([(m["package"], m["harness"]) for m in result["missing"]], [
+            ("p-none", "claude_code"), ("p-none", "codex"), ("p-none", "hermes"),
+            ("p-part", "hermes")])
+        self.assertEqual(result["unexpected"], [])
+        self.assertEqual(result["unmanaged"], [])
+
+    def test_bound_package_is_expected_only_on_its_harness(self):
+        packages = {"b-ok": {"scope": "bound", "scope_harness": "hermes"},
+                    "b-over": {"scope": "bound", "scope_harness": "hermes"},
+                    "b-gap": {"scope": "bound", "scope_harness": "hermes"}}
+        deployed = {"b-ok": ["hermes"], "b-over": ["claude_code", "codex", "hermes"], "b-gap": []}
+        result = intent.evaluate(three(), packages, deployed, set())
+        self.assertEqual(result["conform"], ["b-ok"])
+        self.assertEqual([(m["package"], m["harness"]) for m in result["missing"]],
+                         [("b-gap", "hermes")])
+        self.assertEqual([(u["package"], u["harness"], u["reason"]) for u in result["unexpected"]],
+                         [("b-over", "claude_code", "bound"), ("b-over", "codex", "bound")])
+
+    def test_exception_removes_one_harness_from_expectation(self):
+        data = three(exception("p-exc", "hermes", "no_facility"))
+        result = intent.evaluate(data, {"p-exc": {"scope": "portable"}},
+                                 {"p-exc": ["claude_code", "codex"]}, set())
+        self.assertEqual(result["exceptions"], 1)
+        self.assertEqual(result["conform"], ["p-exc"])
+        self.assertEqual(result["missing"], [])
+        self.assertEqual(result["unused_exceptions"], [])
+
+    def test_deployed_against_a_recorded_exception_is_unexpected(self):
+        data = three(exception("p-exc", "hermes", "no_facility"))
+        result = intent.evaluate(data, {"p-exc": {"scope": "portable"}},
+                                 {"p-exc": ["claude_code", "codex", "hermes"]}, set())
+        self.assertEqual([(u["package"], u["harness"], u["reason"]) for u in result["unexpected"]],
+                         [("p-exc", "hermes", "exception")])
+
+    def test_exception_that_removes_nothing_is_reported(self):
+        data = three(exception("absent", "hermes") + exception("b-ok", "claude_code", "bound"))
+        result = intent.evaluate(data, {"b-ok": {"scope": "bound", "scope_harness": "hermes"}},
+                                 {"b-ok": ["hermes"]}, set())
+        self.assertEqual([(u["package"], u["harness"]) for u in result["unused_exceptions"]],
+                         [("absent", "hermes"), ("b-ok", "claude_code")])
+
+    def test_candidates_are_not_evaluated(self):
+        result = intent.evaluate(three(), {"p-cand": {"scope": "portable"}},
+                                 {"p-cand": []}, {"p-cand"})
+        self.assertEqual(result["evaluated"], 0)
+        self.assertEqual(result["excluded"]["candidate"], 1)
+        self.assertEqual(result["missing"], [])
+
+    def test_packages_without_scope_or_library_are_not_evaluated(self):
+        packages = {"legacy": {"scope": None}, "outside": {"scope": "portable"},
+                    "b-noharness": {"scope": "bound"}}
+        deployed = {"legacy": ["claude_code"], "b-noharness": ["hermes"], "library-only": ["codex"]}
+        result = intent.evaluate(three(), packages, deployed, set())
+        self.assertEqual(result["evaluated"], 0)
+        self.assertEqual(result["excluded"], {"candidate": 0, "no_scope": 2, "outside_library": 1,
+                                              "bound_without_harness": 1})
+
+    def test_deployment_to_a_harness_outside_managed_is_reported(self):
+        result = intent.evaluate(three(), {"p": {"scope": "portable"}},
+                                 {"p": ["claude_code", "codex", "hermes", "opencode"]}, set())
+        self.assertEqual(result["unmanaged"], [{"package": "p", "harness": "opencode"}])
+        self.assertEqual(result["conform"], [])
+
+    def test_report_lists_each_finding_group(self):
+        data = three(exception("p-conflict", "hermes"))
+        packages = {"p-conflict": {"scope": "portable"}, "p-miss": {"scope": "portable"}}
+        deployed = {"p-conflict": ["claude_code", "codex", "hermes"], "p-miss": ["claude_code"]}
+        text = intent.report(intent.evaluate(data, packages, deployed, set()))
+        self.assertIn("missing (expected, not deployed):\n  p-miss: codex, hermes", text)
+        self.assertIn("unexpected (deployed where the intent does not expect it):\n"
+                      "  p-conflict: hermes (exception removes it (kind no_facility))", text)
 
 
 if __name__ == "__main__":

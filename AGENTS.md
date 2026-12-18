@@ -9,11 +9,11 @@ and dated records. It owns no skill package and no live deployment state.
 - `STANDARD.md` — the source-and-sync standard; the only copy. The notes
   repository's `skills.md` is a pointer here.
 - `intent.toml` — managed harnesses (the consistency check reads them from
-  here), the symmetric default, and recorded exceptions. Tools validate the
-  exceptions; they are not evaluated yet.
+  here), the symmetric default, and recorded exceptions. `tools/intent.py
+  --evaluate` compares them with the live library and lineage scope.
 - `tools/` — `skills-consistency.py` with its config `skills-consistency.json`,
-  the intent validator `intent.py`, the derived roster `roster.py`, and their
-  tests.
+  `intent.py` (validator and intent evaluator), the derived roster `roster.py`,
+  and their tests.
 - `records/` — dated inventory snapshots and retrospective conclusions.
 - `decisions/` — decisions that change the standard or the intent.
 - `evals/` — evaluation definitions and results per package, harness and revision.
@@ -40,6 +40,14 @@ details (`roster.py <name>`, `--harness`, `--search TERM...` over name,
 description and tags, `--json`, or `just roster *args`).
 The ledger's `revision` is the package's `content_hash`, not `source_revision`;
 a Manager check advances `source_revision` without changing content.
+
+`intent.py --evaluate` is read-only (`just intent --evaluate`, `--json`). It
+expects each library package with a lineage scope on every managed harness, or
+only on its `scope_harness` when the scope is bound, less each recorded
+exception, and reports missing deployments, deployments the intent does not
+expect, unmanaged harnesses, and exceptions that remove nothing. Open
+candidates in the evidence ledger and packages without a scope are counted as
+not evaluated.
 
 `skills-consistency.py` also compares what the Manager deploys to codex and
 hermes with those harnesses' own skill lists (`codex debug prompt-input`,

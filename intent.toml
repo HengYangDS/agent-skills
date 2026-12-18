@@ -1,8 +1,8 @@
 # Deployment intent for the workstation's agent-Skills library.
-# tools/skills-consistency.py reads managed.harnesses and [[pin]] from here;
-# exceptions are validated but not yet evaluated. tools/intent.py validates
-# the file, and tools/test_intent.py rejects an exception that does not say
-# why it exists.
+# tools/skills-consistency.py reads managed.harnesses and [[pin]] from here.
+# tools/intent.py validates the file and evaluates the symmetric default and
+# the recorded exceptions against the live library (`--evaluate`);
+# tools/test_intent.py rejects an exception that does not say why it exists.
 
 schema_version = 1
 
