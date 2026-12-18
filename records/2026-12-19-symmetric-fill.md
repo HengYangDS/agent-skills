@@ -89,8 +89,16 @@ evaluated: 97 packages (portable 91, bound 6); conform 97; missing 0 pairs; unex
 not evaluated: candidate 17, no scope 110, bound without scope_harness 0, bound to an unmanaged harness 0, outside library 175
 ```
 
-`intent.py --evaluate --check` exits 0. Tests: 94 pass in `tools/`; 23 pass
+`intent.py --evaluate --check` exits 0. Tests: 96 pass in `tools/`; 23 pass
 in `personal-agent-skills`.
+
+Independent review of the code change (a reviewer that had not seen it, on a
+copy of commit ce381ef) found that the `--check` tests covered only `missing`.
+Tests were added for `unexpected`, `unmanaged`, `unused_exceptions` and
+`--check --json`. Its other two notes are left as they are: an exception on a
+not-evaluated package is still reported as unused (intended, it removes
+nothing), and a missing intent file still exits 1 with a traceback
+(pre-existing, outside this change).
 
 ## Not done or unproved
 

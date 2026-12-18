@@ -344,6 +344,26 @@ class Command(unittest.TestCase):
                                       live=mock.Mock(return_value=finding))
         self.assertEqual(code, 1)
 
+    def test_check_exits_one_for_each_finding_kind(self):
+        clean = dict(self.result)
+        cases = {
+            "unexpected": dict(clean, unexpected=[{"package": "p", "harness": "hermes", "reason": "bound", "detail": "x"}]),
+            "unmanaged": dict(clean, unmanaged=[{"package": "p", "harness": "opencode"}]),
+            "unused_exceptions": dict(clean, unused_exceptions=[{"package": "q", "harness": "hermes", "kind": "no_facility"}]),
+        }
+        for key, result in cases.items():
+            with self.subTest(key):
+                code, _, _, _ = self.run_main([str(self.intent_file), "--evaluate", "--check"],
+                                              live=mock.Mock(return_value=result))
+                self.assertEqual(code, 1)
+
+    def test_check_with_json_still_prints_and_exits_one(self):
+        finding = intent.evaluate(three(), {"p": {"scope": "portable"}}, {"p": ["claude_code"]}, set())
+        code, out, _, _ = self.run_main([str(self.intent_file), "--evaluate", "--check", "--json"],
+                                        live=mock.Mock(return_value=finding))
+        self.assertEqual(code, 1)
+        self.assertEqual(json.loads(out)["missing"][0]["harness"], "codex")
+
     def test_check_exits_zero_when_clean(self):
         code, _, _, _ = self.run_main([str(self.intent_file), "--evaluate", "--check"])
         self.assertEqual(code, 0)
