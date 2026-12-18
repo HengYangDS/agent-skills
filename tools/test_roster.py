@@ -143,6 +143,21 @@ class Rows(Fixture):
         self.assertIs(self.by_name["a-upstream"]["pin_matches"], True)
         self.assertIs(self.by_name["b-owned"]["pin_matches"], False)
         self.assertIsNone(self.by_name["e-none"]["pin_matches"])
+        same_commit_other_branch = dict(self.library_rows)
+        same_commit_other_branch["a-upstream"] = dict(self.library_rows["a-upstream"], source_branch="main")
+        moved = roster.rows(same_commit_other_branch, self.lineage, self.pins, self.evidence, self.candidates)
+        self.assertIs({i["package"]: i for i in moved}["a-upstream"]["pin_matches"], False)
+
+    def test_evidence_row_for_missing_package_stays_visible(self):
+        gone = {"package": "z-gone", "harness": "codex", "revision": "f" * 64,
+                "state": "pending", "since": "2026-12-01"}
+        items = roster.rows(self.library_rows, self.lineage, self.pins, self.evidence + [gone], self.candidates)
+        item = {i["package"]: i for i in items}["z-gone"]
+        self.assertFalse(item["in_library"])
+        self.assertTrue(item["evidence"][0]["stale"])
+        text = roster.detail(item)
+        self.assertIn("STALE: recorded at " + "f" * 12 + ", package not in the library", text)
+        self.assertEqual(roster.summary(items)["evidence"]["pending"], 4)
 
     def test_stale_evidence_follows_content_hash(self):
         rows = self.by_name["b-owned"]["evidence"]
@@ -192,6 +207,13 @@ class Rendering(Fixture):
                          "codex (2026-12-16): requires plugin-eval",
                          "MOVED since install: source_revision " + self.rev2 + " -> remote_revision " + self.rev3):
             self.assertIn(expected, text)
+
+    def test_detail_unknown_lineage_state(self):
+        record = {"package": "x", "state": "Pending", "scope": "portable", "license_spdx": "MIT"}
+        items = roster.rows({}, {"x": record}, [], [], [])
+        text = roster.detail(items[0])
+        self.assertIn("unknown (lineage state 'Pending')", text)
+        self.assertNotIn("Owned:", text)
 
     def test_detail_legacy_record_and_missing_record(self):
         text = roster.detail(self.by_name["c-legacy"])
@@ -258,6 +280,14 @@ class Sources(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(roster.read_lineage(Path(tmp) / "absent"), {})
 
+    def test_non_object_lineage_record_is_an_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / "bad"
+            folder.mkdir()
+            (folder / "lineage.json").write_text('["x"]')
+            with self.assertRaises(RuntimeError):
+                roster.read_lineage(tmp)
+
 
 class Command(Fixture):
     def run_main(self, argv):
@@ -301,6 +331,15 @@ class Command(Fixture):
         code, out, _ = self.run_main(["--search", "audit", "--json", "--provenance", str(self.provenance)])
         self.assertEqual(code, 0)
         self.assertEqual([r["package"] for r in json.loads(out)["rows"]], ["a-upstream"])
+
+    def test_non_object_lineage_fails_cleanly(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / "bad"
+            folder.mkdir()
+            (folder / "lineage.json").write_text('"text"')
+            code, _, err = self.run_main(["--provenance", tmp])
+            self.assertEqual(code, 1)
+            self.assertIn("lineage record is not a JSON object", err)
 
     def test_unknown_package_fails(self):
         code, _, err = self.run_main(["nope", "--provenance", str(self.provenance)])

@@ -18,11 +18,11 @@
   },
   {
    "finding": "other_agent:grok:hindsight-coding-agent",
-   "reason": "A 09-30 link into the library; grok is outside the four managed harnesses (intent.toml), disabled in the Manager on 12-17. The link stays as found."
+   "reason": "A 09-30 link into the library; grok is outside the managed harnesses (intent.toml), disabled in the Manager on 12-17. The link stays as found."
   },
   {
    "finding": "other_agent:pi:hindsight-coding-agent",
-   "reason": "A link into the library like grok's; pi is outside the four managed harnesses. The link stays as found."
+   "reason": "A link into the library like grok's; pi is outside the managed harnesses. The link stays as found."
   },
   {
    "finding": "update:hindsight-coding-agent*@*",

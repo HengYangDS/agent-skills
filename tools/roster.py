@@ -36,9 +36,12 @@ def read_lineage(provenance):
         return out
     for path in sorted(root.glob("*/lineage.json")):
         try:
-            out[path.parent.name] = json.loads(path.read_text())
+            record = json.loads(path.read_text())
         except (OSError, ValueError) as error:
             raise RuntimeError(f"{path}: {error}") from None
+        if not isinstance(record, dict):
+            raise RuntimeError(f"{path}: lineage record is not a JSON object")
+        out[path.parent.name] = record
     return out
 
 
@@ -85,7 +88,7 @@ def rows(library, lineage, pins, evidence_rows, candidates):
     for row in evidence_rows:
         evidence_of.setdefault(row["package"], []).append(row)
     out = []
-    for name in sorted(set(library) | set(lineage)):
+    for name in sorted(set(library) | set(lineage) | set(evidence_of)):
         lib = library.get(name)
         record = lineage.get(name)
         lin = record if record and record.get("state") else {}
@@ -101,11 +104,12 @@ def rows(library, lineage, pins, evidence_rows, candidates):
         for row in sorted(evidence_of.get(name, []),
                           key=lambda r: (r.get("harness", ""), r.get("since", ""), r.get("revision", ""))):
             entry = dict(row)
-            entry["stale"] = None if current is None else row.get("revision") != current
+            entry["stale"] = True if current is None else row.get("revision") != current
             evidence.append(entry)
         pin = pin_of.get(name)
         if pin and manager and manager["source_revision"]:
-            pin_matches = pin["revision"] == manager["source_revision"]
+            pin_matches = (pin["revision"] == manager["source_revision"]
+                           and pin["branch"] == manager["source_branch"])
         else:
             pin_matches = None
         if manager and manager["remote_revision"] and manager["source_revision"]:
@@ -240,7 +244,6 @@ def table(items):
     body = []
     for item in items:
         pin = item["pin"]
-        m = item["manager"]
         content = {True: "ok", False: "CHANGED", None: "-"}[item["content_ok"]]
         upstream = {"moved": "MOVED", "current": "current"}.get(item["upstream_state"], "-")
         body.append((
@@ -312,10 +315,12 @@ def detail(item):
     elif item["state"] == "Upstream":
         subpath = f" (subpath {item['publisher_subpath']})" if item["publisher_subpath"] else ""
         add("source", f"Upstream: {item['publisher_url']}{subpath}")
-    else:
+    elif item["state"] == "Owned":
         add("source", f"Owned: {item['owned_reason']}")
         if item["no_upstream_evidence"]:
             add("", f"no upstream: {item['no_upstream_evidence']}")
+    else:
+        add("source", f"unknown (lineage state {item['state']!r})")
     m = item["manager"]
     if m:
         add("manager", f"{m['source_type']} {m['source_ref']}")
@@ -327,7 +332,10 @@ def detail(item):
         original = {
             "Upstream": "yes (Upstream: publisher original at the pinned revision)",
             "Owned": "no (Owned: maintained in personal-agent-skills)",
-        }.get(item["state"], "unknown (no lineage record)")
+        }.get(item["state"])
+        if original is None:
+            original = (f"unknown (lineage state {item['state']!r})" if item["state"]
+                        else "unknown (no lineage record)")
     add("original", original)
     if item["content_ok"] is True:
         content = "unchanged (live tree hash equals the recorded content_hash)"
@@ -364,8 +372,9 @@ def detail(item):
             if row.get("layer"):
                 line += f" [{row['layer']}" + (f" due {row['due']}]" if row.get("due") else "]")
             if row.get("stale"):
-                line += (f" (STALE: recorded at {row['revision'][:12]}, "
-                         f"content hash now {item['evidence_revision'][:12]})")
+                now = item["evidence_revision"]
+                line += (f" (STALE: recorded at {row['revision'][:12]}, content hash now {now[:12]})" if now
+                         else f" (STALE: recorded at {row['revision'][:12]}, package not in the library)")
             add("acceptance" if index == 0 else "", line)
     else:
         add("acceptance", "none (no evidence row)")
@@ -409,10 +418,10 @@ def main(argv=None):
         pins = consistency.read_pins()
         evidence_rows, candidates = consistency.read_evidence()
         lineage = read_lineage(args.provenance)
+        items = rows(library, lineage, pins, evidence_rows, candidates)
     except Exception as error:  # noqa: BLE001 -- without the sources nothing can be answered
         print(f"roster: {error}", file=sys.stderr)
         return 1
-    items = rows(library, lineage, pins, evidence_rows, candidates)
     if args.package:
         found = [item for item in items if item["package"] == args.package]
         if not found:

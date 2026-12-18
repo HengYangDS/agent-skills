@@ -230,9 +230,24 @@ class NativeCatalog(unittest.TestCase):
                  "- bird: (file: r0/bird/nested/SKILL.md)\n- far: (file: r1/far/SKILL.md)\n</skills_instructions>")
         items = [{"role": "developer", "content": [{"type": "input_text", "text": block.format(root=self.root)}]}]
         run = lambda cmd, timeout=None, env=None: json.dumps(items)
-        self.assertEqual(check.codex_catalog(run, self.root), ({"gh", "renamed", "bird"}, {"hidden"}))
+        self.assertEqual(check.codex_catalog(run, self.root, self.entries), ({"gh", "renamed"}, {"hidden"}))
         with self.assertRaises(RuntimeError):
-            check.codex_catalog(lambda cmd, timeout=None, env=None: "[]", self.root)
+            check.codex_catalog(lambda cmd, timeout=None, env=None: "[]", self.root, self.entries)
+
+    def test_codex_maps_renamed_links_and_allows_zero_skills(self):
+        block = ("<skills_instructions>\n- `r0` = `{root}`\n"
+                 "- other: (file: r0/renamed/SKILL.md)\n</skills_instructions>")
+        items = [{"role": "developer", "content": [{"type": "input_text", "text": block.format(root=self.root)}]}]
+        run = lambda cmd, timeout=None, env=None: json.dumps(items)
+        entries = [("renamed", "library", "pdf-2")]
+        self.assertEqual(check.codex_catalog(run, self.root, entries), ({"pdf-2"}, set()))
+        empty = "<skills_instructions>\n- `r0` = `{root}`\n</skills_instructions>".format(root=self.root)
+        run = lambda cmd, timeout=None, env=None: json.dumps([{"content": [{"text": empty}]}])
+        self.assertEqual(check.codex_catalog(run, self.root, entries), (set(), set()))
+        odd = "<skills_instructions>\n- `r0` = `/x`\n- gh (file: r0/gh.md)\n</skills_instructions>"
+        run = lambda cmd, timeout=None, env=None: json.dumps([{"content": [{"text": odd}]}])
+        with self.assertRaises(RuntimeError):
+            check.codex_catalog(run, self.root, entries)
 
     def test_hermes_lists_by_front_matter_name_and_checks_its_own_count(self):
         table = ("┃ Name ┃ Category ┃ Source ┃ Trust ┃ Status ┃\n"
@@ -255,6 +270,50 @@ class NativeCatalog(unittest.TestCase):
                             {"name": "pdf", "dir": "pdf-2", "deployed_to": ["hermes"]}]}
         self.assertEqual(check.findings(state, {"agents": ["codex"], "plugins": []}),
                          [("native_missing", "codex:gone", "deployed, not in the harness's own skill list")])
+
+
+class NativeWiring(unittest.TestCase):
+    """read_state asks a harness for its skill list only when intent declares it."""
+
+    def test_undeclared_harness_is_not_queried(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(os.path.realpath(tmp))
+            library = base / "lib"
+            library.mkdir()
+            roots = {key: base / key for key in ("claude_code", "codex", "hermes")}
+            for path in roots.values():
+                path.mkdir()
+            db = base / "skills-manager.db"
+            conn = sqlite3.connect(db)
+            conn.execute("create table skills(name, central_path, content_hash, source_branch,"
+                         " source_revision, remote_revision, update_status)")
+            conn.commit()
+            conn.close()
+            canned = {
+                ("repo",): {"skills_dir": str(library), "db_path": str(db)},
+                ("skills",): [],
+                ("agents",): [{"key": key, "skills_dir": str(path)} for key, path in roots.items()],
+                ("claude",): [],
+            }
+            called = []
+
+            def fake(cmd, timeout=None, env=None):
+                called.append(cmd)
+                if cmd[0] == check.SM:
+                    return json.dumps(canned[(cmd[2],)])
+                if cmd[:2] == ["claude", "plugin"]:
+                    return "[]"
+                raise RuntimeError("undeclared harness was queried: " + " ".join(cmd))
+
+            state = check.read_state({"agents": ["claude_code"], "plugins": []}, run=fake, updates=False)
+            self.assertEqual(state["native"], {})
+            self.assertEqual(state["errors"], [])
+            self.assertFalse([cmd for cmd in called if cmd[0] in ("codex", "hermes")])
+
+    def test_findings_skip_native_lists_of_undeclared_harnesses(self):
+        state = {"errors": [], "roots": {}, "native": {"codex": (set(), set())},
+                 "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["codex"]}]}
+        self.assertEqual(check.findings(state, {"agents": ["claude_code"], "plugins": []}), [])
 
 
 class ExitCodes(unittest.TestCase):

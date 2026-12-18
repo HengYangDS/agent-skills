@@ -183,29 +183,34 @@ def skill_name(path):
     """The `name` in a SKILL.md front matter, or None."""
     try:
         with open(path, encoding="utf-8", errors="replace") as handle:
-            head = handle.read(4096)
+            text = handle.read()
     except OSError:
         return None
-    block = re.match(r"^---\s*\n(.*?)\n---", head, re.S)
+    block = re.match(r"^---\s*\n(.*?)\n---", text, re.S)
     match = block and re.search(r"^name:\s*(.+?)\s*$", block[1], re.M)
     return match.group(1).strip("'\"") if match else None
 
 
-def codex_catalog(run, root):
-    """(Packages Codex's own prompt lists under its skills root, those it leaves out on purpose).
+def codex_catalog(run, root, entries):
+    """(Library packages Codex's own prompt lists under its skills root, those manual-only).
 
-    Codex leaves a skill out when its `agents/openai.yaml` sets `allow_implicit_invocation:
-    false` (measured in an isolated CODEX_HOME on 2026-12-18); it stays invocable by name.
+    The prompt names each skill by its path under a root, so a link renamed
+    relative to its library folder is mapped back through `entries` (the same
+    way hermes_catalog matches a folded name). Codex leaves a skill out when
+    its `agents/openai.yaml` sets `allow_implicit_invocation: false` (measured
+    in an isolated CODEX_HOME on 2026-12-18); it stays invocable by name.
     """
     items = json.loads(run(["codex", "debug", "prompt-input"]))
     text = next((str(part.get("text")) for item in items if isinstance(item, dict)
                  for part in item.get("content") or [] if isinstance(part, dict)
                  and "<skills_instructions>" in str(part.get("text"))), "")
+    if not text:
+        raise RuntimeError("codex debug prompt-input has no skills_instructions block")
     roots = dict(re.findall(r"^- `(r\d+)` = `([^`]+)`$", text, re.M))
-    entries = re.findall(r"^- \S+: \(file: (r\d+)/(.+)\)$", text, re.M)
-    if not entries:
-        raise RuntimeError("codex debug prompt-input lists no skills")
-    listed = {rel.split("/", 1)[0] for alias, rel in entries
+    entries_found = re.findall(r"^- \S+: \(file: (r\d+)/(.+)\)$", text, re.M)
+    if len(re.findall(r"\(file: r\d+/", text)) != len(entries_found):
+        raise RuntimeError("codex debug prompt-input has skill lines this reader does not parse")
+    listed = {rel.split("/", 1)[0] for alias, rel in entries_found
               if roots.get(alias) in (str(root), os.path.realpath(root))}
     manual = set()
     for name in os.listdir(root):
@@ -215,7 +220,11 @@ def codex_catalog(run, root):
             continue
         if re.search(r"^\s*allow_implicit_invocation:\s*false\s*$", policy, re.M):
             manual.add(name)
-    return listed, manual
+
+    def targets(folders):
+        return {target for rel, kind, target in entries
+                if kind == "library" and rel.split("/", 1)[0] in folders}
+    return targets(listed), targets(manual)
 
 
 def hermes_catalog(run, root, entries):
@@ -352,10 +361,11 @@ def read_state(config, run=run, updates=True):
     if "hermes" in config["agents"]:
         state["hub"] = guard("hermes skills check", lambda: read_hub(run))
     state["native"] = {}
-    for agent, read in {"codex": lambda: codex_catalog(run, roots["codex"]),
+    for agent, read in {"codex": lambda: codex_catalog(run, roots["codex"],
+                                                       state["roots"].get("codex", [])),
                         "hermes": lambda: hermes_catalog(run, roots["hermes"],
                                                          state["roots"].get("hermes", []))}.items():
-        if agent in state["roots"]:
+        if agent in config["agents"] and agent in state["roots"]:
             listed = guard(f"{agent} skill list", read)
             if listed is not None:
                 state["native"][agent] = listed
@@ -430,6 +440,8 @@ def findings(state, config, today=None):
             if kind in ("folder", "foreign") and not native:
                 out.append(("unmanaged", f"{agent}:{rel}", target or "real folder"))
     for agent, (listed, manual) in (state.get("native") or {}).items():
+        if agent not in declared:
+            continue
         want = {s["dir"] for s in state["skills"] if agent in s["deployed_to"]}
         out += [("native_missing", f"{agent}:{name}", "deployed, not in the harness's own skill list")
                 for name in sorted(want - listed - manual)]
