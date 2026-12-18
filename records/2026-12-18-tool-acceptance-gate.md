@@ -62,11 +62,74 @@ real home was not touched and nothing was installed. The CLI is
   library record holds no source, revision or pin for a local skill. All
   writes stayed inside the temporary HOME.
 
+## Magpie 0.1.5560 trial: git skills through the web API
+
+Continued in fresh temporary HOME directories; the real home was not touched
+and nothing was installed. `magpie web --no-open --addr 127.0.0.1:<port>`
+with `HOME` and `MAGPIE_WEB_KEY` in the environment served the web API; the
+first call needs the cookie set by `GET /?k=<key>`. The source was a fixture
+git repository with `skills/git-skill` at v1 (commit 8839eec, tag v1.0) and
+v2 (79e4c5a, tag v2.0) on HEAD.
+
+- Source and pin: `POST /api/library/skills/probe {"source": ...}` accepts
+  `file://<repo>/-/tree/<ref>/skills/git-skill`, where `<ref>` is a tag
+  (`v1.0`) or a commit (`8839eec…`). Installed through
+  `POST /api/library/skills/install {"source", "paths": ["skills/git-skill"], "agents": ["claude"]}`,
+  `library.json` records `{"kind": "git", "repo", "ref": "<tag or sha>", "path"}`
+  and the copied `SKILL.md` is the ref's content (v1). A plain repo URL
+  installs the branch head and stores no `ref`. A GitHub source uses
+  `https://github.com/<owner>/<repo>/tree/<ref>/<path>`: an unknown repo
+  answered "GitHub has no example/repo at v1.0", so the text after `tree/`
+  is read as the ref.
+- Hold against the auto-updater: `library.json` has `autoUpdateSkills`
+  (false by default, set by `POST /api/library/skills/auto-update {"on": true}`).
+  With it on, `POST /api/library/skills/check` reported the plain install as
+  `status: "update"` and fetched v2 by itself (`SKILL.md` changed to v2,
+  `commit` 79e4c5a), while the tag-pinned and commit-pinned installs stayed
+  `status: "current"` at 8839eec with v1 content. The pin is the hold.
+- Export and restore: `magpie backup --no-keys <file>` reads the passphrase
+  from stdin (with stdin closed: `no passphrase on stdin: EOF`); with one
+  line piped it wrote a 4052-byte JSON file (`format: magpie-backup`,
+  version 1, `pbkdf2-sha256`, 600000 iterations) holding the library's one
+  skill and 88 agent settings. `magpie restore <file>` into a second empty
+  HOME restored `library.json` and the skill folder and recreated the
+  `.claude/skills/git-skill` link.
+- Update comparison: check compares a skill against its own ref (pinned
+  tag or commit → current; branch head → the new commit). Skills have no
+  release channel.
+- Audit log: `magpie log` reads `~/Library/Logs/magpie/app.log`, which only
+  the app writes; `magpie log -n 20` after the web trial said the file does
+  not exist. The install, check and auto-update calls left no log or audit
+  file in the temporary HOME.
+- Writes: on `magpie web` the empty HOME received `.config/magpie/`
+  (settings.json, library.json, plugins.yml, lock files, icons),
+  `.cache/magpie/` of about 7.8 MB (`models.json` 7.07 MB, `labs.json`
+  683 KB, `embeddings.json` 266 KB, others), the `.claude/skills` links, and
+  `.local/share/opencode/log/opencode.log`, which shows Magpie ran
+  `opencode --version` three times for agent detection.
+
+## Magpie against the six requirements
+
+| # | Requirement | Evidence (trial above) | Verdict |
+| - | ----------- | ---------------------- | ------- |
+| 1 | Source pinned to a tag or commit | a `/tree/<ref>/` source installs at a tag or a commit and stores `ref`; after the repo moved to v2, check reported current at 8839eec | Pass through the web API; the CLI has no install-from-source |
+| 2 | A hold the auto-updater cannot bypass | with `autoUpdateSkills` on, check updated a branch-head skill in place and left the tag- and commit-pinned skills at their commit | Pass; the pin is the hold; unpinned skills update by themselves |
+| 3 | State can be exported; updates compared against the latest stable release | backup and restore work with the passphrase piped on stdin and bring back the library, content and the agent link; check compares against the skill's ref, not a release | Export passes; latest stable release fails |
+| 4 | CLI actions written to the audit log | no log or audit file in the temporary HOME after the API calls; `magpie log` reads the app log, absent in web mode | Fails for API actions; the app log and CLI `magpie library skill update` not measured |
+| 5 | No hidden writes | `magpie web` wrote `.cache/magpie` (about 7.8 MB) and ran `opencode --version`, whose log landed in the temporary HOME, without a user command | Fails |
+
+Verdict: Magpie 0.1.5560 does not pass the six requirements either. It
+passes 1 and 2 through the web API (the CLI has no install-from-source), and
+backup/restore satisfies the export part of 3; requirement 3's latest stable
+release comparison, requirement 4 and requirement 5 are not met. Skills
+Manager stays the executor; this record switches no executor and no library
+is run in parallel.
+
 ## Not proved
 
-- Magpie's GitHub-installed skills were not exercised: the CLI offers no
-  install from source, so pin, hold and update behaviour of skills remains
-  unmeasured; a trial of those needs the app's Library page.
-- `magpie backup` and `magpie restore` were not run.
-- The same six requirements remain unproven for Magpie; no executor switch
-  is made.
+- The Magpie app's own window (as opposed to the web API), the skill router,
+  `magpie serve`, and MCP and instructions management were not exercised.
+- A GitHub-hosted source was not installed; only the local `file://` repo was.
+- The app-written log and the CLI `magpie library skill update` were not
+  observed.
+- No executor switch is made.
