@@ -14,20 +14,24 @@ package × harness pair in the Manager library, and its candidates list the
 library packages that are not deployed.
 
 - `rows[]`: `package` (Manager skill name), `harness` (one of `claude_code`,
-  `codex`, `hermes`, `opencode`), `revision` (`source_revision`, or
-  `content_hash` for local packages), `state` (`pending`, `passed` or
-  `failed`), `since` (date the row was recorded). Rows of the packages that
+  `codex`, `hermes`, `opencode`), `revision` (the Manager's `content_hash` of
+  the package content the row was recorded for), `state` (`pending`, `passed`
+  or `failed`), `since` (date the row was recorded). Rows of the packages that
   were admitted, or joined the library, after the last review also carry
   `layer` (`L2`) and `due` (the date the review is due).
 - `candidates[]`: `package`, `by` (date by which a decision is due),
   `conclusion` (`null` while open, otherwise the decision), `note` (why the
   package is kept but not deployed).
 
-`pending` is the 待验 state: the pair is deployed and no acceptance has been
-recorded at this revision yet. The daily check reports `evidence_missing`
+Evidence binds to content, not to `source_revision`: the Manager advances
+`source_revision` on its checks and on repository commits even when this
+package's bytes stay the same (a provenance-only commit, a sibling folder in
+a monorepo), and those advances must not void an acceptance. `pending` is the
+待验 state: the pair is deployed and no acceptance has been recorded for this
+content hash yet. The daily check reports `evidence_missing`
 for a deployed pair with no row and `evidence_expired` when a row's
-`revision` no longer matches the library (an update or content change voids
-the old acceptance), and `candidate_overdue` for a candidate past its `by`
+`revision` no longer matches the library's `content_hash` (a content change
+voids the old acceptance), and `candidate_overdue` for a candidate past its `by`
 date with no conclusion.
 
 ## Layers

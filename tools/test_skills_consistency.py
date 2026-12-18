@@ -413,7 +413,7 @@ class Drift(unittest.TestCase):
                                          {"name": "pdf", "dir": "pdf-2", "deployed_to": []}],
                 "roots": {}, "library": self.LIB, "live_hashes": {"gh": "a" * 64, "pdf": "b" * 64},
                 "pins": [{"package": "gh", "branch": "v1.0.0", "revision": "1" * 40}],
-                "evidence": ([{"package": "gh", "harness": "claude_code", "revision": "1" * 40,
+                "evidence": ([{"package": "gh", "harness": "claude_code", "revision": "a" * 64,
                                "state": "pending"}], [])}
         base.update(over)
         return base
@@ -445,17 +445,27 @@ class Drift(unittest.TestCase):
                                                 "revision": "0" * 40, "state": "pending"}], [])))
         self.assertIn(("evidence_expired", "gh:claude_code"), got)
         got = self.kinds(self.state(evidence=([{"package": "old", "harness": "claude_code",
-                                                "revision": "0" * 40, "state": "pending"}], [])))
+                                                "revision": "0" * 64, "state": "pending"}], [])))
         self.assertIn(("evidence_expired", "old:claude_code"), got)
+
+    def test_evidence_follows_content_hash_not_source_revision(self):
+        moved = dict(self.LIB["gh"], source_revision="9" * 40, remote_revision="9" * 40)
+        state = self.state(library={"gh": moved, "pdf": self.LIB["pdf"]},
+                           pins=[{"package": "gh", "branch": "v1.0.0", "revision": "9" * 40}])
+        self.assertEqual(self.kinds(state), set())
+        content = dict(moved, content_hash="c" * 64)
+        got = self.kinds(self.state(library={"gh": content, "pdf": self.LIB["pdf"]},
+                                    pins=[{"package": "gh", "branch": "v1.0.0", "revision": "9" * 40}]))
+        self.assertIn(("evidence_expired", "gh:claude_code"), got)
 
     def test_candidate_is_overdue_only_without_conclusion_past_its_date(self):
         cand = [{"package": "idea-refine", "conclusion": None, "by": "2026-12-20"},
                 {"package": "baoyu-infographic", "conclusion": "kept", "by": "2026-12-20"}]
         self.assertEqual(self.kinds(self.state(evidence=([{"package": "gh", "harness": "claude_code",
-                                                           "revision": "1" * 40, "state": "pending"}], cand)),
+                                                           "revision": "a" * 64, "state": "pending"}], cand)),
                                     today="2026-12-18"), set())
         got = self.kinds(self.state(evidence=([{"package": "gh", "harness": "claude_code",
-                                                "revision": "1" * 40, "state": "pending"}], cand)),
+                                                "revision": "a" * 64, "state": "pending"}], cand)),
                          today="2026-12-21")
         self.assertEqual(got, {("candidate_overdue", "idea-refine")})
 

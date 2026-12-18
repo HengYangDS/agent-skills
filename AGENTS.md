@@ -13,7 +13,7 @@ and dated records. It owns no skill package and no live deployment state.
   exceptions; they are not evaluated yet.
 - `tools/` — `skills-consistency.py` with its config `skills-consistency.json`,
   the opencode allowlist generator `derive-opencode-allowlist.py`, the intent
-  validator `intent.py`, and their tests.
+  validator `intent.py`, the derived roster `roster.py`, and their tests.
 - `records/` — dated inventory snapshots and retrospective conclusions.
 - `decisions/` — decisions that change the standard or the intent.
 - `evals/` — evaluation definitions and results per package, harness and revision.
@@ -36,3 +36,9 @@ directory its resolved path is in and `intent.toml` from the repository root.
 
 `derive-opencode-allowlist.py` prints what it would change in opencode's
 `permission.skill` and writes only with `--apply`. Never hand-edit that allowlist.
+
+`roster.py` is read-only: it joins the Skills Manager library, lineage records
+and the evidence ledger and prints one row per package, or one package's
+details (`roster.py <name>`, `--harness`, `--json`, or `just roster *args`).
+The ledger's `revision` is the package's `content_hash`, not `source_revision`;
+a Manager check advances `source_revision` without changing content.

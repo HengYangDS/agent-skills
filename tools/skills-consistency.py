@@ -34,8 +34,8 @@ Kinds:
                  branch or revision in the Manager, or its remote moved
   evidence_missing  a deployed package x harness pair has no row in
                  evals/evidence.json
-  evidence_expired  a row in evals/evidence.json names a revision (or package)
-                 the library no longer holds; old evidence awaits re-review
+  evidence_expired  a row in evals/evidence.json names a content hash (or
+                 package) the library no longer holds; old evidence awaits re-review
   candidate_overdue a candidate in evals/evidence.json is past its date with
                  no conclusion
   read_error     a source could not be read, or a declared agent has no root;
@@ -400,9 +400,10 @@ def findings(state, config, today=None):
             current = library.get(row["package"])
             if not current:
                 out.append(("evidence_expired", pair, "package not in the library"))
-            elif (current["source_revision"] or current["content_hash"]) != row["revision"]:
-                now = current["source_revision"] or current["content_hash"] or ""
-                out.append(("evidence_expired", pair, f"recorded at {row['revision'][:12]}, now {now[:12]}"))
+            elif current["content_hash"] != row["revision"]:
+                now = current["content_hash"] or ""
+                out.append(("evidence_expired", pair,
+                            f"recorded at {row['revision'][:12]}, content hash now {now[:12]}"))
         out += [("evidence_missing", f"{package}:{harness}", "deployed, no evidence row")
                 for package, harness in sorted(deployed - recorded_pairs)]
         today = today or date.today().isoformat()

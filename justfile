@@ -6,3 +6,6 @@ intent *args:
 
 allowlist *args:
     python3 -I -B tools/derive-opencode-allowlist.py {{args}}
+
+roster *args:
+    python3 -I -B tools/roster.py {{args}}
