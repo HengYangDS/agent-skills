@@ -16,7 +16,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 PROVENANCE = Path.home() / "projects" / "personal-agent-skills" / "provenance"
-HARNESS_CODES = {"claude_code": "cc", "codex": "cx", "hermes": "hm", "opencode": "oc"}
+HARNESS_CODES = {"claude_code": "cc", "codex": "cx", "hermes": "hm"}
 EVIDENCE_ORDER = ("pending", "passed", "failed")
 
 

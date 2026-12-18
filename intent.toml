@@ -8,8 +8,9 @@ schema_version = 1
 
 [managed]
 # The harnesses this workstation manages; deployment never targets another.
-harnesses = ["claude_code", "codex", "hermes", "opencode"]
-# Every portable package is expected on all four unless an exception below says why not.
+# opencode was withdrawn on 2026-12-18 (decisions/2026-12-18-withdraw-opencode.md).
+harnesses = ["claude_code", "codex", "hermes"]
+# Every portable package is expected on each managed harness unless an exception below says why not.
 default = "symmetric"
 
 # Exceptions to the symmetric default: one [[exception]] block per package x harness,

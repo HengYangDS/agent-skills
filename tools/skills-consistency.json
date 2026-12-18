@@ -3,10 +3,6 @@
   "superpowers",
   "ponytail"
  ],
- "opencode_allow_extra": {
-  "hindsight-coding-agent": "Written into ~/.agents/skills by the Hindsight installer, which opencode also loads.",
-  "hindsight-coding-agent-setup": "Same Hindsight installer as hindsight-coding-agent."
- },
  "accepted": [
   {
    "finding": "unmanaged:claude_code:hindsight-coding-agent*",

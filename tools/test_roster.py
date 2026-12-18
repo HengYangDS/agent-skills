@@ -60,7 +60,7 @@ class Fixture(unittest.TestCase):
              "deployed_to": ["claude_code", "codex", "hermes"]},
             {"name": "b-owned", "path": str(self.library / "b-owned"), "enabled": True,
              "source_type": "git", "source_ref": "https://example.test/personal",
-             "deployed_to": ["claude_code", "opencode"]},
+             "deployed_to": ["claude_code", "codex"]},
             {"name": "c-legacy", "path": str(self.library / "c-legacy"), "enabled": True,
              "source_type": "local", "source_ref": "/src/c", "deployed_to": []},
             {"name": "e-none", "path": str(self.library / "e-none"), "enabled": True,
@@ -98,7 +98,7 @@ class Fixture(unittest.TestCase):
              "since": "2026-12-01"},
             {"package": "b-owned", "harness": "claude_code", "revision": hashes["b-owned"], "state": "pending",
              "since": "2026-12-15"},
-            {"package": "b-owned", "harness": "opencode", "revision": hashes["b-owned"], "state": "failed",
+            {"package": "b-owned", "harness": "codex", "revision": hashes["b-owned"], "state": "failed",
              "since": "2026-12-16", "reason": "requires plugin-eval"},
         ]
         self.candidates = [
@@ -142,7 +142,7 @@ class Rows(Fixture):
         rows = self.by_name["b-owned"]["evidence"]
         self.assertEqual([(r["harness"], r["stale"], r["since"]) for r in rows],
                          [("claude_code", True, "2026-12-01"), ("claude_code", False, "2026-12-15"),
-                          ("opencode", False, "2026-12-16")])
+                          ("codex", False, "2026-12-16")])
         self.assertEqual([r["stale"] for r in self.by_name["a-upstream"]["evidence"]],
                          [False, False, False])
 
@@ -158,7 +158,7 @@ class Rows(Fixture):
         self.assertEqual(summary["scopes"], {"bound": 1, "none": 2, "portable": 2})
         self.assertEqual(summary["licenses"], {"Apache-2.0": 1, "MIT": 1, "none": 2, "unknown": 1})
         self.assertEqual(summary["deployed_by_harness"],
-                         {"claude_code": 2, "codex": 1, "hermes": 1, "opencode": 1})
+                         {"claude_code": 2, "codex": 2, "hermes": 1})
         self.assertEqual(summary["pairs"], 5)
         self.assertEqual(summary["evidence"], {"pending": 3, "passed": 1, "failed": 2})
         self.assertEqual(summary["content_changed"], 1)
@@ -183,7 +183,7 @@ class Rendering(Fixture):
         for expected in ("Owned: Upstream unusable here", "no upstream: Requires a CLI absent on this host",
                          "no (Owned", "DIFFERS from installed " + self.rev2,
                          "STALE: recorded at " + "0" * 12 + ", content hash now " + self.hashes["b-owned"][:12],
-                         "opencode (2026-12-16): requires plugin-eval",
+                         "codex (2026-12-16): requires plugin-eval",
                          "MOVED since install: source_revision " + self.rev2 + " -> remote_revision " + self.rev3):
             self.assertIn(expected, text)
 
@@ -210,7 +210,7 @@ class Rendering(Fixture):
         self.assertIn("MOVED", text)
         self.assertIn("1 stale", text)
         self.assertEqual([i["package"] for i in roster.select(self.items, "hermes")], ["a-upstream"])
-        self.assertEqual(len(roster.select(self.items, "codex")), 1)
+        self.assertEqual([i["package"] for i in roster.select(self.items, "codex")], ["a-upstream", "b-owned"])
         counts = roster.counts_text(roster.summary(self.items))
         self.assertIn("legacy records without state 1", counts)
         self.assertIn("library without lineage 2", counts)

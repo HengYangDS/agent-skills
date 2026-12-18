@@ -20,8 +20,7 @@ SPEC = importlib.util.spec_from_file_location(
 check = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(check)
 
-CONFIG = {"agents": ["claude_code", "hermes", "opencode"], "plugins": ["superpowers"],
-          "opencode_allow_extra": {"customize-opencode": "vendor built-in"}}
+CONFIG = {"agents": ["claude_code", "hermes"], "plugins": ["superpowers"]}
 
 
 def write_skill(folder, name):
@@ -58,18 +57,13 @@ class Journey(unittest.TestCase):
         write_skill(plugin / "skills" / "brainstorming", "brainstorming")
         self.state = {
             "errors": [],
-            "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["claude_code", "opencode"]},
+            "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["claude_code"]},
                        {"name": "creative-ideation", "dir": "ideation", "deployed_to": ["hermes", "claude_code"]},
-                       {"name": "pdf", "dir": "pdf-2", "deployed_to": ["claude_code"]},
-                       {"name": "notion-meeting-prep", "dir": "notion-meeting-intelligence", "deployed_to": ["opencode"]}],
+                       {"name": "pdf", "dir": "pdf-2", "deployed_to": ["claude_code"]}],
             "roots": {"claude_code": check.scan(claude, self.library)[0], "hermes": check.scan(hermes, self.library)[0],
                       "grok": check.scan(other, self.library)[0]},
             "hermes_native": ({"seeded"}, {"research/from-hub"}),
-            "opencode": {"rules": [("*", "deny"), ("gh", "allow"), ("notion-meeting-prep", "allow"), ("old", "allow"),
-                                   ("customize-opencode", "allow")],
-                         "enabled": {"superpowers"}, "packages": {"superpowers": ("7.1.0", plugin)}},
-            "plugins": {"claude_code": {"superpowers": ("7.1.0", True)}, "hermes": {"superpowers": ("7.0.0", True)},
-                        "opencode": {"superpowers": ("7.1.0", True)}},
+            "plugins": {"claude_code": {"superpowers": ("7.1.0", True)}, "hermes": {"superpowers": ("7.0.0", True)}},
             "hub": [("from-hub", "up_to_date"), ("creative-ideation", "invalid_install")],
             "updates": [("gh", "update_available", "2f28d66fec4786d7", None), ("pdf", "up_to_date", "x", None),
                         ("box", "error", None, "clone failed")],
@@ -90,10 +84,6 @@ class Journey(unittest.TestCase):
             ("unmanaged", "hermes:research/stray"),
             ("unmanaged", "hermes:seeded"),
             ("other_agent", "grok:gh"),
-            ("allow_missing", "brainstorming"),
-            ("allow_missing", "notion-meeting-intelligence"),  # opencode names a skill by its folder
-            ("allow_stale", "notion-meeting-prep"),
-            ("allow_stale", "old"),
             ("plugin", "superpowers"),
             ("hermes_hub", "creative-ideation"),
             ("update", "gh@2f28d66fec47"),
@@ -105,22 +95,6 @@ class Journey(unittest.TestCase):
         state = {"errors": [], "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["claude_code"]}],
                  "roots": {"claude_code": gh}}
         self.assertEqual(check.findings(state, CONFIG), [])
-
-    def test_last_matching_rule_and_wildcards(self):
-        rules = [("*", "deny"), ("notion-*", "allow"), ("notion-old", "deny")]
-        self.assertEqual(check.effect(rules, "notion-meeting-intelligence"), "allow")
-        self.assertEqual(check.effect(rules, "notion-old"), "deny")
-        self.assertEqual(check.effect(rules, "gh"), "deny")
-        self.state["opencode"]["rules"] = [("*", "deny"), ("notion-*", "allow"), ("*", "allow")]
-        kinds = {kind for kind, _, _ in check.findings(self.state, CONFIG)}
-        self.assertIn("allow_open", kinds)
-        self.assertNotIn("allow_stale", kinds)
-
-    def test_plugin_spec_names_are_exact(self):
-        self.assertEqual(check.package_name("superpowers@git+https://github.com/obra/superpowers.git#v7.1.0"), "superpowers")
-        self.assertEqual(check.package_name("@dietrichgebert/ponytail"), "ponytail")
-        self.assertEqual(check.package_name("superpowers-chrome@1.0.0"), "superpowers-chrome")
-        self.assertEqual(check.package_name({"package": "@scope/x@2"}), "x")
 
     def test_baseline_silences_and_reports_unseen(self):
         found = check.findings(self.state, CONFIG)
@@ -154,7 +128,7 @@ class Reading(unittest.TestCase):
             check.read_hub(lambda cmd, timeout=None, env=None: table.format(7))
 
     def test_managed_harnesses_come_from_intent(self):
-        self.assertEqual(check.managed_harnesses(), ["claude_code", "codex", "hermes", "opencode"])
+        self.assertEqual(check.managed_harnesses(), ["claude_code", "codex", "hermes"])
 
     def test_unreadable_folder_is_reported(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -218,35 +192,8 @@ class Parsers(unittest.TestCase):
                          {"superpowers": ("7.1.0", True), "ponytail": ("5.4.0", False)})
         self.assertEqual(check.read_plugins("codex", run), {"superpowers": ("7.1.0", True)})
         self.assertEqual(check.read_plugins("hermes", run), {"superpowers": ("7.1.0", True)})
-        opencode = {"enabled": {"superpowers"},
-                    "packages": {"superpowers": ("7.1.0", Path(".")), "ponytail": ("5.4.0", Path("."))}}
-        self.assertEqual(check.read_plugins("opencode", run, opencode),
-                         {"superpowers": ("7.1.0", True), "ponytail": ("5.4.0", False)})
-
-    def test_read_opencode_rules_plugins_and_newest_package_copies(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            cache = Path(tmp)
-            for rel, name, version in (
-                ("npm/git-superpowers-abc/111/node_modules/superpowers/package.json", "superpowers", "7.0.0"),
-                ("npm/git-superpowers-abc/222/node_modules/superpowers/package.json", "superpowers", "7.1.0"),
-                ("npm/@scope/ponytail@latest/333/node_modules/@scope/ponytail/package.json", "@scope/ponytail", "5.4.0"),
-            ):
-                path = cache / rel
-                path.parent.mkdir(parents=True)
-                path.write_text(json.dumps({"name": name, "version": version}))
-            config = [{"info": {
-                "permissions": [{"action": "skill", "resource": "*", "effect": "deny"},
-                                {"action": "skill", "resource": "gh", "effect": "allow"},
-                                {"action": "read", "resource": "x", "effect": "allow"}],
-                "plugins": ["superpowers@git+https://example/superpowers.git#v7.1.0", "@scope/ponytail@2"]}}]
-            outputs = {"paths": f"cache {cache}\nconfig /x\n", "config": json.dumps(config)}
-            run = lambda cmd, timeout=None, env=None: outputs[cmd[2]]
-            state = check.read_opencode(run)
-            self.assertEqual(state["rules"], [("*", "deny"), ("gh", "allow")])
-            self.assertEqual(state["enabled"], {"superpowers", "ponytail"})
-            self.assertEqual(state["packages"]["superpowers"],
-                             ("7.1.0", cache / "npm/git-superpowers-abc/222/node_modules/superpowers"))
-            self.assertEqual(state["packages"]["ponytail"][0], "5.4.0")
+        with self.assertRaises(RuntimeError):
+            check.read_plugins("opencode", run)
 
     def test_read_updates_joins_revisions_and_drops_skipped(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -14,7 +14,7 @@ package × harness pair in the Manager library, and its candidates list the
 library packages that are not deployed.
 
 - `rows[]`: `package` (Manager skill name), `harness` (one of `claude_code`,
-  `codex`, `hermes`, `opencode`), `revision` (the Manager's `content_hash` of
+  `codex`, `hermes`), `revision` (the Manager's `content_hash` of
   the package content the row was recorded for), `state` (`pending`, `passed`
   or `failed`), `since` (date the row was recorded). Rows of the packages that
   were admitted, or joined the library, after the last review also carry
@@ -37,7 +37,7 @@ date with no conclusion.
 ## Layers
 
 - **L0**: static and fidelity checks that run in `tools/` (consistency,
-  intent, allowlist derivation). No per-package record.
+  intent). No per-package record.
 - **L1**: trigger check at a decision point (admission, description change).
 - **L2**: a real task with its outcome, at admission, first deployment to a
   harness, or an update. This is the layer `evidence.json` records.

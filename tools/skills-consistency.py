@@ -15,11 +15,6 @@ Kinds:
                  of a declared agent; Hermes folders that its bundled manifest or
                  hub lock owns are not counted
   other_agent    a library link in the root of a Manager agent not declared
-  allow_missing  opencode: a deployed skill, a skill of a declared plugin, or a
-                 declared extra that the skill rules do not allow; opencode
-                 names a skill by its folder, and the last matching rule wins
-  allow_stale    opencode: an allow rule that matches none of those
-  allow_open     opencode: a skill no rule names is not denied
   plugin         a declared plugin is missing, disabled, or at different
                  versions across the declared agents
   hermes_hub     `hermes skills check` reports a hub skill not up to date
@@ -48,9 +43,7 @@ It installs, deploys and deletes nothing. Two native commands write their own
 state as they do when the apps run them: the Manager's list commands take its
 lock and touch a timestamp in its database, and `skills check --all` stores
 what it found. It reads no list from Claude Code, which has no command that
-lists its skills, or from opencode, whose list comes from its background
-service: on 2026-12-18 that list went from 175 entries to 27 within 36 minutes
-with no configuration change, and a private server listed no user skill at all. That check reuses results younger than a few hours (on 12-17 a
+lists its skills. That check reuses results younger than a few hours (on 12-17 a
 cold run took 283 s and a repeat 42 minutes later under 10 s), so a daily run
 reads upstream afresh. `--no-updates` skips it.
 
@@ -166,49 +159,7 @@ def hermes_native(root):
     return names, paths
 
 
-def newest_packages(cache):
-    """opencode's npm plugin cache: the newest copy of each top-level package."""
-    found = {}
-    npm = cache / "npm"
-    keys = {m.parent.parent for m in [*npm.glob("*/*/node_modules"), *npm.glob("*/*/*/node_modules")]}
-    for key in sorted(keys):
-        modules = max(key.glob("*/node_modules"), key=lambda m: m.parent.name)
-        for manifest in [*modules.glob("*/package.json"), *modules.glob("@*/*/package.json")]:
-            try:
-                data = json.loads(manifest.read_text())
-            except (OSError, ValueError):
-                continue
-            found[data.get("name", "").rsplit("/", 1)[-1]] = (data.get("version"), manifest.parent)
-    return found
-
-
-def package_name(spec):
-    """superpowers@git+https://…#v7.1.0 -> superpowers; @scope/ponytail -> ponytail."""
-    if isinstance(spec, dict):
-        spec = spec.get("package") or spec.get("name") or ""
-    return re.match(r"(?:@[^/]+/)?([^@]*)", spec)[1]
-
-
-def read_opencode(run):
-    """The skill rules and plugins opencode merged from its config files, in order."""
-    paths = dict(line.split(None, 1) for line in run(["opencode", "debug", "paths"]).splitlines() if line.strip())
-    docs = json.loads(run(["opencode", "debug", "config"]))
-    if not any("permissions" in (doc.get("info") or {}) for doc in docs):
-        raise RuntimeError("opencode debug config shows no permissions")
-    rules, specs = [], []
-    for doc in docs:
-        info = doc.get("info") or {}
-        for rule in info.get("permissions") or []:
-            if not (isinstance(rule, dict) and isinstance(rule.get("resource"), str) and rule.get("effect")):
-                raise RuntimeError(f"unexpected opencode rule {rule!r:.80}")
-            if rule.get("action") == "skill":
-                rules.append((rule["resource"], rule["effect"]))
-        specs += info.get("plugins") or []
-    return {"rules": rules, "enabled": {package_name(s) for s in specs},
-            "packages": newest_packages(Path(paths["cache"].strip()))}
-
-
-def read_plugins(agent, run, opencode=None):
+def read_plugins(agent, run):
     """{plugin: (version, enabled)} from each agent's own plugin list; an enabled copy wins a duplicate name."""
     if agent == "claude_code":
         rows = [(p["id"].split("@")[0], p.get("version"), bool(p.get("enabled")))
@@ -220,7 +171,7 @@ def read_plugins(agent, run, opencode=None):
         rows = [(p["name"], p.get("version"), p.get("status") == "enabled")
                 for p in json.loads(run(["hermes", "plugins", "list", "--json"]))]
     else:
-        rows = [(name, version, name in opencode["enabled"]) for name, (version, _) in opencode["packages"].items()]
+        raise RuntimeError(f"no plugin list reader for {agent}")
     found = {}
     for name, version, enabled in rows:
         if name not in found or enabled:
@@ -396,10 +347,8 @@ def read_state(config, run=run, updates=True):
     state["errors"] += [(f"{agent} root", "not found") for agent in config["agents"] if agent not in state["roots"]]
     if "hermes" in roots:
         state["hermes_native"] = guard("hermes native files", lambda: hermes_native(roots["hermes"]))
-    if "opencode" in config["agents"]:
-        state["opencode"] = guard("opencode config", lambda: read_opencode(run))
-    state["plugins"] = {agent: guard(f"{agent} plugins", lambda a=agent: read_plugins(a, run, state.get("opencode")))
-                        for agent in config["agents"] if agent != "opencode" or state.get("opencode")}
+    state["plugins"] = {agent: guard(f"{agent} plugins", lambda a=agent: read_plugins(a, run))
+                        for agent in config["agents"]}
     if "hermes" in config["agents"]:
         state["hub"] = guard("hermes skills check", lambda: read_hub(run))
     state["native"] = {}
@@ -422,21 +371,6 @@ def read_state(config, run=run, updates=True):
     state["pins"] = guard("intent pins", read_pins)
     state["evidence"] = guard("evals evidence", read_evidence)
     return state
-
-
-def effect(rules, name):
-    """opencode's verdict for a skill: the last matching rule wins; none matching allows."""
-    return next((verdict for pattern, verdict in reversed(rules) if fnmatch.fnmatchcase(name, pattern)), "allow")
-
-
-def expected_opencode_skills(state, config):
-    """Skill folder names opencode's rules should allow: deployed, plugin and declared extra."""
-    opencode = state.get("opencode") or {}
-    enabled = opencode.get("enabled", set())
-    plugin_skills = {f.parent.name for name, (_, folder) in opencode.get("packages", {}).items()
-                     if name in config["plugins"] and name in enabled for f in folder.glob("skills/*/SKILL.md")}
-    return ({s["dir"] for s in state["skills"] if "opencode" in s["deployed_to"]} | plugin_skills
-            | set(config.get("opencode_allow_extra", {})))
 
 
 def findings(state, config, today=None):
@@ -495,15 +429,6 @@ def findings(state, config, today=None):
             native = agent == "hermes" and (rel in native_paths or (kind == "folder" and rel.rsplit("/", 1)[-1] in native_names))
             if kind in ("folder", "foreign") and not native:
                 out.append(("unmanaged", f"{agent}:{rel}", target or "real folder"))
-    opencode = state.get("opencode")
-    if opencode:
-        rules = opencode["rules"]
-        expected = expected_opencode_skills(state, config)
-        if effect(rules, "\0no-such-skill") != "deny":
-            out.append(("allow_open", "opencode", "a skill no rule names is allowed"))
-        out += [("allow_missing", name, "not allowed") for name in sorted(expected) if effect(rules, name) != "allow"]
-        out += [("allow_stale", pattern, "matches no deployed, plugin or declared skill") for pattern, verdict in rules
-                if verdict == "allow" and pattern != "*" and not any(fnmatch.fnmatchcase(n, pattern) for n in expected)]
     for agent, (listed, manual) in (state.get("native") or {}).items():
         want = {s["dir"] for s in state["skills"] if agent in s["deployed_to"]}
         out += [("native_missing", f"{agent}:{name}", "deployed, not in the harness's own skill list")
