@@ -1487,21 +1487,21 @@
     {
       "package": "hyperframes",
       "harness": "claude_code",
-      "revision": "bd113754285efbaaa68d4baa392d2b527973e525a6db704652c70ce6d344debd",
+      "revision": "411984edfa250344b39adfa7e4816733de46b4cf5aee339c550aed3bfadb0f6a",
       "state": "pending",
       "since": "2026-12-18"
     },
     {
       "package": "hyperframes",
       "harness": "codex",
-      "revision": "bd113754285efbaaa68d4baa392d2b527973e525a6db704652c70ce6d344debd",
+      "revision": "411984edfa250344b39adfa7e4816733de46b4cf5aee339c550aed3bfadb0f6a",
       "state": "pending",
       "since": "2026-12-18"
     },
     {
       "package": "hyperframes",
       "harness": "hermes",
-      "revision": "bd113754285efbaaa68d4baa392d2b527973e525a6db704652c70ce6d344debd",
+      "revision": "411984edfa250344b39adfa7e4816733de46b4cf5aee339c550aed3bfadb0f6a",
       "state": "pending",
       "since": "2026-12-18"
     },
