@@ -48,13 +48,26 @@ shared skills-audit `backups/` folder.
 with the tray icon on by default; `theme` system; `language` absent, which
 follows the system locale (zh-Hans-CN).
 
-## Left for the owner
+## Removed on the owner's approval (2026-12-18)
 
 `~/.skills-manager/external/` holds eight `skills-*` state folders and one
 stale symlink (`skills-f329e13aba` → a removed `library-0e7f75ac1f`), 640 MB
 in all. Their databases show they were created for `/tmp/...` and worktree
 skills roots during earlier rehearsals; no agent folder links into them.
 `~/.skills-manager/skills-manager.db` is an empty legacy database (0 rows).
+
+On 2026-12-18 the owner approved deleting both (「同意」「可删除」). Before the
+delete: no link under `~/.claude/skills`, `~/.codex/skills`,
+`~/.hermes/skills`, `~/.config/opencode/skills` or `~/.agents/skills` pointed
+into `external/`; `lsof` showed no open handle and no Manager process ran; the
+legacy database had 0 rows in `skills` and `skill_targets` (one row each in
+`scenarios` and `active_scenario`). `~/.skills-manager/external` (640 MB,
+8 `skills-*` folders and the stale `skills-f329e13aba` link) and the legacy
+`skills-manager.db` with its `-shm` and `-wal` files were removed. Read back:
+both paths no longer exist, `~/.skills-manager` holds `bin`, `cache`, `logs`,
+`scenarios`, `skills` and `.secret.key`; `skills-manager-cli --json repo
+status` still names the active library database, and `skills-consistency.py
+--no-updates --json` exits 0 with new 0, accepted 8, unseen 0.
 
 ## Not proved
 
