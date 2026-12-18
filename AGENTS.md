@@ -41,13 +41,15 @@ description and tags, `--json`, or `just roster *args`).
 The ledger's `revision` is the package's `content_hash`, not `source_revision`;
 a Manager check advances `source_revision` without changing content.
 
-`intent.py --evaluate` is read-only (`just intent --evaluate`, `--json`). It
-expects each library package with a lineage scope on every managed harness, or
-only on its `scope_harness` when the scope is bound, less each recorded
-exception, and reports missing deployments, deployments the intent does not
-expect, unmanaged harnesses, and exceptions that remove nothing. Open
-candidates in the evidence ledger and packages without a scope are counted as
-not evaluated.
+`intent.py --evaluate` is read-only (`just intent --evaluate`, `--json`,
+`--provenance DIR`). It expects each library package with a lineage scope on
+every managed harness, or only on its `scope_harness` when the scope is bound,
+less each recorded exception, and reports missing deployments, deployments the
+intent does not expect, unmanaged harnesses, and exceptions that remove
+nothing. Open candidates in the evidence ledger, packages without a scope and
+bound packages whose `scope_harness` is not managed are counted as not
+evaluated. It exits 0 when the report ran, whatever it found; `--json`
+requires `--evaluate`.
 
 `skills-consistency.py` also compares what the Manager deploys to codex and
 hermes with those harnesses' own skill lists (`codex debug prompt-input`,

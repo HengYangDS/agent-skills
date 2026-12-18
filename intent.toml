@@ -17,7 +17,9 @@ default = "symmetric"
 # with every field present:
 #   package = library folder name
 #   harness = one of the managed harnesses
-#   kind    = "bound"             the package itself is bound to another harness
+#   kind    = "bound"             the package is bound to another harness; needed only while
+#                                   its lineage does not yet say scope = "bound" (a package
+#                                   whose lineage names scope_harness is already expected only there)
 #             "no_facility"       the harness lacks a facility the body needs
 #             "acceptance_failed" acceptance failed on that harness (cite the record)
 #             "withdrawn"         budget or the owner withdrew it (cite date and reason)

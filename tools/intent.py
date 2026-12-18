@@ -4,9 +4,11 @@
 Without flags it checks the contract and exits 1 with one line per problem.
 With --evaluate it compares the symmetric default and the recorded exceptions
 with the Skills Manager library's deployment pairs and each package's lineage
-scope. Read-only; nothing is stored.
+scope. Read-only; nothing is stored. The evaluation is a report: it exits 0
+when it ran, whether or not it found discrepancies, and 1 when the contract or
+a source cannot be read.
 
-Run with any Python 3.11 or later (tomllib): python3 -I tools/intent.py [FILE] [--evaluate] [--json]
+Run with any Python 3.11 or later (tomllib): python3 -I tools/intent.py [FILE] [--evaluate] [--json] [--provenance DIR]
 """
 
 import argparse
@@ -108,7 +110,8 @@ def evaluate(data, packages, deployed, candidates):
     managed = set(harnesses)
     exceptions = {(str(entry["package"]).strip(), entry["harness"]): entry["kind"]
                   for entry in data.get("exception", [])}
-    excluded = {"candidate": 0, "no_scope": 0, "outside_library": 0, "bound_without_harness": 0}
+    excluded = {"candidate": 0, "no_scope": 0, "outside_library": 0, "bound_without_harness": 0,
+                "bound_harness_unmanaged": 0}
     missing, unexpected, unmanaged = [], [], []
     conform, used = [], set()
     evaluated = {"portable": 0, "bound": 0}
@@ -128,8 +131,11 @@ def evaluate(data, packages, deployed, candidates):
         if scope == "bound" and not target:
             excluded["bound_without_harness"] += 1
             continue
+        if scope == "bound" and target not in managed:
+            excluded["bound_harness_unmanaged"] += 1
+            continue
         evaluated[scope] += 1
-        baseline = managed if scope == "portable" else ({target} & managed)
+        baseline = managed if scope == "portable" else {target}
         shrink = {harness for (package, harness) in exceptions
                   if package == name and harness in baseline}
         used.update((name, harness) for harness in shrink)
@@ -166,11 +172,16 @@ def evaluate(data, packages, deployed, candidates):
     }
 
 
+def load_roster():
+    spec = importlib.util.spec_from_file_location("roster", HERE / "roster.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
 def live(data, provenance=None):
     """Evaluate against the live Skills Manager library and the lineage records."""
-    spec = importlib.util.spec_from_file_location("roster", HERE / "roster.py")
-    roster = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(roster)
+    roster = load_roster()
     consistency = roster.load()
     library = roster.read_library(consistency, consistency.run)
     _rows, candidates = consistency.read_evidence()
@@ -182,7 +193,7 @@ def live(data, provenance=None):
     }
     deployed = {name: item["deployed_to"] for name, item in library.items()}
     open_candidates = {candidate["package"] for candidate in candidates
-                       if candidate.get("conclusion") is None}
+                       if not candidate.get("conclusion")}
     return evaluate(data, packages, deployed, open_candidates)
 
 
@@ -204,6 +215,7 @@ def report(result):
         f"unmanaged {len(result['unmanaged'])} pairs",
         f"not evaluated: candidate {excluded['candidate']}, no scope {excluded['no_scope']}, "
         f"bound without scope_harness {excluded['bound_without_harness']}, "
+        f"bound to an unmanaged harness {excluded['bound_harness_unmanaged']}, "
         f"outside library {excluded['outside_library']}",
     ]
     if result["missing"]:
@@ -231,7 +243,11 @@ def main(argv):
     parser.add_argument("--evaluate", action="store_true",
                         help="compare the intent with the live Skills Manager library and lineage scope")
     parser.add_argument("--json", action="store_true", help="machine-readable evaluation output")
+    parser.add_argument("--provenance", type=Path, default=None,
+                        help="personal-agent-skills provenance folder")
     args = parser.parse_args(argv)
+    if args.json and not args.evaluate:
+        parser.error("--json requires --evaluate")
     text = args.path.read_text()
     found = problems(text)
     if found:
@@ -241,7 +257,7 @@ def main(argv):
     if not args.evaluate:
         return 0
     try:
-        result = live(tomllib.loads(text))
+        result = live(tomllib.loads(text), args.provenance)
     except Exception as error:  # noqa: BLE001 -- without the sources nothing can be evaluated
         print(f"intent: {error}", file=sys.stderr)
         return 1

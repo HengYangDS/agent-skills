@@ -2,10 +2,15 @@
   python3 -I -B -m unittest discover -s tools -p 'test_*.py'
 """
 
+import contextlib
 import importlib.util
+import io
+import json
+import tempfile
 import tomllib
 import unittest
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 spec = importlib.util.spec_from_file_location("intent_contract", HERE / "intent.py")
@@ -191,7 +196,14 @@ class Evaluation(unittest.TestCase):
         result = intent.evaluate(three(), packages, deployed, set())
         self.assertEqual(result["evaluated"], 0)
         self.assertEqual(result["excluded"], {"candidate": 0, "no_scope": 2, "outside_library": 1,
-                                              "bound_without_harness": 1})
+                                              "bound_without_harness": 1, "bound_harness_unmanaged": 0})
+
+    def test_bound_to_an_unmanaged_harness_is_not_evaluated(self):
+        result = intent.evaluate(three(), {"b-out": {"scope": "bound", "scope_harness": "opencode"}},
+                                 {"b-out": []}, set())
+        self.assertEqual(result["evaluated"], 0)
+        self.assertEqual(result["conform"], [])
+        self.assertEqual(result["excluded"]["bound_harness_unmanaged"], 1)
 
     def test_deployment_to_a_harness_outside_managed_is_reported(self):
         result = intent.evaluate(three(), {"p": {"scope": "portable"}},
@@ -207,6 +219,121 @@ class Evaluation(unittest.TestCase):
         self.assertIn("missing (expected, not deployed):\n  p-miss: codex, hermes", text)
         self.assertIn("unexpected (deployed where the intent does not expect it):\n"
                       "  p-conflict: hermes (exception removes it (kind no_facility))", text)
+
+    def test_report_lists_unmanaged_unused_and_clean(self):
+        data = three(exception("p-unused", "hermes"))
+        result = intent.evaluate(data, {"p": {"scope": "portable"}},
+                                 {"p": ["claude_code", "codex", "hermes", "opencode"]}, set())
+        text = intent.report(result)
+        self.assertIn("unmanaged (deployed to a harness outside managed.harnesses):\n  p: opencode", text)
+        self.assertIn("exceptions that remove nothing:\n  p-unused: hermes (kind no_facility)", text)
+        clean = intent.report(intent.evaluate(three(), {"p": {"scope": "portable"}},
+                                              {"p": ["claude_code", "codex", "hermes"]}, set()))
+        self.assertEqual(len(clean.splitlines()), 3)
+        self.assertIn("not evaluated: candidate 0, no scope 0, bound without scope_harness 0, "
+                      "bound to an unmanaged harness 0, outside library 0", clean)
+
+
+class Live(unittest.TestCase):
+    def setUp(self):
+        self.roster = mock.Mock()
+        consistency = mock.Mock(run=object())
+        consistency.read_evidence.return_value = ([], [
+            {"package": "p-open", "conclusion": None},
+            {"package": "p-empty", "conclusion": ""},
+            {"package": "p-closed", "conclusion": "keep"},
+        ])
+        self.roster.load.return_value = consistency
+        self.roster.read_library.return_value = {
+            "p-full": {"deployed_to": ["claude_code", "codex", "hermes"]},
+            "p-bound": {"deployed_to": ["hermes"]},
+            "p-open": {"deployed_to": ["claude_code"]},
+            "p-empty": {"deployed_to": ["claude_code"]},
+            "p-closed": {"deployed_to": ["claude_code", "hermes"]},
+            "p-legacy": {"deployed_to": ["claude_code"]},
+        }
+        self.roster.read_lineage.return_value = {
+            "p-full": {"state": "Owned", "scope": "portable"},
+            "p-bound": {"state": "Owned", "scope": "bound", "scope_harness": "hermes"},
+            "p-open": {"state": "Upstream", "scope": "portable"},
+            "p-empty": {"state": "Upstream", "scope": "portable"},
+            "p-closed": {"state": "Owned", "scope": "portable"},
+            "p-legacy": {"scope": "portable"},
+            "p-outside": {"state": "Owned", "scope": "portable"},
+        }
+
+    def test_live_joins_library_candidates_and_lineage(self):
+        with mock.patch.object(intent, "load_roster", lambda: self.roster):
+            result = intent.live(three(), Path("/tmp/provenance"))
+        self.roster.read_lineage.assert_called_once_with(Path("/tmp/provenance"))
+        self.assertEqual(result["conform"], ["p-bound", "p-full"])
+        self.assertEqual(result["excluded"]["candidate"], 2)
+        self.assertEqual(result["excluded"]["no_scope"], 1)
+        self.assertEqual(result["excluded"]["outside_library"], 1)
+        self.assertEqual([(m["package"], m["harness"]) for m in result["missing"]], [("p-closed", "codex")])
+
+    def test_live_falls_back_to_roster_provenance(self):
+        self.roster.PROVENANCE = Path("/tmp/default-provenance")
+        with mock.patch.object(intent, "load_roster", lambda: self.roster):
+            intent.live(three())
+        self.roster.read_lineage.assert_called_once_with(Path("/tmp/default-provenance"))
+
+
+class Command(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.intent_file = Path(self.tmp.name) / "intent.toml"
+        self.intent_file.write_text(THREE)
+        self.result = intent.evaluate(three(), {"p": {"scope": "portable"}},
+                                      {"p": ["claude_code", "codex", "hermes"]}, set())
+
+    def run_main(self, argv, live=None):
+        fake_live = live or mock.Mock(return_value=self.result)
+        out, err = io.StringIO(), io.StringIO()
+        with mock.patch.object(intent, "live", fake_live), \
+                contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+            code = intent.main(argv)
+        return code, out.getvalue(), err.getvalue(), fake_live
+
+    def test_validate_only_prints_nothing(self):
+        code, out, err, fake_live = self.run_main([str(self.intent_file)])
+        self.assertEqual((code, out, err), (0, "", ""))
+        fake_live.assert_not_called()
+
+    def test_invalid_file_exits_one(self):
+        bad = Path(self.tmp.name) / "bad.toml"
+        bad.write_text('schema_version = 2\n')
+        code, _, err, _ = self.run_main([str(bad)])
+        self.assertEqual(code, 1)
+        self.assertIn(f"{bad}: schema_version must be 1", err)
+
+    def test_evaluate_prints_the_report_or_json(self):
+        code, out, _, fake_live = self.run_main([str(self.intent_file), "--evaluate"])
+        self.assertEqual(code, 0)
+        self.assertTrue(out.startswith("managed: claude_code, codex, hermes (default symmetric)"))
+        fake_live.assert_called_once()
+        code, out, _, _ = self.run_main([str(self.intent_file), "--evaluate", "--json"])
+        self.assertEqual(code, 0)
+        self.assertEqual(json.loads(out)["conform"], ["p"])
+
+    def test_provenance_is_passed_to_live(self):
+        provenance = Path(self.tmp.name) / "provenance"
+        _, _, _, fake_live = self.run_main([str(self.intent_file), "--evaluate", "--provenance", str(provenance)])
+        self.assertEqual(fake_live.call_args.args[1], provenance)
+
+    def test_failed_evaluation_exits_one(self):
+        code, _, err, _ = self.run_main([str(self.intent_file), "--evaluate"],
+                                        live=mock.Mock(side_effect=RuntimeError("no library")))
+        self.assertEqual(code, 1)
+        self.assertIn("intent: no library", err)
+
+    def test_json_without_evaluate_is_refused(self):
+        with contextlib.redirect_stderr(io.StringIO()) as err:
+            with self.assertRaises(SystemExit) as raised:
+                intent.main([str(self.intent_file), "--json"])
+        self.assertEqual(raised.exception.code, 2)
+        self.assertIn("--json requires --evaluate", err.getvalue())
 
 
 if __name__ == "__main__":
