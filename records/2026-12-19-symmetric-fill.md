@@ -101,3 +101,7 @@ in `personal-agent-skills`.
   `browser-testing-with-devtools` has no runtime tool on any harness yet.
 - The 12 addyosmani overlap check was by reading the enabled plugin inventory
   and the skill bodies, not by measuring triggers.
+- The 12 openclaw-source lineage records still carry `distribution` and
+  `publisher_url` = NousResearch/hermes-agent while the Manager source is
+  openclaw/openclaw since 2026-12-15; aligning them needs the openclaw pin and
+  subpath and is left open.
