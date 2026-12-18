@@ -57,14 +57,20 @@ class Fixture(unittest.TestCase):
         listed = [
             {"name": "a-upstream", "path": str(self.library / "a-upstream"), "enabled": True,
              "source_type": "git", "source_ref": "https://example.test/up",
+             "description": "Audit user interfaces for accessibility", "tags": ["testing-review"],
              "deployed_to": ["claude_code", "codex", "hermes"]},
             {"name": "b-owned", "path": str(self.library / "b-owned"), "enabled": True,
              "source_type": "git", "source_ref": "https://example.test/personal",
+             "description": "Maintain a project", "tags": [],
              "deployed_to": ["claude_code", "codex"]},
             {"name": "c-legacy", "path": str(self.library / "c-legacy"), "enabled": True,
-             "source_type": "local", "source_ref": "/src/c", "deployed_to": []},
+             "source_type": "local", "source_ref": "/src/c",
+             "description": "Legacy helper", "tags": ["legacy"],
+             "deployed_to": []},
             {"name": "e-none", "path": str(self.library / "e-none"), "enabled": True,
-             "source_type": "local", "source_ref": "/src/e", "deployed_to": []},
+             "source_type": "local", "source_ref": "/src/e",
+             "description": "Email triage for the inbox", "tags": [],
+             "deployed_to": []},
         ]
         fake = lambda cmd, timeout=None, env=None: json.dumps(
             repo_status if cmd[2] == "repo" else listed)
@@ -217,6 +223,28 @@ class Rendering(Fixture):
         self.assertIn("evidence rows: pending 3, passed 1, failed 2", counts)
 
 
+class Search(Fixture):
+    def test_search_matches_name_description_and_tags_ignoring_case(self):
+        names = lambda terms: [i["package"] for i in roster.search(self.items, terms)]
+        self.assertEqual(names(["accessib"]), ["a-upstream"])
+        self.assertEqual(names(["EMAIL"]), ["e-none"])
+        self.assertEqual(names(["testing-review"]), ["a-upstream"])
+        self.assertEqual(names(["c-legacy"]), ["c-legacy"])
+        self.assertEqual(names(["maintain", "audit"]), [])
+        self.assertEqual(names(["maintain", "project"]), ["b-owned"])
+        self.assertEqual(names(["nothing-here"]), [])
+
+    def test_search_table_shows_columns_and_truncates_description(self):
+        long_item = dict(self.by_name["e-none"], description="word " * 40)
+        text = roster.search_table([self.by_name["a-upstream"], long_item])
+        header = text.splitlines()[0]
+        for column in ("PACKAGE", "STATE", "SCOPE", "LICENCE", "DEPLOYED", "EVIDENCE", "DESCRIPTION"):
+            self.assertIn(column, header)
+        self.assertIn("Audit user interfaces for accessibility", text)
+        self.assertIn("...", text)
+        self.assertIn("pending 1 passed 1 failed 1", text)
+
+
 class Sources(unittest.TestCase):
     def test_bad_lineage_json_is_an_error(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -259,6 +287,19 @@ class Command(Fixture):
         self.assertEqual(data["summary"]["packages"], 5)
         code, out, _ = self.run_main(
             ["--json", "--harness", "hermes", "--provenance", str(self.provenance)])
+        self.assertEqual([r["package"] for r in json.loads(out)["rows"]], ["a-upstream"])
+
+    def test_search_option(self):
+        code, out, _ = self.run_main(["--search", "EMAIL", "--provenance", str(self.provenance)])
+        self.assertEqual(code, 0)
+        self.assertIn("e-none", out)
+        self.assertIn("Email triage for the inbox", out)
+        self.assertIn("1 of 5 packages match: EMAIL", out)
+        code, out, _ = self.run_main(["--search", "nothing-here", "--provenance", str(self.provenance)])
+        self.assertEqual(code, 0)
+        self.assertIn("no package matches: nothing-here", out)
+        code, out, _ = self.run_main(["--search", "audit", "--json", "--provenance", str(self.provenance)])
+        self.assertEqual(code, 0)
         self.assertEqual([r["package"] for r in json.loads(out)["rows"]], ["a-upstream"])
 
     def test_unknown_package_fails(self):

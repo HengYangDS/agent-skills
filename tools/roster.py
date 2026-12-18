@@ -58,6 +58,8 @@ def read_library(consistency, run, sm=None):
             "path": path,
             "source_type": skill.get("source_type"),
             "source_ref": skill.get("source_ref"),
+            "description": skill.get("description") or "",
+            "tags": list(skill.get("tags") or []),
             "deployed_to": list(skill.get("deployed_to") or []),
             "source_branch": row.get("source_branch"),
             "source_revision": row.get("source_revision"),
@@ -138,6 +140,8 @@ def rows(library, lineage, pins, evidence_rows, candidates):
             "pin": pin,
             "pin_matches": pin_matches,
             "deployed": lib["deployed_to"] if lib else [],
+            "description": lib["description"] if lib else "",
+            "tags": lib["tags"] if lib else [],
             "candidate": candidate_of.get(name),
             "evidence": evidence,
             "upstream_state": upstream,
@@ -148,6 +152,14 @@ def rows(library, lineage, pins, evidence_rows, candidates):
 def select(items, harness):
     """The roster rows for one harness."""
     return [item for item in items if harness in item["deployed"]]
+
+
+def search(items, terms):
+    """Rows whose name, description or tags contain every term, ignoring case."""
+    words = [term.lower() for term in terms]
+    return [item for item in items
+            if all(word in " ".join((item["package"], item.get("description") or "",
+                                     " ".join(item.get("tags") or []))).lower() for word in words)]
 
 
 def summary(items):
@@ -193,6 +205,35 @@ def evidence_brief(item):
     return " ".join(parts)
 
 
+def aligned(header, body):
+    widths = [max(len(str(row[column])) for row in [header] + body) for column in range(len(header))]
+
+    def line(row):
+        return "  ".join(str(cell).ljust(width) for cell, width in zip(row, widths)).rstrip()
+
+    return "\n".join([line(header)] + [line(row) for row in body])
+
+
+def search_table(items):
+    """Search hits: the roster columns a choice needs, plus the description that matched."""
+    header = ("PACKAGE", "STATE", "SCOPE", "LICENCE", "DEPLOYED", "EVIDENCE", "DESCRIPTION")
+    body = []
+    for item in items:
+        description = " ".join((item.get("description") or "").split())
+        if len(description) > 100:
+            description = description[:97].rstrip() + "..."
+        body.append((
+            item["package"],
+            item["state"] or "-",
+            item["scope"] or "-",
+            item["license"] or "-",
+            ",".join(HARNESS_CODES.get(harness, harness) for harness in item["deployed"]) or "-",
+            evidence_brief(item),
+            description or "-",
+        ))
+    return aligned(header, body)
+
+
 def table(items):
     """The roster as aligned text: one line per package."""
     header = ("PACKAGE", "STATE", "SCOPE", "LICENCE", "PIN", "DEPLOYED", "EVIDENCE", "CONTENT", "UPSTREAM")
@@ -213,12 +254,27 @@ def table(items):
             content,
             upstream,
         ))
-    widths = [max(len(str(row[column])) for row in [header] + body) for column in range(len(header))]
+    return aligned(header, body)
 
-    def line(row):
-        return "  ".join(str(cell).ljust(width) for cell, width in zip(row, widths)).rstrip()
 
-    return "\n".join([line(header)] + [line(row) for row in body])
+def search_table(items):
+    """Search hits: the roster columns a choice needs, plus the description that matched."""
+    header = ("PACKAGE", "STATE", "SCOPE", "LICENCE", "DEPLOYED", "EVIDENCE", "DESCRIPTION")
+    body = []
+    for item in items:
+        description = " ".join((item.get("description") or "").split())
+        if len(description) > 100:
+            description = description[:97].rstrip() + "..."
+        body.append((
+            item["package"],
+            item["state"] or "-",
+            item["scope"] or "-",
+            item["license"] or "-",
+            ",".join(HARNESS_CODES.get(harness, harness) for harness in item["deployed"]) or "-",
+            evidence_brief(item),
+            description or "-",
+        ))
+    return aligned(header, body)
 
 
 def counts_text(counts):
@@ -341,6 +397,8 @@ def main(argv=None):
         description="Derived roster of skill packages and their lineage, pins, evidence and upstream state.")
     parser.add_argument("package", nargs="?", help="answer for one package in full")
     parser.add_argument("--harness", help="only packages deployed to this harness")
+    parser.add_argument("--search", nargs="+", metavar="TERM",
+                        help="only packages whose name, description or tags contain every term")
     parser.add_argument("--provenance", type=Path, default=PROVENANCE,
                         help="personal-agent-skills provenance folder")
     parser.add_argument("--json", action="store_true", help="machine-readable output")
@@ -364,6 +422,18 @@ def main(argv=None):
         return 0
     if args.harness:
         items = select(items, args.harness)
+    if args.search:
+        total = len(items)
+        items = search(items, args.search)
+        if args.json:
+            print(json.dumps({"rows": items, "summary": summary(items)}, ensure_ascii=False, indent=1))
+        elif items:
+            print(search_table(items))
+            print()
+            print(f"{len(items)} of {total} packages match: {' '.join(args.search)}")
+        else:
+            print(f"no package matches: {' '.join(args.search)}")
+        return 0
     if args.json:
         print(json.dumps({"rows": items, "summary": summary(items)}, ensure_ascii=False, indent=1))
     else:

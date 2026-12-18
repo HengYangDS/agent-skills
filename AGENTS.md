@@ -36,7 +36,8 @@ directory its resolved path is in and `intent.toml` from the repository root.
 
 `roster.py` is read-only: it joins the Skills Manager library, lineage records
 and the evidence ledger and prints one row per package, or one package's
-details (`roster.py <name>`, `--harness`, `--json`, or `just roster *args`).
+details (`roster.py <name>`, `--harness`, `--search TERM...` over name,
+description and tags, `--json`, or `just roster *args`).
 The ledger's `revision` is the package's `content_hash`, not `source_revision`;
 a Manager check advances `source_revision` without changing content.
 
