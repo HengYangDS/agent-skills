@@ -40,13 +40,13 @@ exceptions were added or removed, and what was deployed.
   `pdf` the existing record under that name described a retired package; a
   dated note `library_package_20261219` says so.
 
-## Exceptions (`intent.toml`, now 27)
+## Exceptions (`intent.toml`, now 28)
 
 Removed: `improve-skill`/codex. Its reason said Codex is served by the
 official plugin-eval plugin, but `codex plugin list` on 2026-12-19 shows
 `plugin-eval@openai-api-curated` not installed. It was deployed to codex.
 
-Added, all with the evidence in each reason:
+Added, 15 in all, with the evidence in each reason:
 
 - `elsewhere` on claude_code and codex for `docx`, `pptx`, `xlsx`, `pdf`
   (Claude Code's bundled anthropic-skills; Codex's enabled documents,
@@ -79,7 +79,7 @@ Dry-run first for each harness; no name collided on any harness.
 ## Result
 
 ```text
-managed: claude_code, codex, hermes (default symmetric); exceptions recorded: 27
+managed: claude_code, codex, hermes (default symmetric); exceptions recorded: 28
 evaluated: 206 packages (portable 195, bound 11); conform 206; missing 0 pairs; unexpected 0 pairs; unmanaged 0 pairs
 not evaluated: candidate 17, no scope 1, bound without scope_harness 0, bound to an unmanaged harness 0, outside library 175
 ```
@@ -88,7 +88,9 @@ not evaluated: candidate 17, no scope 1, bound without scope_harness 0, bound to
 open candidate with no deployment. Daily check on 3.9: new 0, accepted 8,
 exit 0. Tests: 102 pass in `tools/`; 23 pass in personal-agent-skills.
 
-No code changed in this batch, so no independent code review was run.
+No code changed in this batch, so no independent code review was run. The
+commit message of `2efcf13` says 14 exceptions were added; the count is 15
+(the `differential-review`/codex block was added after the first count).
 
 ## Not done or unproved
 
