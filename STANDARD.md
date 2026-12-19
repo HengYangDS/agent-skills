@@ -71,6 +71,15 @@ harness.
      do not silently keep such edits.
 4. `~/.agents/skills` is shared by several harnesses and tools; it is never
    treated as one harness's target.
+5. An upstream update enters the library once the package's latest upstream
+   change is older than the host's release age
+   (`mise settings get minimum_release_age`), the age the owner set for every
+   tool update; until then it waits. A local source is not aged here: it is
+   the owner's own package, which the age exempts, or one that its installer
+   already brought in under the age. After an update, the package's ledger
+   rows bind to the new content hash: a pending row stays pending, and a
+   judged row returns to pending until a real task passes again at the new
+   content.
 
 ## Acceptance
 

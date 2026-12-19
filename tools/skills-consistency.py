@@ -360,10 +360,14 @@ def read_evidence(path=EVIDENCE):
 
 
 def read_updates(run, db_path):
-    """The Manager's upstream check, with the remote revision from its own database."""
+    """The Manager's upstream check, with the remote revision from its own database.
+
+    A local source has no remote revision; its source type stands in, so the finding names it.
+    """
     checked = json.loads(run([SM, "--json", "skills", "check", "--all"], UPDATE_TIMEOUT))
     revisions = {name: row["remote_revision"] for name, row in read_db_skills(db_path).items()}
-    return [(c["name"], c.get("update_status"), revisions.get(c["name"]), c.get("last_check_error"))
+    return [(c["name"], c.get("update_status"), revisions.get(c["name"]) or c.get("source_type"),
+             c.get("last_check_error"))
             for c in checked if not c.get("skipped")]
 
 
@@ -508,14 +512,21 @@ def findings(state, config, today=None):
     return out
 
 
-def judge(found, accepted):
-    """Split findings into new and accepted; list accepted entries no longer seen."""
+def judge(found, accepted, library=()):
+    """Split findings into new and accepted; list accepted entries no longer seen.
+
+    An `update:<name>@*` entry accepts every revision of the library packages its name matches,
+    so on a day with no update it is idle, not gone; it is unseen only when no library name matches.
+    """
     keys = [f"{kind}:{key}" for kind, key, _ in found]
     matched = lambda pattern: [k for k in keys if fnmatch.fnmatchcase(k, pattern)]
+    standing = lambda pattern: (pattern.startswith("update:") and pattern.endswith("@*")
+                                and any(fnmatch.fnmatchcase(name, pattern[len("update:"):-2]) for name in library))
     accepted_keys = {k for entry in accepted for k in matched(entry["finding"])}
     new = [f for f, k in zip(found, keys) if k not in accepted_keys]
     old = [f for f, k in zip(found, keys) if k in accepted_keys]
-    unseen = [entry["finding"] for entry in accepted if not matched(entry["finding"])]
+    unseen = [entry["finding"] for entry in accepted
+              if not matched(entry["finding"]) and not standing(entry["finding"])]
     return new, old, unseen
 
 
@@ -544,7 +555,7 @@ def main(argv):
         print(f"技能一致性：读不到 Skills Manager：{error}", file=sys.stderr)
         return 1
     found = findings(state, config)
-    new, old, unseen = judge(found, config.get("accepted", []))
+    new, old, unseen = judge(found, config.get("accepted", []), state.get("library") or {})
     if state["errors"]:
         unseen = []  # a source that was not read cannot show an accepted finding is gone
     elif args.no_updates:
