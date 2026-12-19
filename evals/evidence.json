@@ -3804,8 +3804,14 @@
       "package": "screenshot",
       "harness": "codex",
       "revision": "54222b23d4ecdab7690b3692abae9f273ccdaf0849cd25d611c50941cd06d931",
-      "state": "pending",
-      "since": "2026-12-18"
+      "state": "passed",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "evidence": [
+        "skills-audit/l2-20261219-codex-screenshot/results/screenshot__codex.json",
+        "skills-audit/l2-20261219-codex-screenshot/results/screenshot__codex-full.json"
+      ],
+      "note": "on 2026-12-19 the standard workspace-write run (approvals never) selected the skill but the codex sandbox blocked screencapture (the skill's ensure_macos_permissions.sh reported the sandbox and the run wrote out.md with the error and fix); the same plain request passed with the sandbox off (-s danger-full-access, 33 s, shot.png 613,277 bytes); the owner's codex config has approval_policy on-request and sandbox_mode workspace-write, so Codex asks approval for an escalated command there"
     },
     {
       "package": "screenshot",

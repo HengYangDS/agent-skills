@@ -28,7 +28,9 @@ records, fixtures, prompts and outputs are in the shared skills-audit folder
 - claude_code ran as subagents of this session (headless `claude -p` is not
   signed in on this host). codex ran `codex exec` (codex-cli 0.179.0, model
   `gpt-6.3-astra` through aigw, workspace-write sandbox, approvals never),
-  three in parallel, 900 s limit. hermes ran `hermes -z` (v1.0.6,
+  three in parallel, 900 s limit; one diagnostic rerun of `screenshot` on
+  codex ran with the sandbox off, noted under Results. hermes ran
+  `hermes -z` (v1.0.6,
   `claude-opus-5-5` through aigw), four in parallel, 1500 s limit.
 - When the plain request did not select the skill, the same task ran once
   more with the skill named. A pass then is recorded as passed with a `note`;
@@ -85,6 +87,22 @@ passed. The rest, row by row:
   row is now **passed with the skill named**, like `agent-swarm`; the retry
   records are in `skills-audit/l2-20261219-retry/` and
   `skills-audit/l2-20261219-perm/`.
+- `screenshot` on codex: **passed with the sandbox off**. The standard run
+  (17:46:46–17:48:08, 82.3 s; `codex exec -s workspace-write`, approvals
+  never) selected the skill on the plain request, but the codex sandbox
+  blocks screen capture: the skill's `ensure_macos_permissions.sh` printed
+  "Screen capture checks are blocked in the sandbox; rerun with escalated
+  permissions.", `screencapture -x -m -t png ./shot.png` exited 1 with
+  "could not create image from display", no TCC request for it appears in
+  the log, and the run wrote `out.md` (1,062 bytes) with the error and the
+  fix. The same plain request with the sandbox off (`-s
+danger-full-access`, 17:51:12–17:51:45, 33.0 s) loaded the skill, ran
+  `ensure_macos_permissions.sh` and `screencapture -x -m -t png
+"$PWD/shot.png"`, and wrote `shot.png` (613,277 bytes); it passed. The
+  owner's codex config has `approval_policy = "on-request"` and
+  `sandbox_mode = "workspace-write"`, so Codex asks approval for an
+  escalated command there. Results are in
+  `skills-audit/l2-20261219-codex-screenshot/`.
 - `agent-swarm`, `knowledge-base` and `query` on hermes: **passed with the
   skill named**. On the plain request Hermes did the task correctly without
   opening the skill (for `knowledge-base` it built the answer from 30 shell
@@ -281,3 +299,6 @@ Read from each harness's own counters, not converted to one unit:
 - `gh-address-comments` passed on claude_code by reporting that the fixture
   repository has no remote and no PR; the comment-fixing path itself was not
   exercised.
+- The codex pass of `screenshot` was with the sandbox off; that interactive
+  Codex would approve the escalated command under the owner's on-request
+  policy is not proved.
