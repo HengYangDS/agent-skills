@@ -2158,23 +2158,23 @@
     {
       "package": "hyperframes-registry",
       "harness": "claude_code",
-      "revision": "34b1beca0c1be12690621d1655e2af7660b0cb25084e2e08a4aa8462bfc22e3e",
+      "revision": "e3764598156414d74b1101f77c5397e9a79d151035d887a52c2e7b8a3e3ed056",
       "state": "pending",
-      "since": "2026-12-18"
+      "since": "2026-12-19"
     },
     {
       "package": "hyperframes-registry",
       "harness": "codex",
-      "revision": "34b1beca0c1be12690621d1655e2af7660b0cb25084e2e08a4aa8462bfc22e3e",
+      "revision": "e3764598156414d74b1101f77c5397e9a79d151035d887a52c2e7b8a3e3ed056",
       "state": "pending",
-      "since": "2026-12-18"
+      "since": "2026-12-19"
     },
     {
       "package": "hyperframes-registry",
       "harness": "hermes",
-      "revision": "34b1beca0c1be12690621d1655e2af7660b0cb25084e2e08a4aa8462bfc22e3e",
+      "revision": "e3764598156414d74b1101f77c5397e9a79d151035d887a52c2e7b8a3e3ed056",
       "state": "pending",
-      "since": "2026-12-18"
+      "since": "2026-12-19"
     },
     {
       "package": "i-have-adhd",
@@ -3630,27 +3630,29 @@
     {
       "package": "reverse-engineer-anything",
       "harness": "claude_code",
-      "revision": "152543b181019ac5e13d6af9e91610c9b06398d05f4c28e4079dacbea770f791",
+      "revision": "acf9a99e12d2b393d5c6261c556e0e067db2a15038e66c0749fcde35a28d5b2d",
       "state": "pending",
-      "since": "2026-12-18"
+      "since": "2026-12-19"
     },
     {
       "package": "reverse-engineer-anything",
       "harness": "codex",
-      "revision": "152543b181019ac5e13d6af9e91610c9b06398d05f4c28e4079dacbea770f791",
+      "revision": "acf9a99e12d2b393d5c6261c556e0e067db2a15038e66c0749fcde35a28d5b2d",
       "state": "pending",
-      "since": "2026-12-18"
+      "since": "2026-12-19"
     },
     {
       "package": "reverse-engineer-anything",
       "harness": "hermes",
-      "revision": "152543b181019ac5e13d6af9e91610c9b06398d05f4c28e4079dacbea770f791",
+      "revision": "acf9a99e12d2b393d5c6261c556e0e067db2a15038e66c0749fcde35a28d5b2d",
       "state": "passed",
       "since": "2026-12-19",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/reverse-engineer-anything__hermes.json"
-      ]
+        "skills-audit/l2-20261219/results/reverse-engineer-anything__hermes.json",
+        "skills-audit/l2-20261219-update/results/reverse-engineer-anything__hermes.json"
+      ],
+      "note": "passed at the earlier content on 2026-12-19 and again after the update to rea 7.2.0"
     },
     {
       "package": "review-animations",

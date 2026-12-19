@@ -108,9 +108,12 @@ class Journey(unittest.TestCase):
         self.assertEqual(unseen, ["extra_link:codex:x"])
 
     def test_standing_update_entry_is_idle_while_its_package_is_in_the_library(self):
-        accepted = [{"finding": "update:hindsight-*@*", "reason": "r"}, {"finding": "update:gh@2f28d66fec47", "reason": "r"}]
-        self.assertEqual(check.judge([], accepted, {"hindsight-setup": {}, "gh": {}})[2], ["update:gh@2f28d66fec47"])
-        self.assertEqual(check.judge([], accepted, {"gh": {}})[2], ["update:hindsight-*@*", "update:gh@2f28d66fec47"])
+        accepted = [{"finding": "update:hindsight-*@*", "reason": "r"}, {"finding": "update:gh@2f28d66fec47", "reason": "r"},
+                    {"finding": "extra_link:*@*", "reason": "r"}]
+        self.assertEqual(check.judge([], accepted, {"hindsight-setup": {}, "gh": {}})[2],
+                         ["update:gh@2f28d66fec47", "extra_link:*@*"])
+        self.assertEqual(check.judge([], accepted, {"gh": {}})[2],
+                         ["update:hindsight-*@*", "update:gh@2f28d66fec47", "extra_link:*@*"])
 
 
 class Reading(unittest.TestCase):
@@ -211,14 +214,17 @@ class Parsers(unittest.TestCase):
                          " source_revision, remote_revision, update_status)")
             conn.execute("insert into skills values ('gh', '/x/gh', 'h', null, 'r1', 'r1', 'up_to_date')")
             conn.execute("insert into skills values ('rea', '/x/rea', 'h', null, null, null, 'up_to_date')")
+            conn.execute("insert into skills values ('new', '/x/new', 'h', null, null, null, 'up_to_date')")
             conn.commit()
             conn.close()
             rows = [{"name": "gh", "update_status": "update_available"},
                     {"name": "rea", "update_status": "update_available", "source_type": "local"},
+                    {"name": "new", "update_status": "update_available", "source_type": "git"},
                     {"name": "x", "update_status": "up_to_date", "skipped": True}]
             run = lambda cmd, timeout=None, env=None: json.dumps(rows)
             self.assertEqual(check.read_updates(run, str(db)), [("gh", "update_available", "r1", None),
-                                                                ("rea", "update_available", "local", None)])
+                                                                ("rea", "update_available", "local", None),
+                                                                ("new", "update_available", None, None)])
 
 
 class NativeCatalog(unittest.TestCase):

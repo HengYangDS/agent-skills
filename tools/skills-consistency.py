@@ -362,11 +362,12 @@ def read_evidence(path=EVIDENCE):
 def read_updates(run, db_path):
     """The Manager's upstream check, with the remote revision from its own database.
 
-    A local source has no remote revision; its source type stands in, so the finding names it.
+    A local source has no remote revision; `local` stands in, so the finding names it.
     """
     checked = json.loads(run([SM, "--json", "skills", "check", "--all"], UPDATE_TIMEOUT))
     revisions = {name: row["remote_revision"] for name, row in read_db_skills(db_path).items()}
-    return [(c["name"], c.get("update_status"), revisions.get(c["name"]) or c.get("source_type"),
+    return [(c["name"], c.get("update_status"),
+             revisions.get(c["name"]) or ("local" if c.get("source_type") == "local" else None),
              c.get("last_check_error"))
             for c in checked if not c.get("skipped")]
 
