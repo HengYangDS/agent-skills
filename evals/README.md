@@ -16,9 +16,14 @@ library packages that are not deployed.
 - `rows[]`: `package` (Manager skill name), `harness` (one of `claude_code`,
   `codex`, `hermes`), `revision` (the Manager's `content_hash` of
   the package content the row was recorded for), `state` (`pending`, `passed`
-  or `failed`), `since` (date the row was recorded). Rows of the packages that
-  were admitted, or joined the library, after the last review also carry
-  `layer` (`L2`) and `due` (the date the review is due).
+  or `failed`), `since` (date the row was recorded or judged). Rows of the
+  packages that were admitted, or joined the library, after the last review
+  also carry `layer` (`L2`), and `due` (the date the review is due) until they
+  are judged. A judged L2 row carries `evidence`, the run record or records in
+  the shared skills-audit folder; a `failed` row also carries `reason`, and a
+  row that passed only once the skill was named carries `note`. A row whose
+  run was blocked by host setup stays `pending` with `evidence` and a `note`
+  naming the block.
 - `candidates[]`: `package`, `by` (date by which a decision is due),
   `conclusion` (`null` while open, otherwise the decision), `note` (why the
   package is kept but not deployed).

@@ -91,7 +91,7 @@ session uninstalls the formula.
 - Running sessions pick the server up only when they reconnect: Hermes says
   open sessions reconcile automatically; Claude Code and Codex need a new
   session.
-- The skill's own setup text still recommends `npx -y
-  chrome-devtools-mcp@latest`; it is a publisher package and is not edited
-  here. With the server registered, its "if the tools are available" path
-  applies.
+- The skill's own setup text still recommends
+  `npx -y chrome-devtools-mcp@latest`; it is a publisher package and is not
+  edited here. With the server registered, its "if the tools are available"
+  path applies.
