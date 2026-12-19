@@ -3811,14 +3811,15 @@
       "package": "screenshot",
       "harness": "hermes",
       "revision": "54222b23d4ecdab7690b3692abae9f273ccdaf0849cd25d611c50941cd06d931",
-      "state": "pending",
+      "state": "passed",
       "since": "2026-12-19",
       "layer": "L2",
-      "due": "2026-12-24",
-      "note": "run 2026-12-19, blocked by host setup: macOS Screen Recording is not granted to the process Hermes runs under, so screencapture exits 1 with \"could not create image from display\" (plain request and skill named); the skill reported the permission and the fix as its task allows; the capture itself is unproved on Hermes until the permission is granted",
+      "note": "blocked earlier on 2026-12-19: macOS Screen Recording was not granted to osascript, the responsible process of the Hermes terminal, so screencapture exited 1; after the owner granted it, the plain request did not select the skill (it ran screencapture itself and wrote shot.png), and the task passed when the skill was named (skill loaded, scripts/take_screenshot.py, shot.png 832,587 bytes)",
       "evidence": [
         "skills-audit/l2-20261219/results/screenshot__hermes.json",
-        "skills-audit/l2-20261219/results/screenshot__hermes-explicit.json"
+        "skills-audit/l2-20261219-retry/results/screenshot__hermes.json",
+        "skills-audit/l2-20261219-perm/results/screenshot__hermes.json",
+        "skills-audit/l2-20261219-perm/results/screenshot__hermes-explicit.json"
       ]
     },
     {

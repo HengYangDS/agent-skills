@@ -74,8 +74,17 @@ passed. The rest, row by row:
   host setting, not a package defect. Rerun on the same day at 15:57–15:59:
   the skill was again not selected on the plain request, `screencapture -x`
   again exited 1 with `could not create image from display`, and the run
-  wrote `out.md` (792 bytes) with the error and the fix. The row stays
-  pending; the retry record is in `skills-audit/l2-20261219-retry/`.
+  wrote `out.md` (792 bytes) with the error and the fix. Later the owner
+  granted Screen Recording to `/usr/bin/osascript`, the responsible process
+  the 15:59:40 TCC log named (`subject=/usr/bin/osascript`, `authValue=0`);
+  the rerun at 17:28:59–17:30:20 then captured the display.
+  On the plain request Hermes was again not selected the skill and ran
+  `screencapture -x -t png shot.png` itself (`shot.png` 945,344 bytes, a
+  3456×2234 PNG); with the skill named at 17:31:10–17:33:10 Hermes loaded it
+  and ran its `scripts/take_screenshot.py` (`shot.png` 832,587 bytes). The
+  row is now **passed with the skill named**, like `agent-swarm`; the retry
+  records are in `skills-audit/l2-20261219-retry/` and
+  `skills-audit/l2-20261219-perm/`.
 - `agent-swarm`, `knowledge-base` and `query` on hermes: **passed with the
   skill named**. On the plain request Hermes did the task correctly without
   opening the skill (for `knowledge-base` it built the answer from 30 shell
