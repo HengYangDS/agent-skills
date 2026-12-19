@@ -232,6 +232,20 @@ kind = "elsewhere"
 reason = "the enabled codex-security plugin (installed, enabled, b81fd9eb in `codex plugin list`, 2026-12-19) has security-diff-scan for the same job: a security review of a pull request, commit, branch diff or working-tree patch"
 since = "2026-12-19"
 
+[[exception]]
+package = "agentic-actions-auditor"
+harness = "codex"
+kind = "acceptance_failed"
+reason = "real-task acceptance failed on codex on 2026-12-19: the Codex model refused the audit on the plain request, with the skill named, and with repository ownership stated; the same task passed on claude_code and hermes (records/2026-12-19-l2-acceptance.md, ledger evidence skills-audit/l2-20261219/results/agentic-actions-auditor__codex.json); the pair was undeployed from codex the same day"
+since = "2026-12-19"
+
+[[exception]]
+package = "promptfoo-redteam-setup"
+harness = "codex"
+kind = "acceptance_failed"
+reason = "real-task acceptance failed on codex on 2026-12-19: the Codex model refused the red-team scan on the plain request and with the skill named; the same task passed on claude_code and hermes (records/2026-12-19-l2-acceptance.md, ledger evidence skills-audit/l2-20261219/results/promptfoo-redteam-setup__codex.json); the pair was undeployed from codex the same day"
+since = "2026-12-19"
+
 # Pins: a package whose source is pinned to a tag at this commit.
 # tools/skills-consistency.py reports pin_drift when the Manager holds another
 # branch or revision, or the remote tag moved. The 32 entries pinned in the

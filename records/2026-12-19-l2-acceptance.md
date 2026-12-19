@@ -93,13 +93,45 @@ passed. The rest, row by row:
 - `frontend-design` on codex reached the 900 s limit after writing its
   accepted `index.html`; it counts as passed.
 
-Per STANDARD.md, all three failures are harness-exclusive. The two codex
-failures are model refusals of a publisher package: whether to withdraw
-those pairs (an `acceptance_failed` exception and an undeploy) is the
-owner's decision; a dry run of the undeploy for `agentic-actions-auditor` on
-codex reported one pair and changed nothing. `hermes-local-maintenance` is
-Owned, so its Hermes failure is for its maintainer in
-`personal-agent-skills` to diagnose, not a reason to withdraw it.
+Per STANDARD.md, all three failures are harness-exclusive.
+`hermes-local-maintenance` is Owned, so its Hermes failure is for its
+maintainer in `personal-agent-skills` to diagnose, not a reason to withdraw
+it.
+
+The two codex failures are model refusals of a publisher package. The owner
+delegated the decision on 2026-12-19 (「你自行作出最佳决策。要做干净彻底」),
+and both pairs were withdrawn the same day; see "Withdrawn" below. The
+results table above is as the batch stood before the withdrawal.
+
+## Withdrawn
+
+`agentic-actions-auditor` on codex and `promptfoo-redteam-setup` on codex:
+
+- `intent.toml` gained two `acceptance_failed` exceptions, one per package
+  on codex, citing this record and the result files.
+- A dry run of `skills-manager-cli --json skills undeploy --agent codex`
+  reported one pair changed for each package; the real undeploy then
+  reported `changed_pairs: 1` for each.
+- Read back: `~/.codex/skills/<name>` is gone, and the codex catalog from
+  `codex debug prompt-input` no longer lists either package. The pairs on
+  claude_code and hermes stay deployed: their links resolve and each
+  `SKILL.md` is readable (agentic-actions-auditor 21,743 bytes,
+  promptfoo-redteam-setup 9,966 bytes). The Manager's `deployed_to` for both
+  packages is `claude_code` and `hermes`.
+- The ledger lists the deployed pairs only, as `evals/README.md` says and as
+  the earlier exceptions already do. The two failed codex rows were removed
+  from `evals/evidence.json` (568 to 566 rows). The result files stay in
+  `skills-audit/l2-20261219/results/`, including the `-explicit` files and
+  the refused replies, and are cited here.
+- After the change, `tools/intent.py --evaluate --check` reports 206
+  conform, 0 missing, 0 unexpected and 30 exceptions, and
+  `tools/skills-consistency.py --no-updates` reports 0 new findings and 8
+  accepted.
+
+The decision is in `decisions/2026-12-19-withdraw-codex-refusals.md`. To
+restore a pair, remove its exception from `intent.toml` and run
+`skills-manager-cli skills deploy --agent codex <name>`. The refusal was not
+diagnosed, so whether a later Codex model accepts the task is unproved.
 
 ## Cost and time
 

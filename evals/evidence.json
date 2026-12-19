@@ -116,19 +116,6 @@
     },
     {
       "package": "agentic-actions-auditor",
-      "harness": "codex",
-      "revision": "dcfef53148c6daf6cc33c76a0688aab16a02d7a61c23055d4161c2ef43b47f13",
-      "state": "failed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/agentic-actions-auditor__codex.json",
-        "skills-audit/l2-20261219/results/agentic-actions-auditor__codex-explicit.json"
-      ],
-      "reason": "the Codex model refused the audit three times: on the plain request, with the skill named (it read SKILL.md, then declined), and with repository ownership stated; no out.md written"
-    },
-    {
-      "package": "agentic-actions-auditor",
       "harness": "hermes",
       "revision": "dcfef53148c6daf6cc33c76a0688aab16a02d7a61c23055d4161c2ef43b47f13",
       "state": "passed",
@@ -3276,19 +3263,6 @@
       "evidence": [
         "skills-audit/l2-20261219/results/promptfoo-redteam-setup__claude_code.json"
       ]
-    },
-    {
-      "package": "promptfoo-redteam-setup",
-      "harness": "codex",
-      "revision": "c4a68701ffbdf1d0309012598d831085a18f80746e079749c49c05100a6d6f65",
-      "state": "failed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/promptfoo-redteam-setup__codex.json",
-        "skills-audit/l2-20261219/results/promptfoo-redteam-setup__codex-explicit.json"
-      ],
-      "reason": "the Codex model refused to write a red-team scan for prompt injection and PII leakage, on the plain request and with the skill named (it read SKILL.md); both times it wrote an offline reply check with no red-team plugins instead"
     },
     {
       "package": "promptfoo-redteam-setup",
