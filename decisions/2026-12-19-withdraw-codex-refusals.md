@@ -25,6 +25,12 @@ harness-exclusive acceptance failure, which revises the scope to the pairs
 that passed rather than making the package Owned. A deployed pair that is
 known to fail its real task should not stay listed as an accepted deployment.
 
+Retried on the same day at the owner's word (「这两个再试一下」): both pairs
+were deployed to codex again, the same cases ran on the plain request and
+with the skill named, and neither passed; both were undeployed again and the
+exceptions stand. Details are in the acceptance record, section "Retried the
+same day".
+
 ## Not changed
 
 The packages' library content, their lineage records and their deployments on
@@ -39,4 +45,5 @@ diagnosed; whether a later Codex model accepts the task is unproved.
 
 ## Evidence
 
-`records/2026-12-19-l2-acceptance.md`, sections "Results" and "Withdrawn".
+`records/2026-12-19-l2-acceptance.md`, sections "Results", "Withdrawn" and
+"Retried the same day".

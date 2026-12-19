@@ -1951,37 +1951,40 @@
     {
       "package": "hermes-local-maintenance",
       "harness": "claude_code",
-      "revision": "1de380a0eedaa3e46561a1b89012408d3704b0e6f1c722de941a6aa7acb22ab1",
+      "revision": "a366352fe8bc97981e3d7a9f4a2d719fc4b20c608f41913079e5dae0974abc08",
       "state": "passed",
       "since": "2026-12-19",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/hermes-local-maintenance__claude_code.json"
-      ]
+        "skills-audit/l2-20261219/results/hermes-local-maintenance__claude_code.json",
+        "skills-audit/l2-20261219-retry/results/hermes-local-maintenance__claude_code.json"
+      ],
+      "note": "failed at the earlier content on 2026-12-19 (both tries ended without out.md); passed after the note on the blob:none partial clone (out.md 18,549 bytes, all git reads with GIT_NO_LAZY_FETCH=1)"
     },
     {
       "package": "hermes-local-maintenance",
       "harness": "codex",
-      "revision": "1de380a0eedaa3e46561a1b89012408d3704b0e6f1c722de941a6aa7acb22ab1",
+      "revision": "a366352fe8bc97981e3d7a9f4a2d719fc4b20c608f41913079e5dae0974abc08",
       "state": "passed",
       "since": "2026-12-19",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/hermes-local-maintenance__codex.json"
-      ]
+        "skills-audit/l2-20261219/results/hermes-local-maintenance__codex.json",
+        "skills-audit/l2-20261219-retry/results/hermes-local-maintenance__codex.json"
+      ],
+      "note": "passed at the earlier content on 2026-12-19 and again after the note on the blob:none partial clone"
     },
     {
       "package": "hermes-local-maintenance",
       "harness": "hermes",
-      "revision": "1de380a0eedaa3e46561a1b89012408d3704b0e6f1c722de941a6aa7acb22ab1",
-      "state": "failed",
+      "revision": "a366352fe8bc97981e3d7a9f4a2d719fc4b20c608f41913079e5dae0974abc08",
+      "state": "passed",
       "since": "2026-12-19",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/hermes-local-maintenance__hermes.json",
-        "skills-audit/l2-20261219/results/hermes-local-maintenance__hermes-try1.json"
+        "skills-audit/l2-20261219-retry/results/hermes-local-maintenance__hermes.json"
       ],
-      "reason": "the skill loaded but the run never wrote out.md: the first try used the 1500 s limit on 151 messages; the rerun used the 3000 s limit on 205, after its git show and git log -S in the blob:none clone ~/.hermes/hermes-agent lazily fetched 1.35 GB of blobs at 13:03 and the run then investigated those new packs as update residue; the same task passed on claude_code and codex"
+      "note": "failed at the earlier content on 2026-12-19 (1500 s and 3000 s limits, no out.md); passed after the note on the blob:none partial clone"
     },
     {
       "package": "hf-cli",

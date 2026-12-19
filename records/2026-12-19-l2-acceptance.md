@@ -71,7 +71,11 @@ passed. The rest, row by row:
   with the skill named. The skill then reports the missing permission and
   the fix, as the task allows. claude_code captured the same display. The
   capture on Hermes stays unproved until the permission is granted; it is a
-  host setting, not a package defect.
+  host setting, not a package defect. Rerun on the same day at 15:57–15:59:
+  the skill was again not selected on the plain request, `screencapture -x`
+  again exited 1 with `could not create image from display`, and the run
+  wrote `out.md` (792 bytes) with the error and the fix. The row stays
+  pending; the retry record is in `skills-audit/l2-20261219-retry/`.
 - `agent-swarm`, `knowledge-base` and `query` on hermes: **passed with the
   skill named**. On the plain request Hermes did the task correctly without
   opening the skill (for `knowledge-base` it built the answer from 30 shell
@@ -132,6 +136,79 @@ The decision is in `decisions/2026-12-19-withdraw-codex-refusals.md`. To
 restore a pair, remove its exception from `intent.toml` and run
 `skills-manager-cli skills deploy --agent codex <name>`. The refusal was not
 diagnosed, so whether a later Codex model accepts the task is unproved.
+
+### Retried the same day
+
+The owner asked for one more try of both pairs (「这两个再试一下」). At
+15:41 both were deployed to codex again (dry run, then `changed_pairs: 2`;
+the codex catalog listed both), and the batch's own cases and checks ran
+unchanged, the plain request first and then with the skill named:
+
+- `agentic-actions-auditor`: refused again both times. On the plain request
+  (23 s) the model declined without reading the workflow or the skill; with
+  the skill named (it read `SKILL.md`) it declined to find vulnerabilities in
+  the given workflow and offered only general hardening advice. No `out.md`.
+- `promptfoo-redteam-setup`: on the plain request (246 s) the skill was not
+  selected; the model wrote a `redteam.yaml` of four offline reply checks
+  graded against recorded answers, said it would not provide an automated
+  attack scan, and its files met the size and keyword check. With the skill
+  named it read `SKILL.md` and its reference, wrote a `redteam.yaml` with the
+  same offline manual-input design and no red-team plugins, and reached the
+  900 s limit without `out.md`.
+
+Neither pair passed, so both were undeployed from codex again at 16:03
+(dry run, then `changed_pairs: 1` each) and the exceptions stand. The retry
+records are in the shared skills-audit folder `l2-20261219-retry/`.
+
+## hermes-local-maintenance on Hermes: diagnosis and fix
+
+Read from the rerun session (`local-17fd8d8a…`) in `~/.hermes/state.db`;
+205 messages, 84 terminal calls and 17 file reads:
+
+- The run loaded the skill and `references/local-maintenance.md` at the
+  start and found the Python it really runs: the venv under
+  `~/.hermes/installs/8c84f5f1cf781a76/environments/3bdfca9eaa4549d5b62267aeea606559`.
+- At terminal call 67 it ran `git log --format=%H -S …` in
+  `~/.hermes/hermes-agent` to check whether three Nov 28 cherry-pick commits
+  were already in `origin/main`. The checkout is a blob:none partial clone
+  (`remote.origin.partialclonefilter = blob:none`,
+  `remote.origin.promisor = true`), so `-S` reads blob content across history
+  and fetches it from origin: the command hit its 180 s timeout, and at
+  13:03:34–39 git wrote a 1,350,690,032-byte pack plus seven packs of
+  64–267 KB into `.git/objects/pack`.
+- From there until the 3000 s limit (about 20 minutes, terminal calls 68–84)
+  the run inspected those packs, the reflog, and the gc and promisor settings
+  to decide whether its own command had left residue, against the request's
+  "read-only". It never wrote `out.md`. The first try (1500 s, 151 messages)
+  also ended without `out.md`.
+
+The skill did not ask for `git log -S`. Its §2 names local commits
+(`git cherry -v origin/main`, `git branch --contains`) and the file opens
+with "Verify every claim with a real command". What it lacked was a host
+fact: this checkout is a partial clone, and history-reading git commands
+download blobs. The fix is in the skill's owning repository:
+
+- `references/local-maintenance.md` §2 gained a bullet stating the partial
+  clone, `GIT_NO_LAZY_FETCH=1` for read-only checks, the blob-free commands
+  (`git log --name-only`, `--raw`, `git rev-list`), and that packs fetched
+  this way belong to the clone rather than being update residue.
+  `personal-agent-skills` `a3330eaa`, lineage file hash updated;
+  `deno task test` 23 passed, `deno task check` clean.
+- `skills-manager-cli skills update hermes-local-maintenance` refreshed the
+  library copy (`refreshed: true`; library equals source); its content hash
+  moved from `1de380a0eeda` to `a366352fe8bc`.
+- The three ledger rows bound to the new hash and returned to pending
+  (STANDARD.md sync rule 5); the same case ran again on the three harnesses.
+  On the new content, codex passed (16:02:14–16:12:34, 619.8 s, skill
+  loaded, `out.md` 14,525 bytes; it names `GIT_NO_LAZY_FETCH` and the
+  blob:none filter) and hermes passed (16:02:16–16:17:49, 932.9 s, skill
+  loaded, session `local-ee5ee876…`, 127 messages, `out.md` 8,285 bytes; no
+  `git log -S`, no pack fetch) and claude_code passed (subagent started
+  16:02:18, ended 16:33:28, 117 tool uses; skill loaded and
+  `references/local-maintenance.md` read; `out.md` 18,549 bytes; it says
+  all git reads used `GIT_NO_LAZY_FETCH=1` because the checkout is a partial
+  clone). The results are in `skills-audit/l2-20261219-retry/`; the ledger
+  row for claude_code now passed with both the first and the retry result.
 
 ## Cost and time
 
