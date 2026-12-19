@@ -87,7 +87,7 @@ passed. The rest, row by row:
   row is now **passed with the skill named**, like `agent-swarm`; the retry
   records are in `skills-audit/l2-20261219-retry/` and
   `skills-audit/l2-20261219-perm/`.
-- `screenshot` on codex: **passed with the sandbox off**. The standard run
+- `screenshot` on codex: **pending**, with a note. The standard run
   (17:46:46–17:48:08, 82.3 s; `codex exec -s workspace-write`, approvals
   never) selected the skill on the plain request, but the codex sandbox
   blocks screen capture: the skill's `ensure_macos_permissions.sh` printed
@@ -98,9 +98,10 @@ passed. The rest, row by row:
   fix. The same plain request with the sandbox off (`-s
 danger-full-access`, 17:51:12–17:51:45, 33.0 s) loaded the skill, ran
   `ensure_macos_permissions.sh` and `screencapture -x -m -t png
-"$PWD/shot.png"`, and wrote `shot.png` (613,277 bytes); it passed. The
-  owner's codex config has `approval_policy = "on-request"` and
-  `sandbox_mode = "workspace-write"`, so Codex asks approval for an
+"$PWD/shot.png"`, and wrote `shot.png` (613,277 bytes); it passed. That is
+  a diagnostic outside the L2 protocol, so the row stays pending, blocked by
+  host setup. The owner's codex config has `approval_policy = "on-request"`
+  and `sandbox_mode = "workspace-write"`, so Codex asks approval for an
   escalated command there. Results are in
   `skills-audit/l2-20261219-codex-screenshot/`.
 - `agent-swarm`, `knowledge-base` and `query` on hermes: **passed with the

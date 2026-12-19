@@ -3804,14 +3804,13 @@
       "package": "screenshot",
       "harness": "codex",
       "revision": "54222b23d4ecdab7690b3692abae9f273ccdaf0849cd25d611c50941cd06d931",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
+      "state": "pending",
+      "since": "2026-12-18",
       "evidence": [
         "skills-audit/l2-20261219-codex-screenshot/results/screenshot__codex.json",
         "skills-audit/l2-20261219-codex-screenshot/results/screenshot__codex-full.json"
       ],
-      "note": "on 2026-12-19 the standard workspace-write run (approvals never) selected the skill but the codex sandbox blocked screencapture (the skill's ensure_macos_permissions.sh reported the sandbox and the run wrote out.md with the error and fix); the same plain request passed with the sandbox off (-s danger-full-access, 33 s, shot.png 613,277 bytes); the owner's codex config has approval_policy on-request and sandbox_mode workspace-write, so Codex asks approval for an escalated command there"
+      "note": "run 2026-12-19, blocked by host setup: under the standard L2 protocol (codex exec -s workspace-write, approvals never) the skill was selected but the codex sandbox blocked screencapture (ensure_macos_permissions.sh reported the sandbox; screencapture exited 1 with \"could not create image from display\"; out.md was written with the error and the fix); a diagnostic rerun with the sandbox off (-s danger-full-access) passed (shot.png 613,277 bytes), so the capture itself is unproved under the standard protocol until the sandbox question is resolved"
     },
     {
       "package": "screenshot",
