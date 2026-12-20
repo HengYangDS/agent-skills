@@ -143,6 +143,26 @@ All three reached the references through the Manager links. The rows are
 `passed` at `e0833381…`, `since` 2026-12-20, with the 2026-12-19 evidence
 kept and the new result appended.
 
+### What `skills update` does with the added files
+
+Tested on an isolated copy at 20:57–21:00, with the real library and
+database untouched: the library (without `cache/`) was copied into a temporary
+`HOME`, the copy's `source_revision` was set to the parent commit
+`9aa2cfc87af4…` so an update was pending, and `skills update cli-anything
+--json` ran twice under `HOME=<copy>`. Both runs returned
+`update_status: update_available`, `refreshed: false`, `error: null` and
+`held_back_removals: ["library: references/", "library: scripts/preview_bundle.py",
+"library: scripts/repl_skin.py", "library: scripts/skill_generator.py",
+"library: scripts/templates/"]`. All 24 files stayed in place with unchanged
+mtimes (`SKILL.md` 19:33:28, `references/HARNESS.md` 19:37:16); the copy's
+`source_revision` moved to `34f51953…`, its `content_hash` stayed
+`e0833381…`, and its `update_status` stayed `update_available`. So the Manager
+holds back the removals and does not refresh, rather than deleting the 19
+files; it also does not apply changes to the 5 source files while they exist.
+In the real library `source_revision` is `34f51953…`, the current tip of
+upstream `main` (`skills check` reports `up_to_date`), so nothing is pending
+today.
+
 ## Ledger and checks
 
 - `evals/evidence.json` has 569 rows: the three `cli-anything` rows are
@@ -155,8 +175,9 @@ kept and the new result appended.
 
 ## Not proved
 
-- That a later `skills update cli-anything` keeps the 19 files added to the
-  library directory outside the source subpath; untested.
+- Whether a held-back update can be resolved once upstream changes the
+  subpath (by removing the 19 added files and updating again, or otherwise);
+  not tested and not needed while upstream `main` stays at `34f51953…`.
 - That Codex lists the linked skill in its own catalog; `codex` has no
   skill-list command here.
 - Where the `cli-anything` CLI binary comes from and whether it runs.
