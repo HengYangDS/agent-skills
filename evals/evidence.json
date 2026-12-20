@@ -5131,6 +5131,33 @@
       ]
     },
     {
+      "package": "rust-anything",
+      "harness": "claude_code",
+      "revision": "a967a9c5166a7a3452f6a69cab0ef32b3ef6e574a3a864c48c8881ae20c20c34",
+      "state": "pending",
+      "since": "2026-12-20",
+      "layer": "L2",
+      "due": "2026-12-26"
+    },
+    {
+      "package": "rust-anything",
+      "harness": "codex",
+      "revision": "a967a9c5166a7a3452f6a69cab0ef32b3ef6e574a3a864c48c8881ae20c20c34",
+      "state": "pending",
+      "since": "2026-12-20",
+      "layer": "L2",
+      "due": "2026-12-26"
+    },
+    {
+      "package": "rust-anything",
+      "harness": "hermes",
+      "revision": "a967a9c5166a7a3452f6a69cab0ef32b3ef6e574a3a864c48c8881ae20c20c34",
+      "state": "pending",
+      "since": "2026-12-20",
+      "layer": "L2",
+      "due": "2026-12-26"
+    },
+    {
       "package": "s3-explore",
       "harness": "claude_code",
       "revision": "578c2cea9f97f9f50ccfdf6ab3362890c33b034a31803767589c5b2bb0810299",
