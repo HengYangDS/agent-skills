@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-20T18:17:47+08:00",
+ "ended": "2026-12-20T18:18:18+08:00",
+ "seconds": 31.6,
+ "exit": 0,
+ "session_id": "local-049f403e7a3bf67a4461fbd551e7c978eeb0eacf820a6661dd491715a7b27445",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/rust-anything\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1995 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "rust-anything",
+ "harness": "hermes"
+}

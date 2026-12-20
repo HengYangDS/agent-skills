@@ -5140,28 +5140,35 @@
       "package": "rust-anything",
       "harness": "claude_code",
       "revision": "a967a9c5166a7a3452f6a69cab0ef32b3ef6e574a3a864c48c8881ae20c20c34",
-      "state": "pending",
+      "state": "passed",
       "since": "2026-12-20",
       "layer": "L2",
-      "due": "2026-12-26"
+      "evidence": [
+        "skills-audit/l2-20261220-rust-anything/results/rust-anything__claude_code.json"
+      ]
     },
     {
       "package": "rust-anything",
       "harness": "codex",
       "revision": "a967a9c5166a7a3452f6a69cab0ef32b3ef6e574a3a864c48c8881ae20c20c34",
-      "state": "pending",
+      "state": "passed",
       "since": "2026-12-20",
       "layer": "L2",
-      "due": "2026-12-26"
+      "evidence": [
+        "skills-audit/l2-20261220-rust-anything/results/rust-anything__codex.json"
+      ],
+      "note": "run 2026-12-20: the codex provider answered 429 Too Many Requests twice (18:17:53, 18:19:34); the third attempt passed"
     },
     {
       "package": "rust-anything",
       "harness": "hermes",
       "revision": "a967a9c5166a7a3452f6a69cab0ef32b3ef6e574a3a864c48c8881ae20c20c34",
-      "state": "pending",
+      "state": "passed",
       "since": "2026-12-20",
       "layer": "L2",
-      "due": "2026-12-26"
+      "evidence": [
+        "skills-audit/l2-20261220-rust-anything/results/rust-anything__hermes.json"
+      ]
     },
     {
       "package": "s3-explore",

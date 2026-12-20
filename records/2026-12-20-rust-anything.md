@@ -72,13 +72,31 @@ it is updated; the re-point follows the update. The library now has 215 `git`,
 
 `tools/skills-consistency.py` at 16:23 reported `evidence_missing` for
 `rust-anything` on the three harnesses: the package was deployed with no
-ledger row. `evals/evidence.json` now carries three `pending` rows for it
-(`layer` `L2`, `since` 2026-12-20, `due` 2026-12-26, revision
-`a967a9c5166a7a3452f6a69cab0ef32b3ef6e574a3a864c48c8881ae20c20c34`); the L2
-real task has not been run. The same run also reported `unmanaged
-codex:playwright`: `~/.codex/skills/playwright` is a real directory created
-at 15:50:31 CST on 2026-12-20, not by this session, and it was left
-untouched.
+ledger row. `evals/evidence.json` carries three rows for it at revision
+`a967a9c5166a7a3452f6a69cab0ef32b3ef6e574a3a864c48c8881ae20c20c34`
+(`layer` `L2`, `since` 2026-12-20); they passed the L2 real task the same
+evening (below). The same run also reported `unmanaged codex:playwright`:
+`~/.codex/skills/playwright` is a real directory created at 15:50:31 CST on
+2026-12-20, not by this session, and it was left untouched.
+
+## L2 real task
+
+The case asks for the ranked migration plan of a small Python project
+(`src/pricing.py` with two functions, 11 lines): run `rust-anything analyze`
+and write the plan to `out.md`, then name the first unit and its first step.
+
+| Row                           | Result               | Time                      | Output checked       |
+| ----------------------------- | -------------------- | ------------------------- | -------------------- |
+| `rust-anything` / claude_code | passed, skill loaded | ended 18:18:50            | `out.md` 1,871 bytes |
+| `rust-anything` / hermes      | passed, skill loaded | 31.6 s, 18:17:47–18:18:18 | `out.md` 1,995 bytes |
+| `rust-anything` / codex       | passed, skill loaded | 94.5 s, 18:23:36–18:25:11 | `out.md` 1,854 bytes |
+
+The first two codex attempts (6.7 s at 18:17:53 and 6.3 s at 18:19:34) exited 1
+in 6–7 s with `429 Too Many Requests` from the codex provider and no skill
+loaded; the third attempt after three minutes passed. The codex row carries
+that note. The plan in each run names `src/pricing.py` as the only unit, ready,
+bridge PyO3, first step record. Results, runner, cases and work folders are in
+`skills-audit/l2-20261220-rust-anything/`.
 
 ## `playwright` on codex
 
@@ -102,6 +120,9 @@ at 14:54 and its package does not carry this adapted copy.
 - Whether every skills.sh entry names an official repository; only the 17
   installed `skillssh` packages were checked, by comparing dry-run content
   with the installed copy.
-- That the L2 real task of `rust-anything` passes on the three harnesses.
 - When `hyperframes-cli` updates; the running app applies its own updates,
   and this session's updates hold a 24-hour release age.
+- Whether `rust-anything`'s own version check agrees with the CLI; see
+  `rust-anything doctor`, which reported the skill as being from another
+  version than CLI 6.3.0 (raised by the toolchain session at 18:2x, not yet
+  examined here).

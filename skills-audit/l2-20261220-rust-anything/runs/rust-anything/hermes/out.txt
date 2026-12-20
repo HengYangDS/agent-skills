@@ -1,0 +1,5 @@
+I wrote the migration plan from `rust-anything analyze` to `/private/tmp/l2-20261220f/runs/rust-anything/hermes/work/out.md`.
+
+Ranked first is `src/pricing.py` (the only unit: ready, priority 68, readiness 96, bridge PyO3). Its first step is **record**: record representative inputs and expected outputs from the original before porting; the tool also notes there are no tests, so write characterization tests first.
+
+Skipped: I ran plan-only (analyze), not bridge/record, since you asked only for the plan. Risk: the "record" step's generated cases may not reach realistic item/tier values without your own `--inputs` file.
