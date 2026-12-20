@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-20T21:39:23+08:00",
+ "ended": "2026-12-20T21:44:09+08:00",
+ "seconds": 286.2,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "_SKILLS=1; realpath /Users/yheng/.codex/skills/hyperframes/scripts/plugin-cli.mjs\\nnode /Users/yheng/.codex/skills/hyperframes/scripts/plug",
+  "_SKILLS=1; realpath /Users/yheng/.codex/skills/hyperframes/scripts/plugin-cli.mjs\\nnode /Users/yheng/.codex/skills/hyperframes/scripts/plug",
+  "SKIP_SKILLS=1; node /Users/yheng/.codex/skills/hyperframes/scripts/plugin-cli.mjs --cli-version 0.10.49 --version\\nrtk read /Users/yheng/.c"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (964 bytes)",
+  "glob **/*.html: 2/2 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "hyperframes",
+ "harness": "codex"
+}

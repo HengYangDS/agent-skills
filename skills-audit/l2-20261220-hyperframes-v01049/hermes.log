@@ -1,0 +1,2 @@
+hyperframes-cli hermes passed skill True ['out.md: ok (1446 bytes)', 'files **/q4-card/**: 7']
+hyperframes hermes failed skill False ['out.md: ok (1923 bytes)', 'glob **/*.html: 1/1 good (need 1) ok']

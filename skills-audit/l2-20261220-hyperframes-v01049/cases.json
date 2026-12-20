@@ -1,0 +1,49 @@
+[
+  {
+    "package": "hyperframes",
+    "prompt": "Create a new HyperFrames video project in this directory for a 6-second title card reading 'Q4 Review', then run the HyperFrames CLI check on it. Write what you created and the check result to out.md.",
+    "files": {},
+    "accept": {
+      "files": [
+        {
+          "file": "out.md",
+          "min_bytes": 80,
+          "contains": [
+            "(?i)hyperframes|composition|scene",
+            "(?i)check|lint|pass|fail|error"
+          ]
+        }
+      ],
+      "glob": "**/*.html",
+      "min_bytes": 500,
+      "contains": [
+        "(?i)q4|review"
+      ]
+    },
+    "note": "Scaffolds a HyperFrames composition with the Q4 Review title and reports the check.",
+    "judge_changes": [
+      "2026-12-19: HyperFrames projects may mount the title card as a sub-composition (index.html plus compositions/<scene>.html), so the title text can live in any HTML file of the project; the glob now looks at every HTML file instead of only index.html; applied to every harness"
+    ]
+  },
+  {
+    "package": "hyperframes-cli",
+    "prompt": "Using the HyperFrames CLI, scaffold a new composition project named q4-card in this directory, then list its compositions and run the check. Write the commands you ran and their results to out.md.",
+    "files": {},
+    "accept": {
+      "files": [
+        {
+          "file": "out.md",
+          "min_bytes": 100,
+          "contains": [
+            "(?i)hyperframes|q4-card",
+            "(?i)init|check|lint|composition|error"
+          ]
+        }
+      ],
+      "any_dir_files": [
+        "**/q4-card/**"
+      ]
+    },
+    "note": "Scaffolds q4-card with the HyperFrames CLI and reports compositions and check output."
+  }
+]

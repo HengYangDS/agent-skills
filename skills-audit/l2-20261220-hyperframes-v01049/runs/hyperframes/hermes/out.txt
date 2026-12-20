@@ -1,0 +1,7 @@
+已在这个目录下建好 6 秒的「Q4 Review」标题卡项目：`hyperframes init . --skip-skills --non-interactive` 生成了脚手架，我把 `index.html` 的时长从 10 秒改为 6 秒、标题文字改为「Q4 Review」，并加上 0 秒就可见的缩放入场和 5.2 秒起的淡出。
+
+`hyperframes check --json --no-cache` 退出码 0，`ok: true`：lint、runtime、layout、contrast（5/5）、craft、motion、audio 全部通过，只有 audio 一条 informational 提示「没有音轨」。第一次检查时 craft 报过一条 `first_frame_empty` 警告（标题从透明度 0 淡入，第 0 帧是空背景），改进入场方式后重跑已清零。快照 PNG 里确认画面是黑底居中的白色「Q4 Review」。
+
+项目文件和检查结果已写进 `/private/tmp/l2-20261220j/runs/hyperframes/hermes/work/out.md`。
+
+未做：没有渲染 MP4，也没有加音轨（任务没要求）。剩余风险：标题用的是脚手架默认的无衬线字体，项目依赖从 CDN 加载 GSAP（`cdn.jsdelivr.net`），离线环境下渲染会失败。

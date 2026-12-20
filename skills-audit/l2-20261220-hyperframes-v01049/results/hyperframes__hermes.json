@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-20T21:35:49+08:00",
+ "ended": "2026-12-20T21:37:49+08:00",
+ "seconds": 119.4,
+ "exit": 0,
+ "session_id": "local-981634ffb77bf6d8d9c4183bb0741a44b2e2f25522bc053d71fa8f082f1cd695",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1923 bytes)",
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "failed",
+ "package": "hyperframes",
+ "harness": "hermes"
+}

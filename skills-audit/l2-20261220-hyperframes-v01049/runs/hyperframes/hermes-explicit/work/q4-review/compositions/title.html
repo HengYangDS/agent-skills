@@ -1,0 +1,59 @@
+<template>
+  <style>
+    :root {
+      --ink: #f4efe6;
+      --accent: #d8a24a;
+      --font-display: "Playfair Display", serif;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: var(--font-display);
+    }
+    #title-block {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    #title-headline {
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: 168px;
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: 0.02em;
+    }
+    #title-rule {
+      width: 120px;
+      height: 2px;
+      margin-top: 40px;
+      background: var(--accent);
+      transform-origin: 50% 50%;
+    }
+  </style>
+  <div id="root" data-composition-id="title" data-width="1920" data-height="1080">
+    <div id="title-block" class="clip" data-start="0" data-duration="6" data-track-index="0">
+      <h1 id="title-headline" data-var-text="headline">Q4 Review</h1>
+      <div id="title-rule" data-layout-ignore></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#title-headline",
+      { opacity: 0.3, y: 28, filter: "blur(10px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.1, ease: "power4.out" },
+      0,
+    );
+    tl.fromTo(
+      "#title-rule",
+      { scaleX: 0, opacity: 0 },
+      { scaleX: 1, opacity: 1, duration: 0.9, ease: "power3.out" },
+      0.5,
+    );
+    window.__timelines["title"] = tl;
+  </script>
+</template>

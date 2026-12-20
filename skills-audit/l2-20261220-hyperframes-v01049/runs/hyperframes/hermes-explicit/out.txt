@@ -1,0 +1,8 @@
+已建好项目并通过检查。
+
+- 在 `work/q4-review/` 用 `hyperframes` 初始化了项目（CLI 0.10.49，1920×1080，30fps），根合成 `index.html` 设为 `data-duration="6"`，标题场景在 `compositions/title.html`：Playfair Display 168px 的 “Q4 Review” 居中，深蓝径向渐变背景缓慢推近，标题从轻微模糊淡入，金色细线在 0.5 秒时展开；无声。
+- 运行 `check --json` 结果 `ok: true`，退出码 0：lint、runtime、layout、motion、contrast、craft 均 0 错 0 警告，仅 audio 一条 info（无音轨）。
+- 抽取 0/1/3/5.5/5.82 秒帧确认文字清晰、居中、无裁切。
+- 以上内容已写入 `work/out.md`。
+
+记忆无需整理。未做渲染成 MP4（任务只要求建项目并跑检查）。
