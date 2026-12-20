@@ -599,35 +599,41 @@
     {
       "package": "archify-pr",
       "harness": "claude_code",
-      "revision": "bdb7f4b6574d832853bd79423a8c112e121c3765863f3a2e84f345c58ca2ef01",
+      "revision": "c75f4ca0379d43268e60b1732cd25127f39024546205e667bad1872b7d83dcad",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/archify-pr__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/archify-pr__claude_code.json",
+        "skills-audit/l2-20261220-update/results/archify-pr__claude_code.json"
+      ],
+      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
     },
     {
       "package": "archify-pr",
       "harness": "codex",
-      "revision": "bdb7f4b6574d832853bd79423a8c112e121c3765863f3a2e84f345c58ca2ef01",
+      "revision": "c75f4ca0379d43268e60b1732cd25127f39024546205e667bad1872b7d83dcad",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/archify-pr__codex.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/archify-pr__codex.json",
+        "skills-audit/l2-20261220-update/results/archify-pr__codex.json"
+      ],
+      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
     },
     {
       "package": "archify-pr",
       "harness": "hermes",
-      "revision": "bdb7f4b6574d832853bd79423a8c112e121c3765863f3a2e84f345c58ca2ef01",
+      "revision": "c75f4ca0379d43268e60b1732cd25127f39024546205e667bad1872b7d83dcad",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/archify-pr__hermes.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/archify-pr__hermes.json",
+        "skills-audit/l2-20261220-update/results/archify-pr__hermes.json"
+      ],
+      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
     },
     {
       "package": "archify-review",
@@ -1836,35 +1842,41 @@
     {
       "package": "diagram-design",
       "harness": "claude_code",
-      "revision": "c0f236b65cb0f4199bb64e4631d3cac68aeec0e4a036d9be4ee609a81410e095",
+      "revision": "12a5a549263880dcd11f28499bad75be719ebc882d9342bc4229f132dddce622",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/diagram-design__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/diagram-design__claude_code.json",
+        "skills-audit/l2-20261220-update/results/diagram-design__claude_code.json"
+      ],
+      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
     },
     {
       "package": "diagram-design",
       "harness": "codex",
-      "revision": "c0f236b65cb0f4199bb64e4631d3cac68aeec0e4a036d9be4ee609a81410e095",
+      "revision": "12a5a549263880dcd11f28499bad75be719ebc882d9342bc4229f132dddce622",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/diagram-design__codex.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/diagram-design__codex.json",
+        "skills-audit/l2-20261220-update/results/diagram-design__codex.json"
+      ],
+      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
     },
     {
       "package": "diagram-design",
       "harness": "hermes",
-      "revision": "c0f236b65cb0f4199bb64e4631d3cac68aeec0e4a036d9be4ee609a81410e095",
+      "revision": "12a5a549263880dcd11f28499bad75be719ebc882d9342bc4229f132dddce622",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/diagram-design__hermes.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/diagram-design__hermes.json",
+        "skills-audit/l2-20261220-update/results/diagram-design__hermes.json"
+      ],
+      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
     },
     {
       "package": "differential-review",
@@ -4111,15 +4123,17 @@
     {
       "package": "pdf",
       "harness": "hermes",
-      "revision": "dd21eaa254f090d10f9d18fa217894dd157f5e45dc8d7898d39562e53dc32cc0",
+      "revision": "626e4bb4f59dee1f611d04cc620d1b89f6d0d5cf79cc13bc61c2aabce52e2713",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/pdf__hermes.json",
-        "skills-audit/l2-20261219-cases/results/pdf__hermes-explicit.json"
+        "skills-audit/l2-20261219-cases/results/pdf__hermes-explicit.json",
+        "skills-audit/l2-20261220-update/results/pdf__hermes.json",
+        "skills-audit/l2-20261220-update/results/pdf__hermes-explicit.json"
       ],
-      "note": "the plain request did not select the skill; the task passed when the skill was named"
+      "note": "the plain request did not select the skill; the task passed when the skill was named; passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
     },
     {
       "package": "performance-optimization",
