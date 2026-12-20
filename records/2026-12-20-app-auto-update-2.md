@@ -67,4 +67,10 @@ nothing was updated.
 - No library copy of the two packages was compared file by file with its
   upstream tree; the Manager recorded `source_revision` equal to
   `remote_revision` and "content changed".
-- Whether the CuaDriver.app daemon started by the probe is stopped later.
+
+## CuaDriver daemon
+
+The CuaDriver.app daemon (pid 94920) that the `cua-driver` probe started
+was stopped at 22:24 CST with `cua-driver stop`. It had no client on its
+socket before the stop; the process and its socket
+`~/Library/Caches/cua-driver/cua-driver.sock` were gone afterwards.

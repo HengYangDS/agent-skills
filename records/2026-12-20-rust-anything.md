@@ -115,6 +115,19 @@ consistency check no longer reports it. Who wrote the folder at 15:50:31 is
 not known; the Homebrew `playwright-cli 0.1.27` was installed on 2026-12-19
 at 14:54 and its package does not carry this adapted copy.
 
+## Version check
+
+`rust-anything doctor --json` at 22:21 CST reported the Claude Code and
+Codex skills as matching CLI 6.3.0 (`matches this version`); the mismatch
+raised by the toolchain session at 18:2x is gone after the pin to
+`v6.3.0` (commit `617b5a3`). The doctor's remaining findings are language
+runtimes not installed here (`kotlinc`, `php`, `dotnet`, `pwsh`, Android
+NDK, Rust targets, adb, build-tools), MCP and skill entries for Cursor,
+Gemini CLI and OpenCode (harnesses outside the managed set), and a
+warning that `rust-anything` on PATH is the npm launcher
+`/opt/homebrew/bin/rust-anything` rather than the platform binary the
+doctor names. Hermes is not among the doctor's checks.
+
 ## Not proved
 
 - Whether every skills.sh entry names an official repository; only the 17
@@ -122,7 +135,3 @@ at 14:54 and its package does not carry this adapted copy.
   with the installed copy.
 - When `hyperframes-cli` updates; the running app applies its own updates,
   and this session's updates hold a 24-hour release age.
-- Whether `rust-anything`'s own version check agrees with the CLI; see
-  `rust-anything doctor`, which reported the skill as being from another
-  version than CLI 6.3.0 (raised by the toolchain session at 18:2x, not yet
-  examined here).
