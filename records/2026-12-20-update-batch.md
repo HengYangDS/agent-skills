@@ -1,4 +1,4 @@
-# Library updates of 2026-12-20 (09:12–09:52 CST)
+# Library updates of 2026-12-20 (09:12–09:52 and 13:59–14:04 CST)
 
 The upstream check, `skills-manager-cli --json skills check --all`, ran from
 09:12:14 to 09:16:43 (exit 0, 224 items) and reported eight `update_available`
@@ -101,8 +101,26 @@ corrected case is in the run archive `skills-audit/l2-20261220-update/`,
 together with the results, logs, work folders, the fetch and diff scripts and
 the Manager outputs.
 
+## Later check
+
+A second `skills-manager-cli --json skills check --all` ran from 13:59:45 to
+14:03:53 (exit 0, 224 items), after the desktop app's auto-update at 10:34 and
+its approved `archify` update at 13:00 (`records/2026-12-20-app-auto-update.md`).
+It reported one `update_available`: `cua-driver`. The installed revision is
+`4a81eacf6d46` (the app updated it at 10:34:54) and the remote revision is
+`eef1c31fdd28`, the newest commit touching the package folder:
+`chore(main): release cua-driver-rs 0.79.3 (#9858)`, 2026-12-20 05:42:50 UTC
+(13:42:50 CST). That is younger than the 24-hour release age, so the update
+waits until 2026-12-21 13:42:50 CST. The folder has 11 files at both revisions
+and the path sets are equal, so the update removes nothing. The other 223
+skills are `up_to_date`, and nothing was updated at this check. The check
+output is kept in the notes archive as
+`skills-audit/check-all-20261220-1400.json`.
+
 ## Not proved
 
+- `cua-driver` at `eef1c31fdd28` was not fetched or compared file by file;
+  only the folder path sets at the two revisions were compared.
 - No L2 run was made for `archify` v3.4.0: its content did not change here.
   After the removal is approved and the Manager applies the update, its rows
   fall to pending under sync rule 5 and need their own runs.
