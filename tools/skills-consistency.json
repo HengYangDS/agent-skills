@@ -31,14 +31,6 @@
   {
    "finding": "hermes_hub:creative-ideation",
    "reason": "The hub lock names creative/creative-ideation, which is the Manager's link to the library entry ideation, identical to upstream; left as is on 12-16. Do not run hermes skills uninstall on it: it may delete through the link."
-  },
-  {
-   "finding": "unmanaged:codex:cli-anything",
-   "reason": "Upstream HKUDS/CLI-Anything's own codex-skill/scripts/install.sh wrote this folder from a clone; Codex has no plugin channel for the publisher, so the Manager library holds no entry (owner chose the official channels on 2026-12-20)."
-  },
-  {
-   "finding": "unmanaged:hermes:cli-anything-hermes",
-   "reason": "Upstream HKUDS/CLI-Anything's own hermes-skill/scripts/install.sh wrote this folder; Hermes has no plugin channel for the publisher, so the Manager library holds no entry (owner chose the official channels on 2026-12-20)."
   }
  ]
 }

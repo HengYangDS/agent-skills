@@ -1108,6 +1108,39 @@
       ]
     },
     {
+      "package": "cli-anything",
+      "harness": "claude_code",
+      "revision": "e91ba900ada569648a813ea22ea89f6305c469ea77eef286ed4aa312c17ddc56",
+      "state": "passed",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "evidence": [
+        "skills-audit/l2-20261219-backlog/results/cli-anything__claude_code.json"
+      ]
+    },
+    {
+      "package": "cli-anything",
+      "harness": "codex",
+      "revision": "e91ba900ada569648a813ea22ea89f6305c469ea77eef286ed4aa312c17ddc56",
+      "state": "passed",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "evidence": [
+        "skills-audit/l2-20261219-backlog/results/cli-anything__codex.json"
+      ]
+    },
+    {
+      "package": "cli-anything",
+      "harness": "hermes",
+      "revision": "e91ba900ada569648a813ea22ea89f6305c469ea77eef286ed4aa312c17ddc56",
+      "state": "passed",
+      "since": "2026-12-19",
+      "layer": "L2",
+      "evidence": [
+        "skills-audit/l2-20261219/results/cli-anything__hermes.json"
+      ]
+    },
+    {
       "package": "cli-creator",
       "harness": "codex",
       "revision": "4ab715dc7f833ce831ac4eaf9abaf1078b5b03fdf1650308137c5a79faa6715d",
