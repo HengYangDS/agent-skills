@@ -1554,13 +1554,14 @@
       "package": "creative-ideation",
       "harness": "hermes",
       "revision": "4b7cab7ba87bf9ba83edc25ca1be78f7a7becf1a0f4f4471c88dc8b2981790e5",
-      "state": "failed",
-      "since": "2026-12-19",
+      "state": "passed",
+      "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-backlog/results/creative-ideation__hermes.json"
+        "skills-audit/l2-20261219-backlog/results/creative-ideation__hermes.json",
+        "skills-audit/l2-20261220-hermes-retry/results/creative-ideation__hermes.json"
       ],
-      "reason": "task not accepted: out.md: missing; the turn did not complete (exit 2) and no out.md was written in two attempts (1173 s and 1893 s; the second stalled about 19 minutes after reading the skill's references)"
+      "note": "failed on 2026-12-19 at the same content (two attempts ended with exit 2 when the provider stopped responding); passed on 2026-12-20 (out.md 14,646 bytes)"
     },
     {
       "package": "cua-driver",
@@ -5493,9 +5494,10 @@
       "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/slideshow__hermes.json"
+        "skills-audit/l2-20261219-cases/results/slideshow__hermes.json",
+        "skills-audit/l2-20261220-hermes-retry/results/slideshow__hermes.json"
       ],
-      "reason": "task not accepted: out.md: missing; the run did not write out.md in two attempts (1500 s limit, exit timeout; 3000 s limit, exit 2 after 1345 s); it loaded the skill and wrote index.html (10 KB) and hyperframes.json, ran hyperframes check (ok = true, 5 craft warnings), and said the out.md content was only in its reply ('out.md 内容见聊天回复，未落盘')"
+      "reason": "task not accepted: out.md: missing; no out.md was written in three attempts (1500 s limit, exit timeout; 3000 s limit, exit 2 after 1345 s; 3000 s limit, exit 2 after 1561 s when hermes reached its tool-call iteration limit); each loaded the skill and wrote HTML (the third wrote index.html and exp/index.html, 2/2 good); the third reply said its write call returned ok/written but it could not confirm the path, and left out.md unwritten"
     },
     {
       "package": "songsee",
