@@ -3,11 +3,12 @@
 The Skills Manager desktop app was opened at 10:34:33 so the owner could
 approve the removal in `archify` v3.4.0. Opening it spawned its skill
 auto-updater (app log: `skill auto-updater spawned`), and in that round it
-updated four of the five waiting packages and held `archify` back twice.
-`decisions/2026-12-19-update-release-age.md` records that the app still
-applies updates by itself; the 24-hour age binds this session's updates only.
-This record covers the app's round, the ledger rows it invalidated, and their
-new L2 runs.
+updated four of the five waiting packages and held `archify` back twice;
+after the owner approved the removal in the app it applied `archify` at
+13:00:05. `decisions/2026-12-19-update-release-age.md` records that the app
+still applies updates by itself; the 24-hour age binds this session's updates
+only. This record covers the app's round, the ledger rows it invalidated, and
+their new L2 runs.
 
 ## What the app did
 
@@ -16,7 +17,7 @@ show this, all on 2026-12-20 CST:
 
 | Package               | Revision before → after         | Content hash after | Update recorded | 24h age reached (CST) |
 | --------------------- | ------------------------------- | ------------------ | --------------- | --------------------- |
-| `archify`             | `9b6e48080b06` → not updated    | `d4e5a72a9d5e`     | held back ×2    | passed                |
+| `archify`             | `9b6e48080b06` → `7b8bf79125ce` | `a6db1719932f`     | 13:00:05        | passed                |
 | `cua-driver`          | `ff0f491ec7f3` → `4a81eacf6d46` | `8fc2326670ac`     | 10:34:56        | 2026-12-21 09:16      |
 | `hyperframes`         | `411984edfa25` → `d48f4622f225` | `2ec649e20cfc`     | 10:35:02        | 2026-12-20 12:51      |
 | `hyperframes-cli`     | `8d24abc28739` → `d48f4622f225` | `05113ef90b22`     | 10:35:10        | 2026-12-20 16:35      |
@@ -34,8 +35,16 @@ back at 10:34:51 (row 6407) and 10:35:39 (row 6412). The command line
 returned the same hold at 10:25:53, 10:27, 10:39:58, 10:41 and 10:44:56. The
 owner reported approving the removal at about 10:05 and 10:39, but nothing
 reached the app: no audit row after 6412, no log line after 10:36:16, and no
-approval entry in its WebView storage. The window was reopened at 12:22 and
-still showed no record at 12:41.
+approval entry in its WebView storage; at 12:41 there was still no record.
+At 12:59:26 and 12:59:56 the app held it back twice more (rows 6413 and
+6414), then applied it at 13:00:05 (row 6415): revision `9b6e48080b06` →
+`7b8bf79125ce`, content hash `d4e5a72a9d5e` → `a6db1719932f`, `up_to_date`.
+The app synced its backup at 13:00:34 (row 6416, snapshot tag
+`sm-v-20261220-050023-6ce2801`). The library folder now holds 789 files; their
+relative paths equal the upstream tree at `7b8bf79125ce` under `archify/`,
+`examples/locales/ja.json` is gone, `SKILL.md` reads version 3.4, and the
+claude_code, codex and hermes links each resolve to it with the same
+`SKILL.md` bytes.
 
 ## Ledger
 
@@ -70,13 +79,29 @@ subagents given the case prompt; each transcript was judged with the same
 map are in `skills-audit/l2-20261220-app-update/`, with the consistency check
 output in `check.json`.
 
+The three `archify` rows fell to pending at content hash `a6db1719932f` at
+13:39, dated 2026-12-20, keeping their 2026-12-19 evidence, and ran again
+from 13:39 to 13:45 CST:
+
+| Row                     | Result               | Time           | Output checked                              |
+| ----------------------- | -------------------- | -------------- | ------------------------------------------- |
+| `archify` / claude_code | passed, skill loaded | ended 13:41:06 | `web-app.html` 1,205,388 bytes              |
+| `archify` / codex       | passed, skill loaded | 322 s          | `architecture.html` 1,206,300 bytes         |
+| `archify` / hermes      | passed, skill loaded | 68 s           | `payment-architecture.html` 1,207,465 bytes |
+
+All three rows are passed with the same note. Their results, logs, work
+folders, runner and Claude Code transcript map are in
+`skills-audit/l2-20261220-archify-update/`, with the consistency check output
+in `check.json`.
+
 ## Not proved
 
-- No library copy of the four updated packages was compared file by file with
-  its upstream tree. The Manager recorded `source_revision` equal to
+- For `archify`, the library folder's path set was compared equal to its
+  upstream tree and `SKILL.md` bytes were compared through each link; the
+  other 788 files' contents were not byte-compared.
+- No library copy of the four packages updated at 10:34 was compared with its
+  upstream tree. The Manager recorded `source_revision` equal to
   `remote_revision` and "content changed", and the library backup commit
   `2624813` holds the result.
-- `archify` v3.4.0 was not applied: the removal approval did not reach the
-  app. Its rows stay bound to content hash `d4e5a72a9d5e`.
 - On the `hyperframes` plain request on hermes the skill is still not
   selected.
