@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Q4 Review</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0b1220;
+        --ink: #f8fafc;
+        --muted: #94a3b8;
+        --line: #1e293b;
+        --accent: #5eead4;
+        --warn: #fbbf24;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+        font-family: Inter, sans-serif;
+        color: var(--ink);
+      }
+      #deck {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      .scene {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background:
+          radial-gradient(900px 620px at 88% -10%, rgba(94, 234, 212, 0.16), transparent 62%),
+          radial-gradient(700px 520px at -8% 110%, rgba(56, 189, 248, 0.12), transparent 60%),
+          var(--ground);
+      }
+      .inner {
+        position: absolute;
+        inset: 0;
+        padding: 120px 140px;
+        display: flex;
+        flex-direction: column;
+      }
+      .eyebrow {
+        font-size: 40px;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        color: var(--accent);
+      }
+      .title {
+        font-size: 152px;
+        font-weight: 900;
+        letter-spacing: -0.03em;
+        line-height: 1;
+        margin-top: 28px;
+      }
+      .title-sm {
+        font-size: 116px;
+      }
+      .lead {
+        font-size: 52px;
+        font-weight: 400;
+        line-height: 1.25;
+        color: #cbd5e1;
+        margin-top: 36px;
+        max-width: 1500px;
+      }
+      .stats {
+        display: flex;
+        gap: 96px;
+        margin-top: auto;
+        padding-top: 64px;
+        border-top: 2px solid var(--line);
+      }
+      .stat-value {
+        font-size: 96px;
+        font-weight: 900;
+        letter-spacing: -0.02em;
+        color: var(--accent);
+      }
+      .stat-label {
+        font-size: 40px;
+        color: var(--muted);
+        margin-top: 8px;
+      }
+      .rows {
+        display: flex;
+        flex-direction: column;
+        gap: 36px;
+        margin-top: 56px;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        gap: 56px;
+        padding: 36px 48px;
+        border: 2px solid var(--line);
+        border-radius: 28px;
+        background: rgba(15, 23, 42, 0.72);
+      }
+      .row-figure {
+        flex: 0 0 300px;
+        font-size: 88px;
+        font-weight: 900;
+        letter-spacing: -0.02em;
+        color: var(--accent);
+      }
+      .row-title {
+        font-size: 48px;
+        font-weight: 700;
+      }
+      .row-detail {
+        font-size: 40px;
+        color: var(--muted);
+        margin-top: 6px;
+      }
+      .row-num {
+        flex: 0 0 120px;
+        font-size: 56px;
+        font-weight: 900;
+        color: var(--warn);
+      }
+      .row .row-title-lg {
+        font-size: 56px;
+      }
+      #q4-glow {
+        position: absolute;
+        right: -160px;
+        top: -120px;
+        width: 1100px;
+        height: 1100px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(94, 234, 212, 0.22), rgba(94, 234, 212, 0) 68%);
+        pointer-events: none;
+      }
+      #q4-rule {
+        height: 6px;
+        margin-top: 44px;
+        border-radius: 3px;
+        background: linear-gradient(90deg, var(--accent), rgba(94, 234, 212, 0.1));
+        transform-origin: left center;
+      }
+      #q4-eyebrow,
+      #q4-title,
+      #q4-lead,
+      #q4-stats {
+        position: relative;
+        z-index: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "q4-results", "notes": "Open with the headline: revenue up 18% year over year to $48.2M. Then read the three numbers left to right." },
+          { "sceneId": "what-went-well", "notes": "One win per click: retention, onboarding, support.", "fragments": [13.0, 15.7, 18.2] },
+          { "sceneId": "next-quarter", "notes": "Three priorities for Q1. Billing first, then the EU region, then infrastructure cost." }
+        ]
+      }
+    </script>
+
+    <div
+      id="deck"
+      data-composition-id="deck"
+      data-root="true"
+      data-start="0"
+      data-duration="38"
+      data-width="1920"
+      data-height="1080"
+    >
+      <!-- Slide 1: Q4 Results -->
+    <div
+      id="q4-results"
+      class="scene"
+      data-composition-id="q4-results"
+      data-start="0"
+      data-duration="12"
+      data-label="Q4 Results"
+      data-width="1920"
+      data-height="1080"
+    >
+      <section id="q4-scene" class="inner clip" data-start="0" data-duration="12" data-track-index="0">
+        <div id="q4-glow" data-layout-ignore aria-hidden="true"></div>
+        <p id="q4-eyebrow" class="eyebrow">FY2026 · FOURTH QUARTER</p>
+        <h1 id="q4-title" class="title">Q4 Results</h1>
+        <p id="q4-lead" class="lead">Revenue grew 18% year over year to $48.2M.</p>
+        <div id="q4-rule"></div>
+        <div id="q4-stats" class="stats">
+          <div>
+            <div class="stat-value">$48.2M</div>
+            <div class="stat-label">Revenue</div>
+          </div>
+          <div>
+            <div class="stat-value">74%</div>
+            <div class="stat-label">Gross margin</div>
+          </div>
+          <div>
+            <div class="stat-value">112%</div>
+            <div class="stat-label">Net revenue retention</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Slide 2: What Went Well -->
+    <div
+      id="what-went-well"
+      class="scene"
+      data-composition-id="what-went-well"
+      data-start="12"
+      data-duration="14"
+      data-label="What Went Well"
+      data-width="1920"
+      data-height="1080"
+    >
+      <section id="wins-scene" class="inner clip" data-start="12" data-duration="14" data-track-index="0">
+        <p class="eyebrow">Q4 REVIEW</p>
+        <h1 class="title title-sm">What Went Well</h1>
+        <div class="rows">
+          <div id="win-1" class="row">
+            <div class="row-figure">112%</div>
+            <div>
+              <div class="row-title">Net revenue retention</div>
+              <div class="row-detail">Enterprise renewals expanded every top-20 account.</div>
+            </div>
+          </div>
+          <div id="win-2" class="row">
+            <div class="row-figure">3 days</div>
+            <div>
+              <div class="row-title">Customer onboarding time</div>
+              <div class="row-detail">New customers go live in three days, down from nine.</div>
+            </div>
+          </div>
+          <div id="win-3" class="row">
+            <div class="row-figure">108 min</div>
+            <div>
+              <div class="row-title">Median support first response</div>
+              <div class="row-detail">Under two hours for the second quarter in a row.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Slide 3: Next Quarter -->
+    <div
+      id="next-quarter"
+      class="scene"
+      data-composition-id="next-quarter"
+      data-start="26"
+      data-duration="12"
+      data-label="Next Quarter"
+      data-width="1920"
+      data-height="1080"
+    >
+      <section id="plan-scene" class="inner clip" data-start="26" data-duration="12" data-track-index="0">
+        <p class="eyebrow">FY2027 · Q1 PLAN</p>
+        <h1 class="title title-sm">Next Quarter</h1>
+        <div class="rows">
+          <div id="plan-1" class="row">
+            <div class="row-num">01</div>
+            <div>
+              <div class="row-title row-title-lg">Ship self-serve billing</div>
+              <div class="row-detail">Checkout, upgrades and invoices without a sales call.</div>
+            </div>
+          </div>
+          <div id="plan-2" class="row">
+            <div class="row-num">02</div>
+            <div>
+              <div class="row-title row-title-lg">Open the EU region</div>
+              <div class="row-detail">Data residency for European customers.</div>
+            </div>
+          </div>
+          <div id="plan-3" class="row">
+            <div class="row-num">03</div>
+            <div>
+              <div class="row-title row-title-lg">Cut infrastructure cost 15%</div>
+              <div class="row-detail">Right-size compute and move cold storage to archive tiers.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+
+      // Slide 1 (0-12s). This scene is the root, so its timeline also hosts the
+      // other scenes' timelines at their data-start offsets. Its text is at rest
+      // from frame 0; only the accent rule draws across the hold.
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#q4-rule", { scaleX: 0.08 }, { scaleX: 1, duration: 12, ease: "none" }, 0);
+        window.__timelines["q4-results"] = tl;
+      })();
+
+      // Slide 2 (12-26s). Fragments at 13.0, 15.7, 18.2 (absolute) hold the
+      // state after each card's reveal: local tween ends are 1.0, 3.7, 6.2.
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        tl.set("#win-1, #win-2, #win-3", { opacity: 0 }, 0);
+        tl.fromTo("#win-1", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.7, ease: "power2.out" }, 0.3);
+        tl.fromTo("#win-2", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.7, ease: "power2.out" }, 3.0);
+        tl.fromTo("#win-3", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.7, ease: "power2.out" }, 5.5);
+        tl.set({}, {}, 14);
+        window.__timelines["what-went-well"] = tl;
+      })();
+
+      // Slide 3 (26-38s).
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#plan-1", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 0.1);
+        tl.fromTo("#plan-2", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 0.35);
+        tl.fromTo("#plan-3", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 0.6);
+        tl.set({}, {}, 12);
+        window.__timelines["next-quarter"] = tl;
+      })();
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@hyperframes/core@0.10.49/dist/hyperframe.runtime.iife.js"
+      data-hyperframes-preview-runtime
+    ></script>
+  </body>
+</html>
