@@ -1,0 +1,25 @@
+[
+ {
+  "package": "rust-anything",
+  "prompt": "Using rust-anything, analyze this small Python project (src/pricing.py): write the ranked migration plan it gives to out.md, then say at the end of out.md which unit it ranks first to port and what first step it gives for that unit.",
+  "files": {
+   "requirements.txt": "numpy\n",
+   "README.md": "# pricing\nSmall pricing helpers.\n",
+   "src/pricing.py": "def cart_total(items, tax_rate):\n    total = 0.0\n    for it in items:\n        total += it[\"price\"] * it[\"qty\"]\n    return round(total * (1 + tax_rate), 2)\n\ndef discount_for(total, tier):\n    if tier == \"gold\":\n        return total * 0.15\n    if tier == \"silver\":\n        return total * 0.05\n    return 0.0\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 400,
+     "contains": [
+      "(?i)src/pricing\\.py",
+      "(?i)pyo3|bridge",
+      "(?i)record|characterization|tests"
+     ]
+    }
+   ]
+  },
+  "note": "Runs rust-anything analyze on a tiny Python project and reports the ranked plan."
+ }
+]

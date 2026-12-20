@@ -1,0 +1,5 @@
+已把 `rust-anything analyze . -o out.md` 生成的分级迁移计划写入 /private/tmp/l2-20261220g/runs/rust-anything/hermes/work/out.md，并在文件末尾附上结论（文件正文是工具原样输出，英文）。
+
+排第一要移植的单元是 `src/pricing.py`（唯一单元，1/1，优先级 68、就绪度 96）；计划给它的第一步是 record：先记录有代表性的输入和期望输出再移植，并提示项目没有测试，先用原代码写特征测试。
+
+跳过的部分：没有桥接或移植任何代码，也没跑 record/bench。风险：无。

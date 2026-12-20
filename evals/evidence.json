@@ -1108,39 +1108,6 @@
       ]
     },
     {
-      "package": "cli-anything",
-      "harness": "claude_code",
-      "revision": "e91ba900ada569648a813ea22ea89f6305c469ea77eef286ed4aa312c17ddc56",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/cli-anything__claude_code.json"
-      ]
-    },
-    {
-      "package": "cli-anything",
-      "harness": "codex",
-      "revision": "e91ba900ada569648a813ea22ea89f6305c469ea77eef286ed4aa312c17ddc56",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/cli-anything__codex.json"
-      ]
-    },
-    {
-      "package": "cli-anything",
-      "harness": "hermes",
-      "revision": "e91ba900ada569648a813ea22ea89f6305c469ea77eef286ed4aa312c17ddc56",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/cli-anything__hermes.json"
-      ]
-    },
-    {
       "package": "cli-creator",
       "harness": "codex",
       "revision": "4ab715dc7f833ce831ac4eaf9abaf1078b5b03fdf1650308137c5a79faa6715d",
@@ -5139,36 +5106,41 @@
     {
       "package": "rust-anything",
       "harness": "claude_code",
-      "revision": "a967a9c5166a7a3452f6a69cab0ef32b3ef6e574a3a864c48c8881ae20c20c34",
+      "revision": "ae7b8cd149000a7ba66ae33ebfca917766a0bd8145af6f062c4900f98ef7ae71",
       "state": "passed",
       "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261220-rust-anything/results/rust-anything__claude_code.json"
-      ]
+        "skills-audit/l2-20261220-rust-anything/results/rust-anything__claude_code.json",
+        "skills-audit/l2-20261220-rust-anything-v630/results/rust-anything__claude_code.json"
+      ],
+      "note": "passed on the main-branch content earlier on 2026-12-20 and again after the source was pinned to tag v6.3.0 to match CLI 6.3.0"
     },
     {
       "package": "rust-anything",
       "harness": "codex",
-      "revision": "a967a9c5166a7a3452f6a69cab0ef32b3ef6e574a3a864c48c8881ae20c20c34",
+      "revision": "ae7b8cd149000a7ba66ae33ebfca917766a0bd8145af6f062c4900f98ef7ae71",
       "state": "passed",
       "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261220-rust-anything/results/rust-anything__codex.json"
+        "skills-audit/l2-20261220-rust-anything/results/rust-anything__codex.json",
+        "skills-audit/l2-20261220-rust-anything-v630/results/rust-anything__codex.json"
       ],
-      "note": "run 2026-12-20: the codex provider answered 429 Too Many Requests twice (18:17:53, 18:19:34); the third attempt passed"
+      "note": "the first run's codex provider answered 429 Too Many Requests twice (18:17:53, 18:19:34) before the third attempt passed; passed again after the source was pinned to tag v6.3.0 to match CLI 6.3.0"
     },
     {
       "package": "rust-anything",
       "harness": "hermes",
-      "revision": "a967a9c5166a7a3452f6a69cab0ef32b3ef6e574a3a864c48c8881ae20c20c34",
+      "revision": "ae7b8cd149000a7ba66ae33ebfca917766a0bd8145af6f062c4900f98ef7ae71",
       "state": "passed",
       "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261220-rust-anything/results/rust-anything__hermes.json"
-      ]
+        "skills-audit/l2-20261220-rust-anything/results/rust-anything__hermes.json",
+        "skills-audit/l2-20261220-rust-anything-v630/results/rust-anything__hermes.json"
+      ],
+      "note": "passed on the main-branch content earlier on 2026-12-20 and again after the source was pinned to tag v6.3.0 to match CLI 6.3.0"
     },
     {
       "package": "s3-explore",

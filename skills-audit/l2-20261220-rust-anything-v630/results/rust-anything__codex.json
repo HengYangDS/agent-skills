@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T18:57:31+08:00",
+ "ended": "2026-12-20T18:58:44+08:00",
+ "seconds": 72.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/rust-anything/SKILL.md; /bin/ls -la; nice -n 10 rg --files --hidden -g '\\\"'!**/.git/**'\\\"' -g ",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/rust-anything/SKILL.md; /bin/ls -la; nice -n 10 rg --files --hidden -g '\\\"'!**/.git/**'\\\"' -g ",
+  "{\"io.modelcontextprotocol/serverInfo\": {\"name\": \"rust-anything\", \"version\": \"6.3.0\"}}, \"structured_content\": {\"schema\": \"rust-anything/analyze@"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1917 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "rust-anything",
+ "harness": "codex"
+}

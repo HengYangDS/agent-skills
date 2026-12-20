@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-20T19:00:04+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(rust-anything)",
+  "Skill(rust-anything)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1843 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/f6d3f7f0-8d45-47dd-912e-d53c61179bba/tasks/abdbe01e48fd02939.output",
+ "package": "rust-anything",
+ "harness": "claude_code"
+}
