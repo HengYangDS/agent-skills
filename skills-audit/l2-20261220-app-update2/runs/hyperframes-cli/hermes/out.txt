@@ -1,0 +1,7 @@
+已在当前目录完成 `q4-card` 的脚手架创建，列出合成、运行检查并写入 `/private/tmp/l2-20261220e/runs/hyperframes-cli/hermes/work/out.md`。
+
+- `hyperframes init q4-card --skip-skills --non-interactive`（退出码 0）：生成 AGENTS.md、CLAUDE.md、hyperframes.json、index.html、meta.json、package.json。
+- `hyperframes compositions q4-card`（退出码 0）：1 个合成 `main`，10.0s，1920×1080，1 个元素。
+- `hyperframes check q4-card`（退出码 0）：Check passed；Lint、Runtime、Motion、Craft 均 0 错 0 警，对比度 5/5 通过；Layout 有 1 条警告（t=0s `sweep_static`：画面在 seek 下没有移动，空白模板的预期行为）；Audio 1 条 info（无声音）。
+
+跳过：没有运行 skills 安装与 HyperFrames 遥测事件上报；检查前的模板本身没有动画，若要做成动态卡片需补时间线后重跑 check。

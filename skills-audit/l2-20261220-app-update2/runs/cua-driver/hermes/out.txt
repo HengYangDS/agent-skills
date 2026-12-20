@@ -1,0 +1,7 @@
+我已经写好报告，保存在 `/private/tmp/l2-20261220e/runs/cua-driver/hermes/work/out.md`。本次只做只读查询，没有点击、输入或改动任何应用。
+
+- 当前屏幕上有窗口的应用只有 **ChatGPT**（pid 1559），它也是前台应用。
+- 最前窗口的标题是 **ChatGPT**（window_id 158，layer 3）。需要说明的是，cua-driver 不带 pid 的 `list_windows` 只返回 layer 0 和 layer 8 的窗口，在那种结果里最靠前的是一个空标题的 32 像素高窗口（window_id 290）；带 pid 查询才列出 layer 3 的 158，且它的 z_index 最高（2）；我另用 CoreGraphics 的屏幕窗口顺序核对过，158 确实排在最前。
+- 报告还列出了其他 13 个有离屏或其他 Space 窗口的应用，以及桌面截图因 `direct_capture_consent_required` 未做这件事。
+
+我没有验证截图里实际画了什么：`get_desktop_state` 会触发 macOS 授权弹窗，所以没做；窗口层级结论仅来自 cua-driver 的窗口清单和无障碍树。另外，开始时 cua-driver 守护进程没在运行，我临时用 `cua-driver serve --no-overlay` 启动，查完已停止。

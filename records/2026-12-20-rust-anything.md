@@ -80,6 +80,23 @@ codex:playwright`: `~/.codex/skills/playwright` is a real directory created
 at 15:50:31 CST on 2026-12-20, not by this session, and it was left
 untouched.
 
+## `playwright` on codex
+
+The owner first chose to adopt that directory, then stopped the adoption:
+`~/.codex/skills/playwright` is the same capability as the managed
+`playwright-cli`. Manager's `playwright-cli` (from `microsoft/playwright`,
+deployed on all three harnesses) has an 18 KB `SKILL.md` and 10 references.
+The unmanaged folder's `NOTICE.txt` says its material is derived from
+`microsoft/playwright-cli`'s `skills/playwright-cli/SKILL.md`, adapted for
+the Codex skill collection with a wrapper script and two reference files;
+it has a 3.8 KB `SKILL.md` and drives the same `playwright-cli`. Both were
+present on codex, so the owner decided to delete the unmanaged folder. It
+was a real directory of 9 files (22,850 bytes) and was removed at 17:29:18
+CST; `~/.codex/skills/playwright-cli` still resolves to the library and the
+consistency check no longer reports it. Who wrote the folder at 15:50:31 is
+not known; the Homebrew `playwright-cli 0.1.27` was installed on 2026-12-19
+at 14:54 and its package does not carry this adapted copy.
+
 ## Not proved
 
 - Whether every skills.sh entry names an official repository; only the 17

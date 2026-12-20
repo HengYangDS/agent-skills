@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-20T17:37:13+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(hyperframes-cli)",
+  "Skill(hyperframes-cli)",
+  "Bash: {\"command\": \"cat /Users/yheng/.claude/skills/hyperframes-cli/references/init-and-scaffold.md; echo ----; cat /Users/yheng/.claude/skills/hyperframes-cli/referen"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3331 bytes)",
+  "files **/q4-card/**: 7"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/ab12cf1ca330348f6.output",
+ "package": "hyperframes-cli",
+ "harness": "claude_code"
+}

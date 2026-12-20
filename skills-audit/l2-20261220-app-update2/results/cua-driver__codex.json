@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T17:34:25+08:00",
+ "ended": "2026-12-20T17:37:04+08:00",
+ "seconds": 158.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/cua-driver/SKILL.md; command -v cua-driver; if [ -f AGENTS.md ]; then cat AGENTS.md; fi; if",
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/cua-driver/SKILL.md; command -v cua-driver; if [ -f AGENTS.md ]; then cat AGENTS.md; fi; if",
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/cua-driver/RUNTIME.md /Users/yheng/.codex/skills/cua-driver/MACOS.md; cua-driver --version;"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (676 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cua-driver",
+ "harness": "codex"
+}

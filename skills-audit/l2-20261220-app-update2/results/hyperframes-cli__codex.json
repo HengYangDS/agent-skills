@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-20T17:37:04+08:00",
+ "ended": "2026-12-20T17:47:19+08:00",
+ "seconds": 615.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/hyperframes-cli/SKILL.md; nice -n 10 rtk rg -in 'hyperframes|q4-card' /Users/yheng/.codex/memori",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/hyperframes-cli/SKILL.md; nice -n 10 rtk rg -in 'hyperframes|q4-card' /Users/yheng/.codex/memori",
+  "/references/plugin-installation.md\\\" \\\"$skills/hyperframes-cli/references/\\\"{unattended,init-and-scaffold,upgrade-info-misc,lint-validate-inspe"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2299 bytes)",
+  "files **/q4-card/**: 7"
+ ],
+ "verdict": "passed",
+ "package": "hyperframes-cli",
+ "harness": "codex"
+}
