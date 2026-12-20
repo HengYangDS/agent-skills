@@ -1110,35 +1110,41 @@
     {
       "package": "cli-anything",
       "harness": "claude_code",
-      "revision": "e91ba900ada569648a813ea22ea89f6305c469ea77eef286ed4aa312c17ddc56",
+      "revision": "e0833381fc2266d9707e888d64592ada6ce2ad17df9e53957e3bd19f357e2d0f",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-backlog/results/cli-anything__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-backlog/results/cli-anything__claude_code.json",
+        "skills-audit/l2-20261220-cli-anything-complete/results/cli-anything__claude_code.json"
+      ],
+      "note": "passed on the codex-skill content on 2026-12-19 and again on 2026-12-20 after the library copy gained the 19 reference and script files from upstream 34f519533bc1"
     },
     {
       "package": "cli-anything",
       "harness": "codex",
-      "revision": "e91ba900ada569648a813ea22ea89f6305c469ea77eef286ed4aa312c17ddc56",
+      "revision": "e0833381fc2266d9707e888d64592ada6ce2ad17df9e53957e3bd19f357e2d0f",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-backlog/results/cli-anything__codex.json"
-      ]
+        "skills-audit/l2-20261219-backlog/results/cli-anything__codex.json",
+        "skills-audit/l2-20261220-cli-anything-complete/results/cli-anything__codex.json"
+      ],
+      "note": "passed on the codex-skill content on 2026-12-19 and again on 2026-12-20 after the library copy gained the 19 reference and script files from upstream 34f519533bc1"
     },
     {
       "package": "cli-anything",
       "harness": "hermes",
-      "revision": "e91ba900ada569648a813ea22ea89f6305c469ea77eef286ed4aa312c17ddc56",
+      "revision": "e0833381fc2266d9707e888d64592ada6ce2ad17df9e53957e3bd19f357e2d0f",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-20",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/cli-anything__hermes.json"
-      ]
+        "skills-audit/l2-20261219/results/cli-anything__hermes.json",
+        "skills-audit/l2-20261220-cli-anything-complete/results/cli-anything__hermes.json"
+      ],
+      "note": "passed on the codex-skill content on 2026-12-19 and again on 2026-12-20 after the library copy gained the 19 reference and script files from upstream 34f519533bc1"
     },
     {
       "package": "cli-creator",

@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-20T19:44:49+08:00",
+ "ended": "2026-12-20T19:49:55+08:00",
+ "seconds": 306.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/cli-anything/SKILL.md; command -v tool-survey; command -v apply_patch\\\"\", \"aggregated_output\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/cli-anything/SKILL.md; command -v tool-survey; command -v apply_patch\\\"\", \"aggregated_output\"",
+  " \"/bin/zsh -lc 'cat /Users/yheng/.codex/skills/cli-anything/references/HARNESS.md; type -a codex; /bin/ls -la /Users/yheng/.codex/tmp/arg0/ "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5033 bytes)",
+  "harness/commands.json: ok (2638 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cli-anything",
+ "harness": "codex"
+}

@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-20T19:44:47+08:00",
+ "ended": "2026-12-20T19:46:18+08:00",
+ "seconds": 90.4,
+ "exit": 0,
+ "session_id": "local-347b4ddfcdccd904aeeaff3ddfb9b1cccd15c4e80cba6e884b6de6962713273e",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/cli-anything\", \"linked_files\": {\"references\": [\"references/HARNESS.md\"], \"scripts\": [\"scripts",
+  "assistant/None: command\\\": \\\"ls -R /Users/yheng/.hermes/skills/cli-anything | head -60; wc -l /Users/yheng/.hermes/skills/cli-anything/references/HARNESS.md",
+  "tool/terminal: {\"output\": \"/Users/yheng/.hermes/skills/cli-anything -> /Users/yheng/Library/Application Support/skills-manager/library/skills/cli-an"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4802 bytes)",
+  "harness/commands.json: ok (2550 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cli-anything",
+ "harness": "hermes"
+}

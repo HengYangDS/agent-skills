@@ -1,0 +1,23 @@
+[
+ {
+  "package": "cli-anything",
+  "prompt": "I want a CLI harness that lets an agent drive a note-taking GUI app (list notes, read a note, create a note). Use the CLI-Anything methodology to produce the harness plan and skeleton: write the plan to out.md and the generated command definitions to harness/commands.json.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 300,
+     "contains": [
+      "(?i)harness|command"
+     ]
+    },
+    {
+     "file": "harness/commands.json",
+     "min_bytes": 100
+    }
+   ]
+  },
+  "note": "Builds a CLI-Anything harness plan and command definitions."
+ }
+]

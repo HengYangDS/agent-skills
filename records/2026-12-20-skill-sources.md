@@ -110,37 +110,53 @@ The library holds the 5 files of upstream `codex-skill`: `SKILL.md`,
 `hermes skills list` shows `cli-anything` as a local, enabled skill, and the
 Claude Code session lists `cli-anything` among its available Skills.
 
-### What is still open on cli-anything
+### The references the subpath lacks
 
 `codex-skill/SKILL.md` names `references/HARNESS.md`, `references/commands/`,
 `references/guides/`, `references/docs/PREVIEW_PROTOCOL.md`, the three Python
 scripts and `scripts/templates/`; the upstream Codex installer copies them
 from `cli-anything-plugin/` and `docs/` when it installs, so the source
 subpath alone does not carry them. The owner told the toolchain session to
-complete the skill; it adds that same set from upstream `34f51953` to the
-library directory. After that the library tree no longer hashes to the
-recorded `e91ba900…`, and the three ledger rows must move to `pending` at
-the new hash and pass L2 again. At 19:36 that work had not landed yet.
+complete the skill; at 19:37:16–19:37:20 it added those 19 files to the
+library directory and left the five original files unchanged. Every one of
+the 24 files is byte-identical, executable bit included, to its upstream
+source at `34f519533bc1` (compared in a fresh clone at 19:41). The library
+tree's content hash is now `e0833381fc22…`, and the Manager row records that
+hash.
 
 The `cli-anything` CLI binary is not on PATH at 19:20; the toolchain session
 owns the CLI.
 
+### L2 rerun on the completed content
+
+The three ledger rows moved to `pending` at `e0833381…` on 2026-12-20 and the
+same case and runner ran again. The runner is archived as
+`skills-audit/l2-20261220-cli-anything-complete/`.
+
+| Harness     | Started  | Ended    | Seconds | Outcome | Evidence                                                                                                              |
+| ----------- | -------- | -------- | ------- | ------- | --------------------------------------------------------------------------------------------------------------------- |
+| hermes      | 19:44:47 | 19:46:18 | 90.4    | passed  | `skill_view` listed `references/HARNESS.md`; `out.md` 4,802 bytes, `harness/commands.json` 2,550 bytes                |
+| codex       | 19:44:49 | 19:49:55 | 306.4   | passed  | read `~/.codex/skills/cli-anything/SKILL.md` and `references/HARNESS.md`; `out.md` 5,033 bytes, `commands.json` 2,638 |
+| claude_code | not kept | 19:52:49 | —       | passed  | `Skill(cli-anything)`; `Read` of `references/HARNESS.md`; `out.md` 17,405 bytes, `commands.json` 33,440 bytes         |
+
+All three reached the references through the Manager links. The rows are
+`passed` at `e0833381…`, `since` 2026-12-20, with the 2026-12-19 evidence
+kept and the new result appended.
+
 ## Ledger and checks
 
-- `evals/evidence.json` has 569 rows: the three `cli-anything` rows are the
-  ones from 2026-12-19, `passed` at `e91ba900…`, which is the restored
-  content again. The L2 run on the Owned package is not in the ledger.
+- `evals/evidence.json` has 569 rows: the three `cli-anything` rows are
+  `passed` at `e0833381…` with two evidence paths each. The L2 run on the
+  Owned package is not in the ledger.
 - `tools/skills-consistency.json` is back to its 7 accepted entries.
-- `tools/skills-consistency.py --no-updates` at 19:35: 0 new, 8 accepted.
+- `tools/skills-consistency.py --no-updates` at 19:53: 0 new, 8 accepted.
   The 103 unit tests pass. `tools/intent.py --evaluate --check`: 206
   packages conform, 0 missing, unexpected or unmanaged pairs.
 
 ## Not proved
 
-- That the completed library copy works on the three harnesses; the
-  references are not in the library yet and no L2 run was made on them.
-- That a later `skills update cli-anything` keeps files added to the library
-  directory outside the source subpath; untested.
+- That a later `skills update cli-anything` keeps the 19 files added to the
+  library directory outside the source subpath; untested.
 - That Codex lists the linked skill in its own catalog; `codex` has no
   skill-list command here.
 - Where the `cli-anything` CLI binary comes from and whether it runs.

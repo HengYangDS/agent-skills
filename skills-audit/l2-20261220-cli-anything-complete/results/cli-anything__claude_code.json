@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-20T19:52:49+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(cli-anything)",
+  "Bash: {\"command\": \"ls -la /tmp/l2-20261220i/runs/cli-anything/claude_code/work 2>&1; echo \\\"---\\\"; ls /Users/yheng/.claude/skills/cli-anything/references/ /Users/yhen",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/cli-anything/references/HARNESS.md\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (17405 bytes)",
+  "harness/commands.json: ok (33440 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/f6d3f7f0-8d45-47dd-912e-d53c61179bba/tasks/a5b5afed2ddcb5aae.output",
+ "package": "cli-anything",
+ "harness": "claude_code"
+}

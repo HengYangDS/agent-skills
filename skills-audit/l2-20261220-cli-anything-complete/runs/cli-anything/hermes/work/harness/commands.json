@@ -1,0 +1,64 @@
+{
+  "schema": "cli-anything-commands/v1",
+  "software": "notes",
+  "binary": "cli-anything-notes",
+  "module": "cli_anything.notes.notes_cli",
+  "interaction": ["oneshot", "repl"],
+  "global_options": {
+    "--json": {"type": "bool", "default": false, "description": "Machine-readable JSON result on stdout"},
+    "--dry-run": {"type": "bool", "default": false, "description": "Show planned effect, change nothing"},
+    "--session": {"type": "path", "default": "~/.config/cli-anything-notes/session.json", "description": "Session state file"}
+  },
+  "commands": [
+    {
+      "name": "notes list",
+      "mutating": false,
+      "args": [],
+      "options": {
+        "--limit": {"type": "int", "default": 50, "description": "Maximum notes to return"},
+        "--tag": {"type": "string", "description": "Filter by tag"}
+      },
+      "returns": {"notes": "array<{id,title,modified,tags}>", "count": "int"},
+      "backend": "store list/index query",
+      "idempotent": true,
+      "errors": ["backend_not_found", "store_unreadable"]
+    },
+    {
+      "name": "notes read",
+      "mutating": false,
+      "args": [{"name": "note_id", "type": "string", "required": true}],
+      "options": {},
+      "returns": {"note": "{id,title,body,created,modified,tags}"},
+      "backend": "store load by id",
+      "idempotent": true,
+      "errors": ["note_not_found", "backend_not_found"]
+    },
+    {
+      "name": "notes create",
+      "mutating": true,
+      "args": [],
+      "options": {
+        "--title": {"type": "string", "required": true, "description": "Note title"},
+        "--body": {"type": "string", "default": "", "description": "Note body"},
+        "--tag": {"type": "string", "multiple": true, "description": "Tag to attach"},
+        "--dedupe-key": {"type": "string", "description": "Idempotency key; returns existing note on repeat"}
+      },
+      "returns": {"note_id": "string", "created": "bool", "dry_run": "bool"},
+      "backend": "store create/insert",
+      "idempotent": "with --dedupe-key",
+      "autosave_session": true,
+      "errors": ["backend_not_found", "store_writable_check_failed"]
+    },
+    {
+      "name": "notes repl",
+      "mutating": false,
+      "args": [],
+      "options": {},
+      "returns": {"status": "interactive session"},
+      "backend": "wraps the commands above",
+      "notes": "Default when the binary is run with no subcommand; uses ReplSkin"
+    }
+  ],
+  "error_envelope": {"ok": false, "error": {"code": "string", "message": "string"}},
+  "exit_codes": {"ok": 0, "error": "non-zero"}
+}
