@@ -47,3 +47,15 @@ date with no conclusion.
 - **L2**: a real task with its outcome, at admission, first deployment to a
   harness, or an update. This is the layer `evidence.json` records.
 - **L3**: usage snapshot, on demand only, diagnostic; not stored.
+
+## Case checks
+
+An L2 case is a fixture directory and a plain request, with an acceptance
+check over the files the request asks for. A check names what the request
+itself asks the deliverable to contain, and accepts the reasonable ways an
+answer may state it: the terms the request uses, their equivalents in the
+language the answer may be written in, and common number and heading forms.
+A check that proved too literal for an output that met its request is
+corrected for every harness and the reason is recorded in the case's
+`judge_changes`; it is never loosened to accept an output that does not meet
+the request.
