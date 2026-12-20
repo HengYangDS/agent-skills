@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T11:54:09+08:00",
+ "ended": "2026-12-19T12:00:37+08:00",
+ "seconds": 388.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/ask-sonner/SKILL.md\\nnice -n 10 rtk rg -n -i 'ask-sonner|\\\\\\\\bsonner\\\\\\\\b' /Users/yheng/.co",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/ask-sonner/SKILL.md\\nnice -n 10 rtk rg -n -i 'ask-sonner|\\\\\\\\bsonner\\\\\\\\b' /Users/yheng/.co",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/ask-sonner/API.md\\ncommand -v prettier; command -v node; command -v tsc; command -v tool-su"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1858 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "ask-sonner",
+ "harness": "codex"
+}

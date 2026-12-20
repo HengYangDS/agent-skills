@@ -1,0 +1,1 @@
+Command '['/Users/yheng/.skills-manager/bin/skills-manager-cli', 'skills', 'set-source', 'manim-video', '--git-url', 'https://github.com/NousResearch/hermes-agent.git', '--subpath', 'skills/creative/manim-video', '--dry-run', '--json']' timed out after 240 seconds

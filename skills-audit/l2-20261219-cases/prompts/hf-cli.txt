@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/hf-cli/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Using the hf CLI, show the files and sizes in the public dataset stanfordnlp/imdb without downloading it, and write the command you used and the result, or the exact error, to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

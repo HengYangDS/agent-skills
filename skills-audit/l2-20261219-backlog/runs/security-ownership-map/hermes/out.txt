@@ -1,0 +1,12 @@
+**结论**：已完成。归属图导出在 `ownership/`，摘要写入 `out.md`；`src/auth/` 的 bus factor 是 **1**，只靠 Alice（她占 auth 代码的 75%，且是 `src/auth/login.py` 的唯一作者）。不需要你做什么。
+
+具体情况：
+- **文件归属**：`src/auth/login.py` 只有 Alice 动过（2 次，bus factor 1）；`src/auth/tokens.py` 是 Alice 和 Bob 各 1 次（bus factor 2）。
+- **风险项**：`summary.json` 报 Alice 控制 75% 的 auth 代码；`src/auth/login.py` 是低 bus factor 的敏感热点；没有孤儿代码；共改图没有边（仓库只有 3 个提交，没有两个文件一起改过两次）。
+- **导出**：`people.csv`、`files.csv`、`edges.csv`、`cochange_edges.csv`、`ownership.graph.json`（带社区和 maintainer）、`communities.json`、`summary.json`、`commits.jsonl`。
+
+与上次相比：没有上次报告；这是本轮首次交付。
+
+已发生：技能脚本要 networkx 3.4（`node_link_data(edges=)` 的参数名），系统 python3 是 3.9 只能装 3.2.1，所以我用 `uv run --python 3.12 --with networkx==3.4.1` 跑通了，没有改系统环境。这个坑我已记成待审的 OMH 记忆候选。
+
+跳过的：没有查 CODEOWNERS（仓库里没有这份文件）；repository 只有 3 个提交，所有权结论的统计意义很弱。

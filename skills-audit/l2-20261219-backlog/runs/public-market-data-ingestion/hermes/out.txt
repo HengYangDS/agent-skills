@@ -1,0 +1,13 @@
+数据已取到，写在 `/private/tmp/l2-20261219/runs/public-market-data-ingestion/hermes/work/out.md`。
+
+- 来源：Twelve Data 公开接口的 demo key，不需要登录；请求 URL 为 https://api.twelvedata.com/time_series?symbol=AAPL&interval=1day&start_date=2026-12-01&end_date=2026-12-08&apikey=demo&format=JSON 。该接口的 end_date 不含当日，所以填 12-08 才能取到 12-07。
+- 抓取时间：2026-12-19T12:06:07Z（中部标准时间 20:06），HTTP 200，状态字段 `ok`。
+- 覆盖：把「12 月第一周」按 12-01 至 12-07 算，交易日为 12-01、12-02、12-03、12-04、12-07 共 5 行，12-05 和 12-06 是周末，没有数据。原始响应存在 `raw/twelvedata-aapl-20261201-20261207.json`，并记了 sha256。
+- 校验：日期有序、无重复，OHLC 关系成立，成交量非负。用 stockanalysis.com 的公开 JSON 交叉核对，OHLC 差不超过 0.01 美元，成交量差约 0.01%。
+- 未调整：响应里没写明是否复权，请求也没带 `adjust` 参数；stockanalysis.com 这几天复权价和不复权收盘价一致。
+
+前面试过的 stooq（JS 验证 + Access denied）、Yahoo（429）、WSJ 和 MarketWatch（401 反爬验证）、Nasdaq API（超时）都没取到数据。
+
+Ponytail 说明：没去测其他来源，也没写自动化脚本，只抓一次并校验；风险是 Twelve Data demo key 以后可能限流或停用，且未确认是否含拆股复权。
+
+记忆本回不需要调整。

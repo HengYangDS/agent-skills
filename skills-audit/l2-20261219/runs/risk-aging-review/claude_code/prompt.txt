@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/risk-aging-review/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Review the aging of the open risks in RISK_REGISTER.md: check owner, trigger, mitigation and review date for each, classify as accept, mitigate, watch, escalate or close, and say what to do next. Write the review to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

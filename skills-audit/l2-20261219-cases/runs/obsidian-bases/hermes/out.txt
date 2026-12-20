@@ -1,0 +1,9 @@
+已在 vault 根目录建好 `tasks.base`，并用 Ruby 的 YAML 解析器确认该文件是合法 YAML，其中的字段也彼此对得上。
+
+- 筛选条件：`file.hasTag("task")` 且 `file.ext == "md"`，因此会列出 Task A、Task B 这类笔记。
+- 公式 `days_until_due`：`if(due, (date(due) - today()).days, "")`；笔记没有 `due` 时，这个公式返回空字符串。
+- 表格列依次为文件名、状态、到期日、距到期天数；结果先按 `due` 升序排列，到期日相同时再按文件名排序。
+
+未验证：我没有在 Obsidian 里实际打开这个 base 文件看渲染效果，公式的实际计算值也没有在 Obsidian 里核对过。
+
+记忆没有需要改动的内容，本次只是创建一个文件，没有值得长期保留的事实。

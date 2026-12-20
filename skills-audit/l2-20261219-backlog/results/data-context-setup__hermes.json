@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:31:54+08:00",
+ "ended": "2026-12-19T19:32:35+08:00",
+ "seconds": 41.3,
+ "exit": 0,
+ "session_id": "local-e450fa2e814a2d6c25cfacec1fe518322be44f5b087dff8342d5939f20b30272",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/data-context-setup\", \"linked_files\": {\"references\": [\"references/context_layering_guide.md\", \"refer",
+  "tool/skill_view: {\"success\": true, \"name\": \"data-context-setup\", \"file\": \"assets/context_package_template.md\", \"content\": \"# Context Package\\n\\"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "DATA_CONTEXT.md: ok (2473 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "data-context-setup",
+ "harness": "hermes"
+}

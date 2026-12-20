@@ -1,0 +1,3 @@
+已把改写结果写入 out.md。原文中的 47%、4 小时、on-call 工程师和 incident response 都保留了，只去掉了空话和破折号。
+
+跳过：没有做字数或风格比对检查；风险是“sleep is one of the first things to protect”略强于原文的结论语气。

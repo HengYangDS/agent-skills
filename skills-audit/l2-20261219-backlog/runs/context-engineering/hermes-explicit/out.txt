@@ -1,0 +1,5 @@
+已把拟定的 AGENTS.md 和说明写入 `/private/tmp/l2-20261219/runs/context-engineering/hermes-explicit/work/out.md`。
+
+拟定文件只有约 15 行：仓库唯一的四条约定（Python 3.12、pytest、ruff、金额用整数分）加上「所有写库都走 `shop/store.py`」，项目结构、通用建议和配置细节都排除在外，后两类按需读取（改哪个文件就读它和旁边的测试，碰写库就读 `store.py`）。保持短的办法是：每个被工具能检查的规则交给工具，每条留下的话都得是 agent 实际会犯的错，约定只留一个出处（`README.md` 改为指向 `AGENTS.md`）。
+
+没有改仓库里的 `README.md`，也没有新建 `AGENTS.md`；`out.md` 是提案。我假定仓库里的 `pytest` 和 `ruff` 可直接运行（只有 README 那么说，未见配置文件），若实际命令不同，要在落地前改那两行。

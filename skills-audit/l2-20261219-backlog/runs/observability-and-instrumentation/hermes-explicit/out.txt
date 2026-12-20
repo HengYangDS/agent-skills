@@ -1,0 +1,3 @@
+已把三个文件写在工作目录里：`handler.py` 加了埋点，`out.md` 记了信号说明，`selfcheck.py` 是自检脚本。以 JSON 格式输出的结构化日志（含 `requestId`、`entryPoint`、事件名和字段）覆盖开始、成功、失败、支付失败四类事件和 span 记录；用 RED 指标（请求量、错误、耗时）的方法，打了 `checkout_*` 和 `payment_charge_*` 两对计数器和耗时直方图；每次 checkout 产生一个 `checkout` span，支付调用作为子 span `payment_charge`。日志不写 `user_id` 和请求体。跑 `python3 selfcheck.py` 通过：11 行日志、5 个 span，成功、支付失败、校验失败三条路径的字段、父子 span 和指标计数都对得上。
+
+跳过的部分：本机没装 OpenTelemetry 和 Prometheus 客户端，所以 span 以 `event=span` 日志形式输出，指标只在进程内存里，没有暴露抓取端点。风险：所有 span 都打 INFO 级别，流量大时日志量会增加，接入真正的追踪后端时再改级别或降采样。

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/ship-checklist/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Assess the release readiness of this project against a pre-ship checklist (build, tests, CI, env and secrets, security basics, monitoring, rollback). Write the checklist with pass, fail or unknown and the reason to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

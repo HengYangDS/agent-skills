@@ -1,0 +1,13 @@
+冲突已解决并提交（merge commit 02a1c7a，在 agent-a 上，未推送、未删分支）。
+
+config.py 最终内容：
+MAX_RETRIES = 5
+TIMEOUT = 60
+
+RESOLUTION.md 记录的判断：
+- MAX_RETRIES：两边都改了同一个值。agent-a 要 5（billing 限流/503 需要最多 5 次），agent-b 要 4（export worker 要求至少 4）。取 5，是唯一同时满足两边的值；取 4 会不满足 billing 的需求。
+- TIMEOUT：只有 agent-b 改了（30→60，export 慢）。agent-a 的意图只是「不动 TIMEOUT」，保留 30 是基线值而非要求，所以采用 60。
+
+验证：python3 -c "import config" 读出 5 60；无残留冲突标记；工作区干净。
+
+跳过/未查：没有测试套件，只用 import 验证；提交时因仓库无 git 身份，用临时 -c user.name=merge-arbiter 提交，未写入 git 配置。风险：无。

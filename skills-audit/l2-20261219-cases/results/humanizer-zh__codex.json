@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:36:12+08:00",
+ "ended": "2026-12-19T23:38:16+08:00",
+ "seconds": 123.3,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/humanizer-zh/SKILL.md; nice -n 10 rtk read draft.md; if [ -f out.md ]; then nice -n 10 cat ou",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/humanizer-zh/SKILL.md; nice -n 10 rtk read draft.md; if [ -f out.md ]; then nice -n 10 cat ou"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (323 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "humanizer-zh",
+ "harness": "codex"
+}

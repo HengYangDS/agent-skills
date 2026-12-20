@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "kind": "story-choreography",
+  "id": "async-billing-walkthrough",
+  "title": "From synchronous charge to queued charging",
+  "caption": "feature/async-billing compared with main: api.handle publishes to a queue, a worker calls the gateway, and billing.charge loses its caller.",
+  "locale": "en",
+  "preset": "signal-flow",
+  "theme": "light",
+  "duration": 26,
+  "loop": true,
+  "views": [
+    {
+      "id": "before",
+      "type": "architecture",
+      "title": "main: synchronous charging",
+      "input": "src/before.architecture.json"
+    },
+    {
+      "id": "after",
+      "type": "architecture",
+      "title": "feature/async-billing: queued charging",
+      "input": "src/after.architecture.json"
+    },
+    {
+      "id": "flow",
+      "type": "sequence",
+      "title": "Call sequence: inline charge vs. queued charge",
+      "input": "src/flow.sequence.json"
+    },
+    {
+      "id": "focus",
+      "type": "architecture",
+      "title": "feature/async-billing: call sites",
+      "input": "src/focus.architecture.json"
+    }
+  ],
+  "steps": [
+    {
+      "at": 0,
+      "duration": 4.5,
+      "view": "before",
+      "title": "main: handle() charges before replying",
+      "body": "api.handle calls billing.charge(request.order); billing.charge calls gateway.charge(order.total) and the caller waits for the result.",
+      "focus": [
+        "client",
+        "api",
+        "billing",
+        "gateway"
+      ],
+      "trace": {
+        "edges": [
+          "client-api",
+          "api-billing",
+          "billing-gateway"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "at": 4.5,
+      "duration": 6.5,
+      "view": "after",
+      "title": "handle() publishes a charge message",
+      "body": "queue and worker.consume are added; api.handle publishes to the queue, returns accepted, and worker.consume calls gateway.charge later.",
+      "transition": {
+        "from": "before",
+        "duration": 1.4,
+        "shared": [
+          {
+            "id": "client"
+          },
+          {
+            "id": "api"
+          },
+          {
+            "id": "billing"
+          },
+          {
+            "id": "gateway"
+          }
+        ]
+      },
+      "enter": {
+        "nodes": [
+          "queue",
+          "worker"
+        ],
+        "stagger": 0.3
+      },
+      "connect": {
+        "edges": [
+          "api-queue",
+          "queue-worker",
+          "worker-gateway"
+        ],
+        "stagger": 0.3
+      },
+      "trace": {
+        "edges": [
+          "api-queue",
+          "queue-worker",
+          "worker-gateway"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "at": 11,
+      "duration": 6.5,
+      "view": "flow",
+      "title": "The synchronous billing hop leaves the call path",
+      "body": "Removed messages show billing.charge and gateway.charge inside handle(); added messages show publish, the accepted reply, delivery and the worker's gateway charge.",
+      "focus": [
+        "api",
+        "queue",
+        "worker",
+        "gateway"
+      ]
+    },
+    {
+      "at": 17.5,
+      "duration": 8.5,
+      "view": "focus",
+      "title": "What the diff changes in code",
+      "body": "api.py gains import queue, queue.publish(\"charge\", request.order) and return {\"status\": \"accepted\"}; worker.py is new. billing.py is unchanged and has no caller left.",
+      "focus": {
+        "nodes": [
+          "api",
+          "worker"
+        ],
+        "area": "left"
+      },
+      "metrics": [
+        {
+          "node": "api",
+          "label": "work before reply",
+          "before": "charge",
+          "after": "publish",
+          "slot": "center"
+        }
+      ],
+      "detail": {
+        "nodes": [
+          "api",
+          "worker"
+        ],
+        "title": "src/api.py at feature/async-billing",
+        "note": "main had: return billing.charge(request.order)",
+        "path": "src/api.py",
+        "lines": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "highlight": [
+          4
+        ],
+        "revision": "9cbe12354417646ba2c1a7db323352d83bba18fb"
+      }
+    }
+  ]
+}

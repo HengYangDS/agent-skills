@@ -1,0 +1,22 @@
+{
+ "started": "2026-12-20T12:34:13+08:00",
+ "ended": "2026-12-20T12:39:54+08:00",
+ "seconds": 341.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/planning-with-files/SKILL.md; command -v apply_patch tool-survey\\\"\", \"aggregated_output\": \"\", \"exit_",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/planning-with-files/SKILL.md; command -v apply_patch tool-survey\\\"\", \"aggregated_output\": \"Command d",
+  "xport PWF_SKILL_DIR=/Users/yheng/.codex/skills/planning-with-files PWF_PLAN_FILE=\\\"$(pwd -P)/task_plan.md\\\"; sh \\\"$PWF_SKILL_DIR/scripts/check-comp"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "task_plan.md: ok (1375 bytes)",
+  "findings.md: ok (1336 bytes)",
+  "progress.md: ok (1493 bytes)",
+  "out.md: ok (842 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "planning-with-files",
+ "harness": "codex"
+}

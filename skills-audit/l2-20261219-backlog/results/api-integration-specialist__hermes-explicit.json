@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:27:29+08:00",
+ "ended": "2026-12-19T20:31:58+08:00",
+ "seconds": 269.7,
+ "exit": 0,
+ "session_id": "local-971b30f29e8a1c596ee920a9a3654892020145a9097cc12cce12ce9e5292177a",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/api-integration-specialist\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "client.py: ok (7319 bytes)",
+  "out.md: ok (1822 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "api-integration-specialist",
+ "harness": "hermes-explicit"
+}

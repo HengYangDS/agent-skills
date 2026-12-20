@@ -1,0 +1,9 @@
+**结论**：CI 方案已写好，本地验证通过。
+
+- `.github/workflows/ci.yml:1`：每次推送和 PR 并行运行 Ruff、pytest，缓存 pip 依赖。
+- `.github/workflows/ci.yml:54`：新建标签且两项检查通过后，将安装包和源码包发布到 GitHub Releases。
+- `out.md:1`：说明设计理由、合并限制、发布权限及故障恢复步骤。
+
+**已验证**：`actionlint`、Ruff、Prettier 均通过；Python 3.12 构建成功，安装后测试结果为 `1 passed`。
+
+**未证实**：当前目录没有 Git 仓库信息，尚未实际运行 GitHub Actions 或发布。仓库管理员需按 `out.md:3` 将 `Shop lint` 和 `Shop tests` 设为合并必需检查。([docs.github.com](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets))

@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-19T20:06:23+08:00",
+ "ended": "2026-12-19T20:08:04+08:00",
+ "seconds": 101.2,
+ "exit": 0,
+ "session_id": "local-47887f16acd3f6a7f9580a0c4beeaf9876854662e8488e9ff3da54cb224a50e4",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/run-provenance\", \"linked_files\": {\"scripts\": [\"scripts/manifest.py\"]}, \"usage_hint\": \"To view l",
+  "tool/skill_view: {\"success\": true, \"name\": \"run-provenance\", \"file\": \"scripts/manifest.py\", \"content\": \"\\\"\\\"\\\"Write a provenance manifest f",
+  "assistant/None: {\\\"command\\\": \\\"cp /Users/yheng/.hermes/skills/run-provenance/scripts/manifest.py ./manifest.py && ls -la\\\"}\"}}]"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "sim.py: ok (1468 bytes)",
+  "out.md: ok (1078 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "run-provenance",
+ "harness": "hermes"
+}

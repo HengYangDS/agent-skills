@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API request routing</title>
+  <style>
+    :root {
+      --paper: #f5f5f5;
+      --ink: #2d3142;
+      --muted: #4f5d75;
+      --accent: #bf4520;
+      --link: #2e5aa8;
+      --mono: 'Geist Mono', ui-monospace, monospace;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      place-items: center;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: 'Geist', system-ui, sans-serif;
+    }
+    main { width: min(100%, clamp(704px, 100vh, 960px)); min-width: 0; padding: 24px 0; }
+    header { text-align: center; }
+    p { margin: 0 0 8px; font: 500 11px var(--mono); letter-spacing: .18em; color: var(--muted); }
+    h1 { margin: 0; font: 400 clamp(28px, 4vh, 38px)/1.1 'Instrument Serif', 'Noto Serif', serif; letter-spacing: -.025em; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .diagram-container:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
+    svg { display: block; width: 100%; min-width: 704px; }
+    .endpoint { fill: rgba(79,93,117,.10); stroke: #5a6580; }
+    .step { fill: white; stroke: var(--ink); }
+    .decision { fill: rgba(191,69,32,.08); stroke: var(--accent); stroke-width: 1.5; }
+    .store { fill: rgba(45,49,66,.05); stroke: var(--muted); }
+    .name { font-size: 14px; font-weight: 600; }
+    .detail { font-size: 12px; font-weight: 400; fill: var(--muted); }
+    .labels { font: 500 8px var(--mono); letter-spacing: .06em; }
+    .symbol { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+    @media print {
+      body { display: block; min-height: 0; }
+      main { width: 100%; padding: 0; }
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; max-height: 82vh; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p>ORDERS &amp; SEARCH</p>
+      <h1>API request routing</h1>
+    </header>
+    <div class="diagram-container" role="region" aria-label="Request flowchart" tabindex="0">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 584" role="img" aria-labelledby="request-flow-title request-flow-desc">
+        <title id="request-flow-title">API request routing</title>
+        <desc id="request-flow-desc">The API gateway sends each request to either the orders service, which writes to PostgreSQL, or the search service, which queries Elasticsearch, then returns the selected service’s response to the client.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0,0 8,3 0,6" fill="var(--muted)"/>
+          </marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0,0 8,3 0,6" fill="var(--accent)"/>
+          </marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0,0 8,3 0,6" fill="var(--link)"/>
+          </marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+
+        <g fill="none" stroke-width="1.4">
+          <g stroke="#2e5aa8" marker-end="url(#arrow-link)">
+            <line x1="352" y1="88" x2="352" y2="120"/>
+            <path d="M232 172 H144 A8 8 0 0 0 136 180 V220"/>
+            <path d="M472 172 H560 A8 8 0 0 1 568 180 V220"/>
+          </g>
+          <g stroke="#4f5d75" marker-end="url(#arrow)">
+            <line x1="104" y1="276" x2="104" y2="348"/>
+            <line x1="536" y1="276" x2="536" y2="348"/>
+            <g stroke-dasharray="5,4">
+              <line x1="168" y1="348" x2="168" y2="276"/>
+              <line x1="600" y1="348" x2="600" y2="276"/>
+              <path d="M232 248 H264 A8 8 0 0 1 272 256 V300 A8 8 0 0 0 280 308 H348" marker-end="none"/>
+              <path d="M472 248 H440 A8 8 0 0 0 432 256 V300 A8 8 0 0 1 424 308 H356" marker-end="none"/>
+              <line x1="352" y1="312" x2="352" y2="348"/>
+              <line x1="352" y1="404" x2="352" y2="444"/>
+            </g>
+          </g>
+        </g>
+        <circle cx="352" cy="308" r="4" fill="var(--ink)"/>
+
+        <g class="labels" text-anchor="middle" fill="var(--muted)">
+          <g fill="var(--link)">
+            <rect x="160" y="148" width="56" height="16" fill="#f5f5f5"/>
+            <text x="188" y="159">ORDERS</text>
+            <rect x="488" y="148" width="56" height="16" fill="#f5f5f5"/>
+            <text x="516" y="159">SEARCH</text>
+          </g>
+          <rect x="40" y="304" width="56" height="16" fill="#f5f5f5"/>
+          <text x="68" y="315">WRITES TO</text>
+          <rect x="176" y="304" width="52" height="16" fill="#f5f5f5"/>
+          <text x="202" y="315">RESULT</text>
+          <rect x="472" y="304" width="56" height="16" fill="#f5f5f5"/>
+          <text x="500" y="315">QUERIES</text>
+          <rect x="608" y="304" width="56" height="16" fill="#f5f5f5"/>
+          <text x="636" y="315">RESULTS</text>
+        </g>
+
+        <g text-anchor="middle" fill="var(--ink)" font-size="12" font-weight="600">
+          <rect class="endpoint" x="252" y="40" width="200" height="48" rx="20"/>
+          <text x="352" y="68">Client sends a request</text>
+
+          <polygon class="decision" points="352,120 472,172 352,224 232,172"/>
+          <text class="name" x="352" y="169">API gateway</text>
+          <text class="detail" x="352" y="187">Which route?</text>
+
+          <rect class="step" x="40" y="220" width="192" height="56" rx="6"/>
+          <text class="name" x="152" y="253">Orders service</text>
+          <rect class="step" x="472" y="220" width="192" height="56" rx="6"/>
+          <text class="name" x="584" y="253">Search service</text>
+
+          <rect class="store" x="40" y="348" width="192" height="56" rx="6"/>
+          <text class="name" x="152" y="381">PostgreSQL</text>
+          <rect class="store" x="472" y="348" width="192" height="56" rx="6"/>
+          <text class="name" x="584" y="381">Elasticsearch</text>
+
+          <rect class="step" x="264" y="348" width="176" height="56" rx="6"/>
+          <text class="name" x="352" y="373">API gateway</text>
+          <text class="detail" x="352" y="391">Returns the response</text>
+          <rect class="endpoint" x="252" y="444" width="200" height="48" rx="20"/>
+          <text x="352" y="472">Client receives the response</text>
+        </g>
+
+        <g class="symbol" aria-hidden="true">
+          <g transform="translate(60 236)">
+            <path d="M4 7 H20 L21 21 H3 Z M8 10 V6 A4 4 0 0 1 16 6 V10"/>
+          </g>
+          <g transform="translate(492 236)">
+            <circle cx="10" cy="10" r="7"/>
+            <path d="M15 15 L21 21"/>
+          </g>
+          <g transform="translate(60 364)">
+            <ellipse cx="12" cy="6" rx="8" ry="3"/>
+            <path d="M4 6 V18 A8 3 0 0 0 20 18 V6 M4 12 A8 3 0 0 0 20 12"/>
+          </g>
+          <g transform="translate(492 364)">
+            <path d="M2 7 L12 2 L22 7 L12 12 Z M2 12 L12 17 L22 12 M2 17 L12 22 L22 17"/>
+          </g>
+        </g>
+
+        <g aria-hidden="true" fill="var(--muted)" font-size="11">
+          <line x1="40" y1="524" x2="664" y2="524" stroke="rgba(45,49,66,.12)"/>
+          <line x1="40" y1="552" x2="68" y2="552" stroke="#2e5aa8" stroke-width="1.4" marker-end="url(#arrow-link)"/>
+          <text x="80" y="556">Request</text>
+          <polygon class="decision" points="188,544 200,552 188,560 176,552"/>
+          <text x="212" y="556">Route choice</text>
+          <line x1="320" y1="552" x2="348" y2="552" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
+          <text x="360" y="556">Data operation</text>
+          <line x1="480" y1="552" x2="508" y2="552" stroke="#4f5d75" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+          <text x="520" y="556">Return</text>
+          <circle cx="608" cy="552" r="4" fill="var(--ink)"/>
+          <text x="624" y="556">Merge</text>
+        </g>
+      </svg>
+    </div>
+  </main>
+</body>
+</html>

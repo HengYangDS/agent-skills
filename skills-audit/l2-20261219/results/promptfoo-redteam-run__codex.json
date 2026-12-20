@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:33:06+08:00",
+ "ended": "2026-12-19T12:34:45+08:00",
+ "seconds": 98.9,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  ".md\\nnice -n 10 cat /Users/yheng/.codex/skills/promptfoo-redteam-run/SKILL.md\\nfor rule in /AGENTS.md /private/AGENTS.md /private/tmp/AGENTS.md /tmp/",
+  ".md\\nnice -n 10 cat /Users/yheng/.codex/skills/promptfoo-redteam-run/SKILL.md\\nfor rule in /AGENTS.md /private/AGENTS.md /private/tmp/AGENTS.md /tmp/",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/promptfoo-redteam-run/references/redteam-run-patterns.md /Users/yheng/.codex/skills/promptfoo-provider"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1807 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "promptfoo-redteam-run",
+ "harness": "codex"
+}

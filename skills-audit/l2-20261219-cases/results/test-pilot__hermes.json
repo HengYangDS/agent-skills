@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:46:16+08:00",
+ "ended": "2026-12-19T23:48:18+08:00",
+ "seconds": 122.2,
+ "exit": 0,
+ "session_id": "local-a6d7aabc7304956b1dce7fe498bbf7d9fcc685317cd5ef1edad24cf132f18772",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/test-pilot\", \"linked_files\": {\"references\": [\"references/test-scenarios.md\"]}, \"usage_hint\""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1481 bytes)",
+  "glob **/test_*.py: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "test-pilot",
+ "harness": "hermes"
+}

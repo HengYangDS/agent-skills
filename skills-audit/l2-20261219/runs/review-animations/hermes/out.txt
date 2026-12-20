@@ -1,0 +1,14 @@
+我按 review-animations 这个 Skill 的标准（包括它的 STANDARDS.md）审了 motion.css，结论是 Block（不通过），结果写进了 /private/tmp/l2-20261219/runs/review-animations/hermes/work/out.md，也用 Prettier 格式化并检查过。
+
+motion.css 只有 4 行，每一行都不合格：
+
+- 第 1 行：`transition: all 1.2s ease-in`。`all` 会让所有属性都动起来；1.2 秒是界面动画上限 300ms 的 4 倍；`ease-in` 一开始慢，会让人觉得卡。
+- 第 2 行：悬停时改 `margin-top` 和 `width`。这两个属性每一帧都会触发重新排版，菜单还会从鼠标底下跑开。这个悬停也没有限定在 `(hover: hover) and (pointer: fine)` 里，触屏设备点一下就会卡在悬停状态。
+- 第 3、4 行：弹窗一直在无限弹跳，周期 3 秒，动的是 `top`，也是会触发重新排版的属性。这个动画没有用途，也打断不了，而且没写 `alternate`，每一轮结束都会从 10px 一下跳回 0。
+- 整个文件没有处理 `prefers-reduced-motion`（系统里"减少动态效果"的设置）。
+
+out.md 里每个问题都给了改法，数值取自标准，比如 `cubic-bezier(0.23, 1, 0.32, 1)`、下拉菜单 150–250ms、弹窗 200–500ms，还有 `scale(0.95)` 配合 opacity 的入场写法。首选的改法是把这几个动画直接删掉。
+
+记忆方面：这次没有需要长期记住的东西，记忆没有改动。
+
+有几点没查：`.menu` 是下拉菜单、`.modal` 是弹窗，这只是我从类名推断的，没看到对应的 HTML。文件里没有按下（`:active`）状态，所以按下的过渡没法审，我只在 out.md 里写了标准做法。我也没在浏览器里实际看效果。

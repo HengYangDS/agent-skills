@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:05:51+08:00",
+ "ended": "2026-12-19T23:09:14+08:00",
+ "seconds": 203.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "ply_patch; rtk read /Users/yheng/.codex/skills/animate/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "ply_patch; rtk read /Users/yheng/.codex/skills/animate/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/animate/codex/w",
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/animate/RECIPES.md /Users/yheng/.codex/skills/pick-ui-library/SKILL.md; type -a apply_pa"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "toast.html: ok (3117 bytes)",
+  "out.md: ok (812 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "animate",
+ "harness": "codex"
+}

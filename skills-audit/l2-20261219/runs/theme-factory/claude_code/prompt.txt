@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/theme-factory/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Style this HTML marketing one-pager with a professional theme: pick a suitable theme, apply its colors and fonts, and produce the final HTML as page.html plus a note naming the theme in out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

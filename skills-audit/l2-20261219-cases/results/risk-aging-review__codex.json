@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:34:05+08:00",
+ "ended": "2026-12-19T20:35:54+08:00",
+ "seconds": 108.3,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/risk-aging-review/SKILL.md; if test -f AGENTS.md; then cat AGENTS.md; fi; rtk wc -lc RISK_REGISTER",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/risk-aging-review/SKILL.md; if test -f AGENTS.md; then cat AGENTS.md; fi; rtk wc -lc RISK_REGISTER"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2986 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "risk-aging-review",
+ "harness": "codex"
+}

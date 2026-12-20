@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/animate-expo/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+In this Expo app, add press feedback to the 'Continue' button in app/index.tsx: it scales down while pressed and springs back on release, running on the UI thread with Reanimated. Save the updated app/index.tsx.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -10,13 +10,14 @@ and dated records. It owns no skill package and no live deployment state.
   repository's `skills.md` is a pointer here.
 - `intent.toml` — managed harnesses (the consistency check reads them from
   here), the symmetric default, and recorded exceptions. `tools/intent.py
-  --evaluate` compares them with the live library and lineage scope.
+--evaluate` compares them with the live library and lineage scope.
 - `tools/` — `skills-consistency.py` with its config `skills-consistency.json`,
   `intent.py` (validator and intent evaluator), the derived roster `roster.py`,
   and their tests.
 - `records/` — dated inventory snapshots and retrospective conclusions.
 - `decisions/` — decisions that change the standard or the intent.
 - `evals/` — evaluation definitions and results per package, harness and revision.
+- `skills-audit/` — L2 run records, logs and outputs cited by the evidence ledger and records.
 
 Not owned here: skill packages live in `personal-agent-skills` (Owned) or with
 their upstream publishers through the Skills Manager library; live deployment

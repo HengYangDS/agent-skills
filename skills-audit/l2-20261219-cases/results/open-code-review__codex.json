@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:15:37+08:00",
+ "ended": "2026-12-19T20:18:46+08:00",
+ "seconds": 189.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/open-code-review/SKILL.md; git rev-parse --show-toplevel; rtk git --no-optional-locks status --sh",
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/open-code-review/SKILL.md; git rev-parse --show-toplevel; rtk git --no-optional-locks status --sh"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4634 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "open-code-review",
+ "harness": "codex"
+}

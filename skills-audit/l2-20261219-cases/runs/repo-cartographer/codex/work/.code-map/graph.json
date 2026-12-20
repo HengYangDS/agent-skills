@@ -1,0 +1,83 @@
+{
+  "version": "2.7.0",
+  "createdAt": "2026-12-19T15:53:44.243Z",
+  "updatedAt": "2026-12-19T15:53:44.243Z",
+  "entrypoint": "app/routes.py",
+  "metadata": {
+    "generator": "repo-cartographer",
+    "description": "Checkout: manually traced Python imports and calls. Edges point from caller to dependency.",
+    "nodesCount": 3,
+    "edgesCount": 2,
+    "cyclesFound": 0,
+    "truncated": false
+  },
+  "nodes": [
+    {
+      "id": "app.routes.post_checkout",
+      "path": "app/routes.py",
+      "type": "api",
+      "layer": 3,
+      "hash": "c4a01378f1992f57",
+      "mtime": 1797695543586,
+      "lastIndexed": "2026-12-19T15:53:44.243Z",
+      "metadata": {
+        "deps": ["app/services.py"],
+        "symbols": { "post_checkout": 3 },
+        "requestKeys": ["cart_id", "user_id"],
+        "http": {
+          "method": "POST",
+          "status": "inferred",
+          "reason": "Handler name only; route registration and URL are unknown."
+        }
+      }
+    },
+    {
+      "id": "app.services.checkout",
+      "path": "app/services.py",
+      "type": "backend",
+      "layer": 4,
+      "hash": "21160b8450f75f77",
+      "mtime": 1797695543587,
+      "lastIndexed": "2026-12-19T15:53:44.243Z",
+      "metadata": {
+        "deps": ["app/db.py"],
+        "symbols": { "checkout": 3 }
+      }
+    },
+    {
+      "id": "app.db",
+      "path": "app/db.py",
+      "type": "database",
+      "layer": 5,
+      "hash": "fe927477cfa6db7b",
+      "mtime": 1797695543587,
+      "lastIndexed": "2026-12-19T15:53:44.243Z",
+      "metadata": {
+        "deps": [],
+        "symbols": { "ORDERS": 1, "get_cart": 3, "save_order": 6 },
+        "storage": "In-memory dictionary; save_order overwrites ORDERS[1]."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "app.routes.post_checkout",
+      "target": "app.services.checkout",
+      "relation": "imports",
+      "status": "confirmed",
+      "reason": "app/routes.py:1 imports checkout; line 4 returns its result.",
+      "calls": [{ "symbol": "checkout", "line": 4 }]
+    },
+    {
+      "source": "app.services.checkout",
+      "target": "app.db",
+      "relation": "imports",
+      "status": "confirmed",
+      "reason": "app/services.py:1 imports get_cart and save_order; checkout returns the save_order result.",
+      "calls": [
+        { "symbol": "get_cart", "line": 4 },
+        { "symbol": "save_order", "line": 6 }
+      ]
+    }
+  ]
+}

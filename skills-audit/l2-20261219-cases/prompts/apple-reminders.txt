@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/apple-reminders/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Using remindctl, show my reminder lists read-only and write the list names to out.md. If Reminders access or permission is unavailable, write the exact command and error to out.md instead.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

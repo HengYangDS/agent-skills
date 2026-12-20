@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T23:07:06+08:00",
+ "ended": "2026-12-19T23:08:07+08:00",
+ "seconds": 60.7,
+ "exit": 0,
+ "session_id": "local-3bef25dbfab0166e01796919e5153aa0722b3c743ed0667d822ff8e690f2b1a5",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (703 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "apple-notes",
+ "harness": "hermes"
+}

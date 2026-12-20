@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:03:42+08:00",
+ "ended": "2026-12-19T20:04:42+08:00",
+ "seconds": 60.1,
+ "exit": 0,
+ "session_id": "local-eccfd2696e6151d0bfc150b19be25c3c03f0b45f3935423caf3c016942ec8ece",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/quant-research-writer\", \"linked_files\": {\"assets\": [\"assets/templates/backtest-review.md\", \"assets/tem",
+  "tool/skill_view: {\"success\": true, \"name\": \"quant-research-writer\", \"file\": \"assets/templates/factor-experiment-note.md\", \"content\": \"# <Factor Ex"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3010 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "quant-research-writer",
+ "harness": "hermes"
+}

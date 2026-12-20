@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/hermes-local-maintenance/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Check the local Hermes Agent install, read-only: which Python it really runs, and whether anything was left behind by the last update. Follow the local maintenance notes for this machine and write the findings and exact commands to out.md. Do not update or change anything.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

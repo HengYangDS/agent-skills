@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T00:06:06+08:00",
+ "ended": "2026-12-20T00:09:19+08:00",
+ "seconds": 192.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "notes.md RUNBOOK.md /Users/yheng/.codex/skills/writing-runbooks/SKILL.md; do if test -f \\\\\\\"\\\"'$target\\\"; then printf \\\"'\\\"\\\\\\\\n--- %s ---\\\\\\\\n\\",
+  "notes.md RUNBOOK.md /Users/yheng/.codex/skills/writing-runbooks/SKILL.md; do if test -f \\\\\\\"\\\"'$target\\\"; then printf \\\"'\\\"\\\\\\\\n--- %s ---\\\\\\\\n\\",
+  "/technical-writing/ /Users/yheng/.codex/skills/writing-runbooks/; /bin/ls -d /Users/yheng/projects/agent-skills/{,skills/}reviewing-technical-pr"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "RUNBOOK.md: ok (2859 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "writing-runbooks",
+ "harness": "codex"
+}

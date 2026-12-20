@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-20T09:51:12+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(diagram-design)",
+  "Bash: {\"command\": \"ls -la /tmp/l2-20261220/runs/diagram-design/claude_code/work; ls /Users/yheng/.claude/skills/diagram-design; ls /Users/yheng/.claude/skills/diagram",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/diagram-design/references/type-flowchart.md\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a00b4723cfdd3f850.output",
+ "package": "diagram-design",
+ "harness": "claude_code"
+}

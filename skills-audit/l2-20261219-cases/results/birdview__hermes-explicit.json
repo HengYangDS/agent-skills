@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:27:30+08:00",
+ "ended": "2026-12-19T20:34:37+08:00",
+ "seconds": 426.8,
+ "exit": 0,
+ "session_id": "local-4a51be1b2e91413ada2bbe538a80023b20e704f6e6f086cb9ecce0cae97d506b",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/birdview\", \"linked_files\": {\"references\": [\"references/contract.zh.md\", \"references/revie",
+  "tool/skill_view: {\"success\": true, \"name\": \"birdview\", \"file\": \"references/map-project.md\", \"content\": \"# Stage 1: Map the project\\n\\",
+  "tool/skill_view: {\"success\": true, \"name\": \"birdview\", \"file\": \"references/contract.md\", \"content\": \"# Birdview contract v0.1\\n\\n[中文]"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5348 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "birdview",
+ "harness": "hermes-explicit"
+}

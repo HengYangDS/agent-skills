@@ -1,0 +1,8 @@
+已将原始报错和解决方法写入 `out.md`，并核对了文件内容。
+
+两条只读命令均返回：
+```text
+The CLI is unable to find Obsidian. Please make sure Obsidian is running and try again.
+```
+
+未能获取笔记名称，未修改笔记库。请打开 Obsidian 桌面端后重试。

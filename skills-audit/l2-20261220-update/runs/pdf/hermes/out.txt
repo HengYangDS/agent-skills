@@ -1,0 +1,7 @@
+三个文件都已生成在 `/private/tmp/l2-20261220/runs/pdf/hermes/work`：
+
+- `report.pdf`：用 Python 标准库直接生成的单页 PDF，含标题 Invoice 1042、Acme Ltd、Design 1200、Hosting 300、Total 1500（pdfinfo 确认 1 页）。
+- `extracted.txt`：用 `pdftotext` 提取，五行文本齐全。
+- `out.md`：记录了上述两步。
+
+跳过未做：没有花哨排版（仅 Helvetica 纯文本，按“最小可用”处理），也没做 PDF 视觉渲染核对，内容以文本提取为准。

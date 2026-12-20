@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T00:15:53+08:00",
+ "ended": "2026-12-20T00:33:54+08:00",
+ "seconds": 1081.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "/.codex}\\\"; for entry in \\\"$PWD/.agents/skills/codex-memory-curator/SKILL.md\\\" \\\"$PWD/.codex/skills/codex-memory-curator/SKILL.md\\\" \\\"${CODEX_HOME:-",
+  "/.codex}\\\"; for entry in \\\"$PWD/.agents/skills/codex-memory-curator/SKILL.md\\\" \\\"$PWD/.codex/skills/codex-memory-curator/SKILL.md\\\" \\\"${CODEX_HOME:-",
+  "ff  91 Dec 17 21:17 /Users/yheng/.codex/skills/codex-memory-curator -> /Users/yheng/Library/Application Support/skills-manager/library/skills/codex-"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (25541 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "codex-memory-curator",
+ "harness": "codex-explicit"
+}

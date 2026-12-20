@@ -1,0 +1,10 @@
+**结论**：当前环境和项目根目录的 `.env` 均未配置 `FIGMA_TOKEN`，我已按要求停止，并将缺失说明写入 `out.md`，核对无误。
+
+需要在 Figma → Settings → Security → Personal access tokens 配置以下只读权限：
+- **File content**：读取文件内容。
+- **File metadata**：读取文件元数据。
+- **Library content**：仅非企业版导入设计变量时需要。
+
+自行在本地环境变量或项目 `.env` 中设置 `FIGMA_TOKEN`，无需发给我。
+
+未创建、索取或显示任何令牌，未执行导入。

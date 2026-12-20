@@ -1,0 +1,14 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:17:52+08:00",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "failed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a07ce00be2156e49d.output",
+ "package": "show-me",
+ "harness": "claude_code"
+}

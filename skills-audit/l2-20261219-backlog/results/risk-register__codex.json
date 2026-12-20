@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:34:26+08:00",
+ "ended": "2026-12-19T20:39:56+08:00",
+ "seconds": 330.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/risk-register/SKILL.md; nice -n 10 rtk rg -n -i 'mobile payments|risk.register|payments launch",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/risk-register/SKILL.md; nice -n 10 rtk rg -n -i 'mobile payments|risk.register|payments launch"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "RISK_REGISTER.md: ok (18064 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "risk-register",
+ "harness": "codex"
+}

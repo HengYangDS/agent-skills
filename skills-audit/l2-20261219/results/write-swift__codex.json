@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T12:27:07+08:00",
+ "ended": "2026-12-19T12:31:18+08:00",
+ "seconds": 250.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "le\\\"; fi; done\\ncat /Users/yheng/.codex/skills/write-swift/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "le\\\"; fi; done\\ncat /Users/yheng/.codex/skills/write-swift/SKILL.md'\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/write-swift/code",
+  "''^## 10'\\\"\\\\\\\\./p' /Users/yheng/.codex/skills/write-swift/SKILL.md\\ncommand -v swift swiftc tool-survey swift-format prettier\\nnice -n 15 "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "Todo.swift: ok (1023 bytes)",
+  "out.md: ok (479 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "write-swift",
+ "harness": "codex"
+}

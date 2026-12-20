@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/spec-driven-development/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write a specification before any code for a CLI tool that syncs notes between two folders. Cover objectives, requirements, non-goals, edge cases and acceptance criteria. Write the spec to SPEC.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

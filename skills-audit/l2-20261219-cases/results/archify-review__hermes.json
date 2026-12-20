@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:09:31+08:00",
+ "ended": "2026-12-19T23:10:48+08:00",
+ "seconds": 77.4,
+ "exit": 0,
+ "session_id": "local-4be037be198ef47113f6f552851a1ee9c17f92d69f7fa37c1bf1d768b21b723c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/archify-review\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "assistant/None: ommand\\\": \\\"ls -la /Users/yheng/.hermes/skills/archify-review/ 2>/dev/null; ls /private/tmp/l2-20261219/runs/archify-review/ 2>/dev/null\\\"}\"}}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4566 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "archify-review",
+ "harness": "hermes"
+}

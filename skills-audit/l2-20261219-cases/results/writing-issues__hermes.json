@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:52:23+08:00",
+ "ended": "2026-12-19T23:53:58+08:00",
+ "seconds": 95.1,
+ "exit": 0,
+ "session_id": "local-a68ec93e00a73682bbdf7c3712fd6793e59a2d5b99b08d5a3a3767a3ae4f2d20",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/writing-issues\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "ISSUE.md: ok (1706 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "writing-issues",
+ "harness": "hermes"
+}

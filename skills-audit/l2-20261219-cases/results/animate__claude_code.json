@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:48+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(animate)",
+  "Bash: {\"command\": \"grep -n -i -A 60 '^## Toast' /Users/yheng/.claude/skills/animate/RECIPES.md | head -90; mkdir -p /tmp/l2-20261219/runs/animate/claude_code/work\", \""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "toast.html: ok (2194 bytes)",
+  "out.md: ok (1383 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a29aa4fa6717c817a.output",
+ "package": "animate",
+ "harness": "claude_code"
+}

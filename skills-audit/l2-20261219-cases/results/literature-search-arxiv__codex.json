@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:42:39+08:00",
+ "ended": "2026-12-19T23:44:49+08:00",
+ "seconds": 129.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "in AGENTS.md out.md /Users/yheng/.codex/skills/arxiv/SKILL.md; do if test -f \\\\\\\"\\\"'$item\\\"; then nice -n 10 cat \\\"$item\\\"; else prin",
+  "in AGENTS.md out.md /Users/yheng/.codex/skills/arxiv/SKILL.md; do if test -f \\\\\\\"\\\"'$item\\\"; then nice -n 10 cat \\\"$item\\\"; else prin",
+  ".system/uv/SKILL.md /Users/yheng/.codex/skills/arxiv/uv/SKILL.md /Users/yheng/.codex/skills/arxiv/references/query_syntax.md /Users/y"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1096 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "literature-search-arxiv",
+ "harness": "codex"
+}

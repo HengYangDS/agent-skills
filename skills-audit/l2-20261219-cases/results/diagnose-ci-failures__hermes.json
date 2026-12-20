@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T23:14:18+08:00",
+ "ended": "2026-12-19T23:15:33+08:00",
+ "seconds": 74.6,
+ "exit": 0,
+ "session_id": "local-3fc6df799ccf7114d5e72550e4b34785b0e10cc4e620076199d0953c4dc3499c",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2333 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "diagnose-ci-failures",
+ "harness": "hermes"
+}

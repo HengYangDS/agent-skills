@@ -1,0 +1,5 @@
+09:12 deploy 4.2.1
+09:20 alert checkout_error_rate=0.18
+09:25 page on-call
+09:41 rollback to 4.2.0
+09:52 alert resolved checkout_error_rate=0.002

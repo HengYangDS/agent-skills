@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:16:26+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(config-doctor)",
+  "Skill(config-doctor)",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/config-doctor/references/native-config-validation.md\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (15948 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a1e52506266b44479.output",
+ "package": "config-doctor",
+ "harness": "claude_code"
+}

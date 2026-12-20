@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/automation-governance/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Decide on three automation requests: (1) auto-approve refunds under $50 in Zendesk, (2) nightly sync of CRM contacts into the marketing database, (3) auto-delete accounts inactive for 90 days. Give each an explicit verdict with reasons, an owner, a fallback path and the risks worth guarding. Write the decisions to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

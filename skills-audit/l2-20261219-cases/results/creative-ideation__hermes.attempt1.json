@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T19:29:18+08:00",
+ "ended": "2026-12-19T19:48:51+08:00",
+ "seconds": 1173.3,
+ "exit": 2,
+ "session_id": "local-8ace06bea36e3563039c3b986a8bbb4512e72a5bca1bb37ed67f50048c1f4d7d",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: {\"success\": true, \"name\": \"creative-ideation\", \"description\": \"Generate ideas via named methods from creative practice.\", \"ta",
+  "tool/skill_view: {\"success\": true, \"name\": \"creative-ideation\", \"file\": \"references/methods/jobs-to-be-done.md\", \"content\": \"# Jobs to Be Done",
+  "tool/skill_view: {\"success\": true, \"name\": \"creative-ideation\", \"file\": \"references/methods/premortem-and-inversion.md\", \"content\": \"# Premort"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: missing"
+ ],
+ "verdict": "failed",
+ "package": "creative-ideation",
+ "harness": "hermes"
+}

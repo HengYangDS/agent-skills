@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/technical-writing/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write README.md for this small library: src/timing.js exports throttle(fn, ms) which runs fn at most once per ms milliseconds. Include what it does, install, a usage example and the API. Follow technical-writing rules: conclusion first, verified behavior only, no unverified claims.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

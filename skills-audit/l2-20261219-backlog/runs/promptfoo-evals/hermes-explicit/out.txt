@@ -1,0 +1,12 @@
+已按 `promptfoo-evals` 技能完成并跑通评估：输出为 `Hello world`，`contains "Hello"` 断言通过，得分 1，1 通过 / 0 失败 / 0 错误。
+
+改动文件（当前目录）：
+- `eval.yaml`：配置提示词、本地 JS provider（`file://./provider.js`，已存在，返回 `Hello world`）和 `contains Hello` 断言
+- `out.md`：记录结果与分数
+- `result.json`：Promptfoo 原始输出
+
+命令：`promptfoo validate config -c eval.yaml`（通过后）`promptfoo eval -c eval.yaml -o result.json --no-cache --no-share`（promptfoo 0.128.0，Node v26.15.1）。
+
+本轮没有需要写入长期记忆的新事实。
+
+未检查/跳过：只跑了这一条正常用例，没有校准失败路径（例如改成不含 Hello 的输出确认断言会失败）。

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "a76b5eab-f371-4dca-8c4c-7755789b5108",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/private/tmp/l2-20261220c/runs/archify/codex/work/.archify/architecture-payments-20261220-134201/candidate.json",
+  "output": "/private/tmp/l2-20261220c/runs/archify/codex/work/architecture.html",
+  "specification": {
+    "sha256": "e4ab4d2edfaa6d478009acf7de7be7a714085bbd1598a2c2b6342d0d38554ce3",
+    "bytes": 3074
+  },
+  "artifact": {
+    "sha256": "a114a749590718ce007454ceaf0a6300fc5c9f54c29551435db35f319b2751ad",
+    "bytes": 1206300
+  }
+}

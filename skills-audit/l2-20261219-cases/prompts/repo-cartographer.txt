@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/repo-cartographer/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Map the checkout flow in this repository from the HTTP route to the database and back. Write a handoff with the entry point, flow, dependencies and explicit uncertainties to out.md, and save the code map cache under .code-map/.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

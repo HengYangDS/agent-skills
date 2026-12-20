@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:08:04+08:00",
+ "ended": "2026-12-19T20:09:36+08:00",
+ "seconds": 92.3,
+ "exit": 0,
+ "session_id": "local-d62637086820cdfbe300f20f02d06fcec1c69dd767693801799307fc94f2234f",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/shipping-and-launch\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (11983 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "shipping-and-launch",
+ "harness": "hermes"
+}

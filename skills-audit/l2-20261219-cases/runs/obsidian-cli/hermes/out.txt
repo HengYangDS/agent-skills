@@ -1,0 +1,3 @@
+没有列出笔记：Obsidian 没有运行，`obsidian files`、`obsidian vaults`、`obsidian help` 都返回同一条错误「The CLI is unable to find Obsidian. Please make sure Obsidian is running and try again.」（退出码 1）。我把这条原始报错和修复步骤（打开 Obsidian、确认 Settings → General → Command line interface 已开启，再重跑 `obsidian files`）写进了 /private/tmp/l2-20261219/runs/obsidian-cli/hermes/work/out.md，没有动 vault。
+
+未做：没有尝试启动 Obsidian 或改任何设置。风险：如果启动 Obsidian 后仍报同一错误，可能是终端沙箱挡住了 CLI 的本地 socket，需在普通终端里重跑。

@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-20T14:27:01+08:00",
+ "ended": "2026-12-20T14:53:01+08:00",
+ "seconds": 1560.7,
+ "exit": 2,
+ "session_id": "local-e1b938f004f10615950c72bf3e0be4bfe79ff12ce69ecd7041dd874ed17d012f",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/slideshow\", \"linked_files\": {\"references\": [\"references/standalone-harness.md\"]}, \"usage_h",
+  "assistant/None: es --help 2>&1 | head -60; ls ~/.hermes/skills/slideshow ~/.hermes/skills/hyperframes 2>/dev/null | head -40\\\"}\"}}]",
+  "assistant/None: uments\": \"{\\\"command\\\": \\\"cat ~/.hermes/skills/slideshow/references/standalone-harness.md; echo ----; ls ~/.hermes/skills/hyperframes/ref"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: missing",
+  "glob **/*.html: 2/2 good (need 1) ok"
+ ],
+ "verdict": "failed",
+ "package": "slideshow",
+ "harness": "hermes"
+}

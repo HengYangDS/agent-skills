@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T19:18:35+08:00",
+ "ended": "2026-12-19T19:20:42+08:00",
+ "seconds": 126.3,
+ "exit": 0,
+ "session_id": "local-d09810aed9778761fe5ff1915337e9ca47b1a1aeb3a2f2411ed566766ddc438f",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/api-and-interface-design\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (9591 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "api-and-interface-design",
+ "harness": "hermes"
+}

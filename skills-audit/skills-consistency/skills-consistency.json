@@ -1,0 +1,46 @@
+{
+ "agents": [
+  "claude_code",
+  "codex",
+  "hermes",
+  "opencode"
+ ],
+ "plugins": [
+  "superpowers",
+  "ponytail"
+ ],
+ "opencode_allow_extra": {
+  "hindsight-coding-agent": "Written into ~/.agents/skills by the Hindsight installer, which opencode also loads.",
+  "hindsight-coding-agent-setup": "Same Hindsight installer as hindsight-coding-agent."
+ },
+ "accepted": [
+  {
+   "finding": "unmanaged:claude_code:hindsight-coding-agent*",
+   "reason": "The Hindsight installer writes these two folders; skills.md names it as their owner."
+  },
+  {
+   "finding": "unmanaged:claude_code:orca-*",
+   "reason": "Links the Orca installer made into ~/.agents/skills; Orca owns them (remaining-gaps A4: skills.md does not name Orca yet)."
+  },
+  {
+   "finding": "unmanaged:claude_code:orchestration",
+   "reason": "Same Orca link as orca-*."
+  },
+  {
+   "finding": "other_agent:grok:hindsight-coding-agent",
+   "reason": "A 09-30 link into the library; whether grok and qwen_code count is the owner's open decision of 12-17."
+  },
+  {
+   "finding": "other_agent:pi:hindsight-coding-agent",
+   "reason": "A link into the library like grok's; pi is outside the four, same open decision."
+  },
+  {
+   "finding": "update:hindsight-coding-agent*@*",
+   "reason": "The Hindsight installer owns the deployed copies; the library entries are not followed."
+  },
+  {
+   "finding": "hermes_hub:creative-ideation",
+   "reason": "The hub lock names creative/creative-ideation, which is the Manager's link to the library entry ideation, identical to upstream; left as is on 12-16. Do not run hermes skills uninstall on it: it may delete through the link."
+  }
+ ]
+}

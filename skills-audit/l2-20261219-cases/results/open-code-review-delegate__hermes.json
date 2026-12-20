@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T19:59:02+08:00",
+ "ended": "2026-12-19T19:59:28+08:00",
+ "seconds": 26.1,
+ "exit": 0,
+ "session_id": "local-0f5feedee3c636eb9a4dae8506a38339940b7dd497c1c2fcb5800b2aa48d7248",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/open-code-review-delegate\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1259 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "open-code-review-delegate",
+ "harness": "hermes"
+}

@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "timestamp": "2026-12-19T15:40:00.000Z",
+  "task": "Map the checkout flow from the HTTP route to the database and back",
+  "mode": "EXPLORE",
+  "entrypoint": {
+    "type": "route",
+    "value": "POST /checkout (inferred; no route registration in repo)",
+    "resolvedPath": "app/routes.py#post_checkout"
+  },
+  "impact": {
+    "ui": [],
+    "state": [],
+    "api": ["POST /checkout (inferred; unregistered)"],
+    "backend": ["app/routes.py", "app/services.py", "app/db.py"],
+    "database": ["ORDERS (in-memory dict, app/db.py:1)"],
+    "infrastructure": []
+  },
+  "confidence": {
+    "ui": 0.0,
+    "state": 0.0,
+    "api": 0.35,
+    "backend": 1.0,
+    "database": 1.0,
+    "infrastructure": 0.9
+  },
+  "unknowns": [
+    {
+      "relation": "POST /checkout (inferred) -> app/routes.py#post_checkout",
+      "status": "unknown",
+      "reason": "Repository contains no HTTP server, router, WSGI/ASGI app, or framework annotation binding post_checkout to a method or path."
+    },
+    {
+      "relation": "request.json contract",
+      "status": "unknown",
+      "reason": "Handler index-accesses request.json['cart_id'] and request.json['user_id']; the request type, validation and error behavior are not defined in the repository."
+    },
+    {
+      "relation": "app/db.py#ORDERS -> persistent database",
+      "status": "inferred",
+      "reason": "ORDERS is a module-level dict, not a database. Whether it stands in for a real table or is a stub cannot be proven from the code."
+    },
+    {
+      "relation": "app/db.py#save_order -> order id",
+      "status": "unknown",
+      "reason": "Id is hardcoded to 1 and written to ORDERS[1]; no id generation, uniqueness, or collision handling is present."
+    },
+    {
+      "relation": "external callers -> app/routes.py#post_checkout",
+      "status": "unknown",
+      "reason": "No callers, tests, or deployment configuration exist in the repository."
+    }
+  ],
+  "suggestedRoute": null
+}

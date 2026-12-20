@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/manage-skills/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Read-only: what skills are deployed to claude_code right now, and how many skills are deployed to each agent? Use the skills manager CLI and write the answer (a few examples and the counts per agent) to out.md. Change nothing.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

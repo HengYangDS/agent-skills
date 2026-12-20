@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:00:52+08:00",
+ "ended": "2026-12-19T12:02:22+08:00",
+ "seconds": 89.5,
+ "exit": 0,
+ "session_id": "local-51005628e233385dd5b8449daab8d1f1e3ebfcd1a33be5605669517b0f18e586",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/git-history-backup\", \"linked_files\": {\"references\": [\"references/uncommitted-work-archives.md\", \"re"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2859 bytes)",
+  "glob backups/*.bundle: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "git-history-backup",
+ "harness": "hermes"
+}

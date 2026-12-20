@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/review-router/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Route the review of this change: it adds a new login endpoint, a database migration and a caching layer. Pick the review lenses to use (correctness, security, performance, UX, simplification) and say which specialist should take each part, and what can be skipped. Write the routing plan to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

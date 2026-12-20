@@ -1,0 +1,5 @@
+custom rejected the request and retrying won't help. Pick another model with /model, or check the details in `~/.hermes/logs/agent.log`.
+
+Provider said: Provider has been unresponsive (no response received) for 6 consecutive stale attempts — aborting this call to avoid an indefinite stall. Switch models or start a new session, then retry.
+
+This turn did not complete. Some actions may already have run; verify their effects before resending.

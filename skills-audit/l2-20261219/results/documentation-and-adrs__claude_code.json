@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:03:11+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(documentation-and-adrs)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2779 bytes)",
+  "glob docs/adr/*.md: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a1b1b352fee8f73b5.output",
+ "package": "documentation-and-adrs",
+ "harness": "claude_code"
+}

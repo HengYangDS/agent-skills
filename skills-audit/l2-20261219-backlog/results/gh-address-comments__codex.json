@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:02:27+08:00",
+ "ended": "2026-12-19T20:04:25+08:00",
+ "seconds": 117.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/gh-address-comments/SKILL.md; /bin/ls -la; rtk git --no-optional-locks status --short --branch; git ",
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/gh-address-comments/SKILL.md; /bin/ls -la; rtk git --no-optional-locks status --short --branch; git ",
+  "ew/bin/gh; rtk read /Users/yheng/.codex/skills/gh-address-comments/scripts/fetch_comments.py; rtk git branch -avv; git remote -v; git config --name"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (481 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "gh-address-comments",
+ "harness": "codex"
+}

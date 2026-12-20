@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/literature-search-arxiv/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Search arXiv for recent papers on retrieval-augmented generation evaluation from 2024 or later and list the top 3 with title, authors, date and arXiv URL. Write them to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

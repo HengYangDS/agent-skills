@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/writing-clearly-and-concisely/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Rewrite the paragraph in draft.md so it is clear and concise, following Strunk's rules. Keep every fact and number, and save only the revised paragraph to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

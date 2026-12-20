@@ -1,0 +1,5 @@
+页面标题是 Inventory Board，列表项有 3 个（Bolts、Nuts、Washers）。点击 Refresh 按钮后，状态文字从 Idle 变成 Refreshed：快照 diff 和 `eval` 读取的 `#status` 都确认了这一点。这些结果和用到的命令都写进了 `/private/tmp/l2-20261219/runs/playwright-cli/hermes/work/out.md`。
+
+有一点要注意：playwright-cli 默认以无头模式运行时会拦截 `file:` 协议，所以我在本机起了个临时 HTTP 服务（127.0.0.1:8765），用它提供页面；读完后已经关掉浏览器和服务。控制台里唯一的报错是 favicon.ico 404，与页面逻辑无关。
+
+未做：没有把「playwright-cli 拦截 file: 协议」这条经验写进 Skill 或记忆（记忆已接近上限）。

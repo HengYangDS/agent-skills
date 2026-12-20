@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/write-swift/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write a Swift 6 model and view model for a todo list feature that loads items asynchronously with strict concurrency (no data races): value types for the model, an observable main-actor view model, and a sendable service protocol. Write the Swift code to Todo.swift and a short note to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

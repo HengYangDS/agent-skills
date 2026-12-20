@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/notion-spec-to-implementation/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Turn the spec in spec.md into an implementation plan with tasks, dependencies and acceptance criteria, written to out.md. Do not create any Notion page or change any code.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

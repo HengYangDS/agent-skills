@@ -1,0 +1,12 @@
+我已按 `code-simplification` 技能简化 `src/pricing.py`，并把改动与理由写入 `out.md`。
+
+改动共三处，行为不变：
+- 将 `result` 改名为 `total`，名称直接说明它是总价。
+- 删掉 `else: result = result + 0`；加零不改变结果，这个分支是多余的。
+- 将三层嵌套的优惠券判断合并成一行 `if coupon == 'SAVE5':`；`None`、`''` 和其他值本来就不会等于 `'SAVE5'`，外层检查是重复的。
+
+特意保留的地方：`is_member == True` 没有改成 `if is_member:`，因为那样会把 `2`、`'x'` 这类真值也当成会员，改变行为；负值归零仍是 `if total < 0`，没有换成 `max`。
+
+验证：原有 2 个测试通过；另外拿 252 组输入（含空列表、零/负数量、非布尔 `is_member`、各种 `coupon`）与原实现逐一对比，返回值和类型全部相同。`out.md` 位于 `/private/tmp/l2-20261219/runs/code-simplification/hermes-explicit/work/out.md`。
+
+未做：没有提交到 git（该目录不是仓库）；`pytest` 需加 `PYTHONPATH=.` 才能导入 `src`，这是原有情况，未改动。

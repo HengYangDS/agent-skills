@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:28:15+08:00",
+ "ended": "2026-12-19T23:28:49+08:00",
+ "seconds": 34.2,
+ "exit": 0,
+ "session_id": "local-7eea5b9ff4220458aafbefe1f4ded7aebb67eea6d8031bd45dee9703d7a7109d",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/code-review\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1930 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "code-review",
+ "harness": "hermes-explicit"
+}

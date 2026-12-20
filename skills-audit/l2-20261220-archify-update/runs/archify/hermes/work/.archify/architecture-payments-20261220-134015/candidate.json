@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Payment service architecture",
+    "locale": "en",
+    "output": "payment-architecture.html",
+    "quality_profile": "showcase"
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    {
+      "id": "web",
+      "type": "frontend",
+      "label": "Web app",
+      "sublabel": "Browser client",
+      "detail": "The user-facing web application that sends requests to the API service."
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "API service",
+      "sublabel": "Requests and payments",
+      "detail": "Handles web app requests, reads and writes payment data in PostgreSQL, and publishes payment jobs to the queue."
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "label": "PostgreSQL",
+      "sublabel": "Payment records",
+      "detail": "The primary data store that the API service reads from and writes to."
+    },
+    {
+      "id": "queue",
+      "type": "messagebus",
+      "label": "Payment queue",
+      "sublabel": "Queued jobs",
+      "icon": "queue",
+      "detail": "Durable queue holding payment jobs published by the API service until a worker picks them up."
+    },
+    {
+      "id": "worker",
+      "type": "backend",
+      "label": "Payment worker",
+      "sublabel": "Processes payment jobs",
+      "detail": "Consumes payment jobs from the queue and processes them asynchronously, off the API request path."
+    }
+  ],
+  "connections": [
+    {
+      "id": "request",
+      "from": "web",
+      "to": "api",
+      "label": "API requests",
+      "variant": "emphasis",
+      "detail": "The web app calls the API service over HTTP."
+    },
+    {
+      "id": "response",
+      "from": "api",
+      "to": "web",
+      "label": "Responses"
+    },
+    {
+      "id": "db-access",
+      "from": "api",
+      "to": "db",
+      "label": "Read and write",
+      "variant": "emphasis",
+      "detail": "The API service reads and writes payment records in PostgreSQL."
+    },
+    {
+      "id": "publish",
+      "from": "api",
+      "to": "queue",
+      "label": "Publish job",
+      "variant": "emphasis",
+      "detail": "The API service publishes a payment job to the queue when a payment needs asynchronous processing."
+    },
+    {
+      "id": "consume",
+      "from": "queue",
+      "to": "worker",
+      "label": "Deliver job",
+      "variant": "dashed",
+      "detail": "The payment worker consumes jobs from the queue asynchronously."
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Request path",
+      "items": [
+        "The web app talks only to the API service.",
+        "The API service owns all PostgreSQL reads and writes."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Async payment work",
+      "items": [
+        "The API publishes a job to the payment queue instead of processing it inline.",
+        "The payment worker consumes the job after the API has responded."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/apple-design/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Review this CSS for a bottom sheet in a mobile web app and revise it so it feels like a native iOS sheet: interruptible spring drag, rubber-banding at the edges, translucent material, safe-area padding and reduced-motion support. Write the revised CSS and the reasons to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

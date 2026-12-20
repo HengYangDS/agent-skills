@@ -1,0 +1,8 @@
+已在当前目录生成两份产物：
+
+- walkthrough.html：4 步交互式走查（原同步计费 → API 入队 → worker 计费 → 请求时序对比），内含两张变更标注图（架构图 + 时序图）。
+- out.md：变更摘要与传播路径。
+
+要点：`src/api.py` 的 `handle()` 从同步调用 `billing.charge` 改为 `queue.publish("charge", order)` 并立即返回 `{"status":"accepted"}`；新增 `src/worker.py` 的 `consume()` 直接调用 `gateway.charge(message.order.total)`。`billing.charge` 仍在但已无调用方，worker 绕过了它。
+
+已跳过：未做 pr attach 上传，也未对浏览器实际渲染做目视检查（仅通过 archify check 自动校验）。风险：`billing.charge` 变成孤儿代码，若仍有其他调用方或依赖它的校验逻辑需确认。

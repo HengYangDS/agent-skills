@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:13:37+08:00",
+ "ended": "2026-12-19T23:14:18+08:00",
+ "seconds": 40.7,
+ "exit": 0,
+ "session_id": "local-f4dd1e9acd30546cc9e3ec8ab465ea89b0e3a08139288cac3df345b020581446",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "cleaned.csv: ok (175 bytes)",
+  "out.md: ok (1021 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "data-cleaner",
+ "harness": "hermes",
+ "rejudged": "2026-12-20T00:13:09+08:00"
+}

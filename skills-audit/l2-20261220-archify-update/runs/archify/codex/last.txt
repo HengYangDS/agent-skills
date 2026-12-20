@@ -1,0 +1,7 @@
+已创建 [交互式架构图（architecture.html）](/private/tmp/l2-20261220c/runs/archify/codex/work/architecture.html)，可直接用浏览器打开，完全离线运行。
+
+- 展示 Web App、API、PostgreSQL、支付队列和后台工作进程。
+- 点击组件查看职责，追踪请求与异步任务的传递路径。
+- 支持深色／浅色主题、缩放和搜索。
+
+**验证**：已在浏览器断网状态下实测主题切换、全部五个组件的详情和支付路径追踪，均正常。未验证移动端显示效果。

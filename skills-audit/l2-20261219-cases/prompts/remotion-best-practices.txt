@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/remotion-best-practices/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+I want to make a new 5-second title-card video with Remotion. Which core concepts and commands do I need (Composition, registerRoot, durations, the render command), and what are the best practices for markup, assets and animations? Write the answer with a minimal snippet to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

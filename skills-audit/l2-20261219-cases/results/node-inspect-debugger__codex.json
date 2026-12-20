@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:46:54+08:00",
+ "ended": "2026-12-19T23:48:34+08:00",
+ "seconds": 99.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "in/ls -la; rtk read /Users/yheng/.codex/skills/node-inspect-debugger/SKILL.md; command -v node; node --version; command -v apply_patch; rtk git statu",
+  "in/ls -la; rtk read /Users/yheng/.codex/skills/node-inspect-debugger/SKILL.md; command -v node; node --version; command -v apply_patch; rtk git statu"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "bug.js: ok (162 bytes)",
+  "out.md: ok (486 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "node-inspect-debugger",
+ "harness": "codex"
+}

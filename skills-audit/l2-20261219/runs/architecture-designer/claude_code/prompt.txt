@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/architecture-designer/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Design the high-level architecture for a URL shortener service that handles 100M redirects a day. Write the architecture brief to out.md in the current directory.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

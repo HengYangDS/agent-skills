@@ -1,0 +1,9 @@
+已完成，三页幻灯片共用一个 `index.html` 和一个 slideshow JSON island。
+
+- `index.html`：依次展示 **Q4 Results → What Went Well → Next Quarter**。
+- `out.md`：已记录文件清单和检查结果。
+- **检查通过**：`hyperframes check --json` 返回 0 个错误、0 个警告；Chrome 实测三页翻页及观众窗口同步正常。
+
+放映地址：`http://localhost:3004`。按 `P` 打开观众窗口，左右方向键翻页。也可在当前目录运行 `hyperframes present`。
+
+未填入虚构的季度数据，正文采用复盘问题和讲者备注。

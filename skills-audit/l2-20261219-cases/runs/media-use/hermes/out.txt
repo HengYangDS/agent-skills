@@ -1,0 +1,7 @@
+没有找到可用的背景音乐素材，已把结果写进 `/private/tmp/l2-20261219/runs/media-use/hermes/work/out.md`。
+
+- 候选列表为空：项目 `.media/` 和全局缓存 `~/.media/` 里都没有 `bgm` 素材。
+- 解析失败，退出码 1，错误码 `heygen_cli_missing`：`bgm needs the heygen CLI, which is not installed: use your host app's own music tool if it has one, or install the CLI.`。`hyperframes auth status` 也显示未登录 HeyGen。
+- 全程只读了候选和报错，没有生成、下载或付费。
+
+没做任何安装或登录；要真正拿到素材，需要先装 heygen CLI 并登录 HeyGen（或换一个已有音乐工具）。

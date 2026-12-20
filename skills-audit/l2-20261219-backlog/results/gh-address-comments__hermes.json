@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:47:42+08:00",
+ "ended": "2026-12-19T19:48:57+08:00",
+ "seconds": 75.6,
+ "exit": 0,
+ "session_id": "local-0910d05dd52b623424c4f2208fc650f2ed1194402a1c1936aa456eecd037e743",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/gh-address-comments\", \"linked_files\": {\"assets\": [\"assets/github-small.svg\", \"assets/github.png\"], \"",
+  "tool/skill_view: {\"success\": true, \"name\": \"gh-address-comments\", \"file\": \"scripts/fetch_comments.py\", \"content\": \"#!/usr/bin/env python3\\n\\\"\\\"\\"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (663 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "gh-address-comments",
+ "harness": "hermes"
+}

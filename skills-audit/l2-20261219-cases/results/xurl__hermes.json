@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:53:10+08:00",
+ "ended": "2026-12-19T23:53:50+08:00",
+ "seconds": 39.3,
+ "exit": 0,
+ "session_id": "local-3a585b9c1497bfb56dbe0398b30dad2538f4f0e991d845db39f46a6e99e87992",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/xurl\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (450 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "xurl",
+ "harness": "hermes"
+}

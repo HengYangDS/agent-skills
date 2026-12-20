@@ -1,0 +1,7 @@
+截图没拍成，因为这台机器没有给 Hermes 所在的终端开「屏幕录制」权限；按照要求，我把确切的报错和你要做的事写进了 out.md，没有生成 shot.png。
+
+事实：技能自带的权限预检 `ensure_macos_permissions.sh` 退出码 2，报「Screen Recording is still not granted」；直接跑 `screencapture -x` 也失败，退出码 1，报 `could not create image from display`（刚查的，工作目录里只有 out.md）。
+
+要恢复：打开系统设置 → 隐私与安全性 → 屏幕录制，给运行这个 Agent 的终端 App（以及 Codex，如果用它）打勾；系统提示要退出重开就照做，然后重跑截图命令。out.md 里写了完整的报错原文和重跑命令。
+
+记忆：我把「没有屏幕录制权限」补进了已有的 TCC 限制条目，其他没动。

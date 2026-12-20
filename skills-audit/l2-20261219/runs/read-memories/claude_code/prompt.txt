@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/read-memories/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Search my past Claude Code session logs for decisions about 'skills-manager' and summarize what you find with dates. Write the summary to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

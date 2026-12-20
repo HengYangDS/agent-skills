@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:52:23+08:00",
+ "ended": "2026-12-19T23:55:23+08:00",
+ "seconds": 179.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/repo-cartographer/SKILL.md; /bin/ls -la; nice -n 10 rtk rg --files --hidden -g AGENTS.md -g '\\\"'!.",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/repo-cartographer/SKILL.md; /bin/ls -la; nice -n 10 rtk rg --files --hidden -g AGENTS.md -g '\\\"'!.",
+  "fi; /bin/ls -la app /Users/yheng/.codex/skills/repo-cartographer/ /Users/yheng/.codex/skills/repo-cartographer/scripts/; command -v node; command"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2697 bytes)",
+  "files .code-map/**: 3"
+ ],
+ "verdict": "passed",
+ "package": "repo-cartographer",
+ "harness": "codex"
+}

@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T23:23:13+08:00",
+ "ended": "2026-12-19T23:24:18+08:00",
+ "seconds": 64.9,
+ "exit": 0,
+ "session_id": "local-08559d2c541f7cfb58e9c1a80765eb00056efbe02de03beb214545e753c30594",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3595 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "improve-animations",
+ "harness": "hermes"
+}

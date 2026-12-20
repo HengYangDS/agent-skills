@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:32:35+08:00",
+ "ended": "2026-12-19T12:39:48+08:00",
+ "seconds": 433.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " fi; done; rtk read /Users/yheng/.codex/skills/security-best-practices/SKILL.md'\\\"'\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progr",
+  " fi; done; rtk read /Users/yheng/.codex/skills/security-best-practices/SKILL.md'\\\"'\\\"\", \"aggregated_output\": \"nice: setpriority: Operation not permitte",
+  ".ts; /bin/ls -1 \\\\\\\"/Users/yheng/.codex/skills/security-best-practices/references\\\\\\\"; command -v node tsc prettier tool-survey; test \\\"'! -e out.md &&"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (7802 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "security-best-practices",
+ "harness": "codex"
+}

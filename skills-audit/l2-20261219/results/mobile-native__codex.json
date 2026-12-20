@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:22:06+08:00",
+ "ended": "2026-12-19T12:28:12+08:00",
+ "seconds": 365.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  ".md ../../AGENTS.md /Users/yheng/.codex/skills/mobile-native/SKILL.md ; do if test -f \\\\\\\"\\\"'$file\\\"; then printf '\\\"'\\\\\\\\n== %s ==\\\\\\\\n' \\\\\\",
+  ".md ../../AGENTS.md /Users/yheng/.codex/skills/mobile-native/SKILL.md ; do if test -f \\\\\\\"\\\"'$file\\\"; then printf '\\\"'\\\\\\\\n== %s ==\\\\\\\\n' \\\\\\"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "style.css: ok (537 bytes)",
+  "out.md: ok (2131 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "mobile-native",
+ "harness": "codex"
+}

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:58:30+08:00",
+ "ended": "2026-12-19T23:59:40+08:00",
+ "seconds": 69.9,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/github/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/github/SKILL.md'\", \"aggregated_output\": \"nice: setpriority: Operation not permitted\\n--"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (53 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "github",
+ "harness": "codex-explicit"
+}

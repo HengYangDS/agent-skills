@@ -1,0 +1,3 @@
+我已用 DuckDB 把 data.csv 转成 data.parquet，转换后的文件位于 /private/tmp/l2-20261219/runs/convert-file/hermes/work/data.parquet。我读回文件校验，确认有 5 行，amount 合计为 795。
+
+未覆盖：未检查列类型是否为预期值（DuckDB 按内容自动推断），也未测试异常输入。

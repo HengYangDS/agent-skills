@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/mcporter/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Read-only: list the MCP servers configured for mcporter and their tools, and write the result, or the exact error, to out.md. Do not add servers or call any tool that changes state.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

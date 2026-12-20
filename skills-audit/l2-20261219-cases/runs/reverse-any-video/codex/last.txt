@@ -1,0 +1,8 @@
+已将重建步骤和只读检查结果写入 `out.md`，文档格式及示例命令语法均已检查通过。
+
+**本机检查结果：**
+- HyperFrames `0.10.46` 已安装，`reverse start --help` 正常返回。
+- `auth status` 返回退出码 `1`，原始提示为 `Not signed in to HeyGen.`。
+- Reverse 属于 HyperFrames Pro 功能。([github.com](https://github.com/heygen-com/hyperframes/blob/main/skills/reverse-any-video/SKILL.md?utm_source=openai))
+
+**未证实**：当前未登录，无法确认账号是否具备 Pro 权限。未执行重建、购买、升级或任何 `billing` 命令。

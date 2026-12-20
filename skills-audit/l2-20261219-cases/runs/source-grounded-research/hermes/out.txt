@@ -1,0 +1,11 @@
+已写入 `/private/tmp/l2-20261219/runs/source-grounded-research/hermes/work/out.md`。
+
+**结论**：`sqlite3.Connection.autocommit` 属性从 Python 3.12 起才有；当前（2026-12-19 查文档）默认值是 `sqlite3.LEGACY_TRANSACTION_CONTROL`，文档说以后某个版本会改成 `False`，但没说是哪一版。要跨版本用，请显式传 `autocommit=`。
+
+- **事实**：3.12 文档的 `Connection.autocommit` 条目写「Added in version 3.12」；What's New in 3.12 列出新增了该属性和 `connect(autocommit=...)` 参数；3.11 文档没有这个属性（只有 `in_transaction` 提到 SQLite 底层 autocommit 模式）。`connect()` 签名默认 `autocommit = sqlite3.LEGACY_TRANSACTION_CONTROL`，并注明「The default will change to False in a future Python release」。
+- **来源 URL**：https://docs.python.org/3/library/sqlite3.html#sqlite3.Connection.autocommit 、https://docs.python.org/3/whatsnew/3.12.html#sqlite3 、https://docs.python.org/3.11/library/sqlite3.html
+- **旁证**：本机系统 `python3` 是 3.9.6，读 `conn.autocommit` 报 `AttributeError`，与文档一致。
+- **未知**：默认值改成 `False` 的具体版本，文档未给出。
+- **快照**：抓取的 HTML 存在 `/Users/yheng/.hermes/cache/scratch/sqlite-autocommit/`。
+
+没查：其他 Python 实现（PyPy 等）的 `sqlite3` 行为。风险：若升级到改动默认值的版本，依赖隐式默认的代码事务行为会变。

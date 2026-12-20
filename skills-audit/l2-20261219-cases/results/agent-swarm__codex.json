@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:18:28+08:00",
+ "ended": "2026-12-19T19:19:55+08:00",
+ "seconds": 87.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/agent-swarm/SKILL.md; nice -n 10 rtk git --no-optional-locks status --short --branch --untra",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/agent-swarm/SKILL.md; nice -n 10 rtk git --no-optional-locks status --short --branch --untra"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3608 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "agent-swarm",
+ "harness": "codex",
+ "rejudged": "2026-12-19T20:26:47+08:00"
+}

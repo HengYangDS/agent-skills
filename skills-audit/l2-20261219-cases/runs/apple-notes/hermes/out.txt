@@ -1,0 +1,5 @@
+我已经把前 10 条 Apple Notes 标题写入 `/private/tmp/l2-20261219/runs/apple-notes/hermes/work/out.md`。读取命令是 `memo notes -nc`，运行正常，退出码为 0，且没有写入 Notes。
+
+这些标题包含密钥名称（如 DMXAPI、Github PAT）和地址；该文件位于临时运行目录，用完可以删除。
+
+未核实：`memo` 的 `-nc` 是否只读，没有查源码确认，只按它只是列出笔记来使用。

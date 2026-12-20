@@ -1,0 +1,6 @@
+已用 GitHub CLI 查询 `cli/cli`，结果已写入并核验 `out.md`。
+
+- 未关闭的 Issue：**1102**（不含 PR）。([github.com](https://github.com/cli/cli/issues))
+- 最新发布标签：`v2.108.0`。([github.com](https://github.com/cli/cli/releases/tag/v2.108.0))
+
+查询时间为北京时间 2026 年 12 月 19 日 23:59，数据可能随时变化。

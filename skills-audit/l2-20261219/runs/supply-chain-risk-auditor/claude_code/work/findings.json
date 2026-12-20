@@ -1,0 +1,280 @@
+{
+  "coverage": {
+    "criteria": {
+      "advisories": {
+        "assessed_clean": 1,
+        "assessed_flagged": 1,
+        "unassessable": 0
+      },
+      "archived": {
+        "assessed_clean": 1,
+        "assessed_flagged": 1,
+        "unassessable": 0
+      },
+      "binary_artifacts": {
+        "assessed_clean": 1,
+        "assessed_flagged": 0,
+        "unassessable": 1
+      },
+      "code_review": {
+        "assessed_clean": 1,
+        "assessed_flagged": 0,
+        "unassessable": 1
+      },
+      "dangerous_workflow": {
+        "assessed_clean": 1,
+        "assessed_flagged": 0,
+        "unassessable": 1
+      },
+      "deprecated": {
+        "assessed_clean": 1,
+        "assessed_flagged": 1,
+        "unassessable": 0
+      },
+      "downloads": {
+        "assessed_clean": 2,
+        "assessed_flagged": 0,
+        "unassessable": 0
+      },
+      "install_script": {
+        "assessed_clean": 2,
+        "assessed_flagged": 0,
+        "unassessable": 0
+      },
+      "provenance": {
+        "assessed_clean": 2,
+        "assessed_flagged": 0,
+        "unassessable": 0
+      },
+      "publisher_concentration": {
+        "assessed_clean": 1,
+        "assessed_flagged": 1,
+        "unassessable": 0
+      },
+      "security_policy": {
+        "assessed_clean": 2,
+        "assessed_flagged": 0,
+        "unassessable": 0
+      },
+      "staleness": {
+        "assessed_clean": 1,
+        "assessed_flagged": 1,
+        "unassessable": 0
+      },
+      "token_permissions": {
+        "assessed_clean": 1,
+        "assessed_flagged": 0,
+        "unassessable": 1
+      }
+    },
+    "total_dependencies": 2
+  },
+  "dependencies": [
+    {
+      "dev": false,
+      "ecosystem": "npm",
+      "exists": true,
+      "flagged": [
+        "deprecated",
+        "archived",
+        "staleness"
+      ],
+      "name": "left-pad",
+      "non_registry_reason": null,
+      "repo": "github.com/stevemao/left-pad",
+      "signals": {
+        "advisories": {
+          "detail": "no advisories recorded",
+          "state": "assessed_clean",
+          "value": []
+        },
+        "archived": {
+          "detail": "repository is archived",
+          "state": "assessed_flagged",
+          "value": true
+        },
+        "binary_artifacts": {
+          "detail": "OpenSSF Scorecard has no report for this repository",
+          "state": "unassessable",
+          "value": null
+        },
+        "code_review": {
+          "detail": "OpenSSF Scorecard has no report for this repository",
+          "state": "unassessable",
+          "value": null
+        },
+        "dangerous_workflow": {
+          "detail": "OpenSSF Scorecard has no report for this repository",
+          "state": "unassessable",
+          "value": null
+        },
+        "deprecated": {
+          "detail": "deprecated by its maintainers: use String.prototype.padStart()",
+          "state": "assessed_flagged",
+          "value": "use String.prototype.padStart()"
+        },
+        "downloads": {
+          "detail": "1,977,443 downloads/week (normal volume)",
+          "state": "assessed_clean",
+          "value": 1977443
+        },
+        "install_script": {
+          "detail": "no install script",
+          "state": "assessed_clean",
+          "value": false
+        },
+        "provenance": {
+          "detail": "no publish provenance",
+          "state": "assessed_clean",
+          "value": false
+        },
+        "publisher_concentration": {
+          "detail": "2 human publishers hold publish rights",
+          "state": "assessed_clean",
+          "value": [
+            "stevemao",
+            "westlac"
+          ]
+        },
+        "security_policy": {
+          "detail": "no security policy found",
+          "state": "assessed_clean",
+          "value": false
+        },
+        "staleness": {
+          "detail": "no push in 8 years (last 2019-04-19)",
+          "state": "assessed_flagged",
+          "value": "2019-04-19T14:16:20Z"
+        },
+        "token_permissions": {
+          "detail": "OpenSSF Scorecard has no report for this repository",
+          "state": "unassessable",
+          "value": null
+        }
+      },
+      "version": "1.3.0",
+      "version_source": "lockfile"
+    },
+    {
+      "dev": false,
+      "ecosystem": "npm",
+      "exists": true,
+      "flagged": [
+        "advisories",
+        "publisher_concentration"
+      ],
+      "name": "lodash",
+      "non_registry_reason": null,
+      "repo": "github.com/lodash/lodash",
+      "signals": {
+        "advisories": {
+          "detail": "5 advisories affect the installed 4.17.15",
+          "state": "assessed_flagged",
+          "value": [
+            "GHSA-29mw-wpgm-hmr9",
+            "GHSA-35jh-r3h4-6jhm",
+            "GHSA-p6mc-m468-83gw",
+            "GHSA-r5fr-rjxr-66jc",
+            "GHSA-xxjr-mmjv-4gpg"
+          ]
+        },
+        "archived": {
+          "detail": "repository is active",
+          "state": "assessed_clean",
+          "value": false
+        },
+        "binary_artifacts": {
+          "detail": "Binary-Artifacts scores 10/10",
+          "state": "assessed_clean",
+          "value": 10
+        },
+        "code_review": {
+          "detail": "Code-Review scores 7/10",
+          "state": "assessed_clean",
+          "value": 7
+        },
+        "dangerous_workflow": {
+          "detail": "Dangerous-Workflow scores 10/10",
+          "state": "assessed_clean",
+          "value": 10
+        },
+        "deprecated": {
+          "detail": "not deprecated",
+          "state": "assessed_clean",
+          "value": false
+        },
+        "downloads": {
+          "detail": "220,921,994 downloads/week (normal volume)",
+          "state": "assessed_clean",
+          "value": 220921994
+        },
+        "install_script": {
+          "detail": "no install script",
+          "state": "assessed_clean",
+          "value": false
+        },
+        "provenance": {
+          "detail": "no publish provenance",
+          "state": "assessed_clean",
+          "value": false
+        },
+        "publisher_concentration": {
+          "detail": "single human publisher (jdalton) of 1 listed",
+          "state": "assessed_flagged",
+          "value": [
+            "jdalton"
+          ]
+        },
+        "security_policy": {
+          "detail": "publishes a security policy",
+          "state": "assessed_clean",
+          "value": true
+        },
+        "staleness": {
+          "detail": "pushed 3 months ago",
+          "state": "assessed_clean",
+          "value": "2026-10-01T23:04:09Z"
+        },
+        "token_permissions": {
+          "detail": "Token-Permissions scores 0/10",
+          "state": "assessed_clean",
+          "value": 0
+        }
+      },
+      "version": "4.17.15",
+      "version_source": "lockfile"
+    }
+  ],
+  "ecosystems": {
+    "npm": 2
+  },
+  "notes": [
+    "Optional tooling detected: npm. Not installed, so not used: bundler-audit, cargo-audit, osv-scanner, pip-audit.",
+    "The lockfile (package-lock.json) resolves no packages beyond the direct dependencies.",
+    "HTTP sources: 9 fetched, 2 served from cache (oldest 0.0h old), 0 refetched as stale, 0 unavailable offline, 0 errors."
+  ],
+  "scan": {
+    "commit": null,
+    "manifests": [
+      "package.json",
+      "package-lock.json"
+    ],
+    "path": "/tmp/l2-20261219/runs/supply-chain-risk-auditor/claude_code/work",
+    "scanned_at": "2026-12-19T04:08:46+00:00",
+    "subject": "work"
+  },
+  "target": "/tmp/l2-20261219/runs/supply-chain-risk-auditor/claude_code/work",
+  "transitive": {
+    "checked": 0,
+    "examined": true,
+    "excluded_direct": 2,
+    "flagged": [],
+    "lockfile_entries": 2,
+    "reason": null,
+    "sources": [
+      "package-lock.json"
+    ],
+    "total": 0,
+    "unverifiable": []
+  }
+}

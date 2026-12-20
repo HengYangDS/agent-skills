@@ -1,0 +1,5 @@
+已写入 `/private/tmp/l2-20261219/runs/using-agent-skills/hermes/work/out.md`。
+
+结论：先用 `idea-refine`（地图里「有粗略概念、要变体」这一支，产出问题陈述、方向、假设、MVP 范围的一页纸），紧接着用 `spec-driven-development`（生命周期第 3 步，把方向写成需求和验收标准）。质量门槛缺失由 `constraint-driven-development` 补，它在地图里是并列分支，不在生命周期链上，等方向定了、和 spec 同时或紧随其后、动手之前再跑。
+
+说明：`idea-refine` 在当前 Hermes 技能目录里没装（只在 skills.sh 索引里查到，内容取自 addyosmani/agent-skills 上游），其余两本已装并读过；未逐字读 `idea-refine` 全文，只看了前 60 行。

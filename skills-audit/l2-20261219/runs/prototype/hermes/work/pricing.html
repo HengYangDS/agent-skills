@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing — prototype picker</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: #f4f4f1; color: #111; -webkit-font-smoothing: antialiased; }
+  button { font: inherit; cursor: pointer; }
+  #stage { min-height: 100vh; }
+
+  /* ---------- picker (verbatim spec) ---------- */
+  .proto-picker {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2147483647;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    padding: 4px;
+    border-radius: 999px;
+    background: rgba(10, 10, 10, 0.82);
+    -webkit-backdrop-filter: blur(12px) saturate(1.4);
+    backdrop-filter: blur(12px) saturate(1.4);
+    box-shadow:
+      0 0 0 1px rgba(255, 255, 255, 0.08) inset,
+      0 8px 24px rgba(0, 0, 0, 0.24),
+      0 2px 6px rgba(0, 0, 0, 0.12);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .proto-picker-highlight {
+    position: absolute;
+    top: 4px;
+    left: 0;
+    height: 28px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+  }
+  .proto-picker[data-ready] .proto-picker-highlight {
+    transition:
+      transform 250ms cubic-bezier(0.23, 1, 0.32, 1),
+      width 250ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .proto-picker[data-ready] .proto-picker-highlight { transition: none; }
+  }
+  .proto-picker-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 28px;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.55);
+    font: inherit;
+    cursor: pointer;
+    transition:
+      color 150ms ease-out,
+      transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .proto-picker-item:hover {
+      color: rgba(255, 255, 255, 0.85);
+    }
+  }
+  .proto-picker-item:active {
+    transform: scale(0.97);
+  }
+  .proto-picker-item:focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.4);
+    outline-offset: 2px;
+  }
+  .proto-picker-item[data-active] {
+    color: #fff;
+  }
+  .proto-picker-divider {
+    width: 1px;
+    height: 16px;
+    margin: 0 4px;
+    background: rgba(255, 255, 255, 0.12);
+  }
+  .proto-picker-replay {
+    padding: 0 10px;
+    font-size: 14px;
+  }
+  .proto-picker[data-position="top"] {
+    bottom: auto;
+    top: 24px;
+  }
+
+  /* ---------- variant 1: Quiet — dense comparison rows ---------- */
+  .v1 {
+    min-height: 100vh;
+    background: #f7f7f5;
+    color: #16181d;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+    padding: 56px 24px 120px;
+  }
+  .v1-inner { max-width: 980px; margin: 0 auto; }
+  .v1-brand { font-weight: 600; font-size: 15px; letter-spacing: -0.01em; }
+  .v1 h1 { font-size: clamp(28px, 4vw, 40px); letter-spacing: -0.03em; line-height: 1.1; margin: 28px 0 8px; font-weight: 600; }
+  .v1-sub { color: #5b6069; margin: 0 0 24px; font-size: 15px; max-width: 46ch; }
+  .v1-toggle { display: inline-flex; padding: 2px; border: 1px solid #d9dbe0; border-radius: 8px; background: #fff; }
+  .v1-toggle button { border: 0; background: transparent; padding: 7px 12px; border-radius: 6px; font-size: 13px; color: #5b6069; transition: background-color 150ms ease-out, color 150ms ease-out; }
+  .v1-toggle button[aria-pressed="true"] { background: #16181d; color: #fff; }
+  .v1-rows { margin-top: 32px; border-top: 1px solid #dcdee2; }
+  .v1-row {
+    display: grid;
+    grid-template-columns: minmax(190px, 1.15fr) 150px minmax(0, 1.9fr) 120px;
+    gap: 24px;
+    align-items: center;
+    padding: 22px 16px;
+    border-bottom: 1px solid #dcdee2;
+  }
+  .v1-row[data-featured] { background: #fff; box-shadow: inset 3px 0 0 #16181d; }
+  .v1-row[data-chosen] { background: #eef3e7; }
+  .v1-name { display: flex; align-items: baseline; gap: 8px; font-weight: 600; font-size: 17px; }
+  .v1-tag { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: #3f5d1f; background: #e6f0d8; padding: 2px 6px; border-radius: 4px; font-weight: 600; }
+  .v1-desc { color: #6b7078; font-size: 13px; margin-top: 4px; line-height: 1.4; }
+  .v1-amount { display: block; font-variant-numeric: tabular-nums; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; }
+  .v1-bill { display: block; font-size: 12px; color: #6b7078; margin-top: 2px; }
+  .v1-feats { display: flex; flex-wrap: wrap; gap: 4px 16px; list-style: none; margin: 0; padding: 0; font-size: 13.5px; color: #3a3f47; }
+  .v1-feats li::before { content: "✓"; margin-right: 6px; color: #6b7078; font-size: 11px; }
+  .v1-cta {
+    border: 1px solid #16181d;
+    background: transparent;
+    color: #16181d;
+    width: 100%;
+    padding: 9px 8px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: background-color 150ms ease-out, color 150ms ease-out, transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .v1-cta:hover { background: #16181d; color: #fff; }
+  .v1-cta:active { transform: scale(0.97); }
+  .v1-row[data-featured] .v1-cta { background: #16181d; color: #fff; }
+  .v1-row[data-chosen] .v1-cta { background: #3f5d1f; border-color: #3f5d1f; color: #fff; }
+  .v1-note { color: #6b7078; font-size: 12.5px; margin-top: 18px; }
+  @media (max-width: 760px) {
+    .v1-row { grid-template-columns: 1fr 1fr; gap: 14px; }
+    .v1-feats { grid-column: 1 / -1; }
+  }
+
+  /* ---------- variant 2: Editorial — serif hero, quiet side notes ---------- */
+  .v2 {
+    min-height: 100vh;
+    background: #f4efe4;
+    color: #1d1a15;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    padding: 40px 32px 120px;
+  }
+  .v2-inner { max-width: 1040px; margin: 0 auto; }
+  .v2-mast { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #cfc7b6; padding-bottom: 14px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #6b6252; }
+  .v2-logo { font-family: Georgia, "Iowan Old Style", serif; font-size: 18px; letter-spacing: 0; text-transform: none; color: #1d1a15; font-style: italic; }
+  .v2-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(240px, 0.9fr); gap: 64px; padding-top: 56px; }
+  .v2-eyebrow { margin: 0 0 10px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8a5a2b; }
+  .v2-name { font-family: Georgia, "Iowan Old Style", serif; font-weight: 400; font-size: clamp(44px, 6vw, 76px); line-height: 0.95; margin: 0 0 18px; letter-spacing: -0.02em; }
+  .v2-price { display: flex; align-items: baseline; gap: 10px; margin: 0 0 18px; }
+  .v2-amount { display: inline-block; font-family: Georgia, "Iowan Old Style", serif; font-size: clamp(36px, 4vw, 52px); font-variant-numeric: lining-nums tabular-nums; }
+  .v2-per { color: #6b6252; font-size: 14px; }
+  .v2-lede { font-size: 18px; line-height: 1.5; max-width: 34ch; color: #3b352a; margin: 0 0 24px; }
+  .v2-cta {
+    background: #1d1a15;
+    color: #f4efe4;
+    border: 0;
+    border-radius: 2px;
+    padding: 14px 22px;
+    font-size: 14px;
+    letter-spacing: 0.01em;
+    transition: background-color 150ms ease-out, transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .v2-cta:hover { background: #3b352a; }
+  .v2-cta:active { transform: scale(0.98); }
+  .v2-hero[data-chosen] .v2-cta { background: #8a5a2b; }
+  .v2-list { list-style: none; margin: 28px 0 0; padding: 20px 0 0; border-top: 1px solid #cfc7b6; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; font-size: 14px; color: #3b352a; }
+  .v2-list li::before { content: "—"; margin-right: 8px; color: #8a5a2b; }
+  .v2-side { border-left: 1px solid #cfc7b6; padding-left: 40px; display: flex; flex-direction: column; gap: 32px; }
+  .v2-switch { display: flex; gap: 18px; }
+  .v2-switch button { background: none; border: 0; padding: 0 0 4px; border-bottom: 1px solid transparent; color: #6b6252; font-size: 13px; letter-spacing: 0.02em; transition: color 150ms ease-out, border-color 150ms ease-out; }
+  .v2-switch button[aria-pressed="true"] { color: #1d1a15; border-bottom-color: #1d1a15; }
+  .v2-alt h2 { font-family: Georgia, "Iowan Old Style", serif; font-weight: 400; font-size: 24px; margin: 0 0 6px; }
+  .v2-altprice { margin: 0 0 10px; font-size: 15px; color: #3b352a; }
+  .v2-altprice .v2-amount { font-size: 22px; }
+  .v2-alt p { margin: 0 0 10px; color: #5c5445; font-size: 14px; line-height: 1.5; }
+  .v2-link { background: none; border: 0; padding: 0 0 3px; border-bottom: 1px solid #1d1a15; font-size: 13px; color: #1d1a15; transition: opacity 150ms ease-out, transform 160ms cubic-bezier(0.23, 1, 0.32, 1); }
+  .v2-link:hover { opacity: 0.65; }
+  .v2-link:active { transform: scale(0.97); }
+  .v2-alt[data-chosen] .v2-link { border-bottom-color: transparent; color: #8a5a2b; }
+  @keyframes v2-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .v2-hero > *, .v2-side > * { animation: v2-rise 280ms cubic-bezier(0.23, 1, 0.32, 1) both; }
+  .v2-hero > *:nth-child(2) { animation-delay: 40ms; }
+  .v2-hero > *:nth-child(3) { animation-delay: 80ms; }
+  .v2-hero > *:nth-child(4) { animation-delay: 120ms; }
+  .v2-hero > *:nth-child(5) { animation-delay: 160ms; }
+  .v2-side > *:nth-child(2) { animation-delay: 90ms; }
+  .v2-side > *:nth-child(3) { animation-delay: 140ms; }
+  .v2-amount.is-swap { animation: v2-rise 180ms ease-out; }
+  @media (max-width: 820px) {
+    .v2-grid { grid-template-columns: 1fr; gap: 40px; }
+    .v2-side { border-left: 0; padding-left: 0; border-top: 1px solid #cfc7b6; padding-top: 28px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .v2-hero > *, .v2-side > *, .v2-amount.is-swap { animation: none; }
+  }
+
+  /* ---------- variant 3: Tactile — dark, bold blocks, sliding toggle ---------- */
+  .v3 {
+    min-height: 100vh;
+    background: #0d100e;
+    color: #f2f5ef;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    padding: 56px 24px 120px;
+  }
+  .v3-inner { max-width: 1040px; margin: 0 auto; }
+  .v3-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 44px; }
+  .v3-brand { font-weight: 700; letter-spacing: -0.02em; font-size: 18px; }
+  .v3 h1 { margin: 14px 0 0; font-size: clamp(30px, 4.4vw, 48px); letter-spacing: -0.035em; line-height: 1.02; font-weight: 700; max-width: 16ch; }
+  .v3-toggle { position: relative; display: flex; background: #1a1f1b; border-radius: 999px; padding: 4px; border: 1px solid #2a312c; }
+  .v3-toggle button { position: relative; z-index: 1; border: 0; background: transparent; color: #9aa69c; padding: 9px 18px; border-radius: 999px; font-size: 13px; font-weight: 600; transition: color 200ms ease-out; }
+  .v3-toggle button[aria-pressed="true"] { color: #0d100e; }
+  .v3-thumb { position: absolute; top: 4px; left: 0; height: calc(100% - 8px); border-radius: 999px; background: #c8f169; }
+  .v3-toggle[data-ready] .v3-thumb { transition: transform 240ms cubic-bezier(0.23, 1, 0.32, 1), width 240ms cubic-bezier(0.23, 1, 0.32, 1); }
+  .v3-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: stretch; }
+  @keyframes v3-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  .v3-card {
+    position: relative;
+    background: #151a16;
+    border: 1px solid #262d27;
+    border-radius: 20px;
+    padding: 26px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    animation: v3-in 300ms cubic-bezier(0.23, 1, 0.32, 1) both;
+    transition: transform 200ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 200ms ease-out, border-color 150ms ease-out;
+  }
+  .v3-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35); border-color: #3a443b; }
+  .v3-card[data-featured] { background: #c8f169; color: #0d100e; border-color: #c8f169; }
+  .v3-card[data-featured]:hover { box-shadow: 0 18px 36px rgba(160, 220, 60, 0.18); }
+  .v3-card[data-chosen] { outline: 2px solid #3d8bff; outline-offset: 2px; }
+  .v3-sticker { position: absolute; top: 16px; right: 16px; background: #0d100e; color: #c8f169; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; transform: rotate(-4deg); }
+  .v3-name { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.7; margin: 0 0 14px; }
+  .v3-price { display: flex; align-items: baseline; gap: 3px; margin: 0 0 4px; }
+  .v3-cur { font-size: 22px; font-weight: 600; align-self: flex-start; margin-top: 6px; }
+  .v3-amount { display: inline-block; font-size: 54px; font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+  @keyframes v3-pop { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .v3-amount.is-pop { animation: v3-pop 220ms cubic-bezier(0.23, 1, 0.32, 1); }
+  .v3-per { font-size: 13px; opacity: 0.65; margin-left: 4px; }
+  .v3-bill { margin: 0 0 14px; font-size: 12px; opacity: 0.55; }
+  .v3-desc { font-size: 13.5px; line-height: 1.5; opacity: 0.75; margin: 0 0 18px; min-height: 40px; }
+  .v3-list { list-style: none; margin: 0 0 24px; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; flex: 1; }
+  .v3-list li::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: currentColor; margin-right: 8px; vertical-align: middle; opacity: 0.6; }
+  .v3-cta {
+    border: 1px solid #38413a;
+    background: transparent;
+    color: inherit;
+    border-radius: 999px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 150ms ease-out, color 150ms ease-out;
+  }
+  .v3-cta:hover { background: #f2f5ef; color: #0d100e; }
+  .v3-cta:active { transform: scale(0.97); }
+  .v3-card[data-featured] .v3-cta { background: #0d100e; border-color: #0d100e; color: #c8f169; }
+  .v3-card[data-featured] .v3-cta:hover { background: #1f261f; }
+  .v3-card[data-chosen] .v3-cta { background: #3d8bff; border-color: #3d8bff; color: #fff; }
+  @media (max-width: 860px) {
+    .v3-cards { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .v3-card, .v3-amount.is-pop { animation: none; }
+    .v3-toggle[data-ready] .v3-thumb { transition: none; }
+  }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+
+<nav class="proto-picker" aria-label="Prototype variants">
+  <span class="proto-picker-highlight" aria-hidden="true"></span>
+  <button class="proto-picker-item" data-active aria-current="true">Quiet</button>
+  <button class="proto-picker-item">Editorial</button>
+  <button class="proto-picker-item">Tactile</button>
+  <span class="proto-picker-divider" aria-hidden="true"></span>
+  <button class="proto-picker-item proto-picker-replay" aria-label="Replay animation (R)">↻</button>
+</nav>
+
+<script>
+const stage = document.getElementById('stage');
+
+/* ---------- variant 1: Quiet ---------- */
+function quietRow(id, name, desc, monthly, annual, feats, cta, tag, featured) {
+  return `
+  <article class="v1-row" data-plan="${id}" ${featured ? 'data-featured' : ''}>
+    <div>
+      <div class="v1-name">${name}${tag ? `<span class="v1-tag">${tag}</span>` : ''}</div>
+      <div class="v1-desc">${desc}</div>
+    </div>
+    <div>
+      <span class="v1-amount" data-monthly="$${monthly}" data-annual="$${annual}">$${monthly}</span>
+      <span class="v1-bill">per month, billed monthly</span>
+    </div>
+    <ul class="v1-feats">${feats.map(f => `<li>${f}</li>`).join('')}</ul>
+    <button type="button" class="v1-cta" data-label="${cta}">${cta}</button>
+  </article>`;
+}
+
+function renderQuiet() {
+  return `
+  <div class="v1">
+    <div class="v1-inner">
+      <div class="v1-brand">Portside</div>
+      <h1>One inbox. Every channel. Priced for the size of your team.</h1>
+      <p class="v1-sub">Start with a 14-day trial. No card needed, and every plan includes the shared inbox and saved replies.</p>
+      <div class="v1-toggle" role="group" aria-label="Billing period">
+        <button type="button" data-period="monthly" aria-pressed="true">Monthly</button>
+        <button type="button" data-period="annual" aria-pressed="false">Annual · save 20%</button>
+      </div>
+      <div class="v1-rows">
+        ${quietRow('solo', 'Solo', 'For one person answering every channel.', 12, 10,
+          ['1 seat', '2 inboxes', '1,000 conversations / mo', 'Email support'], 'Start trial', '', false)}
+        ${quietRow('team', 'Team', 'For a small support crew working together.', 39, 31,
+          ['5 seats included', 'Unlimited inboxes', '10,000 conversations / mo', 'Automations', 'Slack + API', 'Priority support'], 'Start trial', 'Most popular', true)}
+        ${quietRow('scale', 'Scale', 'For a support org with compliance needs.', 99, 79,
+          ['15 seats included', '50,000 conversations / mo', 'SSO / SAML', 'Audit log', '99.9% uptime SLA', 'Dedicated manager'], 'Talk to sales', '', false)}
+      </div>
+      <p class="v1-note">Prices in USD per workspace. Annual billing is charged once a year.</p>
+    </div>
+  </div>`;
+}
+
+function initQuiet() {
+  const root = stage.querySelector('.v1');
+  root.querySelectorAll('.v1-toggle button').forEach(btn => btn.addEventListener('click', () => {
+    const period = btn.dataset.period;
+    root.querySelectorAll('.v1-toggle button').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    root.querySelectorAll('.v1-amount').forEach(el => { el.textContent = el.dataset[period]; });
+    root.querySelectorAll('.v1-bill').forEach(el => {
+      el.textContent = period === 'annual' ? 'per month, billed annually' : 'per month, billed monthly';
+    });
+  }));
+  root.querySelectorAll('.v1-cta').forEach(btn => btn.addEventListener('click', () => {
+    root.querySelectorAll('.v1-row').forEach(r => r.removeAttribute('data-chosen'));
+    root.querySelectorAll('.v1-cta').forEach(b => { b.textContent = b.dataset.label; });
+    btn.closest('.v1-row').setAttribute('data-chosen', '');
+    btn.textContent = 'Selected ✓';
+  }));
+}
+
+/* ---------- variant 2: Editorial ---------- */
+function renderEditorial() {
+  return `
+  <div class="v2">
+    <div class="v2-inner">
+      <div class="v2-mast">
+        <span class="v2-logo">Portside</span>
+        <span>Pricing · Fall 2026</span>
+      </div>
+      <div class="v2-grid">
+        <section class="v2-hero">
+          <p class="v2-eyebrow">Most teams choose</p>
+          <h1 class="v2-name">Team</h1>
+          <p class="v2-price"><span class="v2-amount" data-monthly="$39" data-annual="$31">$39</span><span class="v2-per">per month, per workspace</span></p>
+          <p class="v2-lede">Everything a small support team needs to answer faster, together — and nothing it does not.</p>
+          <button type="button" class="v2-cta" data-label="Start 14-day trial">Start 14-day trial</button>
+          <ul class="v2-list">
+            <li>5 seats included</li>
+            <li>Unlimited inboxes</li>
+            <li>10,000 conversations a month</li>
+            <li>Automations and saved replies</li>
+            <li>Slack and API access</li>
+            <li>Priority support</li>
+          </ul>
+        </section>
+        <aside class="v2-side">
+          <div class="v2-switch" role="group" aria-label="Billing period">
+            <button type="button" data-period="monthly" aria-pressed="true">Monthly</button>
+            <button type="button" data-period="annual" aria-pressed="false">Yearly, save 20%</button>
+          </div>
+          <div class="v2-alt" data-plan="solo">
+            <h2>Solo</h2>
+            <p class="v2-altprice"><span class="v2-amount" data-monthly="$12" data-annual="$10">$12</span> / month</p>
+            <p>For one person handling every channel. 1 seat, 2 inboxes, 1,000 conversations.</p>
+            <button type="button" class="v2-link" data-label="Choose Solo">Choose Solo</button>
+          </div>
+          <div class="v2-alt" data-plan="scale">
+            <h2>Scale</h2>
+            <p class="v2-altprice"><span class="v2-amount" data-monthly="$99" data-annual="$79">$99</span> / month</p>
+            <p>SSO, audit logs and a 99.9% uptime SLA for a support org.</p>
+            <button type="button" class="v2-link" data-label="Choose Scale">Choose Scale</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>`;
+}
+
+function initEditorial() {
+  const root = stage.querySelector('.v2');
+  root.querySelectorAll('.v2-switch button').forEach(btn => btn.addEventListener('click', () => {
+    const period = btn.dataset.period;
+    root.querySelectorAll('.v2-switch button').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    root.querySelectorAll('.v2-amount').forEach(el => {
+      el.textContent = el.dataset[period];
+      el.classList.remove('is-swap');
+      void el.offsetWidth;
+      el.classList.add('is-swap');
+    });
+  }));
+  root.querySelectorAll('.v2-cta, .v2-link').forEach(btn => btn.addEventListener('click', () => {
+    root.querySelectorAll('.v2-hero, .v2-alt').forEach(s => s.removeAttribute('data-chosen'));
+    root.querySelectorAll('.v2-cta, .v2-link').forEach(b => { b.textContent = b.dataset.label; });
+    btn.closest('.v2-hero, .v2-alt').setAttribute('data-chosen', '');
+    btn.textContent = 'Selected ✓';
+  }));
+}
+
+/* ---------- variant 3: Tactile ---------- */
+function tactileCard(id, name, desc, monthly, annual, feats, cta, featured, delay) {
+  return `
+  <article class="v3-card" data-plan="${id}" ${featured ? 'data-featured' : ''} style="animation-delay:${delay}ms">
+    ${featured ? '<span class="v3-sticker">Best value</span>' : ''}
+    <p class="v3-name">${name}</p>
+    <div class="v3-price"><span class="v3-cur">$</span><span class="v3-amount" data-monthly="${monthly}" data-annual="${annual}">${monthly}</span><span class="v3-per">/ mo</span></div>
+    <p class="v3-bill">billed monthly</p>
+    <p class="v3-desc">${desc}</p>
+    <ul class="v3-list">${feats.map(f => `<li>${f}</li>`).join('')}</ul>
+    <button type="button" class="v3-cta" data-label="${cta}">${cta}</button>
+  </article>`;
+}
+
+function renderTactile() {
+  return `
+  <div class="v3">
+    <div class="v3-inner">
+      <div class="v3-head">
+        <div>
+          <div class="v3-brand">Portside</div>
+          <h1>Pick a plan. Start answering in minutes.</h1>
+        </div>
+        <div class="v3-toggle" role="group" aria-label="Billing period">
+          <span class="v3-thumb" aria-hidden="true"></span>
+          <button type="button" data-period="monthly" aria-pressed="true">Monthly</button>
+          <button type="button" data-period="annual" aria-pressed="false">Yearly −20%</button>
+        </div>
+      </div>
+      <div class="v3-cards">
+        ${tactileCard('solo', 'Solo', 'For one person handling every channel.', 12, 10,
+          ['1 seat', '2 inboxes', '1,000 conversations / mo', 'Email support'], 'Start trial', false, 0)}
+        ${tactileCard('team', 'Team', 'For a small support crew working together.', 39, 31,
+          ['5 seats included', 'Unlimited inboxes', '10,000 conversations / mo', 'Automations', 'Slack + API', 'Priority support'], 'Start trial', true, 50)}
+        ${tactileCard('scale', 'Scale', 'For a support org with compliance needs.', 99, 79,
+          ['15 seats included', '50,000 conversations / mo', 'SSO / SAML', 'Audit log', '99.9% uptime SLA', 'Dedicated manager'], 'Talk to sales', false, 100)}
+      </div>
+    </div>
+  </div>`;
+}
+
+function initTactile() {
+  const root = stage.querySelector('.v3');
+  const toggle = root.querySelector('.v3-toggle');
+  const thumb = root.querySelector('.v3-thumb');
+  const btns = [...toggle.querySelectorAll('button')];
+
+  function place() {
+    const active = btns.find(b => b.getAttribute('aria-pressed') === 'true');
+    thumb.style.width = active.offsetWidth + 'px';
+    thumb.style.transform = `translateX(${active.offsetLeft}px)`;
+  }
+  requestAnimationFrame(() => {
+    place();
+    requestAnimationFrame(() => toggle.setAttribute('data-ready', ''));
+  });
+
+  btns.forEach(btn => btn.addEventListener('click', () => {
+    const period = btn.dataset.period;
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    place();
+    root.querySelectorAll('.v3-amount').forEach(el => {
+      el.textContent = el.dataset[period];
+      el.classList.remove('is-pop');
+      void el.offsetWidth;
+      el.classList.add('is-pop');
+    });
+    root.querySelectorAll('.v3-bill').forEach(el => {
+      el.textContent = period === 'annual' ? 'billed yearly' : 'billed monthly';
+    });
+  }));
+
+  root.querySelectorAll('.v3-cta').forEach(btn => btn.addEventListener('click', () => {
+    root.querySelectorAll('.v3-card').forEach(c => c.removeAttribute('data-chosen'));
+    root.querySelectorAll('.v3-cta').forEach(b => { b.textContent = b.dataset.label; });
+    btn.closest('.v3-card').setAttribute('data-chosen', '');
+    btn.textContent = 'Selected ✓';
+  }));
+}
+
+/* ---------- picker wiring (verbatim contract) ---------- */
+const variants = [renderQuiet, renderEditorial, renderTactile];
+const inits = [initQuiet, initEditorial, initTactile];
+const picker = document.querySelector('.proto-picker');
+const highlight = picker.querySelector('.proto-picker-highlight');
+const items = [...picker.querySelectorAll('.proto-picker-item:not(.proto-picker-replay)')];
+const replay = picker.querySelector('.proto-picker-replay');
+let current = 0;
+
+function moveHighlight() {
+  const el = items[current];
+  highlight.style.width = el.offsetWidth + 'px';
+  highlight.style.transform = `translateX(${el.offsetLeft}px)`;
+}
+
+function mount(i) {
+  stage.innerHTML = '';
+  // Clear first, render next frame, so entrance animations re-run.
+  requestAnimationFrame(() => {
+    stage.innerHTML = variants[i]();
+    inits[i]();
+  });
+}
+
+function setActive(i) {
+  if (i < 0 || i >= variants.length) return;
+  current = i;
+  items.forEach((el, j) => {
+    el.toggleAttribute('data-active', j === i);
+    if (j === i) el.setAttribute('aria-current', 'true');
+    else el.removeAttribute('aria-current');
+  });
+  moveHighlight();
+  const url = new URL(location);
+  url.searchParams.set('v', i + 1);
+  history.replaceState(null, '', url);
+  mount(i);
+}
+
+items.forEach((el, i) => el.addEventListener('click', () => setActive(i)));
+replay?.addEventListener('click', () => mount(current));
+window.addEventListener('resize', moveHighlight);
+
+document.addEventListener('keydown', (e) => {
+  if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable) return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const num = parseInt(e.key, 10);
+  if (num >= 1 && num <= variants.length) setActive(num - 1);
+  else if (e.key === 'ArrowRight') setActive((current + 1) % variants.length);
+  else if (e.key === 'ArrowLeft') setActive((current - 1 + variants.length) % variants.length);
+  else if (e.key === 'r' || e.key === 'R') mount(current);
+});
+
+const requested = parseInt(new URLSearchParams(location.search).get('v'), 10);
+setActive(requested >= 1 && requested <= variants.length ? requested - 1 : 0);
+// Enable the slide only after first paint, so load doesn't animate.
+requestAnimationFrame(() => requestAnimationFrame(() => picker.setAttribute('data-ready', '')));
+</script>
+</body>
+</html>

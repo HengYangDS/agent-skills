@@ -1,0 +1,3 @@
+已写好 `/private/tmp/l2-20261219/runs/writing-runbooks/hermes-explicit/work/RUNBOOK.md`。五个步骤都按原顺序保留，每步只有一个动作；风险图例放在正文前，危险项标在步骤行内。第 1、2 步在 2026-12-10 实际跑过；第 3 至 5 步当时没跑，因此标成 **draft**，并注明等首次实际运行后再删掉这个标记。未知的 staging 命名空间保留为 `[namespace]`，key id 保留为 `<key-id>`。旧密钥 24 小时内不能删除这条警告单独成节，回滚写明了原笔记没有记录回滚步骤。没有与原文冲突的改动，也没有新增原文没有的版本要求，只把 vault 和 kubectl 的版本标成待填占位符。
+
+未做或未查：没有实际运行任何命令，只依据 notes.md 编写；`reviewing-technical-prose` 技能在这台机器上不存在，所以没做那一步检查，只用 grep 确认了没有长破折号和行尾空格。风险：第 4 步的 `kubectl rollout restart deployment/api` 命令里没有 `-n` 参数，依赖当前的 kubectl 上下文，原文如此，我没有改。

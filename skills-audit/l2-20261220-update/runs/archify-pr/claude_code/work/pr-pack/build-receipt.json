@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "pr build",
+  "kind": "pr-pack-receipt",
+  "manifest": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/pr-pack.json",
+  "outDir": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out",
+  "platform": "generic",
+  "title": "Async billing: move charging from api.handle to a queue worker",
+  "repository": null,
+  "baseRef": "main",
+  "headRef": "feature/async-billing",
+  "revisions": {
+    "repoRoot": "/tmp/l2-20261220/runs/archify-pr/claude_code/work",
+    "baseSha": "cf6bd73391bb19fe45802924dcc1837f683da561",
+    "headSha": "9cbe12354417646ba2c1a7db323352d83bba18fb",
+    "mergeBase": "cf6bd73391bb19fe45802924dcc1837f683da561",
+    "verified": true
+  },
+  "animateFlow": false,
+  "story": {
+    "id": "walkthrough",
+    "title": "From synchronous charge to queued charging",
+    "duration": 26,
+    "loop": true,
+    "steps": 5,
+    "theme": "light",
+    "preset": "signal-flow",
+    "svgs": {
+      "light": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/walkthrough.svg"
+    }
+  },
+  "markdown": {
+    "path": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/pr-pack.md",
+    "sha256": "ecf1ce288cbeaa8528f2ac0d86da70cd0c4772025d8fb290316ce81eb0d2a878",
+    "anchors": {
+      "start": "<!-- archify-pr-pack:start -->",
+      "end": "<!-- archify-pr-pack:end -->"
+    }
+  },
+  "assets": [
+    {
+      "id": "walkthrough-light",
+      "story": "walkthrough",
+      "theme": "light",
+      "path": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/walkthrough.svg",
+      "bytes": 361862,
+      "sha256": "c2f47927c34527dd63cd32d302baa17fc6f539b902fec36fe13170d3ced04a19",
+      "animated": true,
+      "placeholder": "{{archify:asset:walkthrough-light}}"
+    },
+    {
+      "id": "after-light",
+      "view": "after",
+      "theme": "light",
+      "path": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/after.svg",
+      "bytes": 161845,
+      "sha256": "508495518861bd573ab8ef6009d38fce6d6cb6fe44e25dd48bfa6e3cc64da1b4",
+      "animated": false,
+      "placeholder": "{{archify:asset:after-light}}"
+    },
+    {
+      "id": "flow-light",
+      "view": "flow",
+      "theme": "light",
+      "path": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/flow.svg",
+      "bytes": 162075,
+      "sha256": "f5fe3336356b90f786576cb2c80ba0f33335c7efadf6c42de64c4866fc6d65e8",
+      "animated": false,
+      "placeholder": "{{archify:asset:flow-light}}"
+    }
+  ],
+  "views": [
+    {
+      "id": "before",
+      "title": "main: synchronous charging",
+      "caption": "Baseline for the walkthrough: api.handle -> billing.charge -> gateway.charge inside one request.",
+      "type": "architecture",
+      "collapsed": false,
+      "storyOnly": true,
+      "input": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/src/before.architecture.json",
+      "snapshot": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/before.json",
+      "html": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/before.html",
+      "payloads": false,
+      "evidence": {
+        "declared": false,
+        "verified": false
+      },
+      "theme": "light",
+      "preset": "signal-flow",
+      "svgs": {}
+    },
+    {
+      "id": "after",
+      "title": "Feature branch: queued charging topology",
+      "caption": "queue and worker.consume are added between api.handle and gateway.charge. billing.charge stays in the tree, but the api -> billing call is removed.",
+      "type": "architecture",
+      "collapsed": false,
+      "storyOnly": false,
+      "input": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/src/after.architecture.json",
+      "snapshot": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/after.json",
+      "html": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/after.html",
+      "payloads": false,
+      "evidence": {
+        "declared": false,
+        "verified": false
+      },
+      "theme": "light",
+      "preset": "signal-flow",
+      "svgs": {
+        "light": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/after.svg"
+      }
+    },
+    {
+      "id": "flow",
+      "title": "Call sequence: inline charge vs. queued charge",
+      "caption": "Removed messages show billing.charge and gateway.charge(order.total) inside handle(); added messages show queue.publish, the accepted reply, worker delivery and gateway.charge(message.order.total).",
+      "type": "sequence",
+      "collapsed": true,
+      "storyOnly": false,
+      "input": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/src/flow.sequence.json",
+      "snapshot": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/flow.json",
+      "html": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/flow.html",
+      "payloads": true,
+      "evidence": {
+        "declared": false,
+        "verified": false
+      },
+      "theme": "light",
+      "preset": "signal-flow",
+      "svgs": {
+        "light": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/flow.svg"
+      }
+    },
+    {
+      "id": "focus",
+      "title": "Feature branch: handle() and worker() call sites",
+      "caption": "Focus view for the code stage: api.handle publishes to the queue, worker.consume charges through the gateway, billing.charge has no caller.",
+      "type": "architecture",
+      "collapsed": false,
+      "storyOnly": true,
+      "input": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/src/focus.architecture.json",
+      "snapshot": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/focus.json",
+      "html": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/views/focus.html",
+      "payloads": false,
+      "evidence": {
+        "declared": false,
+        "verified": false
+      },
+      "theme": "light",
+      "preset": "signal-flow",
+      "svgs": {}
+    }
+  ],
+  "receipt": "/private/tmp/l2-20261220/runs/archify-pr/claude_code/work/pr-pack/out/pr-pack.receipt.json"
+}

@@ -1,0 +1,3 @@
+Wrote `POSTMORTEM.md` in the work directory, following the skeleton and taking every figure from `incident/notes.md` and `incident/timeline.log`. People's names are replaced with roles, the severity is marked unassigned because no taxonomy exists, and the three action items are proposals marked as not yet filed, so the document stays Draft.
+
+What I skipped: the evidence doesn't record what pre-merge check should have caught the missing currency, or how long the rollback decision took, so the postmortem names those gaps rather than guessing. Risk: a reviewer may want concrete owners or ticket links before sign-off.

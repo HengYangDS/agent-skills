@@ -1,0 +1,3 @@
+已写入 `/private/tmp/l2-20261219/runs/stride-analysis-patterns/hermes/work/out.md`，按 S/T/R/I/D/E 六类逐条列出威胁和对应缓解措施，末尾给出四条最高优先级。
+
+没有做实测，也没有结合具体云配置核对；缓解措施是按这套 PDF 上传→S3→抽取→管理员审核流程的通用风险写的。

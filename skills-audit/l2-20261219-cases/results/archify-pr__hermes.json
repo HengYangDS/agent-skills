@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-19T23:08:49+08:00",
+ "ended": "2026-12-19T23:14:49+08:00",
+ "seconds": 359.7,
+ "exit": 0,
+ "session_id": "local-7bfea7bfe5d1bf19852b084e28423a7bdeb22f789d4699d9f5359cfe9136f67d",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/archify-pr\", \"linked_files\": {\"references\": [\"references/pr-workflow.md\"]}, \"usage_hint\": \"",
+  "tool/skill_view: {\"success\": true, \"name\": \"archify-pr\", \"file\": \"references/pr-workflow.md\", \"content\": \"# PR workflow\\n\\nUse this ref",
+  "assistant/None: \\\"ls ~/.hermes/skills/archify ~/.hermes/skills/archify-pr 2>/dev/null; ls ~/.hermes/skills/archify-pr/bin ~/.hermes/skills/archify/bin 2>/"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1159 bytes)",
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "archify-pr",
+ "harness": "hermes"
+}

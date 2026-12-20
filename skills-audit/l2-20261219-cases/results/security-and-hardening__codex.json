@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:37:55+08:00",
+ "ended": "2026-12-19T20:46:18+08:00",
+ "seconds": 502.5,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/security-and-hardening/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/security-and-hardening/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/security-and-ha",
+  "\\\\\\\")})'; rtk wc -l /Users/yheng/.codex/skills/security-and-hardening/references/{hardening-patterns.md,shared/security-checklist.md}; rtk rg -n '\\\"'^"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "auth.py: ok (4795 bytes)",
+  "out.md: ok (1167 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "security-and-hardening",
+ "harness": "codex"
+}

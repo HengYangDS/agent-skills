@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/api-contract-guard/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+We want to change the /v1/orders response: rename total_cents to amount and drop legacy_id. Consumers deploy on their own schedule (a mobile app and a partner integration). Decide what can change safely now and what cannot be taken back; write the compatibility plan to out.md with the concrete steps and versioning choice.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,156 @@
+{
+  "cli": "cli-anything-joplin-desktop",
+  "group": "notes",
+  "backend": "Joplin Desktop Data API",
+  "global_options": [
+    {
+      "name": "--json",
+      "type": "boolean",
+      "default": false,
+      "description": "Write one UTF-8 JSON object to stdout instead of human-readable text."
+    }
+  ],
+  "json": {
+    "command": "<group>.<name>",
+    "success": {
+      "ok": true,
+      "command": "notes.list",
+      "data": { "items": [], "has_more": false },
+      "error": null
+    },
+    "failure": {
+      "ok": false,
+      "command": "notes.read",
+      "data": null,
+      "error": { "type": "not_found", "message": "Note not found." }
+    }
+  },
+  "exit_codes": {
+    "0": ["success"],
+    "1": ["backend_unavailable", "invalid_response"],
+    "2": ["invalid_input"],
+    "3": ["not_found"],
+    "4": ["access_denied"],
+    "5": ["write_unconfirmed"]
+  },
+  "commands": [
+    {
+      "name": "list",
+      "description": "List one page of note summaries, ordered by ID. An empty page is a success.",
+      "mutates": false,
+      "arguments": [],
+      "options": [
+        { "name": "--page", "type": "integer", "minimum": 1, "default": 1 },
+        {
+          "name": "--limit",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 20
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "path": "/notes",
+        "query": {
+          "fields": "id,parent_id,title",
+          "page": "{page}",
+          "limit": "{limit}",
+          "order_by": "id",
+          "order_dir": "ASC"
+        }
+      },
+      "output": {
+        "items": [{ "id": "string", "parent_id": "string", "title": "string" }],
+        "has_more": "boolean"
+      }
+    },
+    {
+      "name": "read",
+      "description": "Read a single note by its full ID. Refuse locked or encrypted content.",
+      "mutates": false,
+      "arguments": [
+        {
+          "name": "id",
+          "type": "string",
+          "required": true,
+          "pattern": "^[0-9a-fA-F]{32}$"
+        }
+      ],
+      "options": [],
+      "request": {
+        "method": "GET",
+        "path": "/notes/{id}",
+        "query": {
+          "fields": "id,parent_id,title,body,is_locked,encryption_applied"
+        }
+      },
+      "output": {
+        "id": "string",
+        "parent_id": "string",
+        "title": "string",
+        "body": "string"
+      }
+    },
+    {
+      "name": "create",
+      "description": "Create one Markdown note in the specified notebook and verify the stored content.",
+      "mutates": true,
+      "arguments": [],
+      "options": [
+        {
+          "name": "--notebook-id",
+          "type": "string",
+          "required": true,
+          "pattern": "^[0-9a-fA-F]{32}$"
+        },
+        {
+          "name": "--title",
+          "type": "string",
+          "required": true,
+          "pattern": "\\S"
+        },
+        {
+          "name": "--body",
+          "type": "string",
+          "required": true,
+          "description": "Literal Markdown, including an empty string. In one-shot mode, '-' reads UTF-8 stdin to EOF without trimming."
+        },
+        {
+          "name": "--dry-run",
+          "type": "boolean",
+          "default": false,
+          "description": "Validate the destination and input without creating a note."
+        }
+      ],
+      "preflight": {
+        "method": "GET",
+        "path": "/folders/{notebook_id}",
+        "query": { "fields": "id,deleted_time" },
+        "expect": { "id": "{notebook_id}", "deleted_time": 0 }
+      },
+      "dry_run_output": {
+        "dry_run": true,
+        "parent_id": "string",
+        "title": "string"
+      },
+      "request": {
+        "method": "POST",
+        "path": "/notes",
+        "json": {
+          "parent_id": "{notebook_id}",
+          "title": "{title}",
+          "body": "{body}"
+        },
+        "retries": 0
+      },
+      "verify": {
+        "command": "notes.read",
+        "id": "{response.id}",
+        "match_request_fields": ["parent_id", "title", "body"],
+        "on_uncertain_write": "write_unconfirmed"
+      },
+      "output": { "id": "string", "parent_id": "string", "title": "string" }
+    }
+  ]
+}

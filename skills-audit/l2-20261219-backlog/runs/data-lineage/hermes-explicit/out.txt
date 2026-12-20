@@ -1,0 +1,9 @@
+out.md 已写到 `/private/tmp/l2-20261219/runs/data-lineage/hermes-explicit/work/out.md`，含三部分：
+
+1. 事件 schema：OpenLineage RunEvent 子集的 JSON Schema，`columnLineage` facet 按官方 1-2-0 规范（`inputFields` 用 `namespace`/`name`/`field` + `transformations`）。
+2. stg_orders 的 COMPLETE 事件示例：`raw.orders.amount_cents → stg_orders.amount_cents` 标为 DIRECT/IDENTITY，`WHERE status` 记为 facet 的 `dataset` 级 INDIRECT/FILTER。
+3. 影响查询：先说 Marquez 的 `GET /api/v1/column-lineage?nodeId=datasetField:warehouse:warehouse.raw.orders:amount_cents&withDownstream=true`，再给规范化边表的 DDL 和 PostgreSQL 递归查询（带环检测，`output_column='*'` 表示整表受影响的 FILTER 依赖）。
+
+本地核对过的：示例事件通过 schema 校验（缺字段、错 subtype 的反例被拒）；递归查询在 DuckDB 样例数据上返回预期的两行——depth 1 的 `stg_orders.amount_cents`、depth 2 的 `fct_revenue.gross_revenue_cents`，环和 FILTER 扇出也终止正确。
+
+未验证：工作区里没有仓库和 Marquez 实例，模型 SQL 是假设的；Marquez 接口没实跑，递归查询只在 DuckDB 跑过、未上 PostgreSQL。记忆无需变更。

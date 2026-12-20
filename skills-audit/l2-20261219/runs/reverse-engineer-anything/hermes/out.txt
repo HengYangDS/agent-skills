@@ -1,0 +1,15 @@
+`/usr/bin/true` 是苹果签名的通用 Mach-O 可执行文件，只链接 `/usr/lib/libSystem.B.dylib`，而且不从中导入任何符号。它的代码只做一件事：`return 0`。结果写在 `/private/tmp/l2-20261219/runs/reverse-engineer-anything/hermes/work/out.md`。
+
+- **文件类型**：一个文件里打包了三份不同架构的程序，分别是 x86_64、arm64e 和 arm64e.x1，都是 64 位可执行文件，开了 PIE，没有加密。签名标识是 `com.apple.true`，证书链是 macOS Software Signing → Apple Root CA，没有 Team ID，没开 hardened runtime，也没有 entitlements。`codesign --verify` 通过。最低系统和 SDK 都是 macOS 27.2，源自苹果的 `shell_cmds-336.40.1` 项目。
+- **链接**：每份架构都只有一条 `LC_LOAD_DYLIB`，指向 libSystem.B（版本 1359.40.3）。`dyld_info` 在 arm64e 和 x86_64 两份里查出 0 个导入、0 个修正项。
+- **行为**：REA 在每份架构里只找到 1 个函数入口，没有初始化或析构函数。反汇编结果：arm64 是 `mov w0,#0; ret`，x86_64 是 `xor eax,eax; ret`（带栈帧）。它不读参数、不读环境变量、不读标准输入，也不输出任何内容。两份 arm64e 的代码完全相同，逐字节比较只在 CPU 子类型、UUID 和签名三处不同。
+
+本机的 REA 只装了命令行版，MCP 服务没在 Hermes 里注册，也没有 Ghidra、Rizin 这类反编译引擎。所以反编译一步被 REA 拒绝，反汇编改用 Xcode 自带的 `otool`。代码只有 2 到 5 条指令，这样读已经够了。
+
+我分析前后都重新算了 SHA-256（`0d7233…2db3`），结果一样，说明文件没被改动；我也没有安装任何东西。
+
+记忆方面：我把「REA 只有命令行版、没有反编译引擎」这条记了下来，现在等审核；Hermes 自己的记忆没有改。
+
+**未证实**：
+- 退出码 0 是从代码推出来的，没有实际运行程序去看。
+- arm64e.x1 这份的签名细节和 `dyld_info` 结果我没有单独读，是按它和 arm64e 字节几乎相同推断的。

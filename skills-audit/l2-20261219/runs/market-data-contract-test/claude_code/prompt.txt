@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/market-data-contract-test/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Validate the OHLCV market data in data/prices.csv against our contract: one row per symbol per trading session, timestamps in UTC with no duplicates or gaps on weekdays, positive prices, volume >= 0, and adjusted-close basis as stated in data/manifest.json. Write the validation report with each failed check to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

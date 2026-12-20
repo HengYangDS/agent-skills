@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:51:18+08:00",
+ "ended": "2026-12-19T19:51:41+08:00",
+ "seconds": 23.1,
+ "exit": 0,
+ "session_id": "local-845ce41661a57dfc81999a1ff957b0583f0adbd7177454cdfbdfb55192ae0253",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/internal-comms\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "tool/skill_view: {\"success\": true, \"name\": \"internal-comms\", \"file\": \"examples/3p-updates.md\", \"content\": \"## Instructions\\nYou are being a"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (395 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "internal-comms",
+ "harness": "hermes"
+}

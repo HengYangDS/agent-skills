@@ -1,0 +1,10 @@
+总额最高的客户是 alice，amount_cents 合计 5450，来自订单 1 的 1250 和订单 3 的 4200。bob 是 900，两人没有并列。我按 query skill，用 `.duckdb-skills/state.sql` 以只读方式挂上 `sales.duckdb` 后执行了下面这条查询：
+
+SELECT customer, total_amount_cents: sum(amount_cents)
+FROM sales.orders
+GROUP BY ALL
+ORDER BY total_amount_cents DESC;
+
+SQL 和结果都写进了 /private/tmp/l2-20261219/runs/query/hermes-explicit/work/out.md。
+
+orders 表只有 3 行，所以我没做结果规模估算。customer 也没有 NULL 或大小写不一致的值需要处理。这次会话没有需要长期记住的东西，记忆没动。

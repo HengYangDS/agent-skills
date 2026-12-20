@@ -1,0 +1,11 @@
+已按要求先创建规划文件，再完成第一步，并将状态写入 `out.md`。
+
+- `task_plan.md`：三阶段计划，第一阶段已完成。
+- `findings.md`：技术选型与转换规则。
+- `progress.md`：执行记录与测试结果。
+- `csv2json.py`：可运行的 CSV 转 JSON 命令行工具。
+- `test_csv2json.py`：端到端测试，**1 项通过**。
+
+使用方式：`python3 csv2json.py input.csv > output.json`
+
+**未验证**：异常输入、跨行字段和边界情况。按要求停在第一步，其余两个阶段尚未执行。

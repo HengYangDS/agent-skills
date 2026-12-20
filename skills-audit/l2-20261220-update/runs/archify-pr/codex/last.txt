@@ -1,0 +1,10 @@
+已生成两份文件，保存在当前目录：
+
+- [walkthrough.html](/private/tmp/l2-20261220/runs/archify-pr/codex/work/walkthrough.html) — 六步交互式导览，包含调用图、时序图和新旧源码对照，支持离线播放。
+- [out.md](/private/tmp/l2-20261220/runs/archify-pr/codex/work/out.md) — 变更摘要及影响范围。
+
+**核心变化**：`feature/async-billing` 将同步扣款改为异步处理。API 发布订单后返回 `accepted`，新增的 Worker 负责调用支付网关。原有的 `billing.py` 保持不变，但新流程绕过了它。
+
+**验证**：已核对 Git 差异（2 个文件，新增 6 行、删除 1 行），并在浏览器中验证全部六个章节及离线播放。未修改业务源码。
+
+**未证实**：仓库没有展示队列与 Worker 的实际连接，因此 `accepted` 不代表扣款成功。

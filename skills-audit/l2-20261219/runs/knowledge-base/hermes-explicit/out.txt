@@ -1,0 +1,5 @@
+已将推荐写入 `/private/tmp/l2-20261219/runs/knowledge-base/hermes-explicit/work/out.md`。
+
+要点：不新建库或服务，每个决策留在它生效的既有载体里——仓库的 `docs/decisions/DR-*.md`（OpenSpec 变更关闭后移入）、跨仓库决策留在 `agentic-workstation-notes/owner-words.md` 的 D 编号条目和共享规则文本、原话只在原始会话记录里。检索按问题选路：先读该仓库的决策索引；不知在哪个仓库时用 Semantica 的单段子串搜索并核对 sha256（不一致即历史版本）；问「谁说的」查原始 transcript；Hindsight 只当线索；现在的状态以实际文件或配置为准。
+
+未查证：没有查 Hindsight 的库内容，也没核实所有仓库是否都有决策目录（只抽查了 ethos、aigw-cli、di-effect、alphasim）。记忆未改动。

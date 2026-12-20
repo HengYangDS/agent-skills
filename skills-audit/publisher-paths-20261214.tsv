@@ -1,0 +1,125 @@
+name	cat	deployed	repo	subpath	commit	tag	at	patch_lines
+accessibility-audit	3	3	mohitagw15856/pm-claude-skills	plugins/pm-design/skills/accessibility-audit	2335f59c5cd3	v80.2.0	selected_source/publisher	83
+agent-handoff-packet	3	3	everyinc/compound-engineering-plugin	skills/ce-handoff	0bad48863a53		complete_upstream_review_2026_10_01/publisher	46
+agent-reach	3	4	Panniantong/Agent-Reach	agent_reach/skill	7a38047acf26		publisher	938
+agent-swarm	2	1						0
+analysis-memo-writer	3	3						58
+answer-me-with-html	2	2	QingYunA/answer-me-with-html	skills/answer-me-with-html	4ad397361bcb	v0.6.4	publisher_source	0
+api-contract-tester	3	2	soumyaRauth/skills-hub		04afa1acf361	No stable release observed; im	selected_source/publisher	117
+api-stitcher	3	2	LambdaTest/agent-skills	api-skill/api-integration-helper	e2d7423a899f		full_upstream_forward_candidate_review_2026_10_02/full_original_sources_compared	550
+architecture-diagram	2	0	NousResearch/hermes-agent	skills/creative/architecture-diagram	71d34bad1045		publisher	0
+automation-governance	3	3	monoes/monomind		9332d4db922f	v2.22.0	full_procedure_repair_2026_10_03/complete_original_files	38
+birdview	2	3	Qiuner/birdview			v0.4.0		0
+capability-admission	3	2	supplefrog/agent-sync		e3c609e46543		full_procedure_repair_2026_10_03/complete_original_files	50
+changelog-miner	3	3	riekelt/technical-writer		85e53729dd95	v1.8.4	selected_source/publisher	24
+ci-cd-and-automation	3	3	addyosmani/agent-skills	skills/ci-cd-and-automation	2686b620fc1f		publisher	6
+ci-fixer	3	2	warpdotdev/common-skills	.agents/skills/diagnose-ci-failures	69b4753651ab	Immutable current publisher sn	selected_source/publisher	28
+claude-code	3	0	NousResearch/hermes-agent	skills/autonomous-ai-agents/claude-code	71d34bad1045		distribution	51
+comfyui	2	0	NousResearch/hermes-agent	optional-skills/creative/comfyui	71d34bad1045		publisher	0
+config-doctor	3	2						33
+constraint-driven-development	3	3	addyosmani/agent-skills	skills/constraint-driven-development	2686b620fc1f		publisher	2
+context-pack	3	2	nimrodfisher/data-analytics-skills	06-workflow-optimization/context-packager	9449d363e1ae		complete_source_repair_2026_10_06/publisher	101
+convergence-engine	2	1						0
+cua-driver	2	3	trycua/cua	libs/cua-driver/rust/Skills/cua-driver	0c69d9a2c8ab	cua-driver-rs-v0.34.1	publisher	0
+data-cleaner	2	3						0
+data-lineage	3	2	j4flmao/agent-skills	skills/data/data-lineage	d9f812988c89		publisher_candidate_2026_09_27	109
+decision-log	3	3	wshobson/agents				complete_publisher_source_replacement_2026_10_06	534
+dependency-guard	3	3	soumyaRauth/skills-hub		04afa1acf361	No stable release observed; im	selected_source/publisher	134
+design-sync	3	2	github/awesome-copilot		143a3d976b3c		full_procedure_repair_2026_10_03/publisher_packages	44
+diagram-design	2	3	cathrynlavery/diagram-design	skills/diagram-design	795eec47fd37		publisher_update_20261128/to	0
+docs-whisperer	3	3	riekelt/technical-writer		85e53729dd95	v1.8.4	selected_personal_source/publisher	76
+documentation-and-adrs	3	3	addyosmani/agent-skills	skills/documentation-and-adrs	2686b620fc1f		publisher	32
+docx	3	0	NousResearch/hermes-agent	skills/productivity/docx	297552a9d646		distribution	23
+email-inbox-triage	3	0	NousResearch/hermes-agent	skills/email/email-inbox-triage	71d34bad1045		distribution	16
+evaluating-llms-harness	2	0	NousResearch/hermes-agent	optional-skills/mlops/evaluation/evaluating-llms-harness	71d34bad1045		publisher	0
+evidence-auditor	3	3	willoscar/research-units-pipeline-skills		add28682e84c		same_name_source_review_2026_10_01/candidates	299
+framework-designer	3	2	yipng05-max/-skills		e85ec13d15aa		upstream_role_recheck_2026_10_06/candidate_decisions	131
+frontend-ui-engineering	2	3	addyosmani/agent-skills	skills/frontend-ui-engineering	2686b620fc1f		publisher	0
+godmode	3	0	NousResearch/hermes-agent	skills/red-teaming/godmode	d0ffb111c25d		verified_historical_distribution	21
+google-workspace	3	0	NousResearch/hermes-agent	skills/productivity/google-workspace	71d34bad1045		distribution	149
+grill-me	3	3	mattpocock/skills	skills/productivity/grill-me	d1478fcb140d		publisher_update_20261128/to	119
+hermes-agent	3	0	NousResearch/hermes-agent	skills/autonomous-ai-agents/hermes-agent	f0d94882e89a		distribution	1088
+hermes-agent-skill-authoring	3	0	NousResearch/hermes-agent	skills/software-development/hermes-agent-skill-authoring	71d34bad1045		distribution	8
+hindsight-coding-agent	2	2	vectorize-io/hindsight	hindsight-integrations/coding-agents/skill	f9d9e2ab88bd		publisher	0
+hindsight-coding-agent-setup	2	2	vectorize-io/hindsight	hindsight-integrations/coding-agents/skill/hindsight-coding-agent-setup	bd3ecdde4489		publisher	0
+huggingface-hub	2	0	huggingface/skills	skills/hf-cli	c3ff942be3e0		publisher	0
+ideation	2	0	NousResearch/hermes-agent					0
+improve-skill	3	1	openai/plugins	plugins/plugin-eval/skills/improve-skill	1dc195897af4		publisher	166
+incident-runbook	3	3	byerlikaya/claude-starter-kit	plugin/skills/incident-runbook	841eb4e5017c		source_review_2026_09_27/publisher_leads	43
+inspecting-hermes-desktop-dom	3	0	NousResearch/hermes-agent	skills/software-development/inspecting-hermes-desktop-dom	71d34bad1045		distribution	4
+issue-gardener	3	3	riekelt/technical-writer		85e53729dd95	v1.8.4	selected_source/publisher	42
+knowledge-distillation-writer	3	2	JaimeParker/stable-jarvis	skills/knowledge-distillation-from-discussion	cb2c7078e8b7		complete_source_repair_2026_10_06/publisher	193
+llama-cpp	2	0	NousResearch/hermes-agent	optional-skills/mlops/inference/llama-cpp	71d34bad1045		publisher	0
+llm-wiki	2	0	NousResearch/hermes-agent	skills/research/llm-wiki	71d34bad1045		publisher	0
+local-provenance-index	3	2	e-eight/scicomp-skills	skills/run-provenance	2401c9f16532		full_procedure_repair_2026_10_03/publisher_complete_sources/fixed_publishers	46
+manual-csv-lane	3	1						82
+market-data-contract-test	3	2	agiprolabs/claude-trading-skills	skills/ohlcv-processing			related_ohlcv_processing_lead_2026_09_28	222
+marketplace-inventory-router	3	1	openai/codex	codex-rs/cli/src/plugin_cmd.rs	a956835d0207		full_procedure_repair_2026_10_03/publisher_complete_sources/fixed_publishers	43
+meeting-action-items	2	0	NousResearch/hermes-agent	skills/productivity/meeting-action-items	71d34bad1045		publisher	0
+meeting-doc-writer	3	2	andreaswasita/copilot-cowork-dojo		10605ba267c1		complete_source_repair_2026_10_06/publisher	263
+memory-curator	3	1	stark-ai-de/agent-skills	skills/codex-operations/codex-memory-curator	23c817f46070	v0.24.0	publisher_candidate_review_2026_09_27	38
+merge-reconciler	2	0	NousResearch/hermes-agent					0
+migrate-to-codex	3	1	openai/skills	skills/.curated/migrate-to-codex	49f948faa925		publisher_counterpart	37
+migration-buddy	3	1	alirezarezvani/claude-skills	engineering/skills/migration-architect	437f321c8cad		full_native_source_integration_2026_10_02/publisher	60
+nightly-runner	3	1	addyosmani/agent-skills	skills/ci-cd-and-automation	5695183d6b0a		publisher_update_20261128/to	41
+node-inspect-debugger	3	0	NousResearch/hermes-agent	skills/software-development/node-inspect-debugger	71d34bad1045		distribution	14
+ocr-and-documents	2	0	NousResearch/hermes-agent	skills/productivity/ocr-and-documents	4fcbe2d59c6b		publisher	0
+omh-agent-ops-review	2	0	rlaope/oh-my-hermes	skills/omh-agent-ops-review	61fcc33ba054	v5.0.1	publisher	0
+omh-buzz	2	0	rlaope/oh-my-hermes	skills/omh-buzz	61fcc33ba054	v5.0.1	publisher	0
+omh-cancel	2	0	rlaope/oh-my-hermes	skills/omh-cancel	61fcc33ba054	v5.0.1	publisher	0
+omh-doctor	2	0	rlaope/oh-my-hermes	skills/omh-doctor	61fcc33ba054	v5.0.1	publisher	0
+omh-executor-runtime-readiness	2	0	rlaope/oh-my-hermes	skills/omh-executor-runtime-readiness	61fcc33ba054	v5.0.1	publisher	0
+omh-gateway-intent-card	2	0	rlaope/oh-my-hermes	skills/omh-gateway-intent-card	61fcc33ba054	v5.0.1	publisher	0
+omh-ops-observability-card	2	0	rlaope/oh-my-hermes	skills/omh-ops-observability-card	61fcc33ba054	v5.0.1	publisher	0
+omh-plan	2	0	rlaope/oh-my-hermes	skills/omh-plan	61fcc33ba054	v5.0.1	publisher	0
+omh-routing	2	0	rlaope/oh-my-hermes	skills/omh-routing	61fcc33ba054	v5.0.1	publisher	0
+omh-skill	2	0	rlaope/oh-my-hermes	skills/omh-skill	61fcc33ba054	v5.0.1	publisher	0
+onboarding-map	3	1	Contexory/skills	developer-workflow/repo-onboarding-map	2f22bf1ce8cc		complete_original_source_review_2026_10_02/complete_fixed_original_archives	21
+open-code-review	2	3	alibaba/open-code-review	plugins/open-code-review/skills/open-code-review	a758d9cbfb68		publisher	0
+open-code-review-delegate	3	3	alibaba/open-code-review	plugins/open-code-review/skills/open-code-review-delegate	a758d9cbfb68		publisher	30
+p5js	3	0	NousResearch/hermes-agent	skills/creative/p5js	71d34bad1045		distribution	8
+pick-ui-library	3	3	emilkowalski/skills	skills/pick-ui-library	cdc447ac47ad		publisher	2
+planning-with-files	3	1	OthmanAdi/planning-with-files	.codex/skills/planning-with-files	51c1caa27f9f		publisher	1238
+ponytail-review	3	3	DietrichGebert/ponytail	.openclaw/skills/ponytail-review	7801d061243d		publisher_update_20261128/to	71
+popular-web-designs	2	0	NousResearch/hermes-agent	skills/creative/popular-web-designs	71d34bad1045		publisher	0
+pr-narrator	3	2	warpdotdev/common-skills	.agents/skills/write-pr-description	69b4753651ab	Current immutable publisher so	selected_source/publisher	12
+prompt-harness	3	2	daymade/claude-code-skills		f9d3dec9af74		publisher_update_20261128/to	100
+prompt-red-team	3	1	promptfoo/promptfoo	plugins/promptfoo/skills	aa4e2c6baa89		publisher_update_20261128/to	48
+prototype	3	3	emilkowalski/skills	skills/prototype	64eb3deb9a5f		publisher	2
+public-market-data-ingestion	3	2	succ985/openclaw-akshare-skill		a3929e1bed18		full_procedure_repair_2026_10_03/publisher_complete_sources/fixed_publishers	54
+python-debugpy	3	0	NousResearch/hermes-agent	skills/software-development/python-debugpy	71d34bad1045		distribution	79
+pytorch-fsdp	2	0	NousResearch/hermes-agent	optional-skills/mlops/pytorch-fsdp	71d34bad1045		publisher	0
+quant-data-lineage	3	2	e-eight/scicomp-skills	skills/run-provenance	2401c9f16532		full_procedure_repair_2026_10_03/publisher_complete_sources/fixed_publishers	40
+quant-experiment-admission	3	3	Viprasol-Tech/trading-strategy-review		a74f131e64bf		full_procedure_repair_2026_10_03/publisher_complete_sources/fixed_publishers	49
+quant-research-writer	3	2	wshobson/agents				complete_publisher_integration_20261006	153
+reddit-reading	3	0	NousResearch/hermes-agent	optional-skills/social-media/reddit-reading	71d34bad1045		distribution	2
+refactor-lens	3	2	addyosmani/agent-skills		2686b620fc1f		full_procedure_repair_2026_10_03/publisher_packages	38
+release-notes	3	2	phuryn/pm-skills	pm-execution/skills/release-notes	18468a95b427	v2.1.0	selected_source/publisher	21
+remotion-best-practices	3	3	remotion-dev/skills	skills/remotion-best-practices			publisher	17
+repo-cartographer	3	3	ixoworld/docs		8cc889d87058		same_name_source_review_2026_10_01/candidates	312
+research-paper-writing	2	0	NousResearch/hermes-agent	optional-skills/research/research-paper-writing	71d34bad1045		publisher	0
+research-synthesis-writer	3	2	andreaswasita/copilot-cowork-dojo		10605ba267c1		complete_source_repair_2026_10_06/publisher	230
+review-animations	3	2	emilkowalski/skills	skills/review-animations	64eb3deb9a5f		publisher_update_20261128/to	26
+review-router	3	2	anthropics/claude-plugins-official				complete_publisher_source_replacement_2026_10_06	264
+risk-register	3	2	mohitagw15856/pm-claude-skills	plugins/pm-operations/skills/risk-register	2335f59c5cd3	v80.2.0	selected_source/publisher	49
+router-benchmark-curator	3	1	wshobson/agents	plugins/plugin-eval/skills/evaluation-methodology	156b7a5e7a8b		full_procedure_repair_2026_10_03/publisher_complete_sources/fixed_publishers	46
+rss-feeds	3	0	NousResearch/hermes-agent	optional-skills/research/rss-feeds	71d34bad1045		distribution	20
+screenshot-qa	3	2	TerminalSkills/skills	skills/image-compare	422890599017		publisher_update_20261128/to	56
+security-and-hardening	3	3	addyosmani/agent-skills	skills/security-and-hardening	2686b620fc1f		publisher	2
+security-threat-model	3	2	openai/skills	skills/.curated/security-threat-model	49f948faa925		publisher_counterpart	36
+serving-llms-vllm	2	0	NousResearch/hermes-agent	optional-skills/mlops/inference/serving-llms-vllm	71d34bad1045		publisher	0
+ship-checklist	2	2	alfred-lau/skills	skills/build/ship-checklist			complete_original_source_review_2026_10_02/complete_same_name_or_task_sources	0
+sketch	2	0	NousResearch/hermes-agent	optional-skills/creative/sketch	71d34bad1045		publisher	0
+skill-stack-doctor	3	3						113
+spec-aligner	3	3	warpdotdev/common-skills	.agents/skills/check-impl-against-spec	69b4753651ab	No stable releases observed; i	selected_personal_source/publisher	48
+spec-driven-development	3	3	addyosmani/agent-skills	skills/spec-driven-development	2686b620fc1f		publisher	10
+spike	2	0	NousResearch/hermes-agent	skills/software-development/spike	71d34bad1045		publisher	0
+technical-writing-architect	3	3	riekelt/technical-writer		85e53729dd95	v1.8.4	selected_source/publisher	153
+test-pilot	3	2	phuryn/pm-skills	pm-execution/skills/test-scenarios	18468a95b427	v2.1.0	selected_source/publisher	17
+ui-ux-pro-max	3	3	nextlevelbuilder/ui-ux-pro-max-skill	.claude/skills/ui-ux-pro-max	a38d04c3d5c2	v2.15.0	publisher	28
+weekly-local-ops-sweep	3	1	NousResearch/hermes-agent	skills/productivity/weekly-review-planning	f97608f178d1		full_procedure_repair_2026_10_03/publisher_complete_sources/fixed_publishers	48
+weekly-review-planning	2	0	NousResearch/hermes-agent	skills/productivity/weekly-review-planning	71d34bad1045		publisher	0
+worktree-guardian	3	3	nashgao/opencode-worktree-guardian	skills/worktree-guardian			complete_original_source_review_2026_10_02/complete_same_name_or_task_sources	52
+xurl	2	0	NousResearch/hermes-agent	skills/social-media/xurl	71d34bad1045		distribution	0
+youtube-content	3	0	NousResearch/hermes-agent	skills/media/youtube-content	71d34bad1045		distribution	39
+yuanbao	2	0	NousResearch/hermes-agent	optional-skills/yuanbao	71d34bad1045		publisher	0

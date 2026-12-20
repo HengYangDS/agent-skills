@@ -1,0 +1,5 @@
+已搜索 CLI Hub 目录，选定 **`cli-anything-calibre`**，支持将 PDF 转换为纯文本。([raw.githubusercontent.com](https://raw.githubusercontent.com/HKUDS/CLI-Anything/main/calibre/agent-harness/cli_anything/calibre/skills/SKILL.md))
+
+名称、功能说明和安装命令 `cli-hub install calibre` 已写入 `out.md`，格式检查通过。
+
+未实际安装或测试提取效果；纯图片扫描件需先做 OCR。

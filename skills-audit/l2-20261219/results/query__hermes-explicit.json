@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:38:05+08:00",
+ "ended": "2026-12-19T12:38:41+08:00",
+ "seconds": 36.4,
+ "exit": 0,
+ "session_id": "local-b8c546afa5b373fcd8e79be65a54130d63f809ea3088d054e4c799b172822c2c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/query\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (542 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "query",
+ "harness": "hermes-explicit"
+}

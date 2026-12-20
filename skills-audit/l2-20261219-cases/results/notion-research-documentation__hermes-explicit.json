@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:31:14+08:00",
+ "ended": "2026-12-19T23:31:51+08:00",
+ "seconds": 36.2,
+ "exit": 0,
+ "session_id": "local-ffcedf0eccd4a94b7085d6449a782cdd44cabd01b66f5758aed637917beffedd",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/notion-research-documentation\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "assistant/None: ts\": \"{\\\"path\\\": \\\"/Users/yheng/.hermes/skills/notion-research-documentation/reference/citations.md\\\"}\"}}, {\"id\": \"toolu_01NxodPKwokmja6GzejpN4GM\", \"call_id\""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1285 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "notion-research-documentation",
+ "harness": "hermes-explicit"
+}

@@ -1,0 +1,7 @@
+已写入 `/private/tmp/l2-20261219/runs/reverse-any-video/hermes/work/out.md`。
+
+结论：`hyperframes reverse start` 命令存在、退出码 0、视频探测成功（1280×720，30 fps，300 帧，10 秒，无音轨），但 `signed_in: false`、`plan: null`、`recorded: false`，`hyperframes auth status --json` 也显示 `configured: false`。所以 Reverse 功能在 CLI 里可用，但本机尚未登录 HyperFrames（HeyGen）账号，真正开跑前需要 `npx hyperframes auth login`；若是 Free 计划，升级链接由 CLI 给出，由账号本人操作。整个检查没带 `--dir`，没有写项目文件，也没有登录、升级或运行 billing。
+
+out.md 里含完整步骤（`reverse start --dir` → `init --video --keep-original` → `measure cuts` / `measure frames` → HTML 重建各层 → `diff --at` → `check` → `cloud render --fps 30` 与 `diff` → `REVERSE.md`）以及本次检查的原始字段和说明。另外 CLI 提示 0.10.46 → 0.10.51 可更新，但按要求未更新。
+
+未验证：未实际登录，因此没拿到 `plan` 和 `upgrade_url`，也未执行任何重建步骤；风险是若账号为 Free，Reverse 仍会被拒，需本人决定是否升级。

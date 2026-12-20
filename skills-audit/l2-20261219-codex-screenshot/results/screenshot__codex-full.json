@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T17:51:12+08:00",
+ "ended": "2026-12-19T17:51:45+08:00",
+ "seconds": 33.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "\\\"'$PWD/AGENTS.md\\\" /Users/yheng/.codex/skills/screenshot/SKILL.md; do if test -f \\\"$file\\\"; then printf '\\\"'\\\\\\\\n%s\\\\\\\\n' \\\\\\\"\\\"'$file\\\";",
+  "\\\"'$PWD/AGENTS.md\\\" /Users/yheng/.codex/skills/screenshot/SKILL.md; do if test -f \\\"$file\\\"; then printf '\\\"'\\\\\\\\n%s\\\\\\\\n' \\\\\\\"\\\"'$file\\\";",
+  " /private/AGENTS.md /Users/yheng/.codex/skills/screenshot/scripts/ensure_macos_permissions.sh /Users/yheng/.codex/skills/screenshot/script"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "shot.png: ok (613277 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "screenshot",
+ "harness": "codex-full"
+}

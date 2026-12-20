@@ -1,0 +1,16 @@
+**已完成。** [分析报告](./out.md) 和 [所有权图谱](./ownership/) 均已生成，并与 Git 的全部 3 次提交逐条核对。
+
+| 文件 | 历史贡献者 | Bus factor |
+|---|---|---:|
+| `README.md` | Alice | 1 |
+| `src/auth/login.py` | Alice | 1 |
+| `src/auth/tokens.py` | Alice、Bob | 2 |
+
+**`src/auth/` 的 Bus factor 为 2**，按不同提交作者计算。Alice 占认证模块改动的 75%（3/4），且是 `login.py` 唯一的贡献者，存在单人依赖。
+
+导出文件共包含 2 人、3 个文件、4 条所有权关系。
+
+- CSV：[人员](./ownership/people.csv) · [文件](./ownership/files.csv) · [关系](./ownership/edges.csv)
+- JSON：[完整图谱](./ownership/ownership.graph.json) · [安全分析摘要](./ownership/summary.json)
+
+**未证实**　Git 历史较短，无法据此确认正式维护职责、代码审查经验或实际接替能力。

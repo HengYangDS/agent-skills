@@ -1,0 +1,39 @@
+Counter({'license-only': 23, 'extra-files': 19, 'content-differs': 19})
+gpt-image-2-style-library          extra-files      LICENSE.freestylefly
+pytorch-fsdp                       extra-files      LICENSE;LICENSE.Orchestra
+polymarket                         extra-files      LICENSE.Hermes
+llm-wiki                           content-differs  LICENSE
+arxiv                              content-differs  LICENSE
+grounded-citations                 extra-files      LICENSE.Hermes
+computer-use                       extra-files      LICENSE.Hermes
+improve-skill                      content-differs  references
+blogwatcher                        extra-files      LICENSE.Hermes
+heartmula                          extra-files      LICENSE.Hermes
+security-threat-model              content-differs  LICENSE;stride-analysis-patterns;threat-mitigation-mapping
+serving-llms-vllm                  extra-files      LICENSE;LICENSE.Orchestra
+architecture-diagram               extra-files      LICENSE;LICENSE.Cocoon
+pretext                            content-differs  LICENSE
+agent-reach                        content-differs  LICENSE
+blocked-page-recovery              extra-files      LICENSE.Hermes
+ci-fixer                           content-differs  LICENSE;agents
+evaluating-llms-harness            extra-files      LICENSE;LICENSE.Orchestra
+rss-feeds                          content-differs  LICENSE.Hermes
+meeting-action-items               content-differs  LICENSE
+open-code-review                   content-differs  
+research-paper-writing             extra-files      LICENSE.Hermes;LICENSE.LPPL-1.3c;LICENSE.Orchestra
+obliteratus                        extra-files      LICENSE.Hermes
+requesting-code-review             extra-files      LICENSE.Hermes;LICENSE.Superpowers
+findmy                             extra-files      LICENSE.Hermes
+opencode                           extra-files      LICENSE.Hermes
+migrate-to-codex                   content-differs  upstream-SKILL.md
+reddit-reading                     content-differs  LICENSE.Hermes
+hindsight-coding-agent-setup       content-differs  LICENSE.Hindsight
+comfyui                            content-differs  LICENSE.Hermes
+hermes-agent-skill-authoring       content-differs  LICENSE.Hermes
+email-inbox-triage                 content-differs  LICENSE.Hermes
+open-code-review-delegate          content-differs  
+pr-narrator                        content-differs  LICENSE;agents
+release-notes                      content-differs  LICENSE;agents
+llama-cpp                          extra-files      LICENSE;LICENSE.Orchestra
+popular-web-designs                extra-files      LICENSE.Hermes;LICENSE.VoltAgent
+codex                              extra-files      LICENSE.Hermes

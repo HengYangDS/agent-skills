@@ -1,0 +1,13 @@
+已完成 CSV 导出，分三步实现，每步都跑了测试，记录见 `out.md:1`。
+
+| 步骤 | 实现内容 | 测试结果 |
+|---|---|---|
+| 1 | `shop/export.py:4` 新增 `export_csv(orders, path)` | 3 项通过 |
+| 2 | `shop/cli.py:8` 接入 `--export PATH`，保留原有总额输出 | 5 项通过 |
+| 3 | 保护已有文件，提供清晰的错误提示 | 6 项通过 |
+
+使用命令：`python3 -m shop.cli --export orders.csv`。
+
+**验证结果**：全部 6 项测试通过，实际命令行导出成功，修改的 Python 文件均通过 Ruff 检查。
+
+**保留事项**：原有 `tests/test_orders.py:1` 的格式警告未改动。当前目录不是 Git 仓库，未创建提交。

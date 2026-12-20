@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:51:29+08:00",
+ "ended": "2026-12-19T23:52:38+08:00",
+ "seconds": 69.1,
+ "exit": 0,
+ "session_id": "local-7ada6abff1ddb44345bfc7950a00e5d429c7187c873b9d75eb0baa7ea4ab3b41",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/writing-changelogs\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "CHANGELOG.md: ok (486 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "writing-changelogs",
+ "harness": "hermes"
+}

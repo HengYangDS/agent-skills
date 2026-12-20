@@ -1,0 +1,30 @@
+technical-writing	riekelt/technical-writer	plugins/technical-writer/skills/technical-writing	claude_code,codex,hermes	writing	technical-writing-architect
+writing-changelogs	riekelt/technical-writer	plugins/technical-writer/skills/writing-changelogs	claude_code,codex,hermes	writing	changelog-miner
+documenting-legacy-codebases	riekelt/technical-writer	plugins/technical-writer/skills/documenting-legacy-codebases	claude_code,codex,hermes	writing	docs-whisperer
+writing-runbooks	riekelt/technical-writer	plugins/technical-writer/skills/writing-runbooks	claude_code,codex,hermes	operations	incident-runbook
+writing-postmortems	riekelt/technical-writer	plugins/technical-writer/skills/writing-postmortems	claude_code,codex,hermes	operations	incident-runbook
+writing-issues	riekelt/technical-writer	plugins/technical-writer/skills/writing-issues	claude_code,codex,hermes	operations	issue-gardener
+ce-handoff	EveryInc/compound-engineering-plugin	skills/ce-handoff	claude_code,codex,hermes	agent-tooling	agent-handoff-packet
+api-contract-guard	soumyaRauth/skills-hub	skills/api-contract-guard	codex,hermes	testing-review	api-contract-tester
+diagnose-ci-failures	warpdotdev/common-skills	.agents/skills/diagnose-ci-failures	claude_code,hermes	operations	ci-fixer
+write-pr-description	warpdotdev/common-skills	.agents/skills/write-pr-description	claude_code,hermes	writing	pr-narrator
+data-context-setup	nimrodfisher/data-analytics-skills	06-workflow-optimization/data-context-setup	codex,hermes	agent-tooling	context-pack
+web-design-reviewer	github/awesome-copilot	skills/web-design-reviewer	codex,hermes	design	design-sync
+refactor-plan	github/awesome-copilot	skills/refactor-plan	codex,hermes	engineering	refactor-lens
+code-simplification	EXISTING		codex,hermes	engineering	refactor-lens
+verification-before-completion	obra/superpowers	skills/verification-before-completion	codex,hermes	testing-review	evidence-auditor
+framework-builder	framework-creator/framework-builder	.	codex,hermes	architecture	framework-designer
+convert-file	duckdb/duckdb-skills	skills/convert-file	hermes	data-quant	manual-csv-lane
+meeting-recap	andreaswasita/copilot-cowork-dojo	skills/meeting-recap	codex,hermes	writing	meeting-doc-writer
+research-synthesis	andreaswasita/copilot-cowork-dojo	skills/research-synthesis	codex,hermes	writing	research-synthesis-writer
+ci-cd-and-automation	EXISTING		hermes	operations	nightly-runner
+promptfoo-evals	promptfoo/promptfoo	plugins/promptfoo/skills/promptfoo-evals	codex,hermes	agent-tooling	prompt-harness,prompt-red-team,router-benchmark-curator
+promptfoo-redteam-setup	promptfoo/promptfoo	plugins/promptfoo/skills/promptfoo-redteam-setup	hermes	security	prompt-red-team
+promptfoo-redteam-run	promptfoo/promptfoo	plugins/promptfoo/skills/promptfoo-redteam-run	hermes	security	prompt-red-team
+promptfoo-provider-setup	promptfoo/promptfoo	plugins/promptfoo/skills/promptfoo-provider-setup	hermes	security	prompt-red-team
+evaluation-methodology	wshobson/agents	plugins/plugin-eval/skills/evaluation-methodology	hermes	agent-tooling	router-benchmark-curator
+data-lineage	EXISTING		codex,hermes	data-quant	quant-data-lineage
+run-provenance	e-eight/scicomp-skills	skills/run-provenance	codex,hermes	data-quant	quant-data-lineage
+stride-analysis-patterns	wshobson/agents	plugins/security-scanning/skills/stride-analysis-patterns	codex,hermes	security	security-threat-model
+threat-mitigation-mapping	wshobson/agents	plugins/security-scanning/skills/threat-mitigation-mapping	codex,hermes	security	security-threat-model
+weekly-review-planning	EXISTING		hermes	operations	weekly-local-ops-sweep

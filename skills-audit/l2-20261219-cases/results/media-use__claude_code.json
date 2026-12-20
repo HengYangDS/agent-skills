@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:16:14+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(media-use)",
+  "Bash: {\"command\": \"cat /Users/yheng/.claude/skills/media-use/references/resolve.md; echo ---; ls -la /tmp/l2-20261219/runs/media-use/claude_code/work\", \"description\":",
+  "Bash: {\"command\": \"ls /Users/yheng/.claude/skills/ | head -50; echo ---; ls /Users/yheng/.claude/skills/hyperframes/scripts/ 2>/dev/null | head; echo ---; ls /Users/y"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1954 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/ae9d618f096a91ea3.output",
+ "package": "media-use",
+ "harness": "claude_code"
+}

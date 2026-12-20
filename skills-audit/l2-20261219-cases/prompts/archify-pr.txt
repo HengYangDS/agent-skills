@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/archify-pr/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Explain what the feature branch changes compared with main in this repository: build a walkthrough as an HTML artifact in this directory and save a short summary of what changed and where it propagates to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

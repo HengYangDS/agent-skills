@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:49:04+08:00",
+ "ended": "2026-12-19T23:51:00+08:00",
+ "seconds": 116.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/obsidian-cli/SKILL.md; if [ -e out.md ] || [ -L out.md ]; then /bin/ls -ld out.md; if [ -f ou",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/obsidian-cli/SKILL.md; if [ -e out.md ] || [ -L out.md ]; then /bin/ls -ld out.md; if [ -f ou"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (477 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "obsidian-cli",
+ "harness": "codex"
+}

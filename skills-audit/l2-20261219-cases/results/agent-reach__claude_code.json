@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:48+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(agent-reach)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2628 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/af57b187b55dbbcfd.output",
+ "package": "agent-reach",
+ "harness": "claude_code"
+}

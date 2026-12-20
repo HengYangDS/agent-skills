@@ -1,0 +1,5 @@
+The cause is the classic mutable default argument: `target=[]` is created once at `def` time, so both calls share the same list. First call appends 2; second appends 4 to that same list, printing `[2, 4]`.
+
+pdb confirmed it: at the breakpoint on `target.append(item)` the first call saw `target == []`, and the second call saw `target == [2]` with the same `id()` (4396325568). I changed the default to `None` and create a fresh list inside the call; re-checked with pdb (second call now gets a new empty list, different id) and `python3 script.py` prints `[2]` then `[4]`. Details are in `out.md`, which also embeds the fix.
+
+Skipped: the unused `items` parameter—left as-is since the task was only the shared-default bug. Risk: none beyond the script; no callers pass `target` positionally expecting the old shared list.

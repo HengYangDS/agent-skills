@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:09:38+08:00",
+ "ended": "2026-12-19T20:10:41+08:00",
+ "seconds": 63.0,
+ "exit": 0,
+ "session_id": "local-5345697fd0e8e96386c0abcee21e81f60800df1f485d14c4c032c4cf6dbdbcff",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/threat-mitigation-mapping\", \"linked_files\": {\"references\": [\"references/details.md\"]}, \"usage_hint\": \"To v",
+  "tool/skill_view: {\"success\": true, \"name\": \"threat-mitigation-mapping\", \"file\": \"references/details.md\", \"content\": \"# Threat-mitigation mapping — tem"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6741 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "threat-mitigation-mapping",
+ "harness": "hermes"
+}

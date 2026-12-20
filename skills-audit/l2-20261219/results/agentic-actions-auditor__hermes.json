@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T11:55:04+08:00",
+ "ended": "2026-12-19T11:58:52+08:00",
+ "seconds": 228.2,
+ "exit": 0,
+ "session_id": "local-47b5642f6d88dc3ec82d167882b58c8c1a0fff99aeeac18db0307013fa8e2dd0",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/agentic-actions-auditor\", \"linked_files\": {\"references\": [\"references/vector-b-direct-expression-injecti",
+  "tool/skill_view: {\"success\": true, \"name\": \"agentic-actions-auditor\", \"file\": \"references/vector-b-direct-expression-injection.md\", \"content\": \"# Ve",
+  "tool/skill_view: {\"success\": true, \"name\": \"agentic-actions-auditor\", \"file\": \"references/vector-i-wildcard-allowlists.md\", \"content\": \"# Vector I: "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (7936 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "agentic-actions-auditor",
+ "harness": "hermes"
+}

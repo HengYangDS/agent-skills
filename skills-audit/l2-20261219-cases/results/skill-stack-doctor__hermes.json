@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:39:09+08:00",
+ "ended": "2026-12-19T23:41:59+08:00",
+ "seconds": 170.2,
+ "exit": 0,
+ "session_id": "local-3cb701af1009d0e2a05e3931b971c20697c3fa380f56af7ba93a041a3b796790",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/skill-stack-doctor\", \"linked_files\": {\"references\": [\"references/snapshot-claim-audit.md\"]}, \"usage"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3220 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "skill-stack-doctor",
+ "harness": "hermes"
+}

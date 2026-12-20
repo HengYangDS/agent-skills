@@ -1,0 +1,15 @@
+name: AI Review
+on:
+  issue_comment:
+    types: [created]
+permissions: write-all
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ask the agent
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: "Summarize and answer this issue comment: ${{ github.event.comment.body }}"

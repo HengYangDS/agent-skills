@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:32:21+08:00",
+ "ended": "2026-12-19T23:33:44+08:00",
+ "seconds": 82.8,
+ "exit": 0,
+ "session_id": "local-becf8beee650adb1b2e26529bf30bca3756927f9f04c57d33060bcc384b815a4",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: {\"success\": true, \"name\": \"pdf\", \"description\": \"PDF files: create, read, merge, fill, OCR, edit text.\", \"tags\""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "report.pdf: ok (1852 bytes)",
+  "extracted.txt: ok (81 bytes)",
+  "out.md: ok (630 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "pdf",
+ "harness": "hermes-explicit"
+}

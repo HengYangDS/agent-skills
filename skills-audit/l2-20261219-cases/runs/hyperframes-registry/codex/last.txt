@@ -1,0 +1,8 @@
+已在 `animated-counter/` 新建 HyperFrames 项目并安装动画计数器 **Number Wheel**，报告已写入 `out.md`。
+
+- 查询：`hyperframes catalog --query "animated number counter" --json`
+- 组件：`number-wheel`
+- 源码：`animated-counter/compositions/components/number-wheel.html`
+- 验证：静态检查、源码哈希及文件清单核对均通过。
+
+**未验证**：组件已安装，尚未接入主时间线或测试播放效果。

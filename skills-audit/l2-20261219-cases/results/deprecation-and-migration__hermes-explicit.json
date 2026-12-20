@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:34:37+08:00",
+ "ended": "2026-12-19T20:35:34+08:00",
+ "seconds": 57.1,
+ "exit": 0,
+ "session_id": "local-14a0c0e778aa164ad2d240f531857b37ec933c7462d420d3c2205e56e15806f8",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/deprecation-and-migration\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5916 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "deprecation-and-migration",
+ "harness": "hermes-explicit"
+}

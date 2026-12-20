@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:41:51+08:00",
+ "ended": "2026-12-19T23:45:52+08:00",
+ "seconds": 240.9,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/improve-animations/SKILL.md; /bin/ls -la; rtk git status --short --branch\\\"\", \"aggregated_output\": ",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/improve-animations/SKILL.md; /bin/ls -la; rtk git status --short --branch\\\"\", \"aggregated_output\": ",
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/improve-animations/{AUDIT,PLAN-TEMPLATE}.md; rtk rg --files --hidden -g '\\\"'!.git'\\\"' --stats .; /b"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (7960 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "improve-animations",
+ "harness": "codex"
+}

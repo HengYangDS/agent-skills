@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:22:58+08:00",
+ "ended": "2026-12-19T12:23:31+08:00",
+ "seconds": 33.0,
+ "exit": 0,
+ "session_id": "local-b33117db64076c14bf647ce6014213b9a6696a707ecf64ec8334e7412679ae75",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/spatial\", \"linked_files\": {\"references\": [\"references/functions.md\", \"references/overtur"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (631 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "spatial",
+ "harness": "hermes"
+}

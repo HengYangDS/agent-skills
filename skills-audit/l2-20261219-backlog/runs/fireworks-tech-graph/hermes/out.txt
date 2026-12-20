@@ -1,0 +1,9 @@
+已完成，文件都在当前目录 `/private/tmp/l2-20261219/runs/fireworks-tech-graph/hermes/work/`：
+
+- `webapp.svg` — 最终图形：Browser → API Server → PostgreSQL 三个 tier 容器，Redis Cache 位于 API Server 右侧，带 read/write 两条缓存箭头；viewBox 960×730。
+- `out.md` — 生成步骤与校验记录。
+- `diagram.json` — 输入图数据；`layout-report.json` — 布局报告；`webapp.png`—1920px 预览。
+
+校验结果：`fireworks.py check` 的 xml / markers / geometry / composition 全部通过，composition 得分 100（0 弯、0 交叉、最小节点间距 100px、最小容器边距 24px）；`validate-svg.sh` 六项检查（含渲染）全部通过；PNG 视觉复查通过（首轮发现节点文字压边、PostgreSQL 圆柱线框交叠、cache write 标签压线，已修正后重查）。
+
+说明：本机没有 cairosvg，PNG 预览用 `rsvg-convert` 导出；这不影响 SVG 本身。记忆无新增或删减。

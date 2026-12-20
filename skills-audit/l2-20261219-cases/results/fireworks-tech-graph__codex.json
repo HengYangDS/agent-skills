@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T19:57:45+08:00",
+ "ended": "2026-12-19T20:02:26+08:00",
+ "seconds": 281.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/fireworks-tech-graph/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/fireworks-tech-graph/SKILL.md'\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/fireworks-tech-g",
+  "lication Support/skills-manager/library/skills/fireworks-tech-graph/scripts/svg2gif.js:593:9)\\\\n    at probe (/Users/yheng/Library/Application Suppo"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5089 bytes)",
+  "glob *.svg: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "fireworks-tech-graph",
+ "harness": "codex"
+}

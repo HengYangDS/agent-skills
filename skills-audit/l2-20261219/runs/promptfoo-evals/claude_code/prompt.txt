@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/promptfoo-evals/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write a Promptfoo eval config eval.yaml that answers one product question: does a greeting contain 'Hello'? Use a small JavaScript provider that returns 'Hello world'. Run the eval and write the result and score to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

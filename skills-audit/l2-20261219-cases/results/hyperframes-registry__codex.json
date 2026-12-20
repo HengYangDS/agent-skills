@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:36:34+08:00",
+ "ended": "2026-12-19T23:42:39+08:00",
+ "seconds": 364.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "ply_patch; rtk read /Users/yheng/.codex/skills/hyperframes-registry/SKILL.md; rtk rg -n -i 'hyperframes' /Users/yheng/.codex/memories/MEMORY.md\\\"\", ",
+  "ply_patch; rtk read /Users/yheng/.codex/skills/hyperframes-registry/SKILL.md; rtk rg -n -i 'hyperframes' /Users/yheng/.codex/memories/MEMORY.md\\\"\", ",
+  "gin-installation.md /Users/yheng/.codex/skills/hyperframes-registry/references/{search,install-locations,wiring-blocks,wiring-components}.md; rtk ls"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1893 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "hyperframes-registry",
+ "harness": "codex"
+}

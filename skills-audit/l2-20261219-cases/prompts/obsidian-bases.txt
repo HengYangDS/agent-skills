@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/obsidian-bases/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Create an Obsidian Bases file tasks.base at the vault root (this directory is the vault) that shows notes tagged #task in a table sorted by due date, with a formula for days until due.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

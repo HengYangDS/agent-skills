@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-20T12:19:23+08:00",
+ "ended": "2026-12-20T12:20:53+08:00",
+ "seconds": 90.0,
+ "exit": 0,
+ "session_id": "local-eaa35cd4f5e2b6ee8c2ab87813d5cb8eb128793a28d3ecd0481558797a4145be",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/hyperframes-cli\", \"linked_files\": {\"references\": [\"references/compare-and-batch.md\", \"references",
+  "assistant/None: {\\\"command\\\": \\\"ls /Users/yheng/.hermes/skills/hyperframes-cli/ /Users/yheng/.hermes/skills/hyperframes-cli/../hyperframes/ 2>&1 | head -40; no",
+  "tool/skill_view: {\"success\": true, \"name\": \"hyperframes-cli\", \"file\": \"references/init-and-scaffold.md\", \"content\": \"# init, capture, skills"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1953 bytes)",
+  "files **/q4-card/**: 7"
+ ],
+ "verdict": "passed",
+ "package": "hyperframes-cli",
+ "harness": "hermes"
+}

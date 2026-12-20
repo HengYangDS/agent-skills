@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:51:00+08:00",
+ "ended": "2026-12-19T23:57:10+08:00",
+ "seconds": 369.5,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/remotion-best-practices/SKILL.md; rtk rg -n -i 'remotion|title.card|headless.shell' /Users/yheng/.codex/",
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/remotion-best-practices/SKILL.md; rtk rg -n -i 'remotion|title.card|headless.shell' /Users/yheng/.codex/",
+  ": \"/bin/zsh -lc 'cd /Users/yheng/.codex/skills/remotion-best-practices && rtk wc -l remotion-{create,markup,interactivity,render,docs,studio}/REFERENCE"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3130 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "remotion-best-practices",
+ "harness": "codex"
+}

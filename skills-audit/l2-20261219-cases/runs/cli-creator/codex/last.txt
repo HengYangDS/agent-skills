@@ -1,0 +1,14 @@
+已完成 `todo-cli`，工具放在 `tools/todo-cli/`，使用说明写在 `out.md`。
+
+在项目根目录执行一次，当前终端就能从任意目录调用：
+
+```bash
+export PATH="$PWD/tools/todo-cli/bin:$PATH"
+todo-cli add "Buy milk"
+todo-cli list
+todo-cli done 0
+```
+
+**验证通过**：跨目录读写、标记完成、JSON 输出及无效编号处理。原脚本保持不变。
+
+**使用限制**：未修改全局环境配置，新开终端需重新执行 `export`。数据保存在项目内，不会覆盖原来的 `~/.todos.json`。

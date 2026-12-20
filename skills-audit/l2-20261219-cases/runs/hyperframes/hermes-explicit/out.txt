@@ -1,0 +1,11 @@
+Verified the rendered surface at desktop and mobile display sizes, and recorded the evidence in `out.md`.
+
+**Observed**
+- **Timeline frames** (snapshots at 0, 0.3, 1, 2, 3, 4, 5, 5.3, 5.7, 5.82, 5.95 s): "Q4 Review" is spelled correctly and single-line at every sample; centred with wide margins; the amber rule draws in under it without touching the text. Exit fade: text intact at 5.7 s and 5.82 s, gone by 5.95 s. No clipping, overlap, or off-frame content in any frame.
+- **Desktop (1440×810)**: the 3 s hold frame, scaled to that width, is centred, unclipped and legible.
+- **Mobile (390×219, phone width at 16:9)**: same frame is still clearly readable; title spans about 47% of the width with roughly 26% margin each side.
+- **Interaction**: none to test—the surface is a fixed 1920×1080 video frame with no controls.
+
+Evidence directory: `.hyperframes/artifacts/snapshots/f086086d-b4cd-449a-88ab-1b8d8730102d/` (contact sheets plus `desktop-1440.png` and `mobile-390.png`).
+
+Skipped: full MP4 render and a real phone browser (no responsive layout exists—the frame scales as an image). Risk: none known; the 5.7–5.95 s fade-out is intentionally low-contrast.

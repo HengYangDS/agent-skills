@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-19T20:07:41+08:00",
+ "ended": "2026-12-19T20:09:37+08:00",
+ "seconds": 115.2,
+ "exit": 0,
+ "session_id": "local-8b8766dd7eaa0b5ba21217b84c9a408c00f5f7f7b54b5d1df017a852547e1261",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: tering, pass:\\n\\n```bash\\npython skills/skills/security-ownership-map/scripts/run_ownership_map.py \\\\\\n  --repo /path/to/linux \\\\\\n  --out ownership-m",
+  "assistant/None: th networkx python /Users/yheng/.hermes/skills/security-ownership-map/scripts/run_ownership_map.py --repo . --out ownership --emit-commits 2>&1 | tail",
+  "tool/terminal: lication Support/skills-manager/library/skills/security-ownership-map/scripts/build_ownership_map.py\\\", line 956, in <module>\\n    raise SystemExit(ma"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1826 bytes)",
+  "files ownership/*: 8"
+ ],
+ "verdict": "passed",
+ "package": "security-ownership-map",
+ "harness": "hermes"
+}

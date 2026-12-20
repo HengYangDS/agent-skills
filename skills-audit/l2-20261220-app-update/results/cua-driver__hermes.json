@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T12:19:23+08:00",
+ "ended": "2026-12-20T12:23:15+08:00",
+ "seconds": 231.3,
+ "exit": 0,
+ "session_id": "local-ccf0521845920e9da2b07f39ca6b95b7da449818aabd08bed8f3f092a5ce39e5",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/cua-driver\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "assistant/None: : 160, \\\"path\\\": \\\"/Users/yheng/.hermes/skills/cua-driver/RUNTIME.md\\\"}\"}}]"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2060 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cua-driver",
+ "harness": "hermes"
+}

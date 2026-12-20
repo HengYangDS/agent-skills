@@ -1,0 +1,15 @@
+description: Does a greeting contain 'Hello'?
+
+providers:
+  - id: file://provider.js
+    label: hello-provider
+
+prompts:
+  - 'Say hello: {{greeting}}'
+
+tests:
+  - vars:
+      greeting: hi
+    assert:
+      - type: contains
+        value: Hello

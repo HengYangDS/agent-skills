@@ -1,0 +1,16 @@
+I wrote the client and the usage note in the working directory, and all 14 tests pass against a local stand-in server.
+
+**Files**
+- `client.py` is a synchronous client that uses only the Python standard library: `urllib` handles requests, `json` handles bodies, and `urllib.error` is captured for mapping to typed errors. `Client(api_key, base_url=..., timeout=10, max_retries=3, backoff_factor=0.5, max_retry_after=60, api_key_header="X-API-Key")`. The client provides `get`, `post`, and `request`.
+- `out.md` is the short usage note: defaults, retry rules, and the error table.
+- `test_client.py` is a self-contained pytest suite that starts a local HTTP server and covers: header, query encoding, POST body, 429 with numeric and HTTP-date `Retry-After`, exhausted 429 retries, a `Retry-After` value too long to wait for, 5xx retry on GET but not POST, 400/401/403/404/422 mapping, timeout, connection error, invalid JSON, empty 204, and empty key rejection.
+
+**Behaviour worth knowing**
+- 429 is retried on any method. `Retry-After` above `max_retry_after` raises `RateLimitError` immediately instead of sleeping.
+- 5xx, connection, and timeout failures are retried only for GET/HEAD/PUT/DELETE, never POST, so a write is not repeated after an ambiguous failure.
+- Errors all subclass `APIError` and carry `.status` and `.body`; `RateLimitError` carries a `.retry_after` value in seconds.
+- Network failures are raised as typed `APIConnectionError` / `APITimeoutError`.
+
+**Ponytail close-out**
+- Skipped: async, streaming, multipart uploads, OAuth, a `retry_on_5xx_for_post` switch, and a persistent connection pool.
+- Risk: the real API's endpoint shapes, error JSON format, and whether the key header is `X-API-Key` or `Authorization: Bearer` were not verified because there is no access to the API; `_error_message` accepts the common `error.message`, `message`, and `detail` fields, and the header is configurable.

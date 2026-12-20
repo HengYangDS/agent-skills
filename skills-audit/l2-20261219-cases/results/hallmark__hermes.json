@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:19:22+08:00",
+ "ended": "2026-12-19T23:44:22+08:00",
+ "seconds": 1500.0,
+ "exit": "timeout",
+ "session_id": "local-2b5f032cc84e1044c5d23df6ec48ee0c53aecdae9d67554243ef13c9e2f17325",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/hallmark\", \"linked_files\": {\"references\": [\"references/texture.md\", \"references/design-md",
+  "assistant/None: {\\\"command\\\": \\\"cd /Users/yheng/.hermes/skills/hallmark && ls -R . | head -80 && node --version && ls scripts\\\"}\"}}, {\"id\": \"toolu_01hov",
+  "tool/terminal: lication Support/skills-manager/library/skills/hallmark\"} "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "index.html: ok (32024 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "hallmark",
+ "harness": "hermes"
+}

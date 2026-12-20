@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "f7e1571b-dd72-4734-a758-97fdd87b2107",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/private/tmp/l2-20261220c/runs/archify/hermes/work/.archify/architecture-payments-20261220-134015/candidate.json",
+  "output": "/private/tmp/l2-20261220c/runs/archify/hermes/work/payment-architecture.html",
+  "specification": {
+    "sha256": "df3a0b31c12fc5b0acca32555b902ddab5ee729ff5760f535c8cdea004fbbadf",
+    "bytes": 2976
+  },
+  "artifact": {
+    "sha256": "41d5f1298280287936a707a0b9f809308e4bd47014cd81fb8f11980e25308db5",
+    "bytes": 1207465
+  }
+}

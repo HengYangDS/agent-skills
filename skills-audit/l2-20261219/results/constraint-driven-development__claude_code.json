@@ -1,0 +1,20 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:31:27+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(constraint-driven-development)",
+  "Bash: {\"command\": \"cat /Users/yheng/.claude/skills/constraint-driven-development/references/floor-guard.md; echo \\\"===LS===\\\"; find /Users/yheng/.claude/skills/constr",
+  "Bash: {\"command\": \"cat /Users/yheng/.claude/skills/constraint-driven-development/scripts/quality-gate.mjs | head -80\", \"description\": \"Read the skill's quality-gate s"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "CONSTRAINTS.md: ok (7066 bytes)",
+  "out.md: ok (7994 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a1f40b49880467aea.output",
+ "package": "constraint-driven-development",
+ "harness": "claude_code",
+ "rejudged": "2026-12-19T12:33:31+08:00"
+}

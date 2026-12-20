@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:23:12+08:00",
+ "ended": "2026-12-19T19:27:29+08:00",
+ "seconds": 256.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/browser-testing-with-devtools/SKILL.md; nice -n 10 rtk rg -n -i -m 4 '\\\"'browser-testing-with-devtools|booking",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/browser-testing-with-devtools/SKILL.md; nice -n 10 rtk rg -n -i -m 4 '\\\"'browser-testing-with-devtools|booking"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "site/index.html: ok (472 bytes)",
+  "out.md: ok (1674 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "browser-testing-with-devtools",
+ "harness": "codex"
+}

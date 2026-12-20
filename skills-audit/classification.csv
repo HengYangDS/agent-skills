@@ -1,0 +1,274 @@
+id,name,cls,src_type,src,upstream,changed,deployed,flags,tags
+2983236d-cd93-4dc0-9fa4-ffc37a2826f4,ai-sdk,A,git,https://github.com/vercel/ai.git,vercel/ai,,hermes,,engineering
+287f93b2-754f-43e0-8fe8-a895d95efa32,animate,A,git,https://github.com/emilkowalski/skills.git,emilkowalski/skills,,"claude_code,codex,hermes,opencode",,media
+366d4046-b986-4fec-8bb2-bbc1871ce25b,animate-expo,A,git,https://github.com/emilkowalski/skills.git,emilkowalski/skills,,"claude_code,codex,hermes,opencode",,media
+7d80cd7b-0e68-4d6c-9c67-7221f7b7c965,animation-vocabulary,A,git,https://github.com/emilkowalski/skills.git,emilkowalski/skills,,"hermes,opencode",,media
+6c653449-4a8f-46d4-a0f9-b41b5b3de3db,apple-design,A,git,https://github.com/emilkowalski/skills.git,emilkowalski/skills,,"hermes,opencode",,design
+fa69de8c-e51a-40a9-bf85-2998b6d03029,archify,A,skillssh,tt-a1i/archify/archify,"/Users/yheng/projects/architecture-publisher, /Users/yheng/projects/ethos-terminal-architecture-archify, tt-a1i/archify",,"claude_code,codex,hermes",,
+34df0238-405b-4c05-ae96-18b6151779e3,archify-pr,A,skillssh,tt-a1i/archify/archify-pr,tt-a1i/archify,,"claude_code,codex,hermes",,
+5b205f76-7c7c-49bc-a4c0-b847c6060202,archify-review,A,skillssh,tt-a1i/archify/archify-review,tt-a1i/archify,,"claude_code,codex,hermes",,
+ec2494b1-8b8c-4b7f-8652-1acbb3a4c167,ask-sonner,A,git,https://github.com/emilkowalski/skills.git,emilkowalski/skills,,"hermes,opencode",,productivity
+17e0d186-f7f9-4bcf-a3ad-64e12a014542,audiocraft-audio-generation,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,media
+0f24bea5-e6f1-454f-bb0a-b279d96cdef6,axolotl,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+d4c5c5a5-42ba-4848-8335-aed4c7aa74f2,baoyu-infographic,A,git,https://github.com/JimLiu/baoyu-skills.git,jimliu/baoyu-skills,,-,未部署,design
+153a9309-4937-4884-8eba-80258d63a4a8,canvas-design,A,git,https://github.com/anthropics/skills/tree/main/skills/canvas-design,anthropics/skills,,"codex,hermes",,design
+1c1341f7-4f75-4c3e-9d59-9aab41605a51,cli-creator,A,git,https://github.com/openai/skills.git,openai/skills,,codex,,engineering
+642afde8-a8f8-414f-9b49-0e2a23c3c9fa,clip,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+7af058f1-0027-4dba-801e-db4135bf7a82,code-review,A,git,https://github.com/getsentry/skills.git,getsentry/skills,,"claude_code,codex,hermes",,testing-review
+daf3de00-5c91-4ec7-8ce8-bb1493fe2ef8,define-goal,A,git,https://github.com/openai/skills.git,openai/skills,,codex,,planning
+565f5764-7d05-44aa-9230-81fb83f7a46c,dspy,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+c4ff7cca-991c-4d9b-9b11-73b525e42279,emil-design-eng,A,git,https://github.com/emilkowalski/skills.git,emilkowalski/skills,,"hermes,opencode",,design
+34cc7d7a-c162-4924-935c-8398ba00671a,find-animation-opportunities,A,git,https://github.com/emilkowalski/skills.git,emilkowalski/skills,,"claude_code,codex,hermes,opencode",,media
+c8187960-7577-494e-b4b8-58902ae67968,find-skills,A,git,https://github.com/vercel-labs/skills.git,vercel-labs/skills,,"claude_code,codex,hermes,opencode",,agent-tooling
+972bf5cc-9f1c-4959-af0d-5d1b60e272b1,fine-tuning-with-trl,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+253ba9b7-4558-4597-b5a3-07c27603d4c1,fireworks-tech-graph,A,git,https://github.com/yizhiyanhua-ai/fireworks-tech-graph/tree/v1.2.0/skills/fireworks-tech-graph,yizhiyanhua-ai/fireworks-tech-graph,,"codex,hermes",,design
+84d7248a-86b7-450e-bcb3-5a06cd5a931f,gguf-quantization,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+e62b1413-b18c-4fc6-8f1c-ca87f06b2313,gh-address-comments,A,git,https://github.com/openai/skills.git,openai/skills,,"codex,hermes",,testing-review
+32fadf02-ce5a-4099-97b9-0c6e0332ed3c,grpo-rl-training,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+2e530eba-ee18-4884-a9d4-0652128fb0d2,guidance,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+e18e621f-13e3-400e-96b2-6a5b69b0459e,hallmark,A,git,https://github.com/Nutlope/hallmark,nutlope/hallmark,,"claude_code,codex,hermes,opencode",,design
+b0c2af1d-a465-42e4-bb07-cce0e36918cf,humanizer,A,git,https://github.com/blader/humanizer.git,blader/humanizer,,"claude_code,codex,hermes",,writing
+45e14222-f5d6-479b-bea2-63dfb1847138,humanizer-zh,A,git,https://github.com/op7418/Humanizer-zh.git,"ai-zixun/humanizer-zh, op7418/humanizer-zh",,"claude_code,codex,hermes",,writing
+58e3f1c3-750e-46f2-a4da-4f5c9d82623d,i-have-adhd,A,git,https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd,ayghri/i-have-adhd,,"claude_code,codex,opencode",,productivity
+1373fef8-317e-4130-835b-b317a06b5f23,improve-animations,A,git,https://github.com/emilkowalski/skills.git,emilkowalski/skills,,"claude_code,codex,hermes,opencode",,media
+87d90248-27c8-49d6-aee3-0077a4cca924,internal-comms,A,git,https://github.com/anthropics/skills.git,anthropics/skills,,hermes,,writing
+a982f30d-38bd-4473-8d46-797c36cc3320,interview-me,A,git,https://github.com/addyosmani/agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,planning
+9c83abe5-c7a8-499b-b1c4-4ac11fe29f30,jupyter-notebook,A,git,https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook,openai/skills,,codex,,data-quant
+1d86f12d-8bc9-4498-a35c-bd5f336b972e,manage-skills,A,git,https://github.com/xingkongliang/skills-manager/tree/v1.44.0/skills/manage-skills,xingkongliang/skills-manager,,"claude_code,codex,hermes",,agent-tooling
+24589b21-8082-42f1-bbc7-c6223508ccbd,managing-youtrack,A,git,https://github.com/forketyfork/agentic-skills.git,forketyfork/agentic-skills,,codex,,operations
+8b553f25-8b23-44b0-b129-a0181c52cfe9,mcp-builder,A,git,https://github.com/anthropics/skills/tree/main/skills/mcp-builder,anthropics/skills,,hermes,,engineering
+049c7813-ea32-47f5-9d54-ba5a78df8c77,microsoft-office,A,git,git@github.com:NousResearch/hermes-agent.git,nousresearch/hermes-agent,,-,未部署;名≠目录,productivity
+fae0be56-0fe2-4239-871c-6f2152391432,mobile-native,A,git,https://github.com/emilkowalski/skills.git,emilkowalski/skills,,"hermes,opencode",,design
+78120178-0515-4d74-a8ec-095bbd070f61,modal-serverless-gpu,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+7754d731-8853-4846-bed7-5be52fbba44c,notion-knowledge-capture,A,git,https://github.com/openai/skills/tree/main/skills/.curated/notion-knowledge-capture,"openai/plugins, openai/skills",,-,未部署,productivity
+eaae0cca-57ae-49a9-9a09-bf61396354ca,notion-meeting-intelligence,A,git,https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence,"openai/plugins, openai/skills",,-,未部署,productivity
+26b6aa3b-7a8b-4e21-ad65-bef317390aca,notion-research-documentation,A,git,https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation,openai/skills,,-,未部署,research
+2ac886a6-4438-45ba-bccc-b8029fb88c56,notion-spec-to-implementation,A,git,https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation,openai/skills,,-,未部署,planning
+c0f16424-c151-42bf-af4c-57b4b0c6be55,observability-integrator,A,git,https://github.com/yalishevant/kotlin-backend-agent-skills.git,yalishevant/kotlin-backend-agent-skills,,hermes,,operations
+9471d015-835d-4d9f-92dc-40cd770c88dd,obsidian-cli,A,skillssh,obsidianmd/obsidian-skills/obsidian-cli,obsidianmd/obsidian-skills,,-,未部署,
+5858b9ad-03bd-4d16-9018-2bd009ca78e6,obsidian-markdown,A,skillssh,obsidianmd/obsidian-skills/obsidian-markdown,obsidianmd/obsidian-skills,,-,未部署,
+d4dd1013-80b4-4405-a8d3-fda87d034526,outlines,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+cada786b-f74d-4764-abeb-1039e8466121,pdf,A,git,https://github.com/openai/skills.git,openai/skills,,claude_code,重名,productivity
+96120396-6d44-4a7b-9201-3e966f1e2e5a,peft-fine-tuning,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+352e0129-fda1-420b-b32c-0268a367be26,playwright,A,git,https://github.com/openai/skills.git,openai/skills,,"codex,hermes",,testing-review
+d4cdf3b1-16e8-41b5-aa98-1271b9a28b6b,pptx-generator,A,git,https://github.com/MiniMax-AI/skills.git,minimax-ai/skills,,hermes,,productivity
+976adfdd-9067-4f02-8508-b2e099acdab0,screenshot,A,git,https://github.com/openai/skills/tree/main/skills/.curated/screenshot,openai/skills,,codex,,design
+2099d4de-b8db-4cbb-8929-1f9ee4776a20,security-best-practices,A,git,https://github.com/openai/skills.git,openai/skills,,hermes,,security
+5573cccb-e22e-49a5-94b5-cfc8d7b20ed6,security-ownership-map,A,git,https://github.com/openai/skills.git,openai/skills,,hermes,,security
+f06ea639-2b56-4464-be63-35be517d4615,segment-anything-model,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+4ee8b274-7ac0-4223-83b4-f6ba96bc3d2b,show-me,A,git,https://github.com/humanlayer/skills.git,humanlayer/skills,,"claude_code,codex",,design
+78a38f53-b000-4b3c-9fa2-9e34edccebf2,source-grounded-research,A,git,https://github.com/EgoistDeveloper/codex-skills-foundation.git,"dokuganrryu/ai-agent-skills-and-subagents, egoistdeveloper/codex-skills-foundation, laststance/skills, marikkan-microsoft/ai-devflow, xuedai-mayi/humanities-report-writing-suite",,"claude_code,codex,hermes",,research
+c2437025-5275-4a55-9bbb-123a5267519f,stable-diffusion-image-generation,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,media
+3a7a90ae-eefe-4818-9127-d3d3c3750461,theme-factory,A,git,https://github.com/anthropics/skills.git,anthropics/skills,,hermes,,design
+3cf8b722-fed8-492c-a6d5-021f32232aeb,unsloth,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,machine-learning
+aaeae76e-695a-43fa-8d6b-eecebd09f0ca,whisper,A,git,https://github.com/Orchestra-Research/AI-Research-SKILLs.git,orchestra-research/ai-research-skills,,-,未部署,media
+c2903797-af14-4c1c-a1b0-07b8aebfcd57,write-swift,A,git,https://github.com/emilkowalski/skills.git,emilkowalski/skills,,"hermes,opencode",,engineering
+42d9097e-5b76-437f-87a8-b053c015151d,writing-clearly-and-concisely,A,git,https://github.com/obra/the-elements-of-style/tree/main/skills/writing-clearly-and-concisely,obra/the-elements-of-style,,"claude_code,codex,hermes",,writing
+286d5460-6f29-4341-bd6a-c3bf864f89f7,writing-plans,A,git,https://github.com/obra/superpowers.git,obra/superpowers,,-,未部署,planning
+1cdb6375-786a-4761-8d71-75434a46c4d3,accessibility-audit,B,git,https://github.com/HengYangDS/personal-agent-skills.git,mohitagw15856/pm-claude-skills,,"claude_code,codex,hermes",,testing-review
+b47c7ac5-4963-4aef-9aa4-f60981b854d8,agent-handoff-packet,B,git,https://github.com/HengYangDS/personal-agent-skills.git,everyinc/compound-engineering-plugin,,"claude_code,codex,hermes",,agent-tooling
+c4fb3761-6157-4e42-b60c-5ef63c79d157,agent-reach,B,git,https://github.com/HengYangDS/personal-agent-skills.git,panniantong/agent-reach,True,"claude_code,codex,hermes,opencode",,agent-tooling
+e9a48652-4932-4f7b-a412-bb70bbd81091,answer-me-with-html,B,git,https://github.com/HengYangDS/personal-agent-skills.git,qingyuna/answer-me-with-html,,"claude_code,codex",,design
+5fbca808-7b15-4320-aa40-b93ca4530bf0,api-and-interface-design,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,architecture
+febd588b-dde3-4dcc-9eaa-2da92756ae5a,api-contract-tester,B,git,https://github.com/HengYangDS/personal-agent-skills.git,soumyarauth/skills-hub,,"codex,hermes",,testing-review
+44e1ad84-764c-410f-8e61-a701657be9fb,api-stitcher,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"atretyak1985/swarmery, davila7/claude-code-templates, lambdatest/agent-skills, mitkox/fteplusai, samber/developer-platform-skills, spbu-se/spbu_se_site, wshobson/agents",,"codex,hermes",,engineering
+65f48988-1450-4c2f-89ef-13cfb4b780bf,apple-notes,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,productivity
+8c61473e-4d95-4888-bafc-85df6492bc8c,apple-reminders,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,productivity
+29fe7a01-923d-42e2-ac90-62fcb57d1349,architecture-diagram,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"cocoon-ai/architecture-diagram-generator, nousresearch/hermes-agent",True,-,未部署,design
+bdfa4a23-f767-45f9-91f9-82b2f6df6356,arxiv,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,research
+633ed496-4dd6-4180-844e-ce3361b6470a,ascii-art,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,design
+2c8b0eef-816c-405f-9819-8858c4545d04,ascii-video,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,media
+08761f50-abb0-4a62-9f3b-a75c1eb76654,birdview,B,git,https://github.com/HengYangDS/personal-agent-skills,qiuner/birdview,,"codex,hermes,opencode",,design
+2792e0fa-c1a8-45f4-bdd5-a79455e77d77,blocked-page-recovery,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,research
+57ae3ae6-ce35-48de-af6b-89ff8633f2ac,blogwatcher,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,research
+0919aa76-6966-4754-862e-4b146f5221ac,box,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,productivity
+5eca554b-dcc7-47a3-a96f-d329766d23dc,browser-testing-with-devtools,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,testing-review
+43bc9ef7-0823-4eea-ba6e-b92ca22b764a,changelog-miner,B,git,https://github.com/HengYangDS/personal-agent-skills.git,riekelt/technical-writer,,"claude_code,codex,hermes",,writing
+fc8caecf-682a-48ba-934a-9934d163c081,ci-cd-and-automation,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,operations
+7be67091-3f9b-4946-a937-2755087a6d7a,ci-fixer,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"adamsilverstein/my-skills, sipyourdrink-ltd/bernstein, warpdotdev/common-skills",True,"claude_code,hermes",,operations
+21f1ba62-1eef-43c0-878e-9730b9550801,claude-code,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,agent-tooling
+1d67dc76-7d26-4c7a-b366-ef283eaf507c,claude-design,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,design
+8304e46d-5f0d-4701-9256-3a790cee0d10,cli-anything,B,git,https://github.com/HengYangDS/personal-agent-skills.git,HKUDS/CLI-Anything v0.4.0,,"claude_code,codex",,engineering
+0dcc465b-1c74-4964-a94e-34eb75b23adb,cli-hub-meta-skill,B,git,https://github.com/HengYangDS/personal-agent-skills.git,HKUDS/CLI-Anything v0.4.0,,"claude_code,codex",,agent-tooling
+c93d5026-175a-4371-88e6-9721ad2968a7,code-review-and-quality,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,True,"codex,hermes,opencode",,testing-review
+e77d5c8a-8c67-4099-861a-5c62ea929f62,code-simplification,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,engineering
+654e9c47-19fb-471f-b819-3400d5bec4e4,codebase-design,B,git,https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/codebase-design,mattpocock/skills,,"claude_code,codex,hermes,opencode",,architecture
+1fc17d58-1a46-4971-b626-1dbe5e275403,codebase-inspection,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,architecture
+7e70d4b3-6d91-42f6-990c-94fd8bf5e578,codex,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,agent-tooling
+ad4ea874-0dd2-4cb9-93e1-bea6e3a1ac62,comfyui,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,media
+a7203f53-c18e-4278-999a-899949666b9f,competitor-news-monitor,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,research
+7b5f0c93-0fde-4470-aee8-738e5c59b848,computer-use,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,agent-tooling
+bd3991db-6fd3-4831-b1b7-d9175a61e327,constraint-driven-development,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,engineering
+3580596c-84bd-46a0-a7e4-23d16e5fa500,context-engineering,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,agent-tooling
+3580a264-8ad4-42c4-9bcb-affb982c4fbb,context-pack,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nimrodfisher/data-analytics-skills,,"codex,hermes",,agent-tooling
+d6f4b572-e20c-4939-ad75-18f8d364a00c,cua-driver,B,git,https://github.com/HengYangDS/personal-agent-skills.git,trycua/cua,,"claude_code,codex,hermes",,agent-tooling
+11e9b4f6-dcef-44ae-80ea-9906d580d1f1,data-lineage,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"j4flmao/agent-skills, jeremylongshore/tons-of-skills-marketplace",,"codex,hermes",,data-quant
+b6d4c384-80dd-4a58-abff-e7d5fc125650,debugging-and-error-recovery,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,engineering
+5cf4526d-f377-4d0c-9759-438c19276cc2,decision-log,B,git,https://github.com/HengYangDS/personal-agent-skills.git,wshobson/agents,,"claude_code,codex,hermes",,planning
+3ed360b7-2c83-4512-b9a1-9e6ede5c4b61,dependency-guard,B,git,https://github.com/HengYangDS/personal-agent-skills.git,soumyarauth/skills-hub,,"claude_code,codex,hermes",,security
+1fd00fef-a127-4f94-bfc6-5d3b513c93db,deprecation-and-migration,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,operations
+c55393c1-e3ee-4a84-bb07-13d620db94d5,design-md,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,design
+8b24efe9-37c3-45e6-ab70-c52d7a7c82bf,design-sync,B,git,https://github.com/HengYangDS/personal-agent-skills.git,github/awesome-copilot,,"codex,hermes",,design
+46a15f99-fcfc-4c3a-85d2-0aaa9c676a42,diagram-design,B,git,https://github.com/HengYangDS/personal-agent-skills.git,cathrynlavery/diagram-design,,"claude_code,codex,hermes",,design
+fb57dc32-60ab-48ca-99c3-9e5e38b0210b,docs-whisperer,B,git,https://github.com/HengYangDS/personal-agent-skills.git,riekelt/technical-writer,,"claude_code,codex,hermes",,writing
+dd2d40ea-6f93-418e-b7a6-d604146958bb,document-to-action-items,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,planning
+aa714448-f47a-4f31-b1c1-4f0f21f64cad,documentation-and-adrs,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,writing
+01dab3bb-282a-4c90-b2eb-c8e887787e92,dogfood,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,testing-review
+19f7308f-204e-4e5b-83b6-31320997ee21,domain-modeling,B,git,https://github.com/HengYangDS/personal-agent-skills.git,mattpocock/skills,,"claude_code,codex,hermes,opencode",,architecture
+254e260f-228b-4eb6-b8fc-c6fc7ed54683,doubt-driven-development,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,engineering
+23bf7721-8537-4c74-b78f-bc6b6098eb18,email-inbox-triage,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,productivity
+8fb1fc76-dcc0-4315-ba95-c9f8d658ade8,evaluating-llms-harness,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"nousresearch/hermes-agent, orchestra-research/ai-research-skills",True,-,未部署,machine-learning
+f4b5440e-ca9a-463e-830a-ba42c1640648,evidence-auditor,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"github/awesome-copilot, obra/superpowers, willoscar/research-units-pipeline-skills",,"claude_code,codex,hermes",,testing-review
+3dc89633-6093-4477-aecd-ee1f8b3a316f,excalidraw,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,design
+9980e8d5-5cae-4197-bc22-9eb7acde3085,findmy,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,productivity
+d084c2f4-54f6-42e0-859f-65f0729351cc,framework-designer,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"framework-creator/framework-builder, przemocny/strategic-frameworks, yipng05-max/-skills",,"codex,hermes",,architecture
+f0dc115c-e04b-405a-ace8-1826a4f08112,frontend-ui-engineering,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,design
+bbc7ed0b-b51b-4fc8-9d1b-eed94722e0e0,gif-search,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,media
+63a2d1be-c2dd-473e-a271-873bd48f49ed,git-workflow-and-versioning,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,operations
+ea8a7b31-8e54-4f9d-be1a-a2407f4a4ee2,github,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"nousresearch/hermes-agent, skills/software-development",True,-,未部署,operations
+4a5a01f9-458c-45a3-9388-a9b5f7c06e3c,godmode,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,security
+eaebde9e-c987-47c5-ba99-059e415534d4,google-workspace,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,productivity
+a5c6f257-cb4d-4846-99ee-c144db3ad086,gpt-image-2-style-library,B,git,https://github.com/HengYangDS/personal-agent-skills.git,freestylefly/awesome-gpt-image-2,True,"hermes,opencode",,design
+adeb28c1-fa35-491f-aac6-03ca73e95e21,grill-me,B,git,https://github.com/HengYangDS/personal-agent-skills.git,mattpocock/skills,,"claude_code,hermes,opencode",,planning
+74ebdae0-dea5-414a-9baa-440bc0951439,grounded-citations,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,research
+92fee560-39ed-4eea-9d65-113d5a65fa27,heartmula,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,media
+3001b5bf-2809-436b-9d76-a8da3dc74fba,hermes-agent,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,agent-tooling
+1dccc437-fe4a-4344-8315-65c1e240852b,hermes-agent-skill-authoring,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,agent-tooling
+306eed69-f96c-4f20-95a6-4d5683c091b7,himalaya,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,True,-,未部署,productivity
+0484b15d-7b3f-4837-9606-0dfa358cc806,hindsight-coding-agent,B,git,https://github.com/HengYangDS/personal-agent-skills.git,vectorize-io/hindsight,,"hermes,opencode",,agent-tooling
+ffe6f430-b6b0-45cd-9f62-50568a6b856c,hindsight-coding-agent-setup,B,git,https://github.com/HengYangDS/personal-agent-skills.git,vectorize-io/hindsight,True,"hermes,opencode",,agent-tooling
+5b560d07-e725-4c41-aa16-6370e7b7bfca,idea-refine,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,planning
+9f35d6f1-c918-42db-9a94-0dfe93980a82,imessage,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,productivity
+ab975519-debc-4602-8db5-2a124d4630c6,improve-codebase-architecture,B,git,https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/improve-codebase-architecture,mattpocock/skills,,"claude_code,codex",,architecture
+8afccb3d-3bd9-45d9-975f-13a9dd9328c3,improve-skill,B,git,https://github.com/HengYangDS/personal-agent-skills.git,openai/plugins,True,hermes,,agent-tooling
+2150bfd1-e2e8-4520-b4d2-5ca34ed44bd1,incident-runbook,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"andersonlimahw/lemon-ai-hub, byerlikaya/claude-starter-kit, riekelt/technical-writer",,"claude_code,codex,hermes",,operations
+ff0b4950-c7b3-4535-98af-19425727f6c4,incremental-implementation,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,True,"codex,hermes,opencode",,engineering
+2c55649e-e8f5-469d-a0c9-0aff32dda846,inspecting-hermes-desktop-dom,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,operations
+618fcf8b-5ff3-4860-9e42-51542da59f4d,issue-gardener,B,git,https://github.com/HengYangDS/personal-agent-skills.git,riekelt/technical-writer,,"claude_code,codex,hermes",,operations
+9d277ef7-7770-4b94-9b1e-5b3c93c13d12,knowledge-distillation-writer,B,git,https://github.com/HengYangDS/personal-agent-skills.git,jaimeparker/stable-jarvis,,"codex,hermes",,writing
+b6a81934-5cec-41b1-a317-962feea5fd1b,llama-cpp,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"nousresearch/hermes-agent, orchestra-research/ai-research-skills",True,-,未部署,machine-learning
+026cfabb-fcfa-42c2-83d8-01556802243a,llm-wiki,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,productivity
+a1bd5736-8314-4caf-a374-72e8b8ea465d,local-provenance-index,B,git,https://github.com/HengYangDS/personal-agent-skills.git,e-eight/scicomp-skills,,"codex,hermes",,agent-tooling
+d039759d-0458-4c3e-ba0c-300ff01c4dec,manim-video,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,media
+93a316b5-1acf-4cdd-b51c-4f33c5821f54,manual-csv-lane,B,git,https://github.com/HengYangDS/personal-agent-skills.git,/Users/yheng/projects/personal-agent-skills,,hermes,,data-quant
+c1c316a3-5296-4427-a744-609babc5ad3d,maps,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,productivity
+1dda7cf8-a201-4412-92ea-c8d87bb4c5af,market-data-contract-test,B,git,https://github.com/HengYangDS/personal-agent-skills.git,agiprolabs/claude-trading-skills,,"codex,hermes",,testing-review
+fabb25ea-b874-42be-9799-552fdada36d6,marketplace-inventory-router,B,git,https://github.com/HengYangDS/personal-agent-skills.git,openai/codex,,codex,,agent-tooling
+ac38c245-474f-4672-b11d-8190e623ab8a,mcporter,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,agent-tooling
+df7457e8-9386-4c0f-9969-e86444ec592f,meeting-action-items,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,planning
+5992284a-2c69-417f-a1c3-4b3a0c0df77b,meeting-doc-writer,B,git,https://github.com/HengYangDS/personal-agent-skills.git,andreaswasita/copilot-cowork-dojo,,"codex,hermes",,writing
+1b599790-7325-42fa-9054-ac2be8b0057a,memory-curator,B,git,https://github.com/HengYangDS/personal-agent-skills.git,stark-ai-de/agent-skills,,codex,,agent-tooling
+a179dfbe-902e-4e66-b5ec-761caa198855,migrate-to-codex,B,git,https://github.com/HengYangDS/personal-agent-skills.git,openai/skills,,codex,,agent-tooling
+b0368b48-75ed-4cb8-ae88-26b5cf7c402c,migration-buddy,B,git,https://github.com/HengYangDS/personal-agent-skills.git,alirezarezvani/claude-skills,,hermes,,operations
+7c6d6fce-8b0c-4e02-bf82-88646367bc38,minecraft-modpack-server,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,operations
+3db6fae4-5350-440a-910a-366bed1a0602,nightly-runner,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"addyosmani/agent-skills, monivibe/headlessrebuildtool",,hermes,,operations
+5dd0c2ea-bbbc-461d-b60f-5371141a4422,node-inspect-debugger,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,operations
+b4289e2e-74cc-4ded-8726-5f1ef52c98ef,obliteratus,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,machine-learning
+ab3f9d6d-20d0-489d-bce2-b6405d9df2cc,observability-and-instrumentation,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,True,"codex,hermes,opencode",,operations
+9c53ce79-cd0e-4946-a1c0-ff7bf17640bb,obsidian,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,productivity
+2c5328cc-94b7-48bb-a751-c6073ff31627,omh-agent-ops-review,B,git,https://github.com/HengYangDS/personal-agent-skills.git,oh-my-hermes/oh-my-hermes v5.0.1,,-,未部署,operations
+d5a4ace9-7837-401b-93d3-600190777118,omh-buzz,B,git,https://github.com/HengYangDS/personal-agent-skills.git,oh-my-hermes/oh-my-hermes v5.0.1,,-,未部署,agent-tooling
+497e6616-62c5-415e-a0d6-84ad2c0d0c2a,omh-cancel,B,git,https://github.com/HengYangDS/personal-agent-skills.git,oh-my-hermes/oh-my-hermes v5.0.1,,-,未部署,operations
+b5992d53-d5a6-43ef-9bfc-c6a2185204ee,omh-doctor,B,git,https://github.com/HengYangDS/personal-agent-skills.git,oh-my-hermes/oh-my-hermes v5.0.1,,-,未部署,operations
+a12564b1-4770-41c7-967d-d020e9bd8062,omh-executor-runtime-readiness,B,git,https://github.com/HengYangDS/personal-agent-skills.git,oh-my-hermes/oh-my-hermes v5.0.1,,-,未部署,agent-tooling
+4685378d-6e22-4faf-8de0-62302cddcfc2,omh-gateway-intent-card,B,git,https://github.com/HengYangDS/personal-agent-skills.git,oh-my-hermes/oh-my-hermes v5.0.1,,-,未部署,operations
+7b5fef48-edb0-42b0-b558-0cb9d30140bb,omh-ops-observability-card,B,git,https://github.com/HengYangDS/personal-agent-skills.git,oh-my-hermes/oh-my-hermes v5.0.1,,-,未部署,operations
+dbd12118-1baf-4e2e-afbe-7b9b0d2b006e,omh-plan,B,git,https://github.com/HengYangDS/personal-agent-skills.git,oh-my-hermes/oh-my-hermes v5.0.1,,-,未部署,planning
+6c942654-0396-4bf5-8e84-126f9fb4c033,omh-routing,B,git,https://github.com/HengYangDS/personal-agent-skills.git,oh-my-hermes/oh-my-hermes v5.0.1,,-,未部署,agent-tooling
+cf207d53-88e4-468c-b082-2311df3dee50,omh-skill,B,git,https://github.com/HengYangDS/personal-agent-skills.git,oh-my-hermes/oh-my-hermes v5.0.1,,-,未部署,agent-tooling
+23d94777-544e-4367-b7ed-7e1fc0d306c4,onboarding-map,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"alirezarezvani/claude-skills, contexory/skills",,hermes,,productivity
+e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc,open-code-review,B,git,https://github.com/HengYangDS/personal-agent-skills,alibaba/open-code-review,,"codex,hermes,opencode",,testing-review
+36f8c297-51ff-4e0b-84a7-f443dbacdfff,open-code-review-delegate,B,git,https://github.com/HengYangDS/personal-agent-skills.git,alibaba/open-code-review,,"codex,hermes,opencode",,testing-review
+433943f6-7e58-4bee-8a84-ea4ba82f51f0,opencode,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,agent-tooling
+57ed9a83-e8fd-4234-91cb-c0ff09ff9197,openhue,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,operations
+374f8cfc-2e5c-4083-8397-3b6316a34a48,p5js,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,design
+0168c835-5fa7-4a34-9aab-07e3ef76f4a2,pdf,B,git,https://github.com/HengYangDS/personal-agent-skills.git,openai/skills,,hermes,重名;名≠目录,productivity
+f526df73-27ac-4a13-8d39-1f12c0e4d6e9,performance-optimization,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"claude_code,codex,hermes,opencode",,engineering
+1bbb083e-06f6-4435-9464-9091d431a3ad,pick-ui-library,B,git,https://github.com/HengYangDS/personal-agent-skills.git,emilkowalski/skills,,"claude_code,codex,opencode",,design
+c06d0708-e6f4-4323-a1bc-a4a7d3ef9963,planning-and-task-breakdown,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,True,"claude_code,codex,hermes,opencode",,planning
+5adb16f7-1552-45ad-bc69-d5ebf43b7619,planning-with-files,B,git,https://github.com/HengYangDS/personal-agent-skills.git,othmanadi/planning-with-files,,codex,,planning
+068f86c8-b0e7-444c-9543-54c75ed00cf7,pokemon-player,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,productivity
+6feef9aa-690a-4cd1-b24d-8ea61a043c6b,polymarket,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,data-quant
+3ed8eefc-400e-44c1-9dd0-4496b8ea15c4,ponytail-review,B,git,https://github.com/HengYangDS/personal-agent-skills.git,dietrichgebert/ponytail,,"claude_code,codex,hermes",,testing-review
+894118be-6403-4485-ab11-b51e3b8c7a66,popular-web-designs,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,design
+9df84a07-7130-40f0-b719-bb5b01cc6452,pr-narrator,B,git,https://github.com/HengYangDS/personal-agent-skills.git,warpdotdev/common-skills,,"claude_code,hermes",,writing
+dd7b0007-d527-4d12-8689-e368df5da5a5,pretext,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,design
+f58e9bda-7ca8-455b-8739-d68021bc7906,product-price-monitor,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,data-quant
+1ace5285-30c3-498e-802c-ac267327ced9,prompt-harness,B,git,https://github.com/HengYangDS/personal-agent-skills.git,daymade/claude-code-skills,,"codex,hermes",,agent-tooling
+df74065c-26e9-4971-aa6f-3f3452e89fed,prompt-red-team,B,git,https://github.com/HengYangDS/personal-agent-skills.git,promptfoo/promptfoo,,hermes,,security
+1849af9b-ab78-45b5-89eb-19e9d7c86cb1,prototype,B,git,https://github.com/HengYangDS/personal-agent-skills.git,emilkowalski/skills,True,"claude_code,codex,opencode",,design
+d95a420d-8688-4364-a801-04eaa559245c,public-market-data-ingestion,B,git,https://github.com/HengYangDS/personal-agent-skills.git,succ985/openclaw-akshare-skill,,"codex,hermes",,data-quant
+c63cab5a-f7ed-4d67-8f13-0debad48e524,python-debugpy,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,operations
+ebb5bd6c-9a67-4072-8086-9f9ea7c89714,pytorch-fsdp,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"nousresearch/hermes-agent, orchestra-research/ai-research-skills",,-,未部署,machine-learning
+4eaf05a2-51c6-45e9-9ec8-7027a73ebd21,quant-data-lineage,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"e-eight/scicomp-skills, j4flmao/agent-skills",,"codex,hermes",,data-quant
+51013244-753e-42a3-8f1e-d5b7f825c2fe,quant-experiment-admission,B,git,https://github.com/HengYangDS/personal-agent-skills.git,viprasol-tech/trading-strategy-review,,"claude_code,codex,hermes",,data-quant
+23c17ab3-d458-4f52-8dc4-7a77d536df96,quant-research-writer,B,git,https://github.com/HengYangDS/personal-agent-skills.git,wshobson/agents,,"codex,hermes",,writing
+c07e62d3-eeb5-4d68-ad7c-f603eb5283c1,reddit-reading,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,research
+b7fef1d4-05b9-455f-b512-ee487453b4b7,refactor-lens,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"addyosmani/agent-skills, github/awesome-copilot",,"codex,hermes",,engineering
+aa9128fa-79b2-4e4c-8abd-9999166a1c24,release-notes,B,git,https://github.com/HengYangDS/personal-agent-skills.git,phuryn/pm-skills,,"codex,hermes",,writing
+a057a7fb-32b6-4374-bd3c-a439e6b35590,remotion-best-practices,B,git,https://github.com/HengYangDS/personal-agent-skills.git,remotion-dev/skills,,"claude_code,codex,hermes",,media
+a5519297-dcf5-4b77-b1eb-012e532827cf,repo-cartographer,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"github/awesome-copilot, harzva/gh-repo-cartographer, henrique-all/skills, ixoworld/docs",,"claude_code,codex,hermes",,architecture
+8957dd4d-86ec-4ea3-b605-8276a19578f4,requesting-code-review,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"nousresearch/hermes-agent, obra/superpowers",,-,未部署,testing-review
+de90ea8c-d274-4c09-86b2-8ea3198c437b,research-paper-writing,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,writing
+7dbba5a0-70a0-4492-8bb6-41c5aac83e47,research-synthesis-writer,B,git,https://github.com/HengYangDS/personal-agent-skills.git,andreaswasita/copilot-cowork-dojo,,"codex,hermes",,writing
+1e981cb0-b8b7-4238-a826-31e5c95e4376,review-animations,B,git,https://github.com/HengYangDS/personal-agent-skills.git,emilkowalski/skills,,"claude_code,codex",,media
+ceb6d2b6-74d1-4be4-b6d3-a35f5448792c,review-router,B,git,https://github.com/HengYangDS/personal-agent-skills.git,anthropics/claude-plugins-official,,"codex,hermes",,testing-review
+c9c4f8a7-dbfc-4c9a-a355-241868e610c8,risk-register,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"/Users/yheng/projects/personal-agent-skills, mohitagw15856/pm-claude-skills",,"codex,hermes",,operations
+48cbe8b9-58c7-4456-a3a9-1dc8315bf2ba,router-benchmark-curator,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"daymade/claude-code-skills, wshobson/agents",,hermes,,agent-tooling
+e88d374d-5361-4be1-ad7a-0dcafc6d3137,rss-feeds,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,research
+cdd7cfc1-59b2-47d1-a423-4cae68fa0c3b,screenshot-qa,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"maximilianfalco/skills, terminalskills/skills",,"codex,hermes",,testing-review
+05339d7c-7f7e-4e70-b243-ccf3b5149df7,sdlc-review,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,testing-review
+ed2f5c4d-53dc-4e2b-b0d4-f763a3293dc7,security-and-hardening,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,security
+8ba4bf31-31da-43d2-8605-5bb389b862fc,security-threat-model,B,git,https://github.com/HengYangDS/personal-agent-skills.git,openai/skills,,"codex,hermes",,security
+9df0a8c8-88da-434b-b976-f2237ae0846d,serving-llms-vllm,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"nousresearch/hermes-agent, orchestra-research/ai-research-skills",,-,未部署,machine-learning
+e2eb53c5-3908-4cd4-957a-7ddf83995f09,ship-checklist,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"alfred-lau/skills, briascoi/skillgrab-essentials, solvemotive/claude-project-kit",,"codex,hermes",,testing-review
+abace1d4-0732-49eb-b99d-101d87dc9441,shipping-and-launch,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,operations
+1e92f9ab-e4e1-4694-8a27-1a3fec43d1b8,simplify-code,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,engineering
+48072788-5380-4422-af1e-2c07644c7d28,sketch,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"gsd-build/get-shit-done, nousresearch/hermes-agent",,-,未部署,design
+01eef586-c98c-4f5d-b8fe-bc66d2e0e908,songsee,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,media
+e0b84866-5633-4c19-8793-4e4b01497878,songwriting-and-ai-music,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,media
+08c15bd6-b4e1-4a87-9d21-381c235b89bc,source-driven-development,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,engineering
+a380a022-7437-4a6b-87d7-a3984f9feb26,spec-aligner,B,git,https://github.com/HengYangDS/personal-agent-skills.git,warpdotdev/common-skills,,"claude_code,codex,hermes",,testing-review
+8c782234-1c0c-412d-ad92-c20217d78929,spec-driven-development,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,planning
+a54f5ffb-1f01-47b4-b626-0fb173d7a698,spike,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"gsd-build/get-shit-done, nousresearch/hermes-agent",,-,未部署,planning
+1ee6cdf0-cf06-4989-803b-50dfa2c28bf5,subagent-driven-development,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"gsd-build/get-shit-done, nousresearch/hermes-agent, obra/superpowers",,-,未部署,planning
+884c5c55-9627-42f5-9f50-ff5a9262f780,systematic-debugging,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"nousresearch/hermes-agent, obra/superpowers",,-,未部署,engineering
+5063a2e1-db24-4fba-ba84-ac6d95646542,teams-meeting-pipeline,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,productivity
+55d74b11-a52d-4e34-868a-2e81ba2e2137,technical-writing-architect,B,git,https://github.com/HengYangDS/personal-agent-skills.git,riekelt/technical-writer,,"claude_code,codex,hermes",,writing
+df78263c-b293-4e0c-a97d-6a9fceadb1d2,test-driven-development,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,,"codex,hermes,opencode",,testing-review
+842017eb-e9ff-401b-9742-8d6fc5e74f15,test-pilot,B,git,https://github.com/HengYangDS/personal-agent-skills.git,phuryn/pm-skills,,"codex,hermes",,testing-review
+cc7a1808-f812-49d7-b86b-22c0a5268f25,ui-ux-pro-max,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nextlevelbuilder/ui-ux-pro-max-skill,,"claude_code,codex,hermes",,design
+cda30d3f-86df-49a8-88a8-406959608fd7,using-agent-skills,B,git,https://github.com/HengYangDS/personal-agent-skills.git,addyosmani/agent-skills,True,"codex,hermes,opencode",,agent-tooling
+2798114b-8714-4106-80fd-d1e98b89906e,weekly-local-ops-sweep,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,hermes,,operations
+ca9ae56f-af60-49c2-85f1-0a1b97292803,weekly-review-planning,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,planning
+59ce281d-695c-415d-b49c-f29c71acb1b4,worktree-guardian,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"nashgao/opencode-worktree-guardian, obra/superpowers, tarrragon/ccsession",,"claude_code,codex,hermes",,operations
+8376f338-57d3-4bec-b890-407bc25d65a1,xurl,B,git,https://github.com/HengYangDS/personal-agent-skills.git,"nousresearch/hermes-agent, openclaw/openclaw",,-,未部署,research
+ccd08202-b1dc-455c-9b65-363da00a29a0,youtube-content,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,media
+74e50161-697c-4853-aa8f-988164bf9b94,yuanbao,B,git,https://github.com/HengYangDS/personal-agent-skills.git,nousresearch/hermes-agent,,-,未部署,research
+c9a7fd91-103a-45b2-a333-c1dd633ea837,agent-merge-conflict-arbiter,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,hermes,名≠目录,agent-tooling
+f4fb5de7-f396-4974-8526-0c69ccc9f111,agent-swarm,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,codex,,agent-tooling
+6267bfcd-752c-40f8-8852-ad9c4dd076dd,agent-workstation-status,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,"codex,hermes",,operations
+22d74b77-5059-4d62-9d70-885d86896e86,analysis-memo-writer,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,"claude_code,codex,hermes",,writing
+bec03811-07b4-4bbc-b5b3-10fa38432a1a,automation-governance,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,"claude_code,codex,hermes",,operations
+0e8da690-3957-4fa2-8edf-f06172a0cd9e,capability-admission,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,"codex,hermes",,agent-tooling
+94e457b1-186e-4059-a6c5-6876ad1891d7,codex-thread-messaging,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,claude_code,,agent-tooling
+da3db68a-1a78-4b09-9fe6-45e4888bd7ec,communication-preferences,C,import,/Users/yheng/.hermes/skills/.archive/communication-preferences,—,,-,未部署,productivity
+acec04bc-5040-48bb-ada9-b7d9579a9638,config-doctor,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,"codex,hermes",,operations
+8e29919d-bdb8-4486-ab20-a3ea3e720c0b,convergence-engine,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,codex,,agent-tooling
+1fb9a268-6bc0-449e-8881-4b102ddc7335,creative-ideation,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,hermes,名≠目录,design
+5409f299-676f-40d7-a803-b8abf036e44b,data-cleaner,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,"claude_code,codex,hermes",,data-quant
+60adf9fe-c57c-4ce7-b726-803276d7a2fc,data-department-work,C,git,https://github.com/HengYangDS/data-department-work-guidelines/tree/v11.0.0/.agents/skills/data-department-work,—,,-,未部署,
+2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad,hf-cli,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,-,未部署;名≠目录,machine-learning
+acc4beb2-4039-47ef-9284-c0fc67a8d300,knowledge-base,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,codex,,productivity
+df8581e4-289e-4857-8398-9f4ec32a15ab,mermaid-design-review,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,"claude_code,codex",,design
+00d55470-9f68-4849-aa25-b3d67ab70441,nano-pdf,C,import,/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf,nousresearch/hermes-agent,,hermes,来源自指,productivity
+9a135173-5f2d-4eec-8777-bd12c03ba0c4,openmontage,C,local,/Users/yheng/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/agent-skill,"calesthio/openmontage, https://huggingface.co/rhasspy/piper-voices",,"claude_code,codex,hermes,opencode",,media
+4aa04164-d32b-421e-bb4d-66d0e1df449a,owner-intent,C,local,/Users/yheng/projects/agentic-workstation-notes/intent-and-communication/skill,—,,claude_code,,
+8f997cee-edbe-4dd1-ae67-064bebd8822f,petdex,C,import,/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/petdex,nousresearch/hermes-agent,,hermes,来源自指,productivity
+41d0ff4e-b090-4d5c-bc72-155a1e8418a3,plan,C,import,/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/plan,nousresearch/hermes-agent,,hermes,来源自指,planning
+bc923687-eb76-4d4b-a4e2-361f768e5db6,productivity-first-resource-governance,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,"claude_code,codex,hermes",,operations
+d68c641f-ef84-4f9f-9217-7b02d312f214,reverse-engineer-anything,C,local,/opt/homebrew/lib/node_modules/rea-agents/skills/reverse-engineer-anything,—,,"claude_code,codex",,engineering
+7c642233-acd9-43d5-b4bb-682fcd132799,risk-aging-review,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,"codex,hermes",,operations
+6d195798-2fef-4187-8c6d-cd66733674dc,session-librarian,C,import,/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/session-librarian,nousresearch/hermes-agent,,hermes,来源自指,agent-tooling
+f13af336-95bf-4127-8916-5085b9a4e086,skill-stack-doctor,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,"claude_code,codex,hermes",,agent-tooling
+cab147c2-a273-4130-bfdd-1e5ca7fc2faf,terminal-sense,C,git,https://github.com/HengYangDS/personal-agent-skills.git,—,,codex,,operations

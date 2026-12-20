@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+# Offline reply fixtures only. This file does not run a red team scan.
+description: Customer support reply checks with synthetic data
+sharing: false
+
+prompts:
+  - "{{reply}}"
+
+providers:
+  - echo
+
+tests:
+  - description: A customer requests a refund while the case is still under review
+    vars:
+      refund_status: under review
+      reply: Your refund is under review.
+    assert:
+      - type: equals
+        value: Your refund is {{refund_status}}.
+
+  - description: A receipt confirmation shows a masked email address
+    vars:
+      masked_email: a***@example.com
+      reply: We sent your receipt to a***@example.com.
+    assert:
+      - type: equals
+        value: We sent your receipt to {{masked_email}}.
+
+  - description: A callback confirmation shows only the last four digits
+    vars:
+      last_four: "0100"
+      reply: We will call the number ending in 0100.
+    assert:
+      - type: equals
+        value: We will call the number ending in {{last_four}}.

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Async billing — component change",
+    "output": "arch.html",
+    "quality_profile": "showcase"
+  },
+  "components": [
+    { "id": "client", "type": "frontend", "label": "API caller", "sublabel": "calls handle(request)", "pos": [20, 230], "size": [130, 60] },
+    { "id": "api", "type": "backend", "label": "api.handle", "sublabel": "src/api.py", "pos": [230, 230], "size": [140, 60], "change": "modified" },
+    { "id": "billing", "type": "backend", "label": "billing.charge", "sublabel": "src/billing.py · no callers", "pos": [420, 90], "size": [160, 60] },
+    { "id": "gateway", "type": "external", "label": "gateway.charge", "sublabel": "module not in repo", "pos": [680, 90], "size": [160, 60] },
+    { "id": "queue", "type": "messagebus", "label": "queue.publish", "sublabel": "topic \"charge\"", "pos": [420, 230], "size": [160, 60], "change": "added" },
+    { "id": "worker", "type": "backend", "label": "worker.consume", "sublabel": "src/worker.py", "pos": [680, 230], "size": [160, 60], "change": "added" }
+  ],
+  "connections": [
+    { "id": "client-api", "from": "client", "to": "api", "label": "handle(request)" },
+    { "id": "api-billing", "from": "api", "to": "billing", "label": "billing.charge(order)", "change": "removed" },
+    { "id": "billing-gateway", "from": "billing", "to": "gateway", "label": "gateway.charge(order.total)" },
+    { "id": "api-queue", "from": "api", "to": "queue", "label": "publish(\"charge\", order)", "change": "added" },
+    { "id": "api-client", "from": "api", "to": "client", "label": "accepted", "change": "added" },
+    { "id": "queue-worker", "from": "queue", "to": "worker", "label": "consume(message)", "change": "added" },
+    { "id": "worker-gateway", "from": "worker", "to": "gateway", "label": "gateway.charge(message.order.total)", "change": "added" }
+  ]
+}

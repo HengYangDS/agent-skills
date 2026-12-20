@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/accessibility-audit/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Audit this page for accessibility problems against WCAG 2.2 AA and write a prioritised remediation plan to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

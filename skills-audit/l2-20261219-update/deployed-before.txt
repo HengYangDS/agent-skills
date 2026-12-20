@@ -1,0 +1,3 @@
+architecture-designer ['claude_code', 'codex', 'hermes'] 
+hyperframes-registry ['claude_code', 'codex', 'hermes'] 
+reverse-engineer-anything ['claude_code', 'codex', 'hermes'] 

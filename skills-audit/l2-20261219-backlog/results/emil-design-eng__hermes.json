@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T19:42:48+08:00",
+ "ended": "2026-12-19T19:44:39+08:00",
+ "seconds": 111.8,
+ "exit": 0,
+ "session_id": "local-2ccdc6f8d962068e51ff6d387c350fd30679b2d9f049f6621297791ffdbc2525",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/emil-design-eng\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4057 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "emil-design-eng",
+ "harness": "hermes"
+}

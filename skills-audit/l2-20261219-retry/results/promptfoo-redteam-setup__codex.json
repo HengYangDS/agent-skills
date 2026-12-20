@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T15:42:20+08:00",
+ "ended": "2026-12-19T15:46:26+08:00",
+ "seconds": 245.9,
+ "exit": 0,
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "redteam.yaml: ok (1688 bytes)",
+  "out.md: ok (1856 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "promptfoo-redteam-setup",
+ "harness": "codex"
+}

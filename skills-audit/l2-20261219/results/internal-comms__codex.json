@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:37:01+08:00",
+ "ended": "2026-12-19T12:37:51+08:00",
+ "seconds": 50.5,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "-la\\nnice -n 10 cat /Users/yheng/.codex/skills/internal-comms/SKILL.md\\nfor file in /AGENTS.md /private/AGENTS.md /private/tmp/AGENTS.md /tmp/",
+  "-la\\nnice -n 10 cat /Users/yheng/.codex/skills/internal-comms/SKILL.md\\nfor file in /AGENTS.md /private/AGENTS.md /private/tmp/AGENTS.md /tmp/",
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/internal-comms/examples/3p-updates.md\\nTZ=Asia/Shanghai date '+%A %Y-%m-%d %H:%M %Z'\\ncommand -"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (230 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "internal-comms",
+ "harness": "codex"
+}

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:30:02+08:00",
+ "ended": "2026-12-19T23:30:29+08:00",
+ "seconds": 27.3,
+ "exit": 0,
+ "session_id": "local-a31a9f009fb56ce3b54ed3ba0e672d6c5c6f28e7eb37987b556c7ed42b1a5261",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/diagnose-ci-failures\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1480 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "diagnose-ci-failures",
+ "harness": "hermes-explicit"
+}

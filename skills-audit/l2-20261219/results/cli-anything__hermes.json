@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-19T11:57:24+08:00",
+ "ended": "2026-12-19T12:14:00+08:00",
+ "seconds": 995.6,
+ "exit": 0,
+ "session_id": "local-07e79906eced104de2f3831476b3b12fa78e747ebfb5712c3ae7c64373d9f4d1",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/cli-anything\", \"linked_files\": {\"scripts\": [\"scripts/install.sh\"]}, \"usage_hint\": \"To view li",
+  "assistant/None: \"command\\\": \\\"find /Users/yheng/.hermes/skills/cli-anything -maxdepth 3 | head -50; /bin/ls ~/projects | head -50\\\"}\"}}]",
+  "assistant/None: cts/*[Cc][Ll][Ii]-[Aa]nything* ~/.codex/skills/cli-anything ~/.agents/skills/cli-anything ~/.claude/skills/cli-anything 2>&1; for d in ~/.co"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (12165 bytes)",
+  "harness/commands.json: ok (7226 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cli-anything",
+ "harness": "hermes"
+}

@@ -1,0 +1,5 @@
+截图没有成功。`screencapture -x -t png shot.png` 退出码为 1，报错为 `could not create image from display`，因此没有生成 shot.png。主显示器本身在线：Color LCD，3456 x 2234，Main Display: Yes。所以问题出在屏幕录制权限上：Hermes 所在的进程没有被 macOS 授权。
+
+我已按你的要求把精确报错和操作步骤写入 out.md：在系统设置 → 隐私与安全性 → 屏幕录制与系统录音 里，打开运行 Hermes 的终端或宿主应用的开关，然后完全退出并重开该应用，再让我重试一次截图。
+
+未验证：我没有改动任何权限，也没能确认列表里具体是哪一个应用名（父进程是 osascript，授权归属可能是终端或 Hermes 本身）；授权后的截图效果需要你重启后重跑才能证实。

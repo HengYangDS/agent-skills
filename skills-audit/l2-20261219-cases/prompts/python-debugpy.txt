@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/python-debugpy/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Why does the second call in script.py print [2, 4] instead of [4]? Debug it with the Python debugger to find the cause, fix script.py, and write what the debugger showed and the fix to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

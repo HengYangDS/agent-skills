@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:09:35+08:00",
+ "ended": "2026-12-19T12:10:49+08:00",
+ "seconds": 74.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/grilling/SKILL.md; nice -n 10 rtk rg -n -i 'personal finance dashboard|grilling|个人财务看板' /",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/grilling/SKILL.md; nice -n 10 rtk rg -n -i 'personal finance dashboard|grilling|个人财务看板' /"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1903 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "grilling",
+ "harness": "codex"
+}

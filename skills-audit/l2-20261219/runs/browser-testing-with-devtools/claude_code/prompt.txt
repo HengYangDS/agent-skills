@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/browser-testing-with-devtools/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Our booking page at site/index.html has a JavaScript problem: clicking the 'Book' button does nothing and the console shows an error. Use a real browser to reproduce it, find the cause, fix the page, and verify in the browser that clicking the button now shows the confirmation message. Write what you found and the browser evidence to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

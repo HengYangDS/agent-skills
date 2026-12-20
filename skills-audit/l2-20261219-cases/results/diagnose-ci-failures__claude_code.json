@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:49+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(diagnose-ci-failures)",
+  "Skill(diagnose-ci-failures)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2201 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/ad30c21f6bcb39d4d.output",
+ "package": "diagnose-ci-failures",
+ "harness": "claude_code"
+}

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:15:48+08:00",
+ "ended": "2026-12-19T23:17:31+08:00",
+ "seconds": 103.3,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "atcher; /bin/ls -ld /Users/yheng/.codex/skills/blogwatcher \\\\\\\"\\\"'$HOME/.codex/skills/blogwatcher\\\"; rtk read /Users/yheng/.codex/skills/bl",
+  "atcher; /bin/ls -ld /Users/yheng/.codex/skills/blogwatcher \\\\\\\"\\\"'$HOME/.codex/skills/blogwatcher\\\"; rtk read /Users/yheng/.codex/skills/bl"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (297 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "blogwatcher",
+ "harness": "codex"
+}

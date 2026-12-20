@@ -1,0 +1,4303 @@
+{
+ "accessibility-audit": [
+  {
+   "repo": "mohitagw15856/pm-claude-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "mohitagw15856/pm-claude-skills",
+   "sub": "plugins/pm-design/skills/accessibility-audit",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "mohitagw15856/pm-claude-skills",
+   "sub": null,
+   "commit": "b0824fc28fcb647a2e12c3571d0fca7d130aefbd",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  }
+ ],
+ "agent-handoff-packet": [
+  {
+   "repo": "everyinc/compound-engineering-plugin",
+   "sub": null,
+   "commit": "efcb657d9a5733ccc154c36cc7d3d78b4136eb23",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/EveryInc/compound-engineering-plugin",
+   "sub": "skills/ce-handoff",
+   "commit": "0bad48863a53a9eb0c996dbf0a6d2bfe243c9689",
+   "tag": null,
+   "date": "0",
+   "path": "/selected_source"
+  },
+  {
+   "repo": "everyinc/compound-engineering-plugin",
+   "sub": "skills/ce-handoff",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/complete_upstream_review_2026_10_01/publisher"
+  }
+ ],
+ "agent-reach": [
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "sub": "agent_reach/skill",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "agent-swarm": [],
+ "agent-workstation-status": [],
+ "ai-sdk": [
+  {
+   "repo": "vercel/ai",
+   "sub": "skills/use-ai-sdk",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "analysis-memo-writer": [],
+ "animate": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/animate",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/animate",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "animate-expo": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/animate-expo",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/animate-expo",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "animation-vocabulary": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/animation-vocabulary",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/animation-vocabulary",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "answer-me-with-html": [
+  {
+   "repo": "https://github.com/QingYunA/answer-me-with-html",
+   "sub": "skills/answer-me-with-html",
+   "commit": null,
+   "tag": "v0.6.4",
+   "date": "0",
+   "path": "/publisher_source"
+  }
+ ],
+ "api-and-interface-design": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_source_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/api-and-interface-design",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/api-and-interface-design",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "api-contract-tester": [
+  {
+   "repo": "soumyaRauth/skills-hub",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_source/publisher"
+  }
+ ],
+ "api-stitcher": [],
+ "apple-design": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/apple-design",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/apple-design",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "apple-notes": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/apple/apple-notes",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/apple/apple-notes",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "apple-reminders": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/apple/apple-reminders",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/apple/apple-reminders",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "archify": [
+  {
+   "repo": "https://github.com/tt-a1i/archify",
+   "sub": "archify",
+   "commit": null,
+   "tag": "v3.2.0",
+   "date": "0",
+   "path": "/installed_source"
+  },
+  {
+   "repo": "/Users/yheng/projects/ethos-terminal-architecture-archify",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/current_consumer_ownership_recheck_2026_09_30/historical_atlas"
+  },
+  {
+   "repo": "/Users/yheng/projects/architecture-publisher",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/current_consumer_ownership_recheck_2026_09_30/current_product"
+  }
+ ],
+ "architecture-diagram": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/architecture-diagram",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/architecture-diagram",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "arxiv": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/research/arxiv",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/research/arxiv",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "ascii-art": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/ascii-art",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/ascii-art",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "ascii-video": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/ascii-video",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/ascii-video",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "ask-sonner": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/ask-sonner",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/ask-sonner",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "audiocraft-audio-generation": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "18-multimodal/audiocraft",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "automation-governance": [],
+ "axolotl": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "03-fine-tuning/axolotl",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  }
+ ],
+ "baoyu-infographic": [
+  {
+   "repo": "https://github.com/JimLiu/baoyu-skills",
+   "sub": "skills/baoyu-infographic",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "birdview": [
+  {
+   "repo": "https://github.com/Qiuner/birdview",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": ""
+  }
+ ],
+ "blocked-page-recovery": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/web/blocked-page-recovery",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/web/blocked-page-recovery",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Hermes"
+  }
+ ],
+ "blogwatcher": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/research/blogwatcher",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/research/blogwatcher",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/LICENSE.Hermes"
+  }
+ ],
+ "box": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/productivity/box",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_relocated_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/box",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "browser-testing-with-devtools": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/browser-testing-with-devtools",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/browser-testing-with-devtools",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "canvas-design": [
+  {
+   "repo": "anthropics/skills",
+   "sub": "skills/canvas-design",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "capability-admission": [],
+ "changelog-miner": [
+  {
+   "repo": "riekelt/technical-writer",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_source/publisher"
+  }
+ ],
+ "ci-cd-and-automation": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/ci-cd-and-automation",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/ci-cd-and-automation",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "ci-fixer": [
+  {
+   "repo": "warpdotdev/common-skills",
+   "sub": ".agents/skills/diagnose-ci-failures",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_source/publisher"
+  }
+ ],
+ "claude-code": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/autonomous-ai-agents/claude-code",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/autonomous-ai-agents/claude-code",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  }
+ ],
+ "claude-design": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/claude-design",
+   "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_ten_package_maintenance"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/claude-design",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "cli-anything": [],
+ "cli-creator": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/cli-creator",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/cli-creator",
+   "commit": "49f948faa9258a0c61caceaf225e179651397431",
+   "tag": null,
+   "date": "0",
+   "path": "/current_official_restoration"
+  }
+ ],
+ "cli-hub-meta-skill": [],
+ "clip": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "18-multimodal/clip",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "code-review": [
+  {
+   "repo": "getsentry/skills",
+   "sub": "skills/code-review",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_personal_source/publisher"
+  },
+  {
+   "repo": "getsentry/skills",
+   "sub": "skills/code-review",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/current_source_selection/publisher"
+  }
+ ],
+ "code-review-and-quality": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_source_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/code-review-and-quality",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/code-review-and-quality",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "code-simplification": [
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/code-simplification",
+   "commit": null,
+   "tag": null,
+   "date": "20261030",
+   "path": "/native_20261030_official_0614_complete_package_qualification/publisher"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/code-simplification",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "codebase-design": [
+  {
+   "repo": "https://github.com/mattpocock/skills",
+   "sub": "skills/engineering/codebase-design",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/mattpocock/skills",
+   "sub": "skills/engineering/codebase-design",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/original_source_restoration_2026_10_09/previous_active_fields/publisher"
+  }
+ ],
+ "codebase-inspection": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/codebase-inspection",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/codebase-inspection",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "codex": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/autonomous-ai-agents/codex",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/autonomous-ai-agents/codex",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Hermes"
+  }
+ ],
+ "codex-thread-messaging": [
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills.git",
+   "sub": "skills/codex-thread-messaging",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/current_maintenance"
+  }
+ ],
+ "comfyui": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/comfyui",
+   "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_ten_package_maintenance"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/comfyui",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "communication-preferences": [],
+ "competitor-news-monitor": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/research/competitor-news-monitor",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/research/competitor-news-monitor",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "computer-use": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/autonomous-ai-agents/computer-use",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_maintenance/publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/autonomous-ai-agents/computer-use",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Hermes"
+  }
+ ],
+ "config-doctor": [],
+ "constraint-driven-development": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_source_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/constraint-driven-development",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/constraint-driven-development",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "context-engineering": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/context-engineering",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/context-engineering",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "context-pack": [
+  {
+   "repo": "https://github.com/nimrodfisher/data-analytics-skills",
+   "sub": "06-workflow-optimization/context-packager",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/complete_source_repair_2026_10_06/publisher"
+  }
+ ],
+ "convergence-engine": [],
+ "cua-driver": [
+  {
+   "repo": "trycua/cua",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261201",
+   "path": "/publisher_update_20261201/from"
+  },
+  {
+   "repo": "trycua/cua",
+   "sub": "libs/cua-driver/rust/Skills/cua-driver",
+   "commit": null,
+   "tag": null,
+   "date": "20261201",
+   "path": "/publisher_update_20261201/to"
+  },
+  {
+   "repo": "trycua/cua",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261130",
+   "path": "/publisher_update_20261130/from"
+  }
+ ],
+ "data-cleaner": [
+  {
+   "repo": "https://github.com/xcrrr/claude-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/complete_upstream_review_2026_10_01"
+  }
+ ],
+ "data-lineage": [
+  {
+   "repo": "https://github.com/j4flmao/agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261119",
+   "path": "/current_publisher_refresh_20261119"
+  },
+  {
+   "repo": "j4flmao/agent-skills",
+   "sub": "skills/data/data-lineage",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher_candidate_2026_09_27"
+  },
+  {
+   "repo": "https://github.com/j4flmao/agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/full_native_source_integration_2026_10_02/publisher"
+  }
+ ],
+ "debugging-and-error-recovery": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/debugging-and-error-recovery",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/debugging-and-error-recovery",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "decision-log": [
+  {
+   "repo": "wshobson/agents",
+   "sub": null,
+   "commit": "46891e7e60da0e52baf1050b7b6391b64e84c6d9",
+   "tag": null,
+   "date": "0",
+   "path": "/complete_publisher_source_replacement_2026_10_06"
+  }
+ ],
+ "define-goal": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/define-goal",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "dependency-guard": [
+  {
+   "repo": "soumyaRauth/skills-hub",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_source/publisher"
+  }
+ ],
+ "deprecation-and-migration": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/deprecation-and-migration",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/deprecation-and-migration",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "design-md": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/design-md",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_relocated_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/design-md",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "design-sync": [],
+ "diagram-design": [
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "sub": "skills/diagram-design",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "sub": "skills/diagram-design",
+   "commit": "d74d8c2d0c78a9e1efd43137f6a9a51182a8b5f0",
+   "tag": null,
+   "date": "20261119",
+   "path": "/current_primary_publisher_refresh_20261119"
+  }
+ ],
+ "docs-whisperer": [
+  {
+   "repo": "riekelt/technical-writer",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_personal_source/publisher"
+  }
+ ],
+ "document-to-action-items": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/document-to-action-items",
+   "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_ten_package_maintenance"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/document-to-action-items",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "documentation-and-adrs": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+   "tag": null,
+   "date": "20261015",
+   "path": "/stable_source_review_20261015"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_source_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/documentation-and-adrs",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "dogfood": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/dogfood",
+   "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_ten_package_maintenance"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/dogfood",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "domain-modeling": [
+  {
+   "repo": "https://github.com/mattpocock/skills",
+   "sub": "skills/engineering/domain-modeling",
+   "commit": null,
+   "tag": null,
+   "date": "20261102",
+   "path": "/native_Git_source_recovery_20261102/publisher_currency"
+  },
+  {
+   "repo": "https://github.com/mattpocock/skills",
+   "sub": "skills/engineering/domain-modeling",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/mattpocock/skills",
+   "sub": "skills/engineering/domain-modeling",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/original_source_restoration_2026_10_09/previous_active_fields/publisher"
+  }
+ ],
+ "doubt-driven-development": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/doubt-driven-development",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/doubt-driven-development",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "dspy": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "16-prompt-engineering/dspy",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "email-inbox-triage": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/email/email-inbox-triage",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/email/email-inbox-triage",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Hermes"
+  }
+ ],
+ "emil-design-eng": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/emil-design-eng",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/emil-design-eng",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "evaluating-llms-harness": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/mlops/evaluation/evaluating-llms-harness",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/mlops/evaluation/evaluating-llms-harness",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "evidence-auditor": [
+  {
+   "repo": "HengYangDS/personal-agent-skills-library",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261121",
+   "path": "/production_capture_20261121/capture"
+  },
+  {
+   "repo": "https://github.com/obra/superpowers",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/full_procedure_repair_2026_10_03/publisher"
+  }
+ ],
+ "excalidraw": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/excalidraw",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/excalidraw",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "find-animation-opportunities": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/find-animation-opportunities",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/find-animation-opportunities",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "find-skills": [
+  {
+   "repo": "https://github.com/vercel-labs/skills.git",
+   "sub": "skills/find-skills",
+   "commit": null,
+   "tag": null,
+   "date": "20261029",
+   "path": "/current_primary_source_boundary_20261029/native_source_binding"
+  },
+  {
+   "repo": "vercel-labs/skills",
+   "sub": "skills/find-skills",
+   "commit": null,
+   "tag": "v1.7.2",
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills.git",
+   "sub": "skills/find-skills",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/official_source_restoration_2026_10_15/original_same_ID_public_notice_only_source_return"
+  }
+ ],
+ "findmy": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/apple/findmy",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/apple/findmy",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/LICENSE.Hermes"
+  }
+ ],
+ "fine-tuning-with-trl": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "06-post-training/trl-fine-tuning",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/LICENSE.Orchestra"
+  }
+ ],
+ "fireworks-tech-graph": [
+  {
+   "repo": "HengYangDS/personal-agent-skills-library",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261016",
+   "path": "/Hermes_native_followthrough_20261016/library_publication/independent_remote_verification"
+  },
+  {
+   "repo": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
+   "sub": "skills/fireworks-tech-graph",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/source"
+  }
+ ],
+ "framework-designer": [
+  {
+   "repo": "framework-creator/framework-builder",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "framework-creator/framework-builder",
+   "sub": "",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  }
+ ],
+ "frontend-ui-engineering": [
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261204",
+   "path": "/publisher_restoration_20261204/publisher"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+   "tag": null,
+   "date": "20261015",
+   "path": "/stable_source_review_20261015"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  }
+ ],
+ "gguf-quantization": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "10-optimization/gguf",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "gh-address-comments": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/gh-address-comments",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/gh-address-comments",
+   "commit": "49f948faa9258a0c61caceaf225e179651397431",
+   "tag": null,
+   "date": "0",
+   "path": "/installed_projection"
+  },
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/gh-address-comments",
+   "commit": "49f948faa9258a0c61caceaf225e179651397431",
+   "tag": null,
+   "date": "0",
+   "path": "/managed_source_selection"
+  }
+ ],
+ "gif-search": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/media/gif-search",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_relocated_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/media/gif-search",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "git-workflow-and-versioning": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/git-workflow-and-versioning",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/git-workflow-and-versioning",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "github": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/github",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/github",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "godmode": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/security/godmode",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/security/godmode",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  }
+ ],
+ "google-workspace": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/google-workspace",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/google-workspace",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  }
+ ],
+ "gpt-image-2-style-library": [
+  {
+   "repo": "freestylefly/awesome-gpt-image-2",
+   "sub": "agents/skills/gpt-image-2-style-library",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/distribution_20261128/source"
+  },
+  {
+   "repo": "freestylefly/awesome-gpt-image-2",
+   "sub": "agents/skills/gpt-image-2-style-library",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "grill-me": [
+  {
+   "repo": "mattpocock/skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "mattpocock/skills",
+   "sub": "skills/productivity/grill-me",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "mattpocock/skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261006",
+   "path": "/complete_source_adaptation_20261006"
+  }
+ ],
+ "grounded-citations": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/research/grounded-citations",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_maintenance/publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/research/grounded-citations",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Hermes"
+  }
+ ],
+ "grpo-rl-training": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "06-post-training/grpo-rl-training",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "guidance": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "16-prompt-engineering/guidance",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "hallmark": [
+  {
+   "repo": "Nutlope/hallmark",
+   "sub": "skills/hallmark",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "heartmula": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/heartmula",
+   "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_ten_package_maintenance"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/heartmula",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/LICENSE.Hermes"
+  }
+ ],
+ "hermes-agent": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/autonomous-ai-agents/hermes-agent",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "https://github.com/NousResearch/hermes-agent",
+   "sub": "skills/autonomous-ai-agents/hermes-agent",
+   "commit": null,
+   "tag": null,
+   "date": "20261102",
+   "path": "/current_source_binding_20261102/primary_publisher"
+  }
+ ],
+ "hermes-agent-skill-authoring": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/software-development/hermes-agent-skill-authoring",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_optional_source_update/publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/hermes-agent-skill-authoring",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Hermes"
+  }
+ ],
+ "himalaya": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/email/himalaya",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/email/himalaya",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "hindsight-coding-agent": [
+  {
+   "repo": "vectorize-io/hindsight",
+   "sub": "hindsight-integrations/coding-agents/skill",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "hindsight-coding-agent-setup": [
+  {
+   "repo": "vectorize-io/hindsight",
+   "sub": "hindsight-integrations/coding-agents/skill/hindsight-coding-agent-setup",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "humanizer": [
+  {
+   "repo": "blader/humanizer",
+   "sub": "",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "humanizer-zh": [
+  {
+   "repo": "op7418/Humanizer-zh",
+   "sub": "",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "ai-zixun/humanizer-zh",
+   "sub": "",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/prior_compared_candidate/publisher"
+  }
+ ],
+ "i-have-adhd": [
+  {
+   "repo": "ayghri/i-have-adhd",
+   "sub": "skills/i-have-adhd",
+   "commit": null,
+   "tag": null,
+   "date": "20261019",
+   "path": "/distribution_notice_repair_20261019/fixed_official_observation"
+  },
+  {
+   "repo": "ayghri/i-have-adhd",
+   "sub": "skills/i-have-adhd",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "idea-refine": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+   "tag": null,
+   "date": "20261015",
+   "path": "/stable_source_review_20261015"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/idea-refine",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "imessage": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/apple/imessage",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/apple/imessage",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "improve-animations": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/improve-animations",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/improve-animations",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "improve-codebase-architecture": [
+  {
+   "repo": "https://github.com/mattpocock/skills",
+   "sub": "skills/engineering/improve-codebase-architecture",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "improve-skill": [
+  {
+   "repo": "openai/plugins",
+   "sub": "plugins/plugin-eval/skills/improve-skill",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "openai/plugins",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_source/publisher"
+  }
+ ],
+ "incident-runbook": [
+  {
+   "repo": "riekelt/technical-writer",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_source/publisher"
+  }
+ ],
+ "incremental-implementation": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/incremental-implementation",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/incremental-implementation",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "inspecting-hermes-desktop-dom": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/software-development/inspecting-hermes-desktop-dom",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/software-development/inspecting-hermes-desktop-dom",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_relocated_notice_route_20261103/primary_publisher"
+  }
+ ],
+ "internal-comms": [
+  {
+   "repo": "anthropics/skills",
+   "sub": "skills/internal-comms",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "interview-me": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/interview-me",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/interview-me",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "issue-gardener": [
+  {
+   "repo": "riekelt/technical-writer",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_source/publisher"
+  }
+ ],
+ "jupyter-notebook": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/jupyter-notebook",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "openai/skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/managed_projection/source_binding"
+  }
+ ],
+ "knowledge-base": [],
+ "knowledge-distillation-writer": [
+  {
+   "repo": "https://github.com/JaimeParker/stable-jarvis",
+   "sub": "skills/knowledge-distillation-from-discussion",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/complete_source_repair_2026_10_06/publisher"
+  }
+ ],
+ "llama-cpp": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/mlops/inference/llama-cpp",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/mlops/inference/llama-cpp",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "llm-wiki": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/research/llm-wiki",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_relocated_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/research/llm-wiki",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "local-provenance-index": [],
+ "manage-skills": [
+  {
+   "repo": "https://github.com/xingkongliang/skills-manager",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": ""
+  }
+ ],
+ "managing-youtrack": [
+  {
+   "repo": "forketyfork/agentic-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/historical_external_source"
+  },
+  {
+   "repo": "forketyfork/agentic-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/current_external_entrypoint_readback"
+  },
+  {
+   "repo": "forketyfork/agentic-skills",
+   "sub": "skills/managing-youtrack/skills/managing-youtrack",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_current_publisher"
+  }
+ ],
+ "manim-video": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/manim-video",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/manim-video",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "manual-csv-lane": [
+  {
+   "repo": "/Users/yheng/projects/personal-agent-skills",
+   "sub": "skills/manual-csv-lane",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/restoration_2026_09_28/selected_source"
+  }
+ ],
+ "maps": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/maps",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/maps",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "market-data-contract-test": [
+  {
+   "repo": "https://github.com/agiprolabs/claude-trading-skills",
+   "sub": "skills/ohlcv-processing",
+   "commit": "981e1d736cdc02bdc1c55c74ec9224e956414706",
+   "tag": null,
+   "date": "0",
+   "path": "/related_ohlcv_processing_lead_2026_09_28"
+  }
+ ],
+ "marketplace-inventory-router": [],
+ "mcp-builder": [
+  {
+   "repo": "anthropics/skills",
+   "sub": "skills/mcp-builder",
+   "commit": "33375500bcea98d610eb30ce10ac4e59b89c390d",
+   "tag": null,
+   "date": "20260927",
+   "path": "/historical_managed_source_selection_20260927"
+  },
+  {
+   "repo": "anthropics/skills",
+   "sub": "skills/mcp-builder",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "anthropics/skills",
+   "sub": "skills/mcp-builder",
+   "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+   "tag": null,
+   "date": "0",
+   "path": "/current_official_restoration"
+  }
+ ],
+ "mcporter": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/mcp/mcporter",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/mcp/mcporter",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "meeting-action-items": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/meeting-action-items",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/meeting-action-items",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "meeting-doc-writer": [
+  {
+   "repo": "https://github.com/andreaswasita/copilot-cowork-dojo",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/complete_source_repair_2026_10_06/publisher"
+  }
+ ],
+ "memory-curator": [
+  {
+   "repo": "stark-ai-de/agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "stark-ai-de/agent-skills",
+   "sub": "skills/codex-operations/codex-memory-curator",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "stark-ai-de/agent-skills",
+   "sub": "skills/codex-operations/codex-memory-curator",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher_candidate_review_2026_09_27"
+  }
+ ],
+ "mermaid-design-review": [],
+ "migrate-to-codex": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/migrate-to-codex",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher_counterpart"
+  }
+ ],
+ "migration-buddy": [
+  {
+   "repo": "https://github.com/alirezarezvani/claude-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261119",
+   "path": "/current_publisher_refresh_20261119"
+  },
+  {
+   "repo": "https://github.com/alirezarezvani/claude-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/full_native_source_integration_2026_10_02/publisher"
+  }
+ ],
+ "minecraft-modpack-server": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/gaming/minecraft-modpack-server",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/gaming/minecraft-modpack-server",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "mobile-native": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/mobile-native",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/mobile-native",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "modal-serverless-gpu": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "09-infrastructure/modal",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "nano-pdf": [
+  {
+   "repo": "https://github.com/NousResearch/hermes-agent",
+   "sub": null,
+   "commit": "0728f21613554394a7fcd70ab4168bc4151bf8a6",
+   "tag": null,
+   "date": "0",
+   "path": ""
+  }
+ ],
+ "nightly-runner": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": "skills/ci-cd-and-automation",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  }
+ ],
+ "node-inspect-debugger": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/software-development/node-inspect-debugger",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/software-development/node-inspect-debugger",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_relocated_notice_route_20261103/primary_publisher"
+  }
+ ],
+ "notion-knowledge-capture": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/notion-knowledge-capture",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "openai/plugins",
+   "sub": "plugins/notion/skills/notion-knowledge-capture",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_plugin_candidate_2026_09_27"
+  },
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/notion-knowledge-capture",
+   "commit": "49f948faa9258a0c61caceaf225e179651397431",
+   "tag": null,
+   "date": "0",
+   "path": "/full_original_install_2026_09_30"
+  }
+ ],
+ "notion-meeting-intelligence": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/notion-meeting-intelligence",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "openai/plugins",
+   "sub": "plugins/notion/skills/notion-meeting-intelligence",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_plugin_candidate_2026_09_27"
+  },
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/notion-meeting-intelligence",
+   "commit": "49f948faa9258a0c61caceaf225e179651397431",
+   "tag": null,
+   "date": "0",
+   "path": "/full_original_install_2026_09_30"
+  }
+ ],
+ "notion-research-documentation": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/notion-research-documentation",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/notion-research-documentation",
+   "commit": "49f948faa9258a0c61caceaf225e179651397431",
+   "tag": null,
+   "date": "0",
+   "path": "/full_original_install_2026_09_30"
+  }
+ ],
+ "notion-spec-to-implementation": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/notion-spec-to-implementation",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/notion-spec-to-implementation",
+   "commit": "49f948faa9258a0c61caceaf225e179651397431",
+   "tag": null,
+   "date": "0",
+   "path": "/full_original_install_2026_09_30"
+  }
+ ],
+ "obliteratus": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/mlops/obliteratus",
+   "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_ten_package_maintenance"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/mlops/obliteratus",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/verified_historical_distribution"
+  }
+ ],
+ "observability-and-instrumentation": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/observability-and-instrumentation",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/observability-and-instrumentation",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "observability-integrator": [
+  {
+   "repo": "yalishevant/kotlin-backend-agent-skills",
+   "sub": ".agents/skills/observability-integrator",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "obsidian": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/note-taking/obsidian",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/note-taking/obsidian",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "onboarding-map": [
+  {
+   "repo": "alirezarezvani/claude-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "alirezarezvani/claude-skills",
+   "sub": "engineering/skills/codebase-onboarding",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  }
+ ],
+ "open-code-review": [
+  {
+   "repo": "alibaba/open-code-review",
+   "sub": "plugins/open-code-review/skills/open-code-review",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "open-code-review-delegate": [
+  {
+   "repo": "alibaba/open-code-review",
+   "sub": "plugins/open-code-review/skills/open-code-review-delegate",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "opencode": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/autonomous-ai-agents/opencode",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_relocated_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/autonomous-ai-agents/opencode",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Hermes"
+  }
+ ],
+ "openhue": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/smart-home/openhue",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/smart-home/openhue",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "openmontage": [
+  {
+   "repo": "https://github.com/calesthio/OpenMontage",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": ""
+  },
+  {
+   "repo": "https://github.com/calesthio/OpenMontage",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_runtime_recovery"
+  },
+  {
+   "repo": "https://huggingface.co/rhasspy/piper-voices",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_runtime_recovery/voice_source_recovery"
+  }
+ ],
+ "outlines": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "16-prompt-engineering/outlines",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "p5js": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/p5js",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/p5js",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  }
+ ],
+ "pdf": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/pdf",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "peft-fine-tuning": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "03-fine-tuning/peft",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "performance-optimization": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+   "tag": null,
+   "date": "20261015",
+   "path": "/stable_source_review_20261015"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_source_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/performance-optimization",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "petdex": [
+  {
+   "repo": "https://github.com/NousResearch/hermes-agent",
+   "sub": "skills/productivity/petdex",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/upstream"
+  }
+ ],
+ "pick-ui-library": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/pick-ui-library",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/pick-ui-library",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "plan": [
+  {
+   "repo": "https://github.com/NousResearch/hermes-agent",
+   "sub": "skills/software-development/plan",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/upstream"
+  },
+  {
+   "repo": "https://github.com/obra/superpowers",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/additional_declared_ancestry_notice"
+  }
+ ],
+ "planning-and-task-breakdown": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/planning-and-task-breakdown",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/planning-and-task-breakdown",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "planning-with-files": [
+  {
+   "repo": "OthmanAdi/planning-with-files",
+   "sub": null,
+   "commit": "dab9d16fbd9314448b319d112e99f497d7638d89",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_source_review_20261006"
+  },
+  {
+   "repo": "OthmanAdi/planning-with-files",
+   "sub": ".codex/skills/planning-with-files",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "OthmanAdi/planning-with-files",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher_current_readback"
+  }
+ ],
+ "playwright": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/playwright",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "pokemon-player": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/gaming/pokemon-player",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/gaming/pokemon-player",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "polymarket": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/finance/polymarket",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/finance/polymarket",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  }
+ ],
+ "ponytail-review": [
+  {
+   "repo": "DietrichGebert/ponytail",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "sub": ".openclaw/skills/ponytail-review",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/stable_upstream_review_2026_09_28"
+  }
+ ],
+ "popular-web-designs": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/popular-web-designs",
+   "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_ten_package_maintenance"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/popular-web-designs",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "pptx-generator": [
+  {
+   "repo": "MiniMax-AI/skills",
+   "sub": "skills/pptx-generator",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "pr-narrator": [
+  {
+   "repo": "warpdotdev/common-skills",
+   "sub": ".agents/skills/write-pr-description",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_source/publisher"
+  }
+ ],
+ "pretext": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/pretext",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/pretext",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "product-price-monitor": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/product-price-monitor",
+   "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_ten_package_maintenance"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/product-price-monitor",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "productivity-first-resource-governance": [],
+ "prompt-harness": [
+  {
+   "repo": "daymade/claude-code-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "daymade/claude-code-skills",
+   "sub": "promptfoo-evaluation",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "https://github.com/daymade/claude-code-skills",
+   "sub": "promptfoo-evaluation",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/full_forward_source_2026_10_02"
+  }
+ ],
+ "prompt-red-team": [
+  {
+   "repo": "promptfoo/promptfoo",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "promptfoo/promptfoo",
+   "sub": "plugins/promptfoo/skills",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "https://github.com/promptfoo/promptfoo",
+   "sub": "plugins/promptfoo/skills",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/full_official_Promptfoo_2026_10_02"
+  }
+ ],
+ "prototype": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/prototype",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/prototype",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "public-market-data-ingestion": [],
+ "python-debugpy": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/software-development/python-debugpy",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/software-development/python-debugpy",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_relocated_notice_route_20261103/primary_publisher"
+  }
+ ],
+ "pytorch-fsdp": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/mlops/pytorch-fsdp",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/mlops/pytorch-fsdp",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "quant-data-lineage": [
+  {
+   "repo": "j4flmao/agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "j4flmao/agent-skills",
+   "sub": "skills/data/data-lineage",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  }
+ ],
+ "quant-experiment-admission": [],
+ "quant-research-writer": [
+  {
+   "repo": "https://github.com/wshobson/agents",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261006",
+   "path": "/complete_publisher_integration_20261006"
+  }
+ ],
+ "reddit-reading": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/social-media/reddit-reading",
+   "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_ten_package_maintenance"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/social-media/reddit-reading",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Hermes"
+  }
+ ],
+ "refactor-lens": [],
+ "release-notes": [
+  {
+   "repo": "phuryn/pm-skills",
+   "sub": "pm-execution/skills/release-notes",
+   "commit": null,
+   "tag": "v2.1.0",
+   "date": "0",
+   "path": "/selected_source/publisher"
+  }
+ ],
+ "remotion-best-practices": [
+  {
+   "repo": "remotion-dev/skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261121",
+   "path": "/task_evidence/source_candidate_4_0_545_20261121/publisher"
+  },
+  {
+   "repo": "remotion-dev/skills",
+   "sub": "skills/remotion-best-practices",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "repo-cartographer": [
+  {
+   "repo": "Henrique-All/skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "Henrique-All/skills",
+   "sub": "repo-cartographer",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "https://github.com/Henrique-All/skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261006",
+   "path": "/complete_publisher_replacement_20261006"
+  }
+ ],
+ "requesting-code-review": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/requesting-code-review",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/requesting-code-review",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/LICENSE.Hermes"
+  }
+ ],
+ "research-paper-writing": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/research/research-paper-writing",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/research/research-paper-writing",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "research-synthesis-writer": [
+  {
+   "repo": "https://github.com/andreaswasita/copilot-cowork-dojo",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/complete_source_repair_2026_10_06/publisher"
+  }
+ ],
+ "review-animations": [
+  {
+   "repo": "emilkowalski/skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "emilkowalski/skills",
+   "sub": "skills/review-animations",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "emilkowalski/skills",
+   "sub": "skills/review-animations",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher_source"
+  }
+ ],
+ "review-router": [
+  {
+   "repo": "anthropics/claude-plugins-official",
+   "sub": null,
+   "commit": "d4226d062928f8d9505dbdeadd10217d23361052",
+   "tag": null,
+   "date": "0",
+   "path": "/complete_publisher_source_replacement_2026_10_06"
+  }
+ ],
+ "risk-aging-review": [],
+ "risk-register": [
+  {
+   "repo": "mohitagw15856/pm-claude-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "mohitagw15856/pm-claude-skills",
+   "sub": "plugins/pm-operations/skills/risk-register",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  },
+  {
+   "repo": "mohitagw15856/pm-claude-skills",
+   "sub": null,
+   "commit": "b0824fc28fcb647a2e12c3571d0fca7d130aefbd",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  }
+ ],
+ "router-benchmark-curator": [
+  {
+   "repo": "daymade/claude-code-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "daymade/claude-code-skills",
+   "sub": "promptfoo-evaluation",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  }
+ ],
+ "rss-feeds": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/research/rss-feeds",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/research/rss-feeds",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Hermes"
+  }
+ ],
+ "screenshot": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/screenshot",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "screenshot-qa": [
+  {
+   "repo": "TerminalSkills/skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/from"
+  },
+  {
+   "repo": "TerminalSkills/skills",
+   "sub": "skills/image-compare",
+   "commit": null,
+   "tag": null,
+   "date": "20261128",
+   "path": "/publisher_update_20261128/to"
+  }
+ ],
+ "sdlc-review": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/devops/sdlc-review",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/devops/sdlc-review",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "security-and-hardening": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+   "tag": null,
+   "date": "20261015",
+   "path": "/stable_source_review_20261015"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/security-and-hardening",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "security-best-practices": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/security-best-practices",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "security-ownership-map": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/security-ownership-map",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/security-ownership-map",
+   "commit": "49f948faa9258a0c61caceaf225e179651397431",
+   "tag": null,
+   "date": "0",
+   "path": "/current_official_restoration"
+  }
+ ],
+ "security-threat-model": [
+  {
+   "repo": "openai/skills",
+   "sub": "skills/.curated/security-threat-model",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher_counterpart"
+  }
+ ],
+ "segment-anything-model": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "18-multimodal/segment-anything",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "serving-llms-vllm": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/mlops/inference/serving-llms-vllm",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/mlops/inference/serving-llms-vllm",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "session-librarian": [
+  {
+   "repo": "https://github.com/NousResearch/hermes-agent",
+   "sub": "skills/productivity/session-librarian",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/upstream"
+  }
+ ],
+ "ship-checklist": [
+  {
+   "repo": "solvemotive/claude-project-kit",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/original_source_restoration_2026_10_09/original_source"
+  }
+ ],
+ "shipping-and-launch": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+   "tag": null,
+   "date": "20261015",
+   "path": "/stable_source_review_20261015"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_source_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/shipping-and-launch",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "show-me": [
+  {
+   "repo": "https://github.com/humanlayer/skills",
+   "sub": "plugins/show-me/skills/show-me",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "simplify-code": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/simplify-code",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/simplify-code",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "sketch": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/sketch",
+   "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_20261103_complete_official0226_ten_package_maintenance"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/creative/sketch",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "skill-stack-doctor": [],
+ "songsee": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/media/songsee",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_relocated_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/media/songsee",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "songwriting-and-ai-music": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/songwriting-and-ai-music",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/creative/songwriting-and-ai-music",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "source-driven-development": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/source-driven-development",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/source-driven-development",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "source-grounded-research": [],
+ "spec-aligner": [
+  {
+   "repo": "warpdotdev/common-skills",
+   "sub": ".agents/skills/check-impl-against-spec",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_personal_source/publisher"
+  }
+ ],
+ "spec-driven-development": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_source_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/spec-driven-development",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/spec-driven-development",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "spike": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/spike",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/spike",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "stable-diffusion-image-generation": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "18-multimodal/stable-diffusion",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "subagent-driven-development": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/software-development/subagent-driven-development",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/software-development/subagent-driven-development",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Hermes"
+  }
+ ],
+ "systematic-debugging": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/systematic-debugging",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/software-development/systematic-debugging",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "teams-meeting-pipeline": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/teams-meeting-pipeline",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/teams-meeting-pipeline",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "technical-writing-architect": [
+  {
+   "repo": "riekelt/technical-writer",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/selected_source/publisher"
+  }
+ ],
+ "terminal-sense": [],
+ "test-driven-development": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+   "tag": null,
+   "date": "20261015",
+   "path": "/stable_source_review_20261015"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/test-driven-development",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "test-pilot": [
+  {
+   "repo": "phuryn/pm-skills",
+   "sub": "pm-execution/skills/test-scenarios",
+   "commit": null,
+   "tag": "v2.1.0",
+   "date": "0",
+   "path": "/selected_source/publisher"
+  }
+ ],
+ "theme-factory": [
+  {
+   "repo": "anthropics/skills",
+   "sub": "skills/theme-factory",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "ui-ux-pro-max": [
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "sub": ".claude/skills/ui-ux-pro-max",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "unsloth": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "03-fine-tuning/unsloth",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  }
+ ],
+ "using-agent-skills": [
+  {
+   "repo": "addyosmani/agent-skills",
+   "sub": null,
+   "commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+   "tag": null,
+   "date": "20261006",
+   "path": "/stable_currency_review_20261006"
+  },
+  {
+   "repo": "https://github.com/addyosmani/agent-skills",
+   "sub": "skills/using-agent-skills",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/using-agent-skills",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  }
+ ],
+ "weekly-local-ops-sweep": [],
+ "weekly-review-planning": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/weekly-review-planning",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/productivity/weekly-review-planning",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "whisper": [
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": "18-multimodal/whisper",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Orchestra"
+  }
+ ],
+ "worktree-guardian": [
+  {
+   "repo": "https://github.com/obra/superpowers",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/full_procedure_repair_2026_10_03/publisher"
+  }
+ ],
+ "write-swift": [
+  {
+   "repo": "https://github.com/emilkowalski/skills",
+   "sub": "skills/write-swift",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": "skills/write-swift",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/native_deployment/current_source"
+  },
+  {
+   "repo": "https://github.com/HengYangDS/personal-agent-skills",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution_source"
+  }
+ ],
+ "writing-clearly-and-concisely": [
+  {
+   "repo": "obra/the-elements-of-style",
+   "sub": "skills/writing-clearly-and-concisely",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ],
+ "writing-plans": [
+  {
+   "repo": "obra/superpowers",
+   "sub": "skills/writing-plans",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "obra/superpowers",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/LICENSE.Superpowers"
+  }
+ ],
+ "xurl": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/social-media/xurl",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/social-media/xurl",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/LICENSE.Hermes"
+  }
+ ],
+ "youtube-content": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/media/youtube-content",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "skills/media/youtube-content",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/distribution"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": null,
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/notices/Hermes"
+  }
+ ],
+ "yuanbao": [
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/yuanbao",
+   "commit": null,
+   "tag": null,
+   "date": "20261103",
+   "path": "/native_complete_notice_route_20261103/primary_publisher"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "sub": "optional-skills/yuanbao",
+   "commit": null,
+   "tag": null,
+   "date": "0",
+   "path": "/publisher"
+  }
+ ]
+}

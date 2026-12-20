@@ -1,0 +1,398 @@
+[
+ {
+  "name": "accessibility-audit",
+  "repo": "mohitagw15856/pm-claude-skills",
+  "pkg": "plugins/pm-design/skills/accessibility-audit",
+  "commit": "2335f59c5cd370cafd928b0e91015338a6ec18c6",
+  "only_local": [
+   "LICENSE"
+  ],
+  "only_upstream": [],
+  "differ": [
+   "SKILL.md"
+  ],
+  "nlocal": 2,
+  "nup": 1
+ },
+ {
+  "name": "agent-reach",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "arxiv",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "ci-fixer",
+  "repo": "warpdotdev/common-skills",
+  "pkg": ".agents/skills/diagnose-ci-failures",
+  "commit": "69b4753651ab7fab518c82be087b9f1d5b966631",
+  "only_local": [
+   "LICENSE",
+   "agents/openai.yaml"
+  ],
+  "only_upstream": [],
+  "differ": [
+   "SKILL.md"
+  ],
+  "nlocal": 3,
+  "nup": 1
+ },
+ {
+  "name": "comfyui",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "cua-driver",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "data-lineage",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "diagram-design",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "email-inbox-triage",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "godmode",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "grill-me",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "hermes-agent",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "hermes-agent-skill-authoring",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "hindsight-coding-agent",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "hindsight-coding-agent-setup",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "improve-skill",
+  "err": "no-upstream",
+  "repo": "openai/plugins",
+  "pkg": null,
+  "commit": "1dc195897af4161d039b80d8471ec0a10c9bbc89"
+ },
+ {
+  "name": "llm-wiki",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "meeting-action-items",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "memory-curator",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "migrate-to-codex",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "nightly-runner",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "onboarding-map",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "open-code-review",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "open-code-review-delegate",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "p5js",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "planning-with-files",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "ponytail-review",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "pr-narrator",
+  "repo": "warpdotdev/common-skills",
+  "pkg": ".agents/skills/write-pr-description",
+  "commit": "69b4753651ab7fab518c82be087b9f1d5b966631",
+  "only_local": [
+   "LICENSE",
+   "agents/openai.yaml"
+  ],
+  "only_upstream": [],
+  "differ": [
+   "SKILL.md"
+  ],
+  "nlocal": 6,
+  "nup": 4
+ },
+ {
+  "name": "pretext",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "prompt-harness",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "prompt-red-team",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "python-debugpy",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "quant-data-lineage",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "reddit-reading",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "release-notes",
+  "repo": "phuryn/pm-skills",
+  "pkg": "pm-execution/skills/release-notes",
+  "commit": "18468a95b427e70e258b51389796367c6f684e7d",
+  "only_local": [
+   "LICENSE",
+   "agents/openai.yaml"
+  ],
+  "only_upstream": [],
+  "differ": [
+   "SKILL.md"
+  ],
+  "nlocal": 3,
+  "nup": 1
+ },
+ {
+  "name": "remotion-best-practices",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "repo-cartographer",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "review-animations",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "risk-register",
+  "repo": "mohitagw15856/pm-claude-skills",
+  "pkg": "plugins/pm-operations/skills/risk-register",
+  "commit": "2335f59c5cd370cafd928b0e91015338a6ec18c6",
+  "only_local": [
+   "LICENSE"
+  ],
+  "only_upstream": [],
+  "differ": [
+   "SKILL.md"
+  ],
+  "nlocal": 2,
+  "nup": 1
+ },
+ {
+  "name": "router-benchmark-curator",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "rss-feeds",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "screenshot-qa",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "security-threat-model",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "spec-aligner",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "teams-meeting-pipeline",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "test-pilot",
+  "repo": "phuryn/pm-skills",
+  "pkg": "pm-execution/skills/test-scenarios",
+  "commit": "18468a95b427e70e258b51389796367c6f684e7d",
+  "only_local": [
+   "LICENSE",
+   "agents/openai.yaml",
+   "references/test-scenarios.md"
+  ],
+  "only_upstream": [],
+  "differ": [
+   "SKILL.md"
+  ],
+  "nlocal": 4,
+  "nup": 1
+ },
+ {
+  "name": "ui-ux-pro-max",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "weekly-review-planning",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ },
+ {
+  "name": "youtube-content",
+  "err": "no-upstream",
+  "repo": null,
+  "pkg": null,
+  "commit": null
+ }
+]

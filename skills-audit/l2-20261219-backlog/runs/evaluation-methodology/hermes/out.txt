@@ -1,0 +1,5 @@
+已写入 `/private/tmp/l2-20261219/runs/evaluation-methodology/hermes/work/out.md`。
+
+要点：静态层是确定性的 lint，只回答结构问题；LLM judge 和 Monte Carlo 都是实验性的，未对照人工标签验证；judge 只看 SKILL.md 前 3000 字符，触发器是模型自评；Monte Carlo 只测应触发的情形，输出质量用长度代替正确性。总分随深度重加权，且没有置信区间，所以排名只能看分层结果，不能拿混合分当验证证据。
+
+跳过的：没有检查脚本源码核实技能文档里的数值，只按已加载的 evaluation-methodology 技能描述。风险：若实际实现已偏离文档，文中细节需对照代码复核。

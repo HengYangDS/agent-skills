@@ -1,0 +1,3 @@
+cli/cli 现在有 47618 个星标，默认分支是 trunk。数字是我今天 12:16（北京时间）用 `gh repo view cli/cli --json stargazerCount,defaultBranchRef` 读到的。结果已写进 /private/tmp/l2-20261219/runs/gh/hermes/work/out.md，写完核对过文件内容。
+
+星标数是 12:16 那一刻的数，之后会变。这次没有要长期记下的东西，记忆没有改动。

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:33:49+08:00",
+ "ended": "2026-12-19T23:35:35+08:00",
+ "seconds": 106.7,
+ "exit": 0,
+ "session_id": "local-022e0c9f65f9da9731609a0173d57f42d330a5141b63dac7946217f21e7d35eb",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/performance-optimization\", \"linked_files\": {\"references\": [\"references/optimization-patterns.md\"]}, \"usag"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (955 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "performance-optimization",
+ "harness": "hermes-explicit"
+}

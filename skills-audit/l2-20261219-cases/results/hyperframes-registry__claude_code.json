@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:16:14+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(hyperframes-registry)",
+  "Skill(hyperframes-registry)",
+  "Bash: {\"command\": \"ls /Users/yheng/.claude/skills/ | head -50; echo ---; ls /Users/yheng/.claude/skills/hyperframes-registry/ /Users/yheng/.claude/skills/hyperframes-"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5790 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/add941008c198d808.output",
+ "package": "hyperframes-registry",
+ "harness": "claude_code"
+}

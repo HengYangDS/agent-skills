@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:27:07+08:00",
+ "ended": "2026-12-19T12:31:56+08:00",
+ "seconds": 289.3,
+ "exit": 0,
+ "session_id": "local-55132582d1bce9ee6f4df339827dd05d9277d1ea15eae30f4463f273d8b0dc96",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/supply-chain-risk-auditor\", \"linked_files\": {\"assets\": [\"assets/trail-of-bits-mark.svg\"], \"scripts\": [\"scr",
+  "assistant/None: 20261219 && uv run /Users/yheng/.hermes/skills/supply-chain-risk-auditor/scripts/collect.py /private/tmp/l2-20261219/runs/supply-chain-risk-auditor/herme"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (8412 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "supply-chain-risk-auditor",
+ "harness": "hermes"
+}

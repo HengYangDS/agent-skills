@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:35:34+08:00",
+ "ended": "2026-12-19T20:37:39+08:00",
+ "seconds": 124.8,
+ "exit": 0,
+ "session_id": "local-5a9965e24f822de81ef8774c2385181666268d25af637ceb75d887aeed4e9f82",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/refactor-plan\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "refactor-plan.md: ok (6144 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "refactor-plan",
+ "harness": "hermes-explicit"
+}

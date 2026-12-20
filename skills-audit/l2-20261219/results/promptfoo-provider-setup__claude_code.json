@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:08:36+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(promptfoo-provider-setup)",
+  "Skill(promptfoo-provider-setup)",
+  "Bash: {\"command\": \"cat /Users/yheng/.claude/skills/promptfoo-provider-setup/references/http-provider.md; echo ----; cat /Users/yheng/.claude/skills/promptfoo-provider"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "provider.yaml: ok (811 bytes)",
+  "out.md: ok (1410 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a19a4dc01697324e1.output",
+ "package": "promptfoo-provider-setup",
+ "harness": "claude_code"
+}

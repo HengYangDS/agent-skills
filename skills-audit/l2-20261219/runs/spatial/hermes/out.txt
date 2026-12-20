@@ -1,0 +1,7 @@
+最近的一对是 Paris 和 Versailles，相距 17.424 km。这个距离是 DuckDB 的 `ST_Distance_Spheroid` 按 WGS84 椭球算出来的，我实际跑过查询，数字取自它的输出。SQL 和结果都写进了 /private/tmp/l2-20261219/runs/spatial/hermes/work/out.md。
+
+places.csv 里有 4 个地点，两两组合共 6 对，我把 6 对都算了一遍做核对。排第二的是 London 和 Versailles，相距 341.478 km，所以第一名没有争议。
+
+这次没有需要长期记住的东西，记忆我没改。
+
+我没做的：没另找工具独立复算这个距离。风险：查询按 name 去重配对，如果有两个地点同名，那一对会被漏掉；这份数据里没有同名的。

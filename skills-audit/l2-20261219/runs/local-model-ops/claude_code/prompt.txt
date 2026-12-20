@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/local-model-ops/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Read-only: tell me which local models are installed with Ollama and which one currently occupies memory, and whether a better open model at the same size is worth considering. Do not pull or delete any model. Write the findings to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

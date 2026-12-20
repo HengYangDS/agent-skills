@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:25:27+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(remotion-to-hyperframes)",
+  "Skill(remotion-to-hyperframes)",
+  "Bash: {\"command\": \"ls /Users/yheng/.claude/skills/remotion-to-hyperframes/ /Users/yheng/.claude/skills/remotion-to-hyperframes/references/ /Users/yheng/.claude/skills"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2236 bytes)",
+  "out.md: ok (2236 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/ae4fb1043b28ecec3.output",
+ "package": "remotion-to-hyperframes",
+ "harness": "claude_code"
+}

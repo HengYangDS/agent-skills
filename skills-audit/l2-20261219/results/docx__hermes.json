@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T11:58:11+08:00",
+ "ended": "2026-12-19T12:00:51+08:00",
+ "seconds": 160.8,
+ "exit": 0,
+ "session_id": "local-bbf893f2c6ee89fca793783590e91c70f8f38d1b706c60365c124b11206878ad",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/docx-2\", \"linked_files\": {\"scripts\": [\"scripts/comment.py\", \"scripts/__init__.py\", \"scr"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "zip report.docx: ok (16 entries)"
+ ],
+ "verdict": "passed",
+ "package": "docx",
+ "harness": "hermes"
+}

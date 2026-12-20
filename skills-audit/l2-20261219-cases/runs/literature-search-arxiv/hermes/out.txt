@@ -1,0 +1,9 @@
+已写入 `/private/tmp/l2-20261219/runs/literature-search-arxiv/hermes/work/out.md`，收录 3 篇 RAG 评估方向的论文（arXiv 按相关度排序的前三）：
+
+1. RAGBench: Explainable Benchmark for Retrieval-Augmented Generation Systems—Friel 等，2024-06-25—https://arxiv.org/abs/2407.11005
+2. T²-RAGBench: Text-and-Table Benchmark for Evaluating Retrieval-Augmented Generation—Strich 等，2025-06-04—https://arxiv.org/abs/2506.12071
+3. Deepchecks: Evaluating Retrieval-Augmented Generation (RAG)—Gerner 等，2026-05-14—https://arxiv.org/abs/2605.14488
+
+按该 skill 要求，已在 `.licenses/literature_search_arxiv_LICENSE.txt` 记录了提示：请检查 arXiv API 使用条款（https://info.arxiv.org/help/api/index.html），并逐一核对所引论文的许可证。
+
+未做：未下载和通读全文，只依据标题和摘要筛选；未核实这些论文是否已被期刊/会议正式发表（以 arXiv 预印本为准）。Po​​nytail 备注：省略了 PDF 下载与全文核验，引用时请注意版本可能更新。

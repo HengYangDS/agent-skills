@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/screenshot-qa/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Review shot.png, a screenshot of a login screen, for visual problems: layout fit, clipping, overlap, contrast and clarity. Only report what is visible; do not infer hidden behavior. Write the findings to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

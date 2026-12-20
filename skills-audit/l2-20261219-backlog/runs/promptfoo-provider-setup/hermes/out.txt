@@ -1,0 +1,14 @@
+已完成，两个文件都在工作目录：
+
+- `provider.yaml`：Promptfoo 的 HTTP provider 配置，请求 `POST http://127.0.0.1:8099/generate`，请求体为 `{"prompt": "{{prompt}}"}`；只接受 2xx 响应，要求返回的 `text` 必须是字符串，然后把 `text` 作为输出。`maxRetries: 0` 让服务没启动时几秒内就报错，而不是卡在重试上。
+- `out.md`：运行说明和冒烟测试命令。
+
+冒烟测试命令：
+
+```bash
+promptfoo eval -c provider.yaml --no-cache --no-share -o out.json
+```
+
+验证情况：在本机临时起了一个 8099 端口的模拟服务，`promptfoo validate config` 通过，`promptfoo eval` 退出码 0、1 passed；把服务停掉后 2.4 秒内报错退出，退出码 100。临时服务和测试产物已删掉。
+
+没验证真实 API 的返回内容是否总带 `text` 字符串；如果实际响应结构不同，需要改 `transformResponse`。

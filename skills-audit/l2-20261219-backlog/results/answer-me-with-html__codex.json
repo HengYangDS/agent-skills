@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:18:29+08:00",
+ "ended": "2026-12-19T19:23:12+08:00",
+ "seconds": 283.2,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "ply_patch; rtk read /Users/yheng/.codex/skills/answer-me-with-html/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "ply_patch; rtk read /Users/yheng/.codex/skills/answer-me-with-html/SKILL.md'\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/answer-me-with-h",
+  "h -lc \\\"test -f \\\\\\\"/Users/yheng/.codex/skills/answer-me-with-html/scripts/am.mjs\\\\\\\" && node --version; nice -n 10 tool-survey 'one-page visual HT"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob *.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "answer-me-with-html",
+ "harness": "codex"
+}

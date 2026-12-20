@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-20T12:27:34+08:00",
+ "ended": "2026-12-20T12:34:13+08:00",
+ "seconds": 399.3,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "page in ./AGENTS.md /Users/yheng/.codex/skills/hyperframes-cli/SKILL.md; do if test -f \\\\\\\"\\\"'$page\\\"; then cat \\\"$page\\\"; else printf '\\\"'Not ",
+  "page in ./AGENTS.md /Users/yheng/.codex/skills/hyperframes-cli/SKILL.md; do if test -f \\\\\\\"\\\"'$page\\\"; then cat \\\"$page\\\"; else printf '\\\"'Not ",
+  " \"/bin/zsh -lc 'rtk read \\\"$HOME/.codex/skills/hyperframes-cli/references/lint-validate-inspect.md\\\"; rtk read \\\"$HOME/.codex/skills/hyperframe"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2765 bytes)",
+  "files **/q4-card/**: 7"
+ ],
+ "verdict": "passed",
+ "package": "hyperframes-cli",
+ "harness": "codex"
+}

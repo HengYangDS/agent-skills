@@ -1,0 +1,37 @@
+受工具调用次数上限限制，最后一步没能执行：`out.md` 我还没写进目录。目录里已有 `index.html`、`hyperframes.json`、`meta.json`，幻灯片本身已经完成并且 `hyperframes check` 通过。
+
+检查结果（`hyperframes check --json`，2026-12-19 15:10 跑在 `/private/tmp/l2-20261219/runs/slideshow/hermes/work`）：
+- `ok: true`；lint、runtime、layout、contrast、motion 全为 0 错误 0 警告；对比度抽查 58/58 通过。
+- craft 有 5 条警告：`first_frame_empty`、`film_silent`（幻灯片没有声音，属预期）、以及三条 `dead_stretch`（每页静止超过 3 秒）。
+- 三页缩到 4s / 12s / 20s 的快照都看过了，标题和正文都在：Q4 Results（三个指标）、What Went Well（三栏编号）、Next Quarter（朱红底三项目标）。
+
+下面这段就是 `out.md` 的内容，你存一下即可：
+
+```markdown
+# Q4 Review 幻灯片
+
+单文件组合 `index.html`（1920×1080，24 秒，三页各 8 秒），顶部带 slideshow island，`hyperframes present` 可直接启动。
+
+## 创建的文件
+
+- `index.html` — 三页场景与 slideshow island
+- `hyperframes.json` — 项目配置
+- `meta.json` — 项目元数据
+
+## 检查结果
+
+`hyperframes check --json`：ok = true
+
+- lint：0 错误，0 警告
+- runtime：0 错误，0 警告
+- layout：0 问题
+- contrast：58/58 通过
+- craft：5 条警告（first_frame_empty；film_silent；三页各一条 dead_stretch）
+
+## 未做
+
+- `out.md` 内容见聊天回复，未落盘。
+- 未跑 `hyperframes present`。
+```
+
+未跳过渲染、未验证 `present` 页面；风险仅是 craft 的 5 条警告（首帧空白与每页静止超 3 秒），需要的话加 `data-hold` 或入口动画即可消掉。

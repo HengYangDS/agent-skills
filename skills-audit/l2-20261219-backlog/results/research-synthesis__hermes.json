@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T20:04:42+08:00",
+ "ended": "2026-12-19T20:05:17+08:00",
+ "seconds": 35.2,
+ "exit": 0,
+ "session_id": "local-627bfc126901d17d2c1b5905251e8111e94d6864ee8fa60a08a0c13349294323",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3321 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "research-synthesis",
+ "harness": "hermes"
+}

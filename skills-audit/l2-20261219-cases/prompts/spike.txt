@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/spike/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Spike this before we commit: can a single-threaded Python script parse a 200,000-row CSV (about 8 MB) with the stdlib csv module in under 1 second on this machine? Build the smallest runnable test, run it, and record the question, what you built, the measurement and the verdict VALIDATED / PARTIAL / INVALIDATED in spikes/001-csv-speed/README.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T12:04:44+08:00",
+ "ended": "2026-12-19T12:29:44+08:00",
+ "seconds": 1500.0,
+ "exit": "timeout",
+ "session_id": "local-021cf3029bc0c3584ed4c620598a3c49e1a9feb844b905fd4febff4fde2f3980",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/hermes-local-maintenance\", \"linked_files\": {\"references\": [\"references/computer-use-notes.md\", \"reference",
+  "tool/skill_view: {\"success\": true, \"name\": \"hermes-local-maintenance\", \"file\": \"references/local-maintenance.md\", \"content\": \"# Local Install Mainten"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: missing"
+ ],
+ "verdict": "failed",
+ "package": "hermes-local-maintenance",
+ "harness": "hermes",
+ "rebound": "2026-12-19T12:32:55+08:00"
+}

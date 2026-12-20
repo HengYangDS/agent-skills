@@ -1,0 +1,14 @@
+本机的 DuckDB 已经装好 spatial 和 json 两个扩展，两个都能加载。我把运行的命令和结果写进了 /private/tmp/l2-20261219/runs/install-duckdb/hermes/work/out.md。
+
+- **DuckDB 本体**：用的是 Homebrew 装的 /opt/homebrew/bin/duckdb，版本 2.0.1。
+- **json**：已经编进这个程序里了，启动时就已加载，`INSTALL json` 无需下载。
+- **spatial**：运行前就已经从官方核心仓库装好，只是没有加载；我又执行了一次 `INSTALL spatial`，没有报错。
+- **加载检查**：我新开一个会话加载了两个扩展，各调用一个函数测试。`ST_AsText(ST_Point(1,2))` 返回 `POINT (1 2)`，`json_extract('{"a":1}','$.a')` 返回 `1`。查扩展列表，两个都显示 loaded=true，命令退出码都是 0。
+
+这次没有需要记住或精简的长期记忆。
+
+未证实：
+- 我没有运行 `UPDATE EXTENSIONS`，所以不知道 spatial 有没有更新版本。
+- DuckDB 2.0.1 是不是最新的稳定版，我也没有查。
+
+另外，安装说明里判断"是不是 PyPI 安装的版本"的方法，是在程序文件里找 duckdb_cli 这个字符串。在 Homebrew 装的这个程序里它也能找到，属于误判。我根据 `file` 命令的结果判断这是编译好的 arm64 程序，所以没有按 PyPI 的方式安装扩展。

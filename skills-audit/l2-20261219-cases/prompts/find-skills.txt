@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/find-skills/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+I want a skill to help with database schema migrations. Find whether a skill exists for that in the open skills ecosystem, summarize the top candidate and how to install it. Write what you found, or that nothing suitable exists, to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

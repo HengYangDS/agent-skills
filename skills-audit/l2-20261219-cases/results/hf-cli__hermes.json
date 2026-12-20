@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T23:19:36+08:00",
+ "ended": "2026-12-19T23:20:05+08:00",
+ "seconds": 29.9,
+ "exit": 0,
+ "session_id": "local-519663c8938ecef83eeff134a83b64f17701769e70494bc23fd4b8a2e9a54cee",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (421 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "hf-cli",
+ "harness": "hermes"
+}

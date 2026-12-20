@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:45:11+08:00",
+ "ended": "2026-12-19T23:46:16+08:00",
+ "seconds": 64.9,
+ "exit": 0,
+ "session_id": "local-615cfa796b42d00849dfa295260d3358e37a4998d4a17a900163bb4e984e9a68",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/technical-writing\", \"linked_files\": {\"references\": [\"references/truth.md\", \"references/style.md\"]}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "README.md: ok (1609 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "technical-writing",
+ "harness": "hermes"
+}

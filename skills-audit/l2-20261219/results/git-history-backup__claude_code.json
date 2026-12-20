@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:01:41+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(git-history-backup)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4150 bytes)",
+  "glob backups/*.bundle: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/aac4bdb0ce6222c7e.output",
+ "package": "git-history-backup",
+ "harness": "claude_code"
+}

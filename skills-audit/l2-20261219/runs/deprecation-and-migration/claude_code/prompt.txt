@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/deprecation-and-migration/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+We want to replace our hand-rolled YAML config loader (config_loader.py) with pydantic-settings across a codebase with 40 call sites. Write a migration plan to out.md: phases, how old and new coexist, cutover, rollback, and the condition for removing the old loader.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

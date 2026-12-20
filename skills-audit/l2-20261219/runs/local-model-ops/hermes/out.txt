@@ -1,0 +1,13 @@
+结论：本机 Ollama 装了 5 个模型，现在占内存的只有 qwen3.8:27b-q4_K_M，约 15.78 GB，全部在 GPU 上，上下文 32K。和它同规模的开放模型里，没有哪个有独立评测证明更强，我建议不换。结果已写到 /private/tmp/l2-20261219/runs/local-model-ops/hermes/work/out.md。
+
+- 已装的 5 个模型（12:30 读 ollama list）：qwen4:35b-a3b-q4_K_M（36 GB）、qwen3.8:27b-q4_K_M（17 GB）、qwen3.8:27b-mlx（18 GB）、qwen3-embedding:8b（4.7 GB）、qwen3-embedding:0.6b（639 MB）。
+- 谁让它留在内存里（12:30 查 11434 端口的连接）：唯一连着的客户端是 Hindsight 后台服务。它的 launchd 配置里，三个 LLM 设置都指向 qwen3.8:27b-q4_K_M，每次调用都会续上 keep_alive，所以它一直有调用时，这个模型就一直在内存里。Hermes 用的是另一份 MLX 版。两份 27B 各有用处，不算重复。
+- 同规模候选的独立评测：Artificial Analysis 智能指数（12 月快照）里，现用模型 20.1 分，Gemma 4 31B 只有 4.4 分。Inkling 2 Mini 和 Muse Glimmer 30B 我没找到独立分数，Muse Glimmer 你之前已经退役了。Noema-1.5 和 Atlantic 27B 1.0 都是在 Qwen3.8-27B 上微调的，分数全是厂商自己报的。
+- 唯一有独立证据比现用强的是已经装好的 qwen4:35b-a3b，24.7 分。但它下载 36.98 GB，约是现用的 2.1 倍（36.98 ÷ 17.74），不算同档。要不要让 Hindsight 改用它，得改 Hindsight 的配置，需要你点头，我这次没动。
+- 顺带发现两件事，都没有处理：Ollama 服务端是 0.40.22，客户端是 0.40.24，我判断很可能是升级后服务端没重启；swap 已用约 95%（18,497 / 19,456 MB），不过内存压力等级是 1，属于正常。
+
+我的记忆这次没有需要改的内容。
+
+未证实：
+- qwen4:35b-a3b 在本机实际常驻多少内存、解码多快，没测，因为只读不能加载它。
+- AA 的分数我是从两个转载站读的，两处一致，但没有打开 artificialanalysis.ai 原页核对。

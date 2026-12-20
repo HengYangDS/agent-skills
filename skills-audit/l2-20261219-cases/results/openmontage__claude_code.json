@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:16:14+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(openmontage)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (40628 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a6f4bf6a999545911.output",
+ "package": "openmontage",
+ "harness": "claude_code"
+}

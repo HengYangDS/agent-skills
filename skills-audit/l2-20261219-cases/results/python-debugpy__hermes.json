@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-19T23:33:26+08:00",
+ "ended": "2026-12-19T23:34:10+08:00",
+ "seconds": 45.0,
+ "exit": 0,
+ "session_id": "local-01b4a2ea2829e96d35030a74669de31f144f5c81145e228ae6da800451d34cde",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "script.py: ok (174 bytes)",
+  "out.md: ok (1091 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "python-debugpy",
+ "harness": "hermes"
+}

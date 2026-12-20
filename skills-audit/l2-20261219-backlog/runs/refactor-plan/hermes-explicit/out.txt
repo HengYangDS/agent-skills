@@ -1,0 +1,11 @@
+计划已写入 `/private/tmp/l2-20261219/runs/refactor-plan/hermes-explicit/work/refactor-plan.md`，未改动任何源码。
+
+**结论**：分四个阶段：先把现有行为写成测试（含零折扣、舍入、空清单）；再新建 `shop/pricing.py` 承接 `TAX_RATE`、`line_total` 和折扣计算；然后把 `main` 移到 `shop/cli.py`，并保留 `order_total` 的导入路径；最后清理并全量验证。
+
+两点需要注意：
+- 这个目录不是 git 仓库，所以在动手实施前要先做一次目录备份，用于回滚；这里也没有打包配置，`pytest` 必须带 `PYTHONPATH=.` 才能导入 `shop`（已实测）。
+- 移动折扣计算时必须保持原来的浮点运算顺序，否则处于舍入边界的结果会变化。
+
+已按 skill 要求停在计划阶段：现在要开始 Phase 1 吗？
+
+未检查：没有任何外部调用方，只看到了 `tests/test_orders.py` 一个消费者；`main` 是否被仓库外代码导入未经证实。

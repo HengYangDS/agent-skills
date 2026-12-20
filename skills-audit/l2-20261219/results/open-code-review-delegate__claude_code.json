@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:04:40+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(open-code-review-delegate)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1849 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a793be13c77d75a68.output",
+ "package": "open-code-review-delegate",
+ "harness": "claude_code"
+}

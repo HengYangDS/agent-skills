@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T19:32:35+08:00",
+ "ended": "2026-12-19T19:36:47+08:00",
+ "seconds": 251.8,
+ "exit": 0,
+ "session_id": "local-efebcecd1f1ea826d475d0b68371a7cfc51ac899c7276329d3ef2ceff24bcfd7",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (13444 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "data-lineage",
+ "harness": "hermes"
+}

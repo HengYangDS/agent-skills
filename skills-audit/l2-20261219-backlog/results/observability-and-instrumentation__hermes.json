@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-19T19:56:30+08:00",
+ "ended": "2026-12-19T20:00:06+08:00",
+ "seconds": 215.9,
+ "exit": 0,
+ "session_id": "local-977a18c3124408e487ab28cbd622d8f4804d22c2f9759bedc6133316318bc0d8",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "handler.py: ok (4642 bytes)",
+  "out.md: ok (2579 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "observability-and-instrumentation",
+ "harness": "hermes"
+}

@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-20T00:08:20+08:00",
+ "ended": "2026-12-20T00:30:45+08:00",
+ "seconds": 1345.3,
+ "exit": 2,
+ "session_id": "local-42f4329df4262996b566c04d73dd5e4337d1e46fb87a8efac9a8e619def05574",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/slideshow\", \"linked_files\": {\"references\": [\"references/standalone-harness.md\"]}, \"usage_h",
+  "tool/skill_view: {\"success\": true, \"name\": \"slideshow\", \"file\": \"references/standalone-harness.md\", \"content\": \"# Standalone HyperFram",
+  "tool/execute_code: vTbqnBC_iCR77-EMWdNLqHE4I | hyperframes/skills/slideshow/SKILL.md at main · heygen-com/hyperframes · GitHub\\n    Write HTML. Render video"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: missing",
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "failed",
+ "package": "slideshow",
+ "harness": "hermes"
+}

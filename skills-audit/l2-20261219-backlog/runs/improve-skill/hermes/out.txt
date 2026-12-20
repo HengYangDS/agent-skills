@@ -1,0 +1,9 @@
+诊断和修改后的 description 已写入 out.md，weekly-report/SKILL.md 的 frontmatter 也同步改了 description。
+
+核心问题：原 description「Helps with reports.」既没写何时触发，也没写用户实际会说的词（weekly report / weekly status update / week summary），模型无从在相近的 Skill 中选中它。
+
+新 description：`Use when asked for a weekly report, weekly status update, or week summary. Collects the week's numbers and writes the summary.`
+
+未做：没有实际跑触发率的 A/B 验证（环境里没有评测器）；未改 SKILL.md 正文，只动了 description。
+
+风险：description 长度约 128 字符，超过 skill_manage 建议的 60 字符上限，若你的索引对长度有硬限制需再压缩。

@@ -1,0 +1,8 @@
+已完成，两个文件都在工作目录里：
+
+- `/private/tmp/l2-20261219/runs/animate/hermes/work/toast.html`：点击 Save 后，Toast「Saved」从底部上滑 16px 并淡入，3 秒后向下滑出并淡出；支持 `prefers-reduced-motion`，此时只保留淡入淡出。
+- `/private/tmp/l2-20261219/runs/animate/hermes/work/out.md`：每条曲线和时长各一行理由。
+
+动效选型：入场 220ms `cubic-bezier(0.22, 1, 0.36, 1)`（快起缓停），出场 180ms `cubic-bezier(0.4, 0, 1, 1)`（加速离开，比入场更短）。
+
+已在无头浏览器实测：点击后透明度到 1、位移归零，约 3.2 秒后元素隐藏。未测试真实屏幕上的手感和其他浏览器；重复点击会重置 3 秒计时而不重播入场。

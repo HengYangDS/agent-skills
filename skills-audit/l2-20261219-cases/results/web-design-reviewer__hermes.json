@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:10:12+08:00",
+ "ended": "2026-12-19T20:15:45+08:00",
+ "seconds": 332.6,
+ "exit": 0,
+ "session_id": "local-5a033c3c08b47b7c78473590ed7354aff658a74d48166dfc32d64e8688f27415",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/web-design-reviewer\", \"linked_files\": {\"references\": [\"references/visual-checklist.md\", \"references/",
+  "tool/skill_view: {\"success\": true, \"name\": \"web-design-reviewer\", \"file\": \"references/visual-checklist.md\", \"content\": \"# Visual Inspection Chec"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (12468 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "web-design-reviewer",
+ "harness": "hermes"
+}

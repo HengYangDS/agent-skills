@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-20T00:06:08+08:00",
+ "ended": "2026-12-20T00:07:40+08:00",
+ "seconds": 91.9,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/xurl/SKILL.md; command -v xurl; /bin/ls -ld . ./out.md ./AGENTS.md; if [ -f ./AGENTS.",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/xurl/SKILL.md; command -v xurl; /bin/ls -ld . ./out.md ./AGENTS.md; if [ -f ./AGENTS."
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (362 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "xurl",
+ "harness": "codex"
+}

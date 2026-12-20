@@ -1,0 +1,270 @@
+name	kind	stype	ref	deployed	lineage	publisher	proven	bytestatus	bytrepo
+accessibility-audit	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		False	full_head	HengYangDS/personal-agent-skills
+agent-handoff-packet	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	EveryInc/compound-engineering-plugin	False	full_head	HengYangDS/personal-agent-skills
+agent-reach	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	4	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+agent-swarm	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	ruvnet/ruflo	False	full_head	HengYangDS/personal-agent-skills
+agent-workstation-status	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		False	full_head	HengYangDS/personal-agent-skills
+ai-sdk	pkg	git	https://github.com/vercel/ai.git	1	yes	vercel/ai	None	full_head	HengYangDS/personal-agent-skills
+analysis-memo-writer	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	imtiazrayhan/agentscamp-library	False	full_head	HengYangDS/personal-agent-skills
+animate	pkg	git	https://github.com/emilkowalski/skills.git	4	yes	emilkowalski/skills	None	none	
+animate-expo	pkg	git	https://github.com/emilkowalski/skills.git	4	yes	emilkowalski/skills	None	none	
+animation-vocabulary	pkg	git	https://github.com/emilkowalski/skills.git	2	yes	emilkowalski/skills	None	none	
+answer-me-with-html	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	QingYunA/answer-me-with-html	True	full_head	HengYangDS/personal-agent-skills
+api-and-interface-design	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+api-contract-tester	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		None	full_head	HengYangDS/personal-agent-skills
+api-stitcher	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	davila7/claude-code-templates	False	full_head	HengYangDS/personal-agent-skills
+apple-design	pkg	git	https://github.com/emilkowalski/skills.git	2	yes	emilkowalski/skills	None	none	
+apple-notes	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+apple-reminders	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+archify	pkg	skillssh	tt-a1i/archify/archify	3	yes	tt-a1i/archify	True	partial	HengYangDS/personal-agent-skills
+archify-pr	pkg	skillssh	tt-a1i/archify/archify-pr	3	no		None	partial	openai/skills
+archify-review	pkg	skillssh	tt-a1i/archify/archify-review	3	no		None	none	
+architecture-diagram	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+arxiv	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	nousresearch/hermes-agent
+ascii-art	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+ascii-video	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+ask-sonner	pkg	git	https://github.com/emilkowalski/skills.git	2	yes	emilkowalski/skills	None	none	
+audiocraft-audio-generation	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	Orchestra-Research/AI-Research-SKILLs	None	partial	HengYangDS/personal-agent-skills
+automation-governance	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		False	full_head	HengYangDS/personal-agent-skills
+axolotl	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	Orchestra-Research/AI-Research-SKILLs	None	full_head	HengYangDS/personal-agent-skills
+baoyu-infographic	pkg	git	https://github.com/JimLiu/baoyu-skills.git	0	yes	JimLiu/baoyu-skills	None	partial	HengYangDS/personal-agent-skills
+birdview	pkg	git	https://github.com/HengYangDS/personal-agent-skills	3	yes	Qiuner/birdview	None	full_head	HengYangDS/personal-agent-skills
+blocked-page-recovery	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+blogwatcher	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+box	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+browser-testing-with-devtools	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+canvas-design	pkg	git	https://github.com/anthropics/skills/tree/main/skills/canvas-design	2	yes	anthropics/skills	None	full_head	anthropics/skills
+capability-admission	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		False	full_head	HengYangDS/personal-agent-skills
+changelog-miner	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		False	full_head	HengYangDS/personal-agent-skills
+ci-cd-and-automation	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+ci-fixer	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		False	full_head	HengYangDS/personal-agent-skills
+claude-code	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+claude-design	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+cli-anything	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+cli-creator	pkg	git	https://github.com/openai/skills.git	1	yes	openai/skills	None	full_head	openai/skills
+cli-hub-meta-skill	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+clip	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	HengYangDS/personal-agent-skills	None	partial	HengYangDS/personal-agent-skills
+code-review	pkg	git	https://github.com/getsentry/skills.git	3	yes	getsentry/skills	False	full_head	HengYangDS/personal-agent-skills
+code-review-and-quality	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+code-simplification	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+codebase-design	pkg	git	https://github.com/mattpocock/skills.git	4	yes	mattpocock/skills	None	full_head	mattpocock/skills
+codebase-inspection	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+codex	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+codex-thread-messaging	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	HengYangDS/personal-agent-skills	False	full_head	HengYangDS/personal-agent-skills
+comfyui	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+competitor-news-monitor	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+computer-use	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+config-doctor	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	aj-geddes/useful-ai-prompts	False	full_head	HengYangDS/personal-agent-skills
+constraint-driven-development	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+context-engineering	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+context-pack	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	nimrodfisher/data-analytics-skills	False	full_head	HengYangDS/personal-agent-skills
+convergence-engine	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	ekson73/multi-agent-os	False	full_head	HengYangDS/personal-agent-skills
+cua-driver	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	trycua/cua	None	full_head	HengYangDS/personal-agent-skills
+data-cleaner	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	inbharatai/claude-skills	True	full_head	HengYangDS/personal-agent-skills
+data-department-work	pkg	git	https://github.com/HengYangDS/data-department-work-guidelines/tree/v11.0.0/.agents/skills/data-department-work	0	no		None	none	
+data-lineage	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	j4flmao/agent-skills	False	full_head	HengYangDS/personal-agent-skills
+debugging-and-error-recovery	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+decision-log	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		None	full_head	HengYangDS/personal-agent-skills
+define-goal	pkg	git	https://github.com/openai/skills.git	1	yes	openai/skills	None	full_head	openai/skills
+dependency-guard	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		False	full_head	HengYangDS/personal-agent-skills
+deprecation-and-migration	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+design-md	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+design-sync	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	github/awesome-copilot	False	full_head	HengYangDS/personal-agent-skills
+diagram-design	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		None	full_head	HengYangDS/personal-agent-skills
+docs-whisperer	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		False	full_head	HengYangDS/personal-agent-skills
+document-to-action-items	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+documentation-and-adrs	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+docx	pkg	?	?	0	yes	NousResearch/hermes-agent	None	partial	nousresearch/hermes-agent
+dogfood	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+domain-modeling	pkg	git	https://github.com/mattpocock/skills.git	4	yes	mattpocock/skills	None	full_head	mattpocock/skills
+doubt-driven-development	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+dspy	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	Orchestra-Research/AI-Research-SKILLs	None	partial	HengYangDS/personal-agent-skills
+email-inbox-triage	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+emil-design-eng	pkg	git	https://github.com/emilkowalski/skills.git	2	yes	emilkowalski/skills	None	none	
+evaluating-llms-harness	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+evidence-auditor	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	obra/superpowers	False	full_head	HengYangDS/personal-agent-skills
+excalidraw	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+find-animation-opportunities	pkg	git	https://github.com/emilkowalski/skills.git	4	yes	emilkowalski/skills	None	none	
+find-skills	pkg	git	https://github.com/vercel-labs/skills.git	4	yes	vercel-labs/skills	None	full_anywhere_not_same_layout	HengYangDS/personal-agent-skills
+findmy	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+fine-tuning-with-trl	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+fireworks-tech-graph	pkg	git	https://github.com/yizhiyanhua-ai/fireworks-tech-graph/tree/v1.2.0/skills/fireworks-tech-graph	2	yes	yizhiyanhua-ai/fireworks-tech-graph	True	none	
+framework-designer	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	majiayu000/claude-skill-registry-data	False	full_head	HengYangDS/personal-agent-skills
+frontend-ui-engineering	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+gguf-quantization	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	HengYangDS/personal-agent-skills	None	partial	HengYangDS/personal-agent-skills
+gh-address-comments	pkg	git	https://github.com/openai/skills.git	2	yes	openai/skills	None	partial	openai/skills
+gif-search	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+git-workflow-and-versioning	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+github	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+godmode	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+google-workspace	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+gpt-image-2-style-library	pkg	git	https://github.com/freestylefly/awesome-gpt-image-2.git	2	yes	freestylefly/awesome-gpt-image-2	None	full_head	freestylefly/awesome-gpt-image-2
+grill-me	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		None	full_head	HengYangDS/personal-agent-skills
+grounded-citations	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+grpo-rl-training	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	HengYangDS/personal-agent-skills	None	partial	HengYangDS/personal-agent-skills
+guidance	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	Orchestra-Research/AI-Research-SKILLs	None	partial	HengYangDS/personal-agent-skills
+hallmark	pkg	git	https://github.com/Nutlope/hallmark	4	yes	Nutlope/hallmark	None	none	
+heartmula	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+hermes-agent	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+hermes-agent-skill-authoring	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+himalaya	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+hindsight-coding-agent	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	vectorize-io/hindsight	Full selected package file set and Git blob bytes match immutable publisher source; original intellectual authorship and all-agent task usefulness are not inferred.	full_head	HengYangDS/personal-agent-skills
+hindsight-coding-agent-setup	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		None	full_head	HengYangDS/personal-agent-skills
+huggingface-hub	pkg	?	?	0	yes	huggingface/skills	None	full_head	HengYangDS/personal-agent-skills
+humanizer	pkg	git	https://github.com/blader/humanizer.git	3	yes	blader/humanizer	None	partial	HengYangDS/personal-agent-skills
+humanizer-zh	pkg	git	https://github.com/op7418/Humanizer-zh.git	3	yes	op7418/Humanizer-zh	None	none	
+i-have-adhd	pkg	git	https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd	3	yes	ayghri/i-have-adhd	Full selected package file set and Git blob bytes match immutable publisher source; original intellectual authorship and all-agent task usefulness are not inferred.	partial	HengYangDS/personal-agent-skills
+idea-refine	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+ideation	pkg	?	?	0	yes	NousResearch/hermes-agent	True	full_head	HengYangDS/personal-agent-skills
+imessage	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+improve-animations	pkg	git	https://github.com/emilkowalski/skills.git	4	yes	emilkowalski/skills	None	none	
+improve-codebase-architecture	pkg	git	https://github.com/mattpocock/skills.git	2	yes	mattpocock/skills	None	full_head	mattpocock/skills
+improve-skill	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	openai/plugins	None	full_head	HengYangDS/personal-agent-skills
+incident-runbook	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		False	full_head	HengYangDS/personal-agent-skills
+incremental-implementation	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+inspecting-hermes-desktop-dom	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+internal-comms	pkg	git	https://github.com/anthropics/skills.git	1	yes	anthropics/skills	None	full_head	anthropics/skills
+interview-me	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_anywhere_not_same_layout	addyosmani/agent-skills
+issue-gardener	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		False	full_head	HengYangDS/personal-agent-skills
+jupyter-notebook	pkg	git	https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook	1	yes	openai/skills	None	full_head	openai/skills
+knowledge-base	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes		False	full_head	HengYangDS/personal-agent-skills
+knowledge-distillation-writer	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	JaimeParker/stable-jarvis	False	full_head	HengYangDS/personal-agent-skills
+llama-cpp	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+llm-wiki	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+local-provenance-index	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	e-eight/scicomp-skills	False	full_head	HengYangDS/personal-agent-skills
+manage-skills	pkg	git	https://github.com/xingkongliang/skills-manager/tree/v1.44.0/skills/manage-skills	3	yes	xingkongliang/skills-manager	None	none	
+managing-youtrack	pkg	git	https://github.com/forketyfork/agentic-skills.git	1	yes	forketyfork/agentic-skills	None	none	
+manim-video	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+manual-csv-lane	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	duckdb/duckdb-skills	False	full_head	HengYangDS/personal-agent-skills
+maps	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+market-data-contract-test	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	agiprolabs/claude-trading-skills	False	full_head	HengYangDS/personal-agent-skills
+marketplace-inventory-router	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	openai/codex	False	full_head	HengYangDS/personal-agent-skills
+mcp-builder	pkg	git	https://github.com/anthropics/skills/tree/main/skills/mcp-builder	1	yes	anthropics/skills	None	full_head	anthropics/skills
+mcporter	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+meeting-action-items	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+meeting-doc-writer	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	andreaswasita/copilot-cowork-dojo	False	full_head	HengYangDS/personal-agent-skills
+memory-curator	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	stark-ai-de/agent-skills	False	full_head	HengYangDS/personal-agent-skills
+merge-reconciler	pkg	?	?	0	yes	NousResearch/hermes-agent	True	full_head	HengYangDS/personal-agent-skills
+mermaid-design-review	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		False	full_head	HengYangDS/personal-agent-skills
+migrate-to-codex	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	openai/skills	None	full_head	HengYangDS/personal-agent-skills
+migration-buddy	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	alirezarezvani/claude-skills	False	full_head	HengYangDS/personal-agent-skills
+minecraft-modpack-server	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+mobile-native	pkg	git	https://github.com/emilkowalski/skills.git	2	yes	emilkowalski/skills	None	none	
+modal-serverless-gpu	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	Orchestra-Research/AI-Research-SKILLs	None	partial	HengYangDS/personal-agent-skills
+nano-pdf	pkg	import	/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf	1	yes	NousResearch/hermes-agent	True	full_head	HengYangDS/personal-agent-skills
+nightly-runner	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes		False	full_head	HengYangDS/personal-agent-skills
+node-inspect-debugger	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+notion-knowledge-capture	pkg	git	https://github.com/openai/skills/tree/main/skills/.curated/notion-knowledge-capture	0	yes		None	full_head	openai/skills
+notion-meeting-intelligence	pkg	git	https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence	0	yes		None	full_head	openai/skills
+notion-research-documentation	pkg	git	https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation	0	yes		None	full_head	openai/skills
+notion-spec-to-implementation	pkg	git	https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation	0	yes		None	full_head	openai/skills
+obliteratus	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+observability-and-instrumentation	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+observability-integrator	pkg	git	https://github.com/yalishevant/kotlin-backend-agent-skills.git	1	yes	yalishevant/kotlin-backend-agent-skills	None	none	
+obsidian	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+obsidian-cli	pkg	skillssh	obsidianmd/obsidian-skills/obsidian-cli	0	no		None	none	
+obsidian-markdown	pkg	skillssh	obsidianmd/obsidian-skills/obsidian-markdown	0	no		None	none	
+ocr-and-documents	pkg	?	?	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+omh-agent-ops-review	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	rlaope/oh-my-hermes	None	full_head	HengYangDS/personal-agent-skills
+omh-buzz	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	rlaope/oh-my-hermes	None	full_head	HengYangDS/personal-agent-skills
+omh-cancel	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	rlaope/oh-my-hermes	None	full_head	HengYangDS/personal-agent-skills
+omh-doctor	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	rlaope/oh-my-hermes	None	full_head	HengYangDS/personal-agent-skills
+omh-executor-runtime-readiness	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	rlaope/oh-my-hermes	None	full_head	HengYangDS/personal-agent-skills
+omh-gateway-intent-card	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	rlaope/oh-my-hermes	None	full_head	HengYangDS/personal-agent-skills
+omh-ops-observability-card	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	rlaope/oh-my-hermes	None	full_head	HengYangDS/personal-agent-skills
+omh-plan	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	rlaope/oh-my-hermes	None	full_head	HengYangDS/personal-agent-skills
+omh-routing	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	rlaope/oh-my-hermes	None	full_head	HengYangDS/personal-agent-skills
+omh-skill	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	rlaope/oh-my-hermes	None	full_head	HengYangDS/personal-agent-skills
+onboarding-map	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes		False	full_head	HengYangDS/personal-agent-skills
+open-code-review	pkg	git	https://github.com/HengYangDS/personal-agent-skills	3	yes	alibaba/open-code-review	Full selected package file set and Git blob bytes match immutable publisher source; original intellectual authorship and all-agent task usefulness are not inferred.	full_head	HengYangDS/personal-agent-skills
+open-code-review-delegate	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	alibaba/open-code-review	Full selected package file set and Git blob bytes match immutable publisher source; original intellectual authorship and all-agent task usefulness are not inferred.	full_head	HengYangDS/personal-agent-skills
+opencode	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+openhue	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+openmontage	pkg	local	/Users/yheng/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/agent-skill	4	yes	calesthio/OpenMontage	None	none	
+outlines	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	Orchestra-Research/AI-Research-SKILLs	None	partial	HengYangDS/personal-agent-skills
+owner-intent	pkg	local	/Users/yheng/projects/agentic-workstation-notes/intent-and-communication/skill	1	no		None	none	
+p5js	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+pdf	pkg	git	https://github.com/openai/skills.git	1	yes	openai/skills	None	full_head	openai/skills
+peft-fine-tuning	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	Orchestra-Research/AI-Research-SKILLs	None	partial	HengYangDS/personal-agent-skills
+performance-optimization	pkg	git	https://github.com/addyosmani/agent-skills.git	4	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+petdex	pkg	import	/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/petdex	1	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+pick-ui-library	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	emilkowalski/skills	None	full_head	HengYangDS/personal-agent-skills
+plan	pkg	import	/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/plan	1	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+planning-and-task-breakdown	pkg	git	https://github.com/addyosmani/agent-skills.git	4	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+planning-with-files	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	OthmanAdi/planning-with-files	None	full_head	HengYangDS/personal-agent-skills
+playwright	pkg	git	https://github.com/openai/skills.git	2	yes	openai/skills	None	full_head	openai/skills
+pokemon-player	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+polymarket	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+ponytail-review	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		None	full_head	HengYangDS/personal-agent-skills
+popular-web-designs	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+pptx-generator	pkg	git	https://github.com/MiniMax-AI/skills.git	1	yes	MiniMax-AI/skills	None	partial	HengYangDS/personal-agent-skills
+pr-narrator	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		False	full_head	HengYangDS/personal-agent-skills
+pretext	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	nousresearch/hermes-agent
+product-price-monitor	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+productivity-first-resource-governance	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		None	full_head	HengYangDS/personal-agent-skills
+prompt-harness	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	danielbodnar/agent-plugins	False	full_head	HengYangDS/personal-agent-skills
+prompt-red-team	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	promptfoo/promptfoo	False	full_head	HengYangDS/personal-agent-skills
+prototype	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	emilkowalski/skills	None	full_head	HengYangDS/personal-agent-skills
+public-market-data-ingestion	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	succ985/openclaw-akshare-skill	False	full_head	HengYangDS/personal-agent-skills
+python-debugpy	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+pytorch-fsdp	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+quant-data-lineage	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	e-eight/scicomp-skills	False	full_head	HengYangDS/personal-agent-skills
+quant-experiment-admission	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	Viprasol-Tech/trading-strategy-review	False	full_head	HengYangDS/personal-agent-skills
+quant-research-writer	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	wshobson/agents	False	full_head	HengYangDS/personal-agent-skills
+reddit-reading	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+refactor-lens	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	addyosmani/agent-skills	False	full_head	HengYangDS/personal-agent-skills
+release-notes	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		False	full_head	HengYangDS/personal-agent-skills
+remotion-best-practices	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+repo-cartographer	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	Henrique-All/skills	False	full_head	HengYangDS/personal-agent-skills
+research-paper-writing	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+research-synthesis-writer	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	YeDonS/codex-research-enhancement-pack	False	full_head	HengYangDS/personal-agent-skills
+reverse-engineer-anything	pkg	local	/opt/homebrew/lib/node_modules/rea-agents/skills/reverse-engineer-anything	2	no		None	none	
+review-animations	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		None	full_head	HengYangDS/personal-agent-skills
+review-router	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		None	full_head	HengYangDS/personal-agent-skills
+risk-aging-review	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		False	full_head	HengYangDS/personal-agent-skills
+risk-register	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		False	full_head	HengYangDS/personal-agent-skills
+router-benchmark-curator	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	daymade/claude-code-skills	False	full_head	HengYangDS/personal-agent-skills
+rss-feeds	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+screenshot	pkg	git	https://github.com/openai/skills/tree/main/skills/.curated/screenshot	1	yes	openai/skills	None	full_head	openai/skills
+screenshot-qa	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes	TerminalSkills/skills	False	full_head	HengYangDS/personal-agent-skills
+sdlc-review	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+security-and-hardening	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+security-best-practices	pkg	git	https://github.com/openai/skills.git	1	yes	openai/skills	None	full_head	openai/skills
+security-ownership-map	pkg	git	https://github.com/openai/skills.git	1	yes	openai/skills	None	full_head	openai/skills
+security-threat-model	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		None	full_head	HengYangDS/personal-agent-skills
+segment-anything-model	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	Orchestra-Research/AI-Research-SKILLs	None	partial	HengYangDS/personal-agent-skills
+serving-llms-vllm	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+session-librarian	pkg	import	/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/session-librarian	1	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+shared-resources	artifact	?	?	0	no		None	partial	HengYangDS/personal-agent-skills
+ship-checklist	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		True	full_head	HengYangDS/personal-agent-skills
+shipping-and-launch	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+show-me	pkg	git	https://github.com/humanlayer/skills.git	2	yes	humanlayer/skills	None	full_anywhere_not_same_layout	HengYangDS/personal-agent-skills
+simplify-code	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+sketch	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+skill-stack-doctor	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	xingkongliang/skills-manager	None	full_head	HengYangDS/personal-agent-skills
+songsee	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+songwriting-and-ai-music	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+source-driven-development	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+source-grounded-research	pkg	git	https://github.com/EgoistDeveloper/codex-skills-foundation.git	3	yes	EgoistDeveloper/codex-skills-foundation	True	full_head	HengYangDS/personal-agent-skills
+spec-aligner	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		None	full_head	HengYangDS/personal-agent-skills
+spec-driven-development	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+spike	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+stable-diffusion-image-generation	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	Orchestra-Research/AI-Research-SKILLs	None	partial	HengYangDS/personal-agent-skills
+teams-meeting-pipeline	pkg	git	https://github.com/NousResearch/hermes-agent.git	0	yes	NousResearch/hermes-agent	None	full_head	nousresearch/hermes-agent
+technical-writing-architect	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes		False	full_head	HengYangDS/personal-agent-skills
+terminal-sense	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes		False	full_head	HengYangDS/personal-agent-skills
+test-driven-development	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+test-pilot	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	2	yes		False	full_head	HengYangDS/personal-agent-skills
+theme-factory	pkg	git	https://github.com/anthropics/skills.git	1	yes	anthropics/skills	None	full_head	anthropics/skills
+ui-ux-pro-max	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	nextlevelbuilder/ui-ux-pro-max-skill	None	full_head	HengYangDS/personal-agent-skills
+unsloth	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	Orchestra-Research/AI-Research-SKILLs	None	full_head	HengYangDS/personal-agent-skills
+using-agent-skills	pkg	git	https://github.com/addyosmani/agent-skills.git	3	yes	addyosmani/agent-skills	None	full_head	HengYangDS/personal-agent-skills
+weekly-local-ops-sweep	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	1	yes	NousResearch/hermes-agent	False	full_head	HengYangDS/personal-agent-skills
+weekly-review-planning	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+whisper	pkg	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	0	yes	HengYangDS/personal-agent-skills	None	partial	HengYangDS/personal-agent-skills
+worktree-guardian	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	3	yes	obra/superpowers	False	partial	HengYangDS/personal-agent-skills
+write-swift	pkg	git	https://github.com/emilkowalski/skills.git	2	yes	emilkowalski/skills	None	none	
+writing-clearly-and-concisely	pkg	git	https://github.com/obra/the-elements-of-style/tree/main/skills/writing-clearly-and-concisely	3	yes	obra/the-elements-of-style	None	full_head	HengYangDS/personal-agent-skills
+xurl	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills
+youtube-content	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	HengYangDS/personal-agent-skills	None	full_head	HengYangDS/personal-agent-skills
+yuanbao	pkg	git	https://github.com/HengYangDS/personal-agent-skills.git	0	yes	NousResearch/hermes-agent	None	full_head	HengYangDS/personal-agent-skills

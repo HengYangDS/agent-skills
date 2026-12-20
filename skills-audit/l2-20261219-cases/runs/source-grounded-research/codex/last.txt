@@ -1,0 +1,7 @@
+**事实**：`sqlite3.Connection.autocommit` 自 **Python 3.12** 起引入，默认值为 `sqlite3.LEGACY_TRANSACTION_CONTROL`，而非 `False`。([docs.python.org](https://docs.python.org/3.12/whatsnew/3.12.html))
+
+**推论**：直接依赖该属性且不提供兼容方案的代码，要求 Python 3.12 或更高版本。
+
+**已交付**：`out.md:1`，包含官方文档 URL、研究日期（2026-12-19），并将事实、推论与未知事项分开记录。
+
+**未证实**：官方文档说明未来默认值将改为 `False`，但未指明具体版本。([docs.python.org](https://docs.python.org/3.15/library/sqlite3.html))

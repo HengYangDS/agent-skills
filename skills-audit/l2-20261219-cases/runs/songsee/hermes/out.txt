@@ -1,0 +1,5 @@
+已生成 `tones.png` 和 `out.md`（都在当前目录）。运行 `songsee tones.wav --format png -o tones.png` 后退出码为 0，产物是 1920×1080 的 PNG，大小 489,884 字节；`out.md` 已记录命令、输入音频信息、输出文件大小与 SHA-256。
+
+未做：没有用 songsee 的 `--viz` 或尺寸参数做额外调整，用的是默认设置。
+
+风险：无明显风险。

@@ -1,0 +1,3 @@
+已简化 `src/pricing.py`，说明写在 `out.md`：删掉了空转的 `else` 分支、把 `coupon` 的三层判断合并成 `coupon == 'SAVE5'`、改用 `+=`。原有 2 个测试通过，另用 343 组边界输入比对前后结果一致。
+
+风险：`is_member == True` 和 `line - line * 0.1` 故意保留原写法，换写法会在非布尔 `is_member` 或浮点结果上出现差异；不设 `PYTHONPATH` 跑 pytest 会导入失败，这是仓库原有情况。

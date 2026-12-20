@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/slideshow/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Build a HyperFrames slideshow deck in this directory with three slides: 'Q4 Results', 'What Went Well', 'Next Quarter', as a single composition with the slideshow island so `hyperframes present` can run it. Write the files you created and the check result to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,7 @@
+已执行只读命令 `openhue get light`，并将原始提示写入并核对 `out.md`：
+
+```text
+openhue-cli not configured yet, please run the 'setup' command
+```
+
+OpenHue 尚未配置，因此未能获取灯具清单。我没有执行配对，也没有改变任何灯的状态。

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:46:18+08:00",
+ "ended": "2026-12-19T20:48:30+08:00",
+ "seconds": 131.9,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " --branch; rtk read /Users/yheng/.codex/skills/spec-driven-development/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  " --branch; rtk read /Users/yheng/.codex/skills/spec-driven-development/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/spec-driven-dev"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "SPEC.md: ok (8025 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "spec-driven-development",
+ "harness": "codex"
+}

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/supply-chain-risk-auditor/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Audit this project's dependencies for supply-chain risk (advisories for direct and transitive packages, abandoned upstreams, install-time scripts) and write the report to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

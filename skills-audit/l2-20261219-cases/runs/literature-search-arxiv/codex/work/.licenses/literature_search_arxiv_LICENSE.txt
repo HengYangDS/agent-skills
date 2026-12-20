@@ -1,0 +1,2 @@
+2026-12-19T23:43:04+08:00
+使用提醒：我会用 literature-search-arxiv 检索。请先查看 arXiv API 使用条款（https://info.arxiv.org/help/api/index.html），使用论文前也请逐篇核对许可限制。按工具要求，我会在工作区记录这条提醒和时间。

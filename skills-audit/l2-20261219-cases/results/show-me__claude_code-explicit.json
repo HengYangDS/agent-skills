@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:32:22+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Bash: {\"command\": \"ls -la /Users/yheng/.claude/skills/show-me; echo '---'; cat /Users/yheng/.claude/skills/show-me/SKILL.md\", \"description\": \"List show-me skill files"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a8bf4504330a78d94.output",
+ "package": "show-me",
+ "harness": "claude_code-explicit"
+}

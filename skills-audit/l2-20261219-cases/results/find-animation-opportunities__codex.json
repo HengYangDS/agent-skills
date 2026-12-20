@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:29:12+08:00",
+ "ended": "2026-12-19T23:33:11+08:00",
+ "seconds": 239.5,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "file in ./AGENTS.md /Users/yheng/.codex/skills/find-animation-opportunities/SKILL.md; do if test -f \\\\\\\"\\\"'$file\\\"; then cat \\\"$file\\\"; else printf \\\"Not fo",
+  "file in ./AGENTS.md /Users/yheng/.codex/skills/find-animation-opportunities/SKILL.md; do if test -f \\\\\\\"\\\"'$file\\\"; then cat \\\"$file\\\"; else printf \\\"Not fo",
+  "ight\\\"; /bin/ls -la /Users/yheng/.codex/skills/find-animation-opportunities/; command -v apply_patch || type apply_patch; date '\\\"'+%F %T %Z'\\\"\", \"aggregate"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5443 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "find-animation-opportunities",
+ "harness": "codex"
+}

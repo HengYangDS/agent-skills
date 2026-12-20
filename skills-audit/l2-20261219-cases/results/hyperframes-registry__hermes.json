@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:22:48+08:00",
+ "ended": "2026-12-19T23:24:12+08:00",
+ "seconds": 83.3,
+ "exit": 0,
+ "session_id": "local-db82817a3b755e55205980ffec57541b39cce6d4a243886f66652fcf657b741b",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/hyperframes-registry\", \"linked_files\": {\"references\": [\"references/search.md\", \"references/wiring-com",
+  "assistant/None: ommand\\\": \\\"ls -la /Users/yheng/.hermes/skills/hyperframes-registry/ /Users/yheng/.hermes/skills/hyperframes/scripts/ 2>&1 | head -40; ls -d /Users/",
+  "tool/terminal: s/hyperframes-cli\\n/Users/yheng/.hermes/skills/hyperframes-registry\", \"exit_code\": 0, \"error\": null} "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1749 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "hyperframes-registry",
+ "harness": "hermes"
+}

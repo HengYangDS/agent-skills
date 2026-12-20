@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/hermes-agent/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+In Hermes Agent, how do I create a new skill from scratch and where do the files go on this machine? Answer from the installed Hermes on this machine (read-only) and write the exact commands and file paths to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

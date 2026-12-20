@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:12:04+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(risk-register)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "RISK_REGISTER.md: ok (24527 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/ae35244524bb2b684.output",
+ "package": "risk-register",
+ "harness": "claude_code"
+}

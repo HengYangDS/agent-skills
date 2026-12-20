@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:27:31+08:00",
+ "ended": "2026-12-19T20:33:57+08:00",
+ "seconds": 386.2,
+ "exit": 0,
+ "session_id": "local-ce47bd9abd1a30296d4996b66832d62c1c0ce9d7ffac836e3fc9ba74a93042f8",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/config-doctor\", \"linked_files\": {\"references\": [\"references/configuration-validation.md\", \"ref",
+  "tool/skill_view: {\"success\": true, \"name\": \"config-doctor\", \"file\": \"references/configuration-hierarchies.md\", \"content\": \"# Configuration",
+  "tool/skill_view: {\"success\": true, \"name\": \"config-doctor\", \"file\": \"references/native-config-validation.md\", \"content\": \"# Native Configu"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (16444 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "config-doctor",
+ "harness": "hermes-explicit"
+}

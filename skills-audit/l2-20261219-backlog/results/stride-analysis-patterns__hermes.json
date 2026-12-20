@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:09:36+08:00",
+ "ended": "2026-12-19T20:10:17+08:00",
+ "seconds": 40.8,
+ "exit": 0,
+ "session_id": "local-ebc583a5f9b140c1b121ba288dc65e266c30915867013f7ba2b3d1141e2b814d",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/stride-analysis-patterns\", \"linked_files\": {\"references\": [\"references/details.md\"]}, \"usage_hint\": \"To v",
+  "tool/skill_view: {\"success\": true, \"name\": \"stride-analysis-patterns\", \"file\": \"references/details.md\", \"content\": \"# stride-analysis-patterns — temp"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (7230 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "stride-analysis-patterns",
+ "harness": "hermes"
+}

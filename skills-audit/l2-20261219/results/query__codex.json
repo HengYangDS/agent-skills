@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:31:49+08:00",
+ "ended": "2026-12-19T12:32:35+08:00",
+ "seconds": 46.2,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "r file in AGENTS.md /Users/yheng/.codex/skills/query/SKILL.md; do if test -f \\\"$file\\\"; then nice -n 10 cat \\\"$file\\\"; else printf '\\",
+  "r file in AGENTS.md /Users/yheng/.codex/skills/query/SKILL.md; do if test -f \\\"$file\\\"; then nice -n 10 cat \\\"$file\\\"; else printf '\\"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (189 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "query",
+ "harness": "codex",
+ "rejudged": "2026-12-19T12:38:05+08:00"
+}

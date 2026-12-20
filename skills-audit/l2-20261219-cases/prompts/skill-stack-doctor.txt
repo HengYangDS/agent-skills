@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/skill-stack-doctor/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Audit my installed agent skills read-only: how many physical packages are in the Skills Manager library and how many are deployed to claude_code, codex and hermes, and are there any links that do not resolve? Write the findings to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

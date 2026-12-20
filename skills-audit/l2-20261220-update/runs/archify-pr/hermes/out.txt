@@ -1,0 +1,8 @@
+已生成两个文件：
+
+- 走查页：`/private/tmp/l2-20261220/runs/archify-pr/hermes/work/walkthrough.html`（5 步动画，含组件图与请求时序图，源码规格在 `.archify/story-async-billing/`）
+- 摘要：`/private/tmp/l2-20261220/runs/archify-pr/hermes/work/out.md`
+
+改动核心：`api.handle` 不再同步调用 `billing.charge`，改为 `queue.publish("charge", request.order)` 并直接返回 `{"status": "accepted"}`；新增 `worker.consume(message)` 调 `gateway.charge(message.order.total)`。`billing.charge` 仍存在但仓库内已无调用方；`queue` 模块和把消息送到 worker 的接线代码不在仓库里。
+
+未做：未在浏览器里目视检查页面渲染；仓库没有测试可跑。

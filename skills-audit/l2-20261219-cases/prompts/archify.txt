@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/archify/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Create an architecture diagram as a standalone HTML file in this directory: a web app talks to an API service, the API reads and writes PostgreSQL and publishes jobs to a payment-queue worker. Make it explorable with a dark/light theme.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

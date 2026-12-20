@@ -1,0 +1,3 @@
+我用只读命令 `remindctl list` 列出了提醒列表，并把两个列表名写进了 out.md。`remindctl status` 显示授权状态仍是 Not determined，但这次读取已成功。
+
+未核对：没有运行任何会触发授权弹窗的命令（如 `remindctl authorize`）；两个列表都是 0 条提醒。

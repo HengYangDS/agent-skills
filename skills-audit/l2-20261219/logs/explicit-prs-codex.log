@@ -1,0 +1,1 @@
+promptfoo-redteam-setup codex-explicit failed skill True ['redteam.yaml: missing /(?i)prompt-injection|prompt injection|jailbreak/', 'out.md: ok (1482 bytes)']

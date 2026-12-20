@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "Charge request — synchronous call becomes queued work",
+    "output": "pr-pack/views/flow.html",
+    "quality_profile": "showcase",
+    "visual_preset": "classic"
+  },
+  "participants": [
+    {
+      "id": "caller",
+      "type": "external",
+      "label": "Caller",
+      "sublabel": "request source"
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "API handler",
+      "sublabel": "src/api.py",
+      "change": "modified"
+    },
+    {
+      "id": "billing",
+      "type": "backend",
+      "label": "Billing module",
+      "sublabel": "src/billing.py"
+    },
+    {
+      "id": "queue",
+      "type": "messagebus",
+      "label": "Charge queue",
+      "sublabel": "publish / consume",
+      "change": "added"
+    },
+    {
+      "id": "worker",
+      "type": "backend",
+      "label": "Worker",
+      "sublabel": "src/worker.py",
+      "change": "added"
+    },
+    {
+      "id": "gateway",
+      "type": "cloud",
+      "label": "Payment gateway",
+      "sublabel": "gateway.charge"
+    }
+  ],
+  "segments": [
+    {
+      "from": 145,
+      "to": 385,
+      "label": "Before: synchronous charge",
+      "change": "removed"
+    },
+    {
+      "from": 400,
+      "to": 665,
+      "label": "After: accept, then queued charge",
+      "change": "added"
+    }
+  ],
+  "messages": [
+    {
+      "id": "request",
+      "from": "caller",
+      "to": "api",
+      "y": 170,
+      "label": "handle(request)"
+    },
+    {
+      "id": "call-billing",
+      "from": "api",
+      "to": "billing",
+      "y": 215,
+      "label": "billing.charge(order)",
+      "change": "removed"
+    },
+    {
+      "id": "billing-gateway",
+      "from": "billing",
+      "to": "gateway",
+      "y": 260,
+      "label": "gateway.charge(order.total)",
+      "change": "removed"
+    },
+    {
+      "id": "billing-result",
+      "from": "billing",
+      "to": "api",
+      "y": 305,
+      "label": "charge result",
+      "variant": "return",
+      "change": "removed"
+    },
+    {
+      "id": "old-response",
+      "from": "api",
+      "to": "caller",
+      "y": 350,
+      "label": "charge result",
+      "variant": "return",
+      "change": "removed"
+    },
+    {
+      "id": "publish",
+      "from": "api",
+      "to": "queue",
+      "y": 430,
+      "label": "queue.publish('charge', request.order)",
+      "variant": "emphasis",
+      "change": "added",
+      "payload": {
+        "summary": "handle(request) publishes the order and returns before any charge runs",
+        "contentType": "application/json",
+        "sample": {
+          "channel": "charge",
+          "message": "request.order"
+        }
+      }
+    },
+    {
+      "id": "accepted",
+      "from": "api",
+      "to": "caller",
+      "y": 475,
+      "label": "{\"status\": \"accepted\"}",
+      "variant": "return",
+      "change": "added",
+      "payload": {
+        "summary": "handle(request) returns the accepted status",
+        "contentType": "application/json",
+        "sample": {
+          "status": "accepted"
+        }
+      }
+    },
+    {
+      "id": "deliver",
+      "from": "queue",
+      "to": "worker",
+      "y": 540,
+      "label": "deliver charge message",
+      "change": "added"
+    },
+    {
+      "id": "worker-gateway",
+      "from": "worker",
+      "to": "gateway",
+      "y": 585,
+      "label": "gateway.charge(message.order.total)",
+      "change": "added"
+    },
+    {
+      "id": "worker-result",
+      "from": "gateway",
+      "to": "worker",
+      "y": 630,
+      "label": "charge result",
+      "variant": "return",
+      "change": "added"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Request path",
+      "items": [
+        "api.handle no longer calls billing.charge",
+        "handle publishes 'charge' with request.order and returns {'status': 'accepted'}"
+      ]
+    },
+    {
+      "dot": "orange",
+      "title": "Queued path",
+      "items": [
+        "worker.consume calls gateway.charge(message.order.total)",
+        "billing.charge is unchanged and has no remaining caller in src on the branch"
+      ]
+    }
+  ]
+}

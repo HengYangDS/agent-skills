@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:52:16+08:00",
+ "ended": "2026-12-19T20:55:56+08:00",
+ "seconds": 220.0,
+ "exit": 0,
+ "session_id": "local-b189d893a28f9db339a3d1e3a57bf4ff11bb31f02545e5a456cb1fb1669b4dfb",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/security-and-hardening\", \"linked_files\": {\"references\": [\"references/hardening-patterns.md\"]}, \"usage_h",
+  "tool/skill_view: {\"success\": true, \"name\": \"security-and-hardening\", \"file\": \"references/hardening-patterns.md\", \"content\": \"# Hardening Patterns\\n"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "auth.py: ok (4911 bytes)",
+  "out.md: ok (1166 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "security-and-hardening",
+ "harness": "hermes-explicit"
+}

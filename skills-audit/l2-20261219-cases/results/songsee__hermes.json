@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:41:59+08:00",
+ "ended": "2026-12-19T23:42:56+08:00",
+ "seconds": 56.6,
+ "exit": 0,
+ "session_id": "local-552ff89a81bebf6fb45d54558721511c5af4a39516e7db7f3de32301f6c65107",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/songsee\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "tones.png: ok (489884 bytes)",
+  "out.md: ok (470 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "songsee",
+ "harness": "hermes"
+}

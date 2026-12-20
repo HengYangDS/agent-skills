@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-19T19:19:59+08:00",
+ "ended": "2026-12-19T19:23:31+08:00",
+ "seconds": 212.6,
+ "exit": 0,
+ "session_id": "local-5031eb2e6237dfe4c38873b1cec0652b1896087fcd7b6849e9bf50aa0b6300bc",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "client.py: ok (9159 bytes)",
+  "out.md: ok (2119 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "api-integration-specialist",
+ "harness": "hermes"
+}

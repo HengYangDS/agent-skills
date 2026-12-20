@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:23:51+08:00",
+ "ended": "2026-12-19T19:24:50+08:00",
+ "seconds": 58.8,
+ "exit": 0,
+ "session_id": "local-f5d2a8343e237113e5f564286d197ff29ec02b94b9e0e2661a015641239085b2",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/codebase-onboarding\", \"linked_files\": {\"references\": [\"references/output-format-templates.md\", \"refe",
+  "tool/skill_view: {\"success\": true, \"name\": \"codebase-onboarding\", \"file\": \"references/onboarding-template.md\", \"content\": \"# Onboarding Document"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3376 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "codebase-onboarding",
+ "harness": "hermes"
+}

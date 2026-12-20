@@ -1,0 +1,7 @@
+已写入并复核 [out.md](./out.md)。
+
+- 数据行数（不含表头）：**4**
+- 列名：`order_id`、`customer`、`amount_cents`、`status`
+- `amount_cents` 合计：**6425**
+
+合计包含退款行，按原始金额相加，未扣减退款。

@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T23:44:22+08:00",
+ "ended": "2026-12-19T23:45:03+08:00",
+ "seconds": 41.8,
+ "exit": 0,
+ "session_id": "local-0d6392e97e368314c14f1bce2453d9ce06f10833ee9f8c7c9a0904f295f47c45",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2309 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "spec-aligner",
+ "harness": "hermes"
+}

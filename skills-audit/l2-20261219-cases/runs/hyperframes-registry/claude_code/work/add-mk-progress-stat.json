@@ -1,0 +1,3 @@
+npm notice run npx
+npm notice run 'hyperframes' add mk-progress-stat --json --no-clipboard
+{"ok":true,"name":"mk-progress-stat","type":"hyperframes:block","typeDir":"blocks","written":["/private/tmp/l2-20261219/runs/hyperframes-registry/claude_code/work/counter-demo/compositions/mk-progress-stat.html"],"preserved":[],"installed":["mk-progress-stat"],"snippet":"<div data-composition-id=\"mk-progress-stat\" data-composition-src=\"compositions/mk-progress-stat.html\" data-duration=\"7\" data-width=\"1920\" data-height=\"1080\"></div>","clipboardCopied":false,"variablesApplied":[],"warnings":[]}

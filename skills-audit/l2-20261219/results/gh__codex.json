@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:08:54+08:00",
+ "ended": "2026-12-19T12:09:35+08:00",
+ "seconds": 40.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "-la\\nnice -n 10 cat /Users/yheng/.codex/skills/gh/SKILL.md\\nif test -f AGENTS.md; then nice -n 10 cat AGENTS.md; fi\\nif test -f ou",
+  "-la\\nnice -n 10 cat /Users/yheng/.codex/skills/gh/SKILL.md\\nif test -f AGENTS.md; then nice -n 10 cat AGENTS.md; fi\\nif test -f ou",
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/gh/references/output-and-api.md\\nGH_PROMPT_DISABLED=1 timeout -k 15s 180s rtk gh re"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (52 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "gh",
+ "harness": "codex"
+}

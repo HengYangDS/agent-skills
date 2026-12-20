@@ -1,0 +1,10 @@
+**xurl 未认证**。检查结果已写入并核验 `out.md`。
+
+命令：`xurl auth status`（退出码 `0`）
+
+原始输出：
+```text
+No apps registered. Use 'xurl auth apps add' to register one.
+```
+
+未直接读取令牌文件，未发帖、点赞、关注或修改任何配置。

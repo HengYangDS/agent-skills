@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/config-doctor/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Our service reads config from (1) config.yaml, (2) environment variables that override it, and (3) CLI flags that override both. In practice nobody can tell which value wins and a typo in an env var is silently ignored. Diagnose the drift risk and write a concrete fix to out.md: precedence rules, schema validation, and how to make unknown keys fail loudly.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

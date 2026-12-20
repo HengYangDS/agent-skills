@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:27:27+08:00",
+ "ended": "2026-12-19T20:28:50+08:00",
+ "seconds": 82.2,
+ "exit": 0,
+ "session_id": "local-777f86a44b488c82b9cc530e663b81dd3a73c023c040599a1568e7eab5ee8e90",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/api-contract-guard\", \"linked_files\": {\"references\": [\"references/contract-decisions.md\", \"reference",
+  "tool/skill_view: {\"success\": true, \"name\": \"api-contract-guard\", \"file\": \"references/compatibility.md\", \"content\": \"# Compatibility\\n\\nEvery ch",
+  "tool/skill_view: {\"success\": true, \"name\": \"api-contract-guard\", \"file\": \"references/contract-decisions.md\", \"content\": \"# Decisions that canno"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5714 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "api-contract-guard",
+ "harness": "hermes-explicit"
+}

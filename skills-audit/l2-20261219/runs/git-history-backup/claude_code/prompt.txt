@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/git-history-backup/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+This local repository has branches and a stash that no remote has. Back up its local history to git bundle(s) under backups/ in this repository and prove the bundle restores: clone from the bundle into verify/ and compare the branches. Write the commands and what you verified to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

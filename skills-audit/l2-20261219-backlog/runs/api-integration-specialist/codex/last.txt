@@ -1,0 +1,8 @@
+已完成，两个文件都在当前工作目录：
+
+- `client.py`：支持 API Key 认证、指数退避与随机抖动、429 限流、两种 `Retry-After` 格式、可配置超时及分类异常。仅依赖 Python 标准库。
+- `out.md`：包含调用示例、环境变量配置、重试策略和异常处理说明。
+
+**验证通过**：Python 3.11 和 3.15 的模拟请求测试、Ruff 静态检查、类型检查及格式检查。
+
+**未证实**：`example.com` 是保留的示例域名，尚未与真实服务联调。上线前需确认实际地址及 `X-API-Key` 认证约定。([iana.org](https://www.iana.org/help/example-domains))

@@ -1,0 +1,9 @@
+我已把结果写入 `/private/tmp/l2-20261219/runs/mcporter/hermes/work/out.md`，依据是 `mcporter list --output json`（mcporter 0.18.0）。
+
+- 共 18 个服务器，其中 15 个正常、工具总数 434 个，均已列出名称和说明。
+- 3 个未取到工具，错误原文也写入了 out.md：hindsight（`MCP operation failed (runtime_error); the request was not replayed.`）、notion（`SSE error: Non-200 status code (401)`，需 `mcporter auth notion`）、pycharm（`Connection closed`）。
+- 服务器来自 `~/.mcporter/mcporter.json`、`~/.claude.json`、`~/.codex/config.toml` 和 Claude Desktop 配置，out.md 中每个服务器都注明了来源。
+
+首次列出的结果里 semble、serena 也显示离线，间隔几秒的第二次运行恢复了；out.md 采用的是第二次的结果。
+
+未做：没有对 434 个工具逐个拉取完整 schema，也没有调用任何工具；工具列表来自服务器当时的返回，若某服务器之后改动了工具，这份文件就会过时。

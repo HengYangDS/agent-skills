@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:27:35+08:00",
+ "ended": "2026-12-19T20:49:25+08:00",
+ "seconds": 1309.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/constraint-driven-development/SKILL.md; nice -n 10 rtk rg -n -i -m 6 'constraint-driven-development|CONSTRAINT",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/constraint-driven-development/SKILL.md; nice -n 10 rtk rg -n -i -m 6 'constraint-driven-development|CONSTRAINT",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/constraint-driven-development/references/floor-guard.md; /bin/ls -la /Users/yheng/.codex/skills/constraint-dri"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "CONSTRAINTS.md: ok (5992 bytes)",
+  "out.md: ok (2580 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "constraint-driven-development",
+ "harness": "codex"
+}

@@ -1,0 +1,5 @@
+ADR 已写入 `docs/adr/0001-webhooks-for-payment-status.md`，包含 Context、Decision、Consequences（正面、负面、风险）和 Implementation Notes 四部分，状态标为 Accepted，日期为今天。
+
+**假设**：工作区里没有现有代码、支付服务商文档或 ADR 模板可供参照，所以文中签名校验、按事件 ID 去重、幂等处理、以服务商 API 为准核对状态，以及保留轮询做对账兜底这几项，是按常见做法补的，你并没有明确说过。如果实际方案不是这样，告诉我哪几条要改。
+
+跳过了 `docs/adr/README.md` 索引和替代方案对比（你只要求 context、decision、consequences，而且工作区里没有可对比的选项依据）。

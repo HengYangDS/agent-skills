@@ -1,0 +1,5 @@
+结果已写入 `/private/tmp/l2-20261219/runs/openmontage/hermes/work/out.md`。
+
+我按 OpenMontage 上游的 `registry.provider_menu_summary()` 做了只读查询，命令退出码为 0。查到 24 类能力，以及 ffmpeg、remotion、hyperframes 三个合成运行时；`pipeline_defs/` 下有 13 个管线，其中 6 个是 production，7 个是 beta。常见视频生成服务里只有 cogvideo、hunyuan、ltx、wan 可用，TTS 只有 piper，音乐生成 0/5。查询时 stderr 打了两条 macOS objc 重复类警告，不影响结果，也一并记在 out.md 里。
+
+没做的事：没有逐个核对各管线的 `required_tools` 是否通过。风险：`AGENT_GUIDE.md` 的管线表漏了 `documentary-montage`，实际清单存在且标为 beta，我按清单记录了。

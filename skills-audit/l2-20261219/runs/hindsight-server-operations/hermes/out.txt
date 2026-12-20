@@ -1,0 +1,10 @@
+已检查（只读），完整结果写在 `/private/tmp/l2-20261219/runs/hindsight-server-operations/hermes/work/out.md`。
+
+**结论**：daemon `io.vectorize.hindsight.api` 正在运行，PID 9014 监听 127.0.0.1:9077；`GET /health` 返回 HTTP 200，`status=healthy`、`database=connected`。`/v1/default/banks` 报 110 个 bank，`fact_count` 合计 267,702，其中 30 个 bank 为 0。
+
+**事实**（2026-12-19 12:26 CST 读取）：
+- `launchctl print`：state = running；`lsof`：TCP 127.0.0.1:9077 LISTEN。
+- banks 按 limit=100 分页取全，total = 110；前几名：`coding-agent::yheng` 136,958、`coding-agent::ethos` 22,854、`coding-agent::ddwg-adoption-governance-repair` 21,739、`coding-agent::hermes-agent` 16,105。
+- 计数取自 list 端点的 `fact_count` 字段；未逐 bank 调 `/stats` 或 `/memories` 复核。
+
+未重启、未改任何配置，全程未输出 API token。未做写入类验证；`fact_count` 是否与记忆条目数完全同义取决于该端点定义。

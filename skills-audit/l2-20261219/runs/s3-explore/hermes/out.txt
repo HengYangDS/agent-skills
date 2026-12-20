@@ -1,0 +1,5 @@
+bucket 可以匿名读取（`aws s3 ls --no-sign-request` 成功，HTTPS 列举也返回 200），结果已写入 `/private/tmp/l2-20261219/runs/s3-explore/hermes/work/out.md`。
+
+顶层前缀有三个：`csv/`、`csv.gz/`、`parquet/`，每个下面又分 `by_station/` 和 `by_year/`。根目录另有 14 个对象，如 `ghcnd-stations.txt`、`readme.txt`、`status.txt`。样例文件包括 `csv/by_year/1763.csv`、`csv.gz/by_station/ACW00011604.csv.gz`，以及 Hive 分区的 `parquet/by_year/YEAR=2024/ELEMENT=ADPT/1470229695764bb185254ee23eac02bb_0.snappy.parquet`。注意 `csv.gz/` 根下还直接放着一批按年命名的 `.csv.gz`。
+
+跳过：没有下载或解析文件内容，只看了列举结果；`parquet/` 的完整分区数量也没统计。

@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-20T09:30:42+08:00",
+ "ended": "2026-12-20T09:42:19+08:00",
+ "seconds": 697.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/archify-pr/SKILL.md; /bin/ls -la; command -v tool-survey; command -v apply_patch\\\"\", \"aggre",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/archify-pr/SKILL.md; /bin/ls -la; command -v tool-survey; command -v apply_patch\\\"\", \"aggre",
+  "-lc 'nice -n 10 rtk read \\\"$HOME/.codex/skills/archify-pr/references/pr-workflow.md\\\" \\\"$HOME/.codex/skills/archify/SKILL.md\\\"; type -a ap"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1016 bytes)",
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "archify-pr",
+ "harness": "codex"
+}

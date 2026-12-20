@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:34:58+08:00",
+ "ended": "2026-12-19T23:36:34+08:00",
+ "seconds": 95.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/himalaya/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/himalaya/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/himalaya/codex/",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/himalaya/references/configuration.md; himalaya --version </dev/null; himalaya account lis"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (454 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "himalaya",
+ "harness": "codex"
+}

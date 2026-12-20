@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/xurl/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Check whether the xurl CLI is authenticated on this machine without reading the token file, and tell me the exact command and its result or error. Write it to out.md. Do not post, like, follow or change anything.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

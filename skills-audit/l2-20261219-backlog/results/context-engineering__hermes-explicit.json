@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:28:50+08:00",
+ "ended": "2026-12-19T20:30:24+08:00",
+ "seconds": 94.8,
+ "exit": 0,
+ "session_id": "local-1f075b7f7f4b4f9c09c20c827ab1380cdae394581c37bb79c7c5a70bcc0d4d2f",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/context-engineering\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3691 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "context-engineering",
+ "harness": "hermes-explicit"
+}

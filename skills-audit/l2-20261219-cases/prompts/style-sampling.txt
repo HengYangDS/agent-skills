@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/style-sampling/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+I want a new episode in the Collage Explainer style on the topic 'how tides work'. Set up the style-template project in this directory and write the template structure, the scene plan and the files created to out.md. Do not render the video.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

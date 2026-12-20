@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:01:39+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(merge-reconciler)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "RESOLUTION.md: ok (1340 bytes)",
+  "config.py: ok (29 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/af6a8b96151572c2f.output",
+ "package": "agent-merge-conflict-arbiter",
+ "harness": "claude_code"
+}

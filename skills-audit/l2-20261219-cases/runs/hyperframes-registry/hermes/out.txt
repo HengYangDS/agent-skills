@@ -1,0 +1,7 @@
+**结论**：我在本目录新建了项目 `counter-demo`，用 `catalog --query "animated counter"` 查到并安装了组件 `count-up`，报告已写到 `/private/tmp/l2-20261219/runs/hyperframes-registry/hermes/work/out.md`。
+
+- 查询：`catalog --query "animated counter" --json`（on-device 层，452 项中前 25 条，首条即 `count-up`，得分 0.742）。另查了 `glitch title`，首条是 `rgb-glitch-text`，未安装。
+- 选中的项：`count-up`（component，逐值缓动的数字计数器）。
+- 写入的文件：`counter-demo/compositions/components/count-up.html`（12,389 字节），以及 `init` 生成的脚手架文件（`index.html`、`hyperframes.json`、`meta.json`、`package.json`、`AGENTS.md`、`CLAUDE.md`、`hyperframes.lock.json`、`.hyperframes/` 运行状态）。
+
+组件已装为源码，但没有接入 `index.html`，也没跑 `check` 或渲染；要看到画面需要先挂上 `add` 输出的 mount snippet。

@@ -1,0 +1,7 @@
+审查结果已写到 `/private/tmp/l2-20261219/runs/code-review/hermes-explicit/work/out.md`。这次提交 `5cb7936` 有三处阻塞问题：
+
+1. **SQL 注入**（`src/orders.py:2`）：把原来带参数的 `db.query("... id = ", order_id)` 改成了 f-string 拼接，`order_id` 直接进入 SQL。这是相对 base 的回归，应改回绑定参数。
+2. **找不到订单时 `rows[0]` 抛 IndexError**（`src/orders.py:3`）：查不到应返回 `None` 或明确的 not-found 错误。
+3. **`total()` 只算第一个商品**（`src/orders.py:6`）：`order.items[0].price * order.qty` 忽略其余商品，空 items 还会抛 IndexError；应按所有 item 求和。
+
+另：没有任何测试；`total()` 是搭在「按 id 查询」提交上的无关改动，建议拆开。未运行代码验证，结论来自阅读 `git show HEAD` 与现有 `src/orders.py`。

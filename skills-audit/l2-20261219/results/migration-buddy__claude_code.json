@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:16:26+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(migration-buddy)",
+  "Bash: {\"command\": \"ls -la /Users/yheng/.claude/skills/migration-buddy /Users/yheng/.claude/skills/migration-buddy/references /Users/yheng/.claude/skills/migration-bud",
+  "Bash: {\"command\": \"cd /Users/yheng/.claude/skills/migration-buddy/references && grep -n '^#' migration_patterns_catalog.md | head -80; echo ======; grep -n '^#' data_"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (27614 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a27db5675844cb780.output",
+ "package": "migration-buddy",
+ "harness": "claude_code"
+}

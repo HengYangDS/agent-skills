@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T20:05:17+08:00",
+ "ended": "2026-12-19T20:06:23+08:00",
+ "seconds": 65.4,
+ "exit": 0,
+ "session_id": "local-f3d2ce6a4cee3cfa33c332f68657fd70cc1d1b54403f8cd41814338dcef91f16",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2095 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "risk-aging-review",
+ "harness": "hermes"
+}

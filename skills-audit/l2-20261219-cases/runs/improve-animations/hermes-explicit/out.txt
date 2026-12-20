@@ -1,0 +1,11 @@
+I wrote `out.md` in the working directory. I did not touch any source files.
+
+The codebase has only two CSS files, both with real defects:
+
+- **Toast (`src/toast.css`)**—HIGH. It uses `@keyframes` starting at `scale(0)` with `ease-in`. Fix: a transition from `scale(0.95)` plus `opacity: 0`, 400ms, `cubic-bezier(0.23, 1, 0.32, 1)` for transform, and a reduced-motion block.
+- **Dropdown (`src/dropdown.css`)**—HIGH for `ease-in`, MEDIUM for origin. Fix: `cubic-bezier(0.23, 1, 0.32, 1)` at 200ms, `scale(0.95)` → `1`, `transform-origin: var(--transform-origin, top)`, and reduced-motion.
+- **Both files**—MEDIUM. Neither handles `prefers-reduced-motion`; each plan includes that block.
+
+Durations (300ms toast, 200ms dropdown) are within budget and there is no `transition: all`, so I left them alone. I did not find any grounded missed opportunities.
+
+Skipped: there is no git repo, so plans carry no commit stamp; there is no markup or toast component here, so the plans describe the class toggle the caller must make. Risk: the `--transform-origin` value only applies if the positioning layer sets it—the plans say so and give the `top` fallback.

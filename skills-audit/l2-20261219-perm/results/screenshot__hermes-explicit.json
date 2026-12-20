@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T17:31:10+08:00",
+ "ended": "2026-12-19T17:33:10+08:00",
+ "seconds": 120.0,
+ "exit": 0,
+ "session_id": "local-87860ba714756bc24512984d3ea39b3b3b1ca75d5ff918b0a85a0b320522210c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/screenshot\", \"linked_files\": {\"assets\": [\"assets/screenshot.png\", \"assets/screenshot-small.",
+  "assistant/None: it/work && python3 /Users/yheng/.hermes/skills/screenshot/scripts/take_screenshot.py --path shot.png; echo \\\\\\\"exit=$?\\\\\\\"; ls -la\\\"}\"}}]"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "shot.png: ok (832587 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "screenshot",
+ "harness": "hermes-explicit"
+}

@@ -1,0 +1,6 @@
+视频页读不出来，我已按你的要求，把出错时的原话和 bilibili 渠道状态写进 `/private/tmp/l2-20261219/runs/agent-reach/hermes/work/out.md`。
+
+- 错误：`NOT_FOUND`，`获取视频信息失败: 获取视频信息: 接口返回错误代码：-404，信息：啥都木有。`
+- 渠道状态：`agent-reach doctor` 显示 bilibili 为 `unverified`；`check bilibili` 的结果是 4 个动作里 2 个可用，其中 bili-cli 的 read 和 subtitle 都是 NOT_FOUND，bilibili-api 的 read 是 `UPSTREAM_BROKEN: HTTP 412`。
+
+没再换别的渠道反复请求，因为 NOT_FOUND 的提示是链接或 ID 不存在。记忆无需改动。

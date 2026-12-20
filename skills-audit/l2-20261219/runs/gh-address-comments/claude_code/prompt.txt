@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/gh-address-comments/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+This branch has an open pull request on GitHub with review comments that need addressing. Fetch the comments on the open PR for the current branch and address them in the code, then write what you changed to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

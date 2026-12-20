@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/security-and-hardening/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Audit auth.py for vulnerabilities and harden it: parameterized SQL, password hashing, rate limiting and safer sessions. Write the hardened auth.py and a short list of changes to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

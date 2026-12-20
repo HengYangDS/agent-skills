@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:10:59+08:00",
+ "ended": "2026-12-19T20:14:33+08:00",
+ "seconds": 214.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/market-data-contract-test/SKILL.md; /bin/ls -la; /bin/ls -la data; for item in AGENTS.md data/AGENTS.md; d",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/market-data-contract-test/SKILL.md; /bin/ls -la; /bin/ls -la data; for item in AGENTS.md data/AGENTS.md; d",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/market-data-contract-test/references/native-market-contracts.md; rtk read data/manifest.json; nl -ba data/"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3182 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "market-data-contract-test",
+ "harness": "codex",
+ "rejudged": "2026-12-19T20:25:10+08:00"
+}

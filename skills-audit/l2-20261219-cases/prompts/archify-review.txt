@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/archify-review/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Review this proposal before we commit to it: an issue asks to add a Redis cache in front of the product catalog to cut latency; the proposed approach adds a cache-invalidation hook to every write path. Judge its value, cost and impact and write the review to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

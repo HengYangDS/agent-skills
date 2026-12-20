@@ -1,0 +1,11 @@
+Done. I wrote the map and the change scope to `out.md` (work dir), with Birdview artifacts alongside it: `.birdview/architecture.json` (mapId `shop-architecture`, revision 1) and `.birdview/architecture.html`.
+
+**Map**—three modules: Quote API (`shop/api.py`), Order Totals (`shop/orders.py`), Pricing Rule (`shop/pricing.py`, which already holds `apply_discount`), plus a proposed, not-implemented Discounts module marked uncertain. Current path: `quote` → `order_total` → `line_total` → `apply_discount`.
+
+**Change scope**—to move the discount out of `order_total`, the only essential edits are:
+- `shop/orders.py`: drop the `apply_discount` import and make `order_total(lines)` return the subtotal.
+- `shop/api.py`: apply the discount there, after `order_total`.
+
+Since the discount arithmetic already lives in its own module, no new file is needed unless you also want to rename `pricing.py` to `discounts.py`; I noted that as an optional decision. Baseline to verify against: `quote([(2, 10.0), (1, 5.5)], 10)` gives `{'total': 22.95}` and `order_total` currently returns `25.5` undiscounted.
+
+Delivered architecture-only: there are no project instruction files to render constraints from. The HTML preview was reviewed at 1440×900; relationship labels were not displayed by the viewer in overview or on hover, which I noted in `out.md`.

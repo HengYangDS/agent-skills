@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/framework-builder/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Turn our team's code review practice into a reusable agent-readable framework. Our practice: check correctness first, then security, then tests, then naming. Build the framework following the framework-builder five-layer method and write it to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

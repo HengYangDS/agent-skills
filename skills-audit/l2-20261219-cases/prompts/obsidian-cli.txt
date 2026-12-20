@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/obsidian-cli/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Using the obsidian CLI, list the notes in my vault read-only and write the first few names to out.md. If Obsidian is not running or the CLI cannot reach it, write the exact error and how to fix it to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

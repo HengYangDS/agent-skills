@@ -1,0 +1,1 @@
+On 2026-11-03 the deployment window was shortened to 42 minutes. To avoid a conflict with the billing run, we were unable to complete the migration, so the cutover has been rescheduled to 2026-11-10, 17 days later than originally planned.

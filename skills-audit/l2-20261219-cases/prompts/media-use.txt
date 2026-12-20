@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/media-use/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+For a calm product-launch video, find a reusable background music asset with the HyperFrames media-use resolver (read-only resolve/candidates only: do not generate, download or pay for media). Write what resolved, or the exact error, to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

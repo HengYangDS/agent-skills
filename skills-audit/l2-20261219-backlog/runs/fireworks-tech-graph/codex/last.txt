@@ -1,0 +1,8 @@
+已用 Fireworks Tech Graph 生成三层架构图，保存在当前目录：
+
+- `three-tier-web-app.svg`：Browser → API server → Postgres，Redis 缓存在 API 右侧。
+- `out.md`：完整的生成参数、执行命令和验证结果。
+
+**验证通过**：几何布局评分 100/100，连线无交叉、无折弯，渲染预览目视检查通过。
+
+临时 PNG 已清理，仅保留你要求的两个文件。

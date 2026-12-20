@@ -1,0 +1,15 @@
+{
+ "started": "2026-12-19T23:55:19+08:00",
+ "ended": "2026-12-19T23:58:56+08:00",
+ "seconds": 216.1,
+ "exit": 0,
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "failed",
+ "package": "show-me",
+ "harness": "codex"
+}

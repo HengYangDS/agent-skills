@@ -1,0 +1,7 @@
+已备份并验证。
+
+- 备份：`backups/local-history.bundle`，含 `main`（77c8fe7）、`experiment`（d4c107a）和 stash（51dbdb3，含未跟踪文件 `wip.py`）。`bundle verify` 报告 3 个 ref、完整历史。
+- 恢复验证：从 bundle 克隆到 `verify/clone`，再抓取全部 heads 和 stash ref。两个分支的提交哈希与源仓库一致，提交集合差为空（两边都是 5 个提交），stash 里的 `wip.py` 能读出 `print("wip")`。
+- 命令和核对结果写在 `out.md`。stash 不能直接进 bundle，我临时建了 `refs/backup/stash` 指向它，打完包后已删掉这个临时 ref，源仓库的 stash 没动。
+
+未检查：bundle 本身不在 `.gitignore` 里，所以 `backups/` 和 `verify/clone` 会显示为未跟踪文件；如果不想提交它们，需要你决定是否加进忽略规则。

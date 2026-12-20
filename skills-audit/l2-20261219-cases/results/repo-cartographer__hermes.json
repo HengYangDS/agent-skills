@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-19T23:35:20+08:00",
+ "ended": "2026-12-19T23:39:06+08:00",
+ "seconds": 226.4,
+ "exit": 0,
+ "session_id": "local-c192867efda3510366b317cbddbc9218b540caf6a110879a92dcd0ba03d942f3",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/repo-cartographer\", \"linked_files\": {\"templates\": [\"templates/graph.template.json\"], \"scripts\": [\"",
+  "assistant/None: ommand\\\": \\\"ls -la /Users/yheng/.hermes/skills/repo-cartographer/scripts; wc -l /Users/yheng/.hermes/skills/repo-cartographer/scripts/* /Users/yh",
+  "assistant/None: ts\": \"{\\\"path\\\": \\\"/Users/yheng/.hermes/skills/repo-cartographer/templates/graph.template.json\\\"}\"}}]"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2284 bytes)",
+  "files .code-map/**: 5"
+ ],
+ "verdict": "passed",
+ "package": "repo-cartographer",
+ "harness": "hermes"
+}

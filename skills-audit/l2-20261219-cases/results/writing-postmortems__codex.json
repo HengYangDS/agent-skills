@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T00:05:19+08:00",
+ "ended": "2026-12-20T00:08:39+08:00",
+ "seconds": 199.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " incident; rtk read /Users/yheng/.codex/skills/writing-postmortems/SKILL.md; rtk git status --short --branch'\\\"\", \"aggregated_output\": \"\", \"exit_co",
+  " incident; rtk read /Users/yheng/.codex/skills/writing-postmortems/SKILL.md; rtk git status --short --branch'\\\"\", \"aggregated_output\": \"Command den",
+  "ead -1; /bin/ls -la /Users/yheng/.codex/skills/writing-postmortems/\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "POSTMORTEM.md: ok (5638 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "writing-postmortems",
+ "harness": "codex"
+}

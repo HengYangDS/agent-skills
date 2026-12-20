@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:32:18+08:00",
+ "ended": "2026-12-19T23:37:07+08:00",
+ "seconds": 289.1,
+ "exit": 0,
+ "session_id": "local-7211ca49acaf738f5712b6b3c6cef4725fa1084b41a62b17a6f0c6a46e1124a9",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/planning-and-task-breakdown\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "tasks/plan.md: ok (9800 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "planning-and-task-breakdown",
+ "harness": "hermes"
+}

@@ -1,0 +1,8 @@
+**结论**：我用 REA 命令行工具（版本 7.2.0，未配置反编译后端，所以用的是不依赖后端的只读检查）分析了 `/usr/bin/true`，结果写到了 `/private/tmp/l2-20261219u/runs/reverse-engineer-anything/hermes/work/out.md`。
+
+要点：
+- **是什么**：苹果 `shell_cmds-336.40.1` 的 Mach-O 通用可执行文件（133,184 字节，SHA-256 `0d72…2db3`），包含 x86_64、arm64e、arm64e.x1 三个切片，缓存区是 PIE，最低系统 27.2，带苹果签名（`com.apple.true`），没有硬化运行时和 entitlements。
+- **链接什么**：只声明链接 `/usr/lib/libSystem.B.dylib`，但没有任何导入符号，唯一导出是 `__mh_execute_header`。
+- **做什么**：三个切片的 `__text` 都只有两条指令——把返回值设成 0 后 `ret`（arm64e 是 `mov w0,#0; ret`，x86_64 是 `xor eax,eax; ret`）。不读参数、不调用任何库、不做 I/O。实跑一次，`/usr/bin/true` 和 `/usr/bin/true --version` 都静默返回 0。
+
+没做的：没有做运行时跟踪，也没用反编译后端；“什么都不做”的结论来自完整反汇编加一次退出码检查。

@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:01:40+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(evaluation-methodology)",
+  "Bash: {\"command\": \"/bin/ls -la /Users/yheng/.claude/skills/evaluation-methodology/ /Users/yheng/.claude/skills/evaluation-methodology/references/; wc -l /Users/yheng/",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/evaluation-methodology/references/improving-scores.md\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (11347 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a8ecabcefe7445d02.output",
+ "package": "evaluation-methodology",
+ "harness": "claude_code"
+}

@@ -1,0 +1,5 @@
+Plan written to `/private/tmp/l2-20261219/runs/deprecation-and-migration/hermes/work/out.md`.
+
+The core idea: `config/settings.py` defines the pydantic-settings model, and a small facade (`config/loader.py`) keeps the old `load(path) -> dict` shape so the 40 call sites can migrate one batch at a time. Proven by a parity test against the old loader, then cutover by emptying an import allowlist and deleting the old file only when four conditions are met.
+
+Skipped: I did not write the actual `settings.py` or tests—only the plan, as asked. Risk: the parity test assumes every YAML file's keys are known up front; any caller that accepts arbitrary/extra keys will fail until the schema is widened or `extra="ignore"` covers it.

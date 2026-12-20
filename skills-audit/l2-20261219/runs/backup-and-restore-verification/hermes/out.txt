@@ -1,0 +1,13 @@
+The plan is written to out.md. Short answer: the 30 green runs do not support saying “we are protected.”
+
+What is proved: 30 CI runs exited successfully (your report of it). CI reports the exit code of the last command in a pipeline, usually `aws s3 cp`, so a `pg_dump` that dies halfway still produces a green run unless the script uses `set -o pipefail`. A green run proves nothing about the dump's contents, whether the object is still in S3 and protected, whether it can be restored, how long a restore takes, or how much data a disaster would lose.
+
+What out.md says:
+- Seven claims for the board, each with its own evidence: the job runs; `pg_dump` succeeded; the dump captured the production data; the copy is protected (versioning, lock, separate account or region, restricted delete); it can be restored; recovery meets a stated RTO and RPO; failures get noticed.
+- About an hour of cheap read-only checks first: the job script, the run dates for the last 30 nights, S3 object sizes and timestamps, `pg_restore -f /dev/null` on every dump, and the bucket and IAM settings.
+- The restore drill: a scratch server on the same Postgres major version, `--exit-on-error`, then compare table counts, row counts and content hashes against a manifest written in the same snapshot as the dump, or against production rows that could not have changed since the dump started. Also check sequences, run an application smoke test, record the timing, delete everything afterwards, and give each drilled dump its own pass or fail.
+- A suggested wording for the board before the drill, and after it passes.
+
+RPO with nightly `pg_dump` is up to 24 hours plus the job's duration; proving it shorter needs WAL archiving or PITR, which is a separate decision.
+
+Not checked: I had no access to CI, S3, IAM or the database, and did not read the job script, so the failure modes listed are known risks, not observed findings.

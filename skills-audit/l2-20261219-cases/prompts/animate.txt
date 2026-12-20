@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/animate/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Build a self-contained HTML page toast.html: a 'Save' button that shows a toast reading 'Saved' with a slide-and-fade entrance when clicked, and it slides out after 3 seconds. Make the motion feel right and write the curve and duration choices with a one-line reason each to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

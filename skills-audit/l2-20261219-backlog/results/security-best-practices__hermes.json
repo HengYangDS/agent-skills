@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T20:06:58+08:00",
+ "ended": "2026-12-19T20:07:49+08:00",
+ "seconds": 50.6,
+ "exit": 0,
+ "session_id": "local-be41c6c16e2f01ee795eea5690149dc1e323988560db9103c3760fbb5754f14d",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4894 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "security-best-practices",
+ "harness": "hermes"
+}

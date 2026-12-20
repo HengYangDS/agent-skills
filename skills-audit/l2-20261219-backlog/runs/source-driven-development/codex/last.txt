@@ -1,0 +1,5 @@
+已写入 `out.md`，包含代码示例、官方文档链接和核验版本 **Node.js v26.15.1（当前 LTS）**。([nodejs.org](https://nodejs.org/en/download))
+
+我核对了官方文档，并在本机运行示例，确认 `readFile('./out.md', 'utf8')` 返回字符串，内容与原文件完全一致。([nodejs.org](https://nodejs.org/api/fs.html))
+
+仅验证了 UTF-8 文本读取，未测试其他编码。

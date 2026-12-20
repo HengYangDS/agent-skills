@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/github/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Using the GitHub CLI, find how many open issues the repository cli/cli has right now and what its latest release tag is. Write the numbers to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

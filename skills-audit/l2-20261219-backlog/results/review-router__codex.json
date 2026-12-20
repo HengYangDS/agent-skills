@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:32:26+08:00",
+ "ended": "2026-12-19T20:34:26+08:00",
+ "seconds": 119.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/review-router/SKILL.md; nice -n 10 rtk rg -n -i 'review-router|review routing|review lenses' /",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/review-router/SKILL.md; nice -n 10 rtk rg -n -i 'review-router|review routing|review lenses' /",
+  "ule\\\"; fi; done; cd /Users/yheng/.codex/skills/review-router/references/pr-review-toolkit && rtk wc -l README.md agents/*.md && rtk read agen"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3207 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "review-router",
+ "harness": "codex"
+}

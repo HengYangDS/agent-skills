@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/documenting-legacy-codebases/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Document this legacy codebase: rebuild a docs tree a new engineer can trust — how the system works, its entry points, data flow and quirks. Put the docs under docs/ with docs/README.md as the index.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

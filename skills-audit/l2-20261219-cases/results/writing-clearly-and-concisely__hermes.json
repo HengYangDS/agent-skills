@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:52:00+08:00",
+ "ended": "2026-12-19T23:52:36+08:00",
+ "seconds": 35.8,
+ "exit": 0,
+ "session_id": "local-426863ccddd4317164f64cb11b65579956d8f5c365d0db697f8d3e56c4273ab3",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/writing-clearly-and-concisely\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (229 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "writing-clearly-and-concisely",
+ "harness": "hermes"
+}

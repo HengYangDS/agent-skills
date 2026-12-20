@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:49:36+08:00",
+ "ended": "2026-12-19T19:50:58+08:00",
+ "seconds": 81.9,
+ "exit": 0,
+ "session_id": "local-6e54b2b6ec44d086fa8314c49e47624d43814955f188d5313aaf4c5d3a6990d8",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/grilling\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4684 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "grilling",
+ "harness": "hermes",
+ "rejudged": "2026-12-19T20:07:43+08:00"
+}

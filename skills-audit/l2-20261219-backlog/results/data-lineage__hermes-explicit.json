@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:31:58+08:00",
+ "ended": "2026-12-19T20:51:18+08:00",
+ "seconds": 1160.1,
+ "exit": 0,
+ "session_id": "local-e318fc26831cc699987c68e007ecdc2842b146ea319b12af660e276b869f9cc8",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/data-lineage\", \"linked_files\": {\"references\": [\"references/column-lineage.md\", \"references/li",
+  "tool/skill_view: {\"success\": true, \"name\": \"data-lineage\", \"file\": \"references/column-lineage.md\", \"content\": \"# Column-Level Lineage Ref",
+  "tool/skill_view: {\"success\": true, \"name\": \"data-lineage\", \"file\": \"references/lineage-impact-analysis.md\", \"content\": \"# Lineage Impact "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (15984 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "data-lineage",
+ "harness": "hermes-explicit"
+}

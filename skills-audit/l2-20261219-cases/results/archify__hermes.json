@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-19T23:08:34+08:00",
+ "ended": "2026-12-19T23:09:57+08:00",
+ "seconds": 83.2,
+ "exit": 0,
+ "session_id": "local-cebb1571ef6f1e1f157f90b66ec56a4784a683b11785f003199167e65cb2aa94",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/archify\", \"linked_files\": {\"references\": [\"references/authoring-contract.md\", \"reference",
+  "assistant/None: ts\": \"{\\\"path\\\": \\\"/Users/yheng/.hermes/skills/archify/references/authoring-defaults.md\\\"}\"}}, {\"id\": \"toolu_01tWtPYHvQaj6fo6PL3NhpLf\",",
+  "tool/terminal: d7b99a436baaea52]\\n/Users/yheng/.hermes/skills/archify/schemas\", \"exit_code\": 0, \"error\": null} "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "archify",
+ "harness": "hermes",
+ "rejudged": "2026-12-19T23:20:17+08:00"
+}

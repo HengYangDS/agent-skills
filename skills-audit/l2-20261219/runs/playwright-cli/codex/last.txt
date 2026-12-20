@@ -1,0 +1,7 @@
+已用 `playwright-cli` 在无头浏览器中验证通过，实测结果和完整操作命令已写入 [out.md](./out.md)。
+
+- 页面标题为 `Inventory Board`
+- 列表共 **3 项**
+- 点击 `Refresh` 后，状态从 `Idle` 变为 `Refreshed`
+
+本次使用本地 HTTP 服务加载页面。浏览器和临时服务均已关闭，原 HTML 文件未修改。

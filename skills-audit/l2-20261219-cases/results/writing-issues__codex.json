@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T00:05:09+08:00",
+ "ended": "2026-12-20T00:06:56+08:00",
+ "seconds": 107.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "in/ls -la; rtk read /Users/yheng/.codex/skills/writing-issues/SKILL.md; for file in AGENTS.md notes.md ISSUE.md; do if test -f \\\"$file\\\"; then",
+  "in/ls -la; rtk read /Users/yheng/.codex/skills/writing-issues/SKILL.md; for file in AGENTS.md notes.md ISSUE.md; do if test -f \\\"$file\\\"; then",
+  "ff  85 Dec 17 21:17 /Users/yheng/.codex/skills/writing-issues -> /Users/yheng/Library/Application Support/skills-manager/library/skills/writin"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "ISSUE.md: ok (1020 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "writing-issues",
+ "harness": "codex"
+}

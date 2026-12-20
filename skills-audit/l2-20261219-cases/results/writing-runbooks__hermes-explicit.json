@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:53:13+08:00",
+ "ended": "2026-12-19T23:54:36+08:00",
+ "seconds": 83.1,
+ "exit": 0,
+ "session_id": "local-21a05c9db9a952565fb16efb129bb58f92a391ece49ce645563faf6bfd7f17f3",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/writing-runbooks\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "RUNBOOK.md: ok (2672 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "writing-runbooks",
+ "harness": "hermes-explicit"
+}

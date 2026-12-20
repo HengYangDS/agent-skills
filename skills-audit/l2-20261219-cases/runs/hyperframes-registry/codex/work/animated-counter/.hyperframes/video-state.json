@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "historyId": "5046bc57-0d54-4158-adea-3d0e570922dc",
+  "currentRevision": "625f021b-ca61-4797-bea2-ec49e2088f9d",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/7a/7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/90/90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "hyperframes.json": {
+      "hash": "370ff9947e8f545ea04f5c839c3d4879c53b0214e259e8413378d75003c2800c",
+      "content": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/37/370ff9947e8f545ea04f5c839c3d4879c53b0214e259e8413378d75003c2800c"
+    },
+    "index.html": {
+      "hash": "bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15",
+      "content": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/bb/bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15"
+    },
+    "meta.json": {
+      "hash": "36fd0c9baba2b2278803b77dce3a6bcc724613b68139a6ccc4e6f57518a0eb2c",
+      "content": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/36/36fd0c9baba2b2278803b77dce3a6bcc724613b68139a6ccc4e6f57518a0eb2c"
+    },
+    "package.json": {
+      "hash": "be03b3b9fbe0b67e624a0f7da305da9fbb5cadb922662bdb5e3d6b8bc45c385e",
+      "content": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/be/be03b3b9fbe0b67e624a0f7da305da9fbb5cadb922662bdb5e3d6b8bc45c385e"
+    },
+    "compositions/components/number-wheel.html": {
+      "hash": "04e3b1d13a044f9e8ad88b701b27315fc69eded6e951ab99b046ab760dc91110",
+      "content": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/04/04e3b1d13a044f9e8ad88b701b27315fc69eded6e951ab99b046ab760dc91110"
+    },
+    "hyperframes.lock.json": {
+      "hash": "b30e02e496d44e555d0370117bb92485f9dbb82113d335fadd30ee6217780117",
+      "content": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/b3/b30e02e496d44e555d0370117bb92485f9dbb82113d335fadd30ee6217780117"
+    }
+  },
+  "revisions": {
+    "625f021b-ca61-4797-bea2-ec49e2088f9d": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "label": "hyperframes add number-wheel",
+      "startedAt": 1797694822750,
+      "endedAt": 1797694823227,
+      "files": {
+        "compositions/components/number-wheel.html": {
+          "before": null,
+          "after": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/04/04e3b1d13a044f9e8ad88b701b27315fc69eded6e951ab99b046ab760dc91110"
+        },
+        "hyperframes.json": {
+          "before": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+          "after": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/37/370ff9947e8f545ea04f5c839c3d4879c53b0214e259e8413378d75003c2800c"
+        },
+        "hyperframes.lock.json": {
+          "before": null,
+          "after": "/private/tmp/hf-registry.5Zp6ut3a/.cache/hyperframes/history/5046bc57-0d54-4158-adea-3d0e570922dc/blobs/b3/b30e02e496d44e555d0370117bb92485f9dbb82113d335fadd30ee6217780117"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  }
+}

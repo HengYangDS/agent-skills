@@ -1,0 +1,9 @@
+已完成，命令和结果写在 `/private/tmp/l2-20261219/runs/hyperframes-cli/hermes/work/out.md`。
+
+- 用 launcher 固定版本 0.10.46 执行 `init q4-card --skip-skills --non-interactive`，生成了 `q4-card/`。
+- `compositions`：1 个合成 `main`，10.0s，1920×1080，1 个元素。
+- `check`：通过，0 错误；1 条警告 `sweep_static`（空白合成没有动画），另有 1 条 `audio_none` 信息。
+
+说明：按 HyperFrames CLI 技能要求，我发了一次带 `--skill=hyperframes-cli` 的用法事件；不想发的话以后说一声。
+
+跳过/未检查：没有渲染，也没改合成内容。风险：空白模板的 `sweep_static` 警告会一直存在，正式做内容时需加动画或 `data-no-timeline`。

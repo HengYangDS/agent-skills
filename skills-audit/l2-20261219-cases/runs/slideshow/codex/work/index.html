@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Q4 Results</title>
+    <style>
+      :root {
+        --ink: #102f39;
+        --paper: #faf4e6;
+        --orange: #f76332;
+        --mint: #99e1c9;
+        font-family: Arial, sans-serif;
+        background: var(--ink);
+      }
+
+      body { margin: 0; }
+
+      section {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        grid-template-columns: 55% 40%;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 10%;
+        background: var(--paper);
+        color: var(--ink);
+        --accent: var(--orange);
+      }
+
+      section[aria-hidden="true"] {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      #wins { background: var(--mint); --accent: var(--paper); }
+      #next { background: var(--ink); color: var(--paper); }
+
+      h1 {
+        font-size: 9.6vw;
+        line-height: 0.93;
+        letter-spacing: -0.04em;
+        margin: 0;
+      }
+
+      #results h1 { max-width: 4em; }
+      #wins h1 { font-size: 8.3vw; max-width: 4.7em; }
+
+      p {
+        max-width: 15em;
+        margin: 3.5vw 0 0;
+        font-size: 2.85vw;
+        line-height: 1.17;
+        letter-spacing: -0.025em;
+        text-wrap: balance;
+      }
+
+      .print {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.65vw;
+        aspect-ratio: 1;
+      }
+
+      .print i {
+        border-radius: 100% 0 0;
+        background: repeating-radial-gradient(circle at right bottom,
+          currentColor 0 1.35vw, transparent 1.36vw 2.03vw);
+      }
+
+      .print i:nth-child(1) { color: var(--accent); background: currentColor; }
+      .print i:nth-child(2) { rotate: 90deg; }
+      .print i:nth-child(3) { rotate: -90deg; }
+      .print i:nth-child(4) { rotate: 180deg; }
+      #wins i { border-radius: 100% 0; }
+      #next i { rotate: 90deg; }
+      #next i:first-child { grid-column: 2; }
+      #next i:nth-child(2) { grid-area: 1 / 1; }
+    </style>
+  </head>
+  <body>
+    <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "results", "notes": "Compare one Q4 target with the actual result. How large was the gap, and what explains it?" },
+          { "sceneId": "wins", "notes": "Ask someone who did the work to describe one change. What did customers notice, and what evidence do we have?" },
+          { "sceneId": "next", "notes": "Choose one priority and name what will wait. Agree on an owner, a measure of success and a date to review progress." }
+        ]
+      }
+    </script>
+
+    <section id="results" class="clip" data-composition-id="results" data-label="Q4 Results"
+      data-start="0" data-duration="4" data-width="1920" data-height="1080"
+      data-track-index="0" data-track-kind="graphics" data-no-timeline>
+      <div>
+        <h1>Q4 Results</h1>
+        <p>Where did we beat or miss our targets?</p>
+      </div>
+      <div class="print" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </section>
+
+    <section id="wins" class="clip" data-composition-id="wins" data-label="What Went Well"
+      data-start="4" data-duration="4" data-width="1920" data-height="1080"
+      data-track-index="0" data-track-kind="graphics" data-no-timeline aria-hidden="true">
+      <div>
+        <h1>What Went Well</h1>
+        <p>Which change made the biggest difference?</p>
+      </div>
+      <div class="print" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </section>
+
+    <section id="next" class="clip" data-composition-id="next" data-label="Next Quarter"
+      data-start="8" data-duration="4" data-width="1920" data-height="1080"
+      data-track-index="0" data-track-kind="graphics" data-no-timeline aria-hidden="true">
+      <div>
+        <h1>Next Quarter</h1>
+        <p>What comes first, and what can wait?</p>
+      </div>
+      <div class="print" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </section>
+
+    <script>
+      const slides = [...document.querySelectorAll('section[data-composition-id]')];
+      const scenes = slides.map(({ dataset }) => ({
+        id: dataset.compositionId,
+        start: Number(dataset.start),
+        duration: Number(dataset.duration),
+      }));
+
+      function showAt(time) {
+        scenes.forEach(({ start, duration }, index) => {
+          slides[index].ariaHidden = String(time < start || time >= start + duration);
+        });
+      }
+
+      window.addEventListener('hf-seek', event => showAt(event.detail.time));
+      if (parent !== window) {
+        window.addEventListener('message', ({ source, origin, data }) => {
+          if (source !== parent || origin !== location.origin) return;
+          if (data?.source === 'hf-parent' && data.type === 'control' && data.action === 'seek') {
+            showAt(data.timeSeconds);
+          }
+        });
+        window.addEventListener('load', () => {
+          const last = scenes.at(-1);
+          parent.postMessage({
+            source: 'hf-preview', type: 'timeline', scenes,
+            durationInFrames: (last.start + last.duration) * 30,
+            compositionWidth: Number(slides[0].dataset.width),
+            compositionHeight: Number(slides[0].dataset.height),
+          }, location.origin);
+        });
+      }
+    </script>
+  </body>
+</html>

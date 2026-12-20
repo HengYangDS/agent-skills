@@ -1,0 +1,5 @@
+I created the `q4-review/` HyperFrames project and wrote the summary to `out.md`. It is a 6-second, 1920x1080 title card showing "Q4 Review" centered in white on black, with a short fade-and-scale entrance so the title is visible from frame 0.
+
+`hyperframes check` passed (exit 0, `ok: true`) with zero errors or warnings across lint, runtime, layout, contrast and craft. The only finding is an info-level `audio_none`, which is expected for a silent card.
+
+Skipped: I did not render an MP4 or open the preview. Risk: the project pulls GSAP from the jsDelivr CDN, so an offline render would need that script cached or vendored locally.

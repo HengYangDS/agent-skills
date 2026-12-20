@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/test-pilot/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Our discount_total in pricing.py crashes on an empty cart. Following the test-pilot approach, add the smallest focused regression test for the empty-cart case to the existing test suite, run the suite with the repo's test command, and write the exact command and its outcome to out.md. Do not change pricing.py; the new test is expected to fail until the bug is fixed.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

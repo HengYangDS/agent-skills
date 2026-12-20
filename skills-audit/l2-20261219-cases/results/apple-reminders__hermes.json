@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-19T23:08:07+08:00",
+ "ended": "2026-12-19T23:08:48+08:00",
+ "seconds": 41.2,
+ "exit": 0,
+ "session_id": "local-7a3e966fe79e3e901ba3c84eb5eaf7f80662280e1fb6a04019021c0be8f07ed8",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (34 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "apple-reminders",
+ "harness": "hermes",
+ "rejudged": "2026-12-20T00:13:10+08:00"
+}

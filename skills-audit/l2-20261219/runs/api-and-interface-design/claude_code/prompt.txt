@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/api-and-interface-design/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Design the REST API for a team invitations feature in a SaaS product: invite a member by email, list pending invitations, revoke an invitation, and accept one. Write the endpoint contract (routes, request and response shapes, status codes, error cases, pagination and idempotency notes) to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

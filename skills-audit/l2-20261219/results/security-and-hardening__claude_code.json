@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:12:04+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(security-and-hardening)",
+  "Bash: {\"command\": \"grep -n -A40 -E '^## (Broken Authentication|Rate Limiting)' /Users/yheng/.claude/skills/security-and-hardening/references/hardening-patterns.md | h",
+  "Bash: {\"command\": \"grep -n -i -E '^#{2,3} .*(auth|session|password)' /Users/yheng/.claude/skills/security-and-hardening/references/hardening-patterns.md; echo ---; py"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "auth.py: ok (4777 bytes)",
+  "out.md: ok (2295 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a34dfa2af85c6bf9b.output",
+ "package": "security-and-hardening",
+ "harness": "claude_code"
+}

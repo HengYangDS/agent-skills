@@ -1,0 +1,6 @@
+已写入 `/private/tmp/l2-20261220b/runs/cua-driver/hermes/work/out.md`。
+
+- 最前面的窗口是 Claude 的 window_id 4195（pid 38394，z_index 1），标题为空。
+- 当前空间有窗口的应用只有 Claude；其他有窗口记录的应用、系统覆盖层和正在运行但没有窗口的应用，都列在 out.md 里。
+
+没有点击或输入任何内容；开始时 Cua Driver 守护进程未运行，我临时用 `cua-driver serve --no-overlay` 起了一个来读，读完后已停掉。未逐一查看屏幕截图核对窗口标题，只依据 `list_windows` 返回的数据。

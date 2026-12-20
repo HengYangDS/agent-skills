@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:04:58+08:00",
+ "ended": "2026-12-19T20:06:26+08:00",
+ "seconds": 87.7,
+ "exit": 0,
+ "session_id": "local-08408e6a7866297a6039bfd0ea7d13c169fbf395a8bed7d177e61eb98d2e1e02",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/review-router\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4031 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "review-router",
+ "harness": "hermes",
+ "rejudged": "2026-12-19T20:25:10+08:00"
+}

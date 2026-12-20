@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T19:22:09+08:00",
+ "ended": "2026-12-19T19:22:45+08:00",
+ "seconds": 36.6,
+ "exit": 0,
+ "session_id": "local-5f5331e7300145170c2c44ad6edaa3c1f42675fa64e9dd107259c88233622b10",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3165 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "birdview",
+ "harness": "hermes"
+}

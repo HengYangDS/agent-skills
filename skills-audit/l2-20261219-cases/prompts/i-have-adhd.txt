@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/i-have-adhd/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+I need to migrate our CI from GitHub Actions to Buildkite but I'm overwhelmed and don't know where to start. Write me a step-by-step plan in out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

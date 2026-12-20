@@ -1,0 +1,8 @@
+已创建 `meeting-notes.md`，并核验以下 Obsidian 语法：
+
+- YAML 标签：`meeting`、`design-review`
+- 决策提示框：`[!important] Decision`，待填写评审结论
+- 内部链接：`[[Project Alpha]]`
+- 图片嵌入：`![[diagram.png]]`
+
+**未证实**：库中尚无 `diagram.png`，图片暂时无法显示；未在 Obsidian 阅读视图中验证。

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:29:41+08:00",
+ "ended": "2026-12-19T23:30:19+08:00",
+ "seconds": 38.8,
+ "exit": 0,
+ "session_id": "local-4aca5e160c42ad1863ffc35feadfde853a0176cda53b8d11c335abbbb823f46d",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/obsidian-bases\", \"linked_files\": {\"references\": [\"references/FUNCTIONS_REFERENCE.md\"]}, \"usage_"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "tasks.base: ok (514 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "obsidian-bases",
+ "harness": "hermes"
+}

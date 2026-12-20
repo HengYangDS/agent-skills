@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:24:58+08:00",
+ "ended": "2026-12-19T20:28:29+08:00",
+ "seconds": 211.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/quant-research-writer/SKILL.md; if test -f AGENTS.md; then nice -n 10 cat AGENTS.md; fi; if test -f ou",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/quant-research-writer/SKILL.md; if test -f AGENTS.md; then nice -n 10 cat AGENTS.md; fi; if test -f ou",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/quant-research-writer/assets/templates/{quant-research-memo,factor-experiment-note}.md /Users/yheng/.c"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1707 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "quant-research-writer",
+ "harness": "codex",
+ "rejudged": "2026-12-19T20:29:23+08:00"
+}

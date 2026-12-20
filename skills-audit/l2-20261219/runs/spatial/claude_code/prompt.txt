@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/spatial/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Using DuckDB spatial, find the pair of places in places.csv that are closest to each other and their distance in kilometres. Write the SQL you ran and the result to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:20:52+08:00",
+ "ended": "2026-12-19T23:21:26+08:00",
+ "seconds": 34.8,
+ "exit": 0,
+ "session_id": "local-1ea8badcea2bf51495f63646cf66a0db428f7bf05da06f84109c07dc269079c2",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/humanizer-zh\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (296 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "humanizer-zh",
+ "harness": "hermes",
+ "rejudged": "2026-12-19T23:29:27+08:00"
+}

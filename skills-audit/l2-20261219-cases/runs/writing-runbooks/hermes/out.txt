@@ -1,0 +1,1 @@
+已写好 RUNBOOK.md（路径：/private/tmp/l2-20261219/runs/writing-runbooks/hermes/work/RUNBOOK.md）。步骤 1–2 标注为 2026-12-10 已执行；步骤 3–5 标为 DRAFT，因为 kubectl 那步当时没跑，后续步骤也随之未验证。`[namespace]` 和 `[key-id]` 保留为方括号占位符；旧密钥删除的 24 小时限制放在 Danger 一节。未核对 vault/kubectl 命令的实际行为，只按 notes.md 转录。

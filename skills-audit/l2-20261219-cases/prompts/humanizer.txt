@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/humanizer/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Rewrite the text in draft.md so it sounds like a person wrote it, keeping every fact and figure. Save the rewritten text to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

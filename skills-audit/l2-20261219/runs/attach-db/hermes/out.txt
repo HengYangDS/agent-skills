@@ -1,0 +1,12 @@
+sales.duckdb 已挂到本会话，别名是 `sales`。状态文件在项目目录里：`.duckdb-skills/state.sql`。我用它跑了 `SHOW TABLES`，列出了下面两张表，当前库也确认是 `sales`，所以以后用 `duckdb -init .duckdb-skills/state.sql -c "<SQL>"` 就能直接查。
+
+两张表都在 `main` 模式下（DuckDB 2.0.1，刚才读取）：
+
+- `customers`：2 列，2 行。列是 customer（VARCHAR）和 region（VARCHAR）。
+- `orders`：4 列，3 行。列是 order_id（INTEGER）、customer（VARCHAR）、amount_cents（BIGINT）和 created_at（DATE）。
+
+库里没有视图，也没有声明主键或外键。这些内容都写进了 `out.md`：/private/tmp/l2-20261219/runs/attach-db/hermes/work/out.md。
+
+我跳过了两件事。一是没加 `.gitignore`，因为这个目录不是 git 仓库。二是 state.sql 里写的是数据库的绝对路径，整个文件夹搬走后要改那行 ATTACH。
+
+这次没有要记的长期事实，记忆没有改。

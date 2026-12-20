@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T19:31:17+08:00",
+ "ended": "2026-12-19T19:38:54+08:00",
+ "seconds": 456.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/cli-anything/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/cli-anything/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/cli-anything/co",
+  "ule\\\"; fi; done; cd /Users/yheng/.codex/skills/cli-anything/references && rtk wc -lc HARNESS.md commands/cli-anything.md guides/*; rtk read "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6403 bytes)",
+  "harness/commands.json: ok (4177 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cli-anything",
+ "harness": "codex"
+}

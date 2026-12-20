@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/quant-research-writer/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write a short factor research memo from these numbers: a momentum factor on S&P 500 daily data 2024-2026 has mean IC 0.03 and a t-statistic of 1.8 with 120% annual turnover. Separate market facts, dataset facts, derived features, model inference and backtest results, and state the limits clearly. Write the memo to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

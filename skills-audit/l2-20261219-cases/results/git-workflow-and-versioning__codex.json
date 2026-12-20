@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:02:44+08:00",
+ "ended": "2026-12-19T20:06:45+08:00",
+ "seconds": 241.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/git-workflow-and-versioning/SKILL.md; nice -n 10 rtk rg -n -m 4 'git-workflow-and-versioning|shop/pricing\\\\\\",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/git-workflow-and-versioning/SKILL.md; nice -n 10 rtk rg -n -m 4 'git-workflow-and-versioning|shop/pricing\\\\\\",
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/git-workflow-and-versioning/references/shared/agent-first-clis.md; rtk git --no-optional-locks status --porc"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: ok (1457 bytes)",
+  "git commits=1 FAIL"
+ ],
+ "verdict": "failed",
+ "package": "git-workflow-and-versioning",
+ "harness": "codex"
+}

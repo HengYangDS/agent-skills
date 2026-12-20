@@ -1,0 +1,37 @@
+{
+  "estimated_cost_usd": 0.0,
+  "cost_status": "unknown",
+  "cost_source": "none",
+  "input_tokens": 449060,
+  "output_tokens": 3264,
+  "cache_read_tokens": 371400,
+  "cache_write_tokens": 77646,
+  "reasoning_tokens": 1995,
+  "total_tokens": 452324,
+  "api_calls": 6,
+  "model": "claude-code-opus-5-5",
+  "provider": "custom",
+  "session_id": "local-7ada6abff1ddb44345bfc7950a00e5d429c7187c873b9d75eb0baa7ea4ab3b41",
+  "completed": true,
+  "partial": false,
+  "interrupted": false,
+  "turn_exit_reason": "text_response(finish_reason=stop)",
+  "failed": false,
+  "service_tier": null,
+  "auxiliary": {
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "reasoning_tokens": 0,
+    "estimated_cost_usd": 0,
+    "total_tokens": 0,
+    "by_task": {}
+  },
+  "total_including_auxiliary": {
+    "estimated_cost_usd": 0.0,
+    "total_tokens": 452324,
+    "api_calls": 6
+  }
+}

@@ -1,0 +1,3 @@
+Both picks are written to out.md in the working directory: Sonner for toasts, dnd kit for drag and drop, each with a one-line reason.
+
+Skipped: no package.json in this directory, so I couldn't check what's already installed. Risk: if the project already uses a toast or dnd library, that one wins over these picks. Nothing was remembered or trimmed from memory.

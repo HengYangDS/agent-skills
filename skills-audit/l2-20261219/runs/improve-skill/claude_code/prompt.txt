@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/improve-skill/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Our skill 'weekly-report' is not triggering reliably: users say it only fires half the time. Revise it following the improve-skill procedure. Write the diagnosis and the revised frontmatter description to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

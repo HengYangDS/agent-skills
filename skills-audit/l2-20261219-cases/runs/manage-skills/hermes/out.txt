@@ -1,0 +1,10 @@
+已经写入 out.md，没有改动任何技能或配置。
+
+结论（以下数字由 `skills-manager-cli --json skills list` 在当前时刻统计得出）：
+
+- claude_code：185 个。例如 accessibility-audit、code-review、humanizer-zh、manage-skills、owner-intent、skill-stack-doctor、ui-ux-pro-max、write-swift。
+- codex 191 个；hermes 190 个；其余 53 个已注册 agent 均为 0 个。
+
+用只读方式核对磁盘目录后，我发现 Skills Manager 的记录与实际文件有出入：claude_code 有 5 个由它记录为已部署的技能在 `~/.claude/skills` 中并不存在，该目录里还另有 10 个不由它管理的条目；codex 多出 7 个未由它管理的条目；hermes 目录还包含运行时状态目录和内置技能。这些情况都写入了 out.md。
+
+本次没有新增需要长期记住的事实，因此记忆没有变化。

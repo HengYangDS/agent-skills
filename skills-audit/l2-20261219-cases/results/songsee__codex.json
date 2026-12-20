@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:57:10+08:00",
+ "ended": "2026-12-19T23:59:25+08:00",
+ "seconds": 135.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "in/ls -la; rtk read /Users/yheng/.codex/skills/songsee/SKILL.md; command -v songsee; file tones.wav; date '+%F %T %Z'\\\"\", \"aggregated_o",
+  "in/ls -la; rtk read /Users/yheng/.codex/skills/songsee/SKILL.md; command -v songsee; file tones.wav; date '+%F %T %Z'\\\"\", \"aggregated_o"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "tones.png: ok (66378 bytes)",
+  "out.md: ok (531 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "songsee",
+ "harness": "codex"
+}

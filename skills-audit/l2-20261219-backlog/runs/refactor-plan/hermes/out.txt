@@ -1,0 +1,5 @@
+计划已写到 `/private/tmp/l2-20261219/runs/refactor-plan/hermes/work/refactor-plan.md`，没有改任何源文件。
+
+要点：`shop/pricing.py` 承接 `TAX_RATE`、`line_total` 和折扣计算；`shop/orders.py` 只保留库接口并暂留一行再导出；`main` 移到 `shop/cli.py`，另加 `shop/__main__.py`。步骤按「先写定价测试 → 抽出 pricing 并保持 972.0 的舍入位置 → orders 改接 → 移 CLI」排序，文中附了受影响文件表、五条风险和验证命令。
+
+未验证：计划未经过任何实现或测试运行；是否对越界折扣和负数量抛 `ValueError` 会改变现有行为，已在计划里标为需确认。

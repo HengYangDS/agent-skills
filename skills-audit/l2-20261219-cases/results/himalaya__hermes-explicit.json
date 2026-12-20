@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:30:29+08:00",
+ "ended": "2026-12-19T23:31:14+08:00",
+ "seconds": 44.7,
+ "exit": 0,
+ "session_id": "local-1f43c5200e63da92345cf94d9f25bca30c6a4d3e69fc4903e03821a8a180f9be",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/himalaya\", \"linked_files\": {\"references\": [\"references/message-composition.md\", \"referenc"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (722 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "himalaya",
+ "harness": "hermes-explicit"
+}

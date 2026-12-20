@@ -1,0 +1,1235 @@
+[
+ {
+  "name": "accessibility-audit",
+  "repo": "mohitagw15856/pm-claude-skills",
+  "sub": "skills/accessibility-audit/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ]
+ },
+ {
+  "name": "agent-handoff-packet",
+  "err": "no-dir",
+  "repo": "everyinc/compound-engineering-plugin"
+ },
+ {
+  "name": "agent-merge-conflict-arbiter",
+  "err": "no-upstream"
+ },
+ {
+  "name": "agent-reach",
+  "err": "no-dir",
+  "repo": "panniantong/agent-reach"
+ },
+ {
+  "name": "agent-swarm",
+  "err": "no-upstream"
+ },
+ {
+  "name": "agent-workstation-status",
+  "err": "no-upstream"
+ },
+ {
+  "name": "analysis-memo-writer",
+  "err": "no-upstream"
+ },
+ {
+  "name": "answer-me-with-html",
+  "repo": "qingyuna/answer-me-with-html",
+  "sub": "skills/answer-me-with-html/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md",
+   "references/settings.md",
+   "scripts/am.mjs"
+  ],
+  "deployed": [
+   "claude_code",
+   "codex"
+  ]
+ },
+ {
+  "name": "api-contract-tester",
+  "err": "no-dir",
+  "repo": "soumyarauth/skills-hub"
+ },
+ {
+  "name": "api-stitcher",
+  "err": "head-fail",
+  "repo": "atretyak1985/swarmery, davila7/claude-code-templates, lambdatest/agent-skills, mitkox/fteplusai, samber/developer-platform-skills, spbu-se/spbu_se_site, wshobson/agents"
+ },
+ {
+  "name": "architecture-diagram",
+  "err": "head-fail",
+  "repo": "cocoon-ai/architecture-diagram-generator, nousresearch/hermes-agent"
+ },
+ {
+  "name": "automation-governance",
+  "err": "no-upstream"
+ },
+ {
+  "name": "birdview",
+  "err": "no-dir",
+  "repo": "qiuner/birdview"
+ },
+ {
+  "name": "capability-admission",
+  "err": "no-upstream"
+ },
+ {
+  "name": "changelog-miner",
+  "err": "no-dir",
+  "repo": "riekelt/technical-writer"
+ },
+ {
+  "name": "ci-cd-and-automation",
+  "repo": "addyosmani/agent-skills",
+  "sub": "skills/ci-cd-and-automation/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "codex",
+   "hermes",
+   "opencode"
+  ]
+ },
+ {
+  "name": "ci-fixer",
+  "err": "head-fail",
+  "repo": "adamsilverstein/my-skills, sipyourdrink-ltd/bernstein, warpdotdev/common-skills"
+ },
+ {
+  "name": "claude-code",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "skills/autonomous-ai-agents/claude-code/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [],
+  "deployed": []
+ },
+ {
+  "name": "cli-anything",
+  "err": "head-fail",
+  "repo": "HKUDS/CLI-Anything v0.4.0"
+ },
+ {
+  "name": "cli-hub-meta-skill",
+  "err": "head-fail",
+  "repo": "HKUDS/CLI-Anything v0.4.0"
+ },
+ {
+  "name": "codex-thread-messaging",
+  "err": "no-upstream"
+ },
+ {
+  "name": "comfyui",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "optional-skills/creative/comfyui/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "scripts/run_workflow.py"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "config-doctor",
+  "err": "no-upstream"
+ },
+ {
+  "name": "constraint-driven-development",
+  "repo": "addyosmani/agent-skills",
+  "sub": "skills/constraint-driven-development/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "codex",
+   "hermes",
+   "opencode"
+  ]
+ },
+ {
+  "name": "context-pack",
+  "err": "no-dir",
+  "repo": "nimrodfisher/data-analytics-skills"
+ },
+ {
+  "name": "convergence-engine",
+  "err": "no-upstream"
+ },
+ {
+  "name": "creative-ideation",
+  "err": "no-upstream"
+ },
+ {
+  "name": "cua-driver",
+  "repo": "trycua/cua",
+  "sub": "libs/cua-driver/rust/Skills/cua-driver/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "BROWSER.md",
+   "EMBEDDING.md",
+   "LINUX.md",
+   "MACOS.md",
+   "SKILL.md",
+   "VISUAL.md",
+   "WINDOWS.md",
+   "WORKFLOW.md"
+  ],
+  "deployed": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ]
+ },
+ {
+  "name": "data-cleaner",
+  "err": "no-upstream"
+ },
+ {
+  "name": "data-lineage",
+  "err": "head-fail",
+  "repo": "j4flmao/agent-skills, jeremylongshore/tons-of-skills-marketplace"
+ },
+ {
+  "name": "decision-log",
+  "err": "no-dir",
+  "repo": "wshobson/agents"
+ },
+ {
+  "name": "dependency-guard",
+  "repo": "soumyarauth/skills-hub",
+  "sub": "skills/dependency-guard/",
+  "only_local": [
+   "agents/openai.yaml"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "README.md",
+   "SKILL.md",
+   "examples/major-upgrade.md",
+   "references/ecosystem-commands.md"
+  ],
+  "deployed": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ]
+ },
+ {
+  "name": "design-sync",
+  "err": "no-dir",
+  "repo": "github/awesome-copilot"
+ },
+ {
+  "name": "diagram-design",
+  "repo": "cathrynlavery/diagram-design",
+  "sub": "skills/diagram-design/",
+  "only_local": [
+   "THIRD_PARTY_LICENSES.md"
+  ],
+  "only_up": [
+   "assets/example-packet-structure-dark.html",
+   "assets/example-packet-structure-full.html",
+   "assets/example-packet-structure.html",
+   "assets/example-problem-investigation.html",
+   "assets/example-procedure-chart-dark.html",
+   "assets/example-procedure-chart-full.html",
+   "assets/example-procedure-chart.html",
+   "assets/template-explore.html",
+   "references/presets/blueprint.md",
+   "references/presets/graphite.md",
+   "references/presets/mono-print.md",
+   "references/type-packet-structure.md",
+   "references/type-procedure-chart.md",
+   "scripts/mcp_server.py",
+   "scripts/report_issue.py",
+   "scripts/verify_problem_investigation.py"
+  ],
+  "body_diff": [
+   "SKILL.md",
+   "assets/example-import-excalidraw.html",
+   "assets/example-import-mermaid.html",
+   "assets/index.html",
+   "references/doctor.md",
+   "references/export-registry.md",
+   "references/export.md",
+   "references/import-mermaid.md",
+   "references/layout-budget.md",
+   "references/onboarding.md",
+   "references/profiles.md",
+   "references/semantic-patterns.md",
+   "references/style-guide.md",
+   "references/type-dependency.md",
+   "references/type-flowchart.md",
+   "references/type-git-graph.md",
+   "references/type-swimlane.md",
+   "scripts/drawio_extract.py",
+   "scripts/excalidraw_extract.py",
+   "scripts/export_pdf.py",
+   "scripts/export_svg.py",
+   "scripts/mermaid_extract.py",
+   "scripts/plantuml_extract.py",
+   "scripts/self_check.py",
+   "scripts/verify_geometry.py"
+  ],
+  "deployed": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ]
+ },
+ {
+  "name": "docs-whisperer",
+  "err": "no-dir",
+  "repo": "riekelt/technical-writer"
+ },
+ {
+  "name": "documentation-and-adrs",
+  "repo": "addyosmani/agent-skills",
+  "sub": "skills/documentation-and-adrs/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "codex",
+   "hermes",
+   "opencode"
+  ]
+ },
+ {
+  "name": "email-inbox-triage",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "skills/email/email-inbox-triage/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "evaluating-llms-harness",
+  "err": "head-fail",
+  "repo": "nousresearch/hermes-agent, orchestra-research/ai-research-skills"
+ },
+ {
+  "name": "evidence-auditor",
+  "err": "head-fail",
+  "repo": "github/awesome-copilot, obra/superpowers, willoscar/research-units-pipeline-skills"
+ },
+ {
+  "name": "framework-designer",
+  "err": "head-fail",
+  "repo": "framework-creator/framework-builder, przemocny/strategic-frameworks, yipng05-max/-skills"
+ },
+ {
+  "name": "frontend-ui-engineering",
+  "repo": "addyosmani/agent-skills",
+  "sub": "skills/frontend-ui-engineering/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "codex",
+   "hermes",
+   "opencode"
+  ]
+ },
+ {
+  "name": "godmode",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "optional-skills/security/godmode/",
+  "only_local": [
+   "UPSTREAM-NOTICES.md"
+  ],
+  "only_up": [],
+  "body_diff": [],
+  "deployed": []
+ },
+ {
+  "name": "google-workspace",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "optional-skills/productivity/google-workspace/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md",
+   "scripts/google_api.py",
+   "scripts/gws_bridge.py"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "grill-me",
+  "repo": "mattpocock/skills",
+  "sub": "skills/productivity/grill-me/",
+  "only_local": [
+   "references/grill-me-guide.md",
+   "references/grilling-guide.md"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md",
+   "agents/openai.yaml"
+  ],
+  "deployed": [
+   "claude_code",
+   "hermes",
+   "opencode"
+  ]
+ },
+ {
+  "name": "hermes-agent",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "skills/autonomous-ai-agents/hermes-agent/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md",
+   "references/background-systems.md",
+   "references/cli-reference.md",
+   "references/configuration.md",
+   "references/contributor-guide.md",
+   "references/delegate-task-concurrency-diagnosis.md",
+   "references/desktop-plugins.md",
+   "references/native-mcp.md",
+   "references/portal-auth-for-third-party-apps.md",
+   "references/projects-and-folders.md",
+   "references/providers-and-models.md",
+   "references/slash-commands.md",
+   "references/webhooks.md"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "hermes-agent-skill-authoring",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "optional-skills/software-development/hermes-agent-skill-authoring/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "hf-cli",
+  "err": "no-upstream"
+ },
+ {
+  "name": "hindsight-coding-agent",
+  "repo": "vectorize-io/hindsight",
+  "sub": "hindsight-integrations/coding-agents/skill/hindsight-coding-agent/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [],
+  "deployed": [
+   "hermes",
+   "opencode"
+  ]
+ },
+ {
+  "name": "hindsight-coding-agent-setup",
+  "repo": "vectorize-io/hindsight",
+  "sub": "hindsight-integrations/coding-agents/skill/hindsight-coding-agent-setup/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "hermes",
+   "opencode"
+  ]
+ },
+ {
+  "name": "improve-skill",
+  "repo": "openai/plugins",
+  "sub": "plugins/plugin-eval/skills/improve-skill/",
+  "only_local": [
+   "references/chat-first-workflows.md",
+   "references/publisher-plugin.json"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "hermes"
+  ]
+ },
+ {
+  "name": "incident-runbook",
+  "err": "head-fail",
+  "repo": "andersonlimahw/lemon-ai-hub, byerlikaya/claude-starter-kit, riekelt/technical-writer"
+ },
+ {
+  "name": "inspecting-hermes-desktop-dom",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "optional-skills/software-development/inspecting-hermes-desktop-dom/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [],
+  "deployed": []
+ },
+ {
+  "name": "issue-gardener",
+  "err": "no-dir",
+  "repo": "riekelt/technical-writer"
+ },
+ {
+  "name": "knowledge-base",
+  "err": "no-upstream"
+ },
+ {
+  "name": "knowledge-distillation-writer",
+  "err": "no-dir",
+  "repo": "jaimeparker/stable-jarvis"
+ },
+ {
+  "name": "llama-cpp",
+  "err": "head-fail",
+  "repo": "nousresearch/hermes-agent, orchestra-research/ai-research-skills"
+ },
+ {
+  "name": "llm-wiki",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "optional-skills/research/llm-wiki/",
+  "only_local": [],
+  "only_up": [
+   "references/typed-graph.md"
+  ],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "local-provenance-index",
+  "err": "no-dir",
+  "repo": "e-eight/scicomp-skills"
+ },
+ {
+  "name": "manual-csv-lane",
+  "err": "head-fail",
+  "repo": "/Users/yheng/projects/personal-agent-skills"
+ },
+ {
+  "name": "market-data-contract-test",
+  "err": "no-dir",
+  "repo": "agiprolabs/claude-trading-skills"
+ },
+ {
+  "name": "marketplace-inventory-router",
+  "err": "no-dir",
+  "repo": "openai/codex"
+ },
+ {
+  "name": "meeting-action-items",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "skills/productivity/meeting-action-items/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "meeting-doc-writer",
+  "err": "no-dir",
+  "repo": "andreaswasita/copilot-cowork-dojo"
+ },
+ {
+  "name": "memory-curator",
+  "err": "no-dir",
+  "repo": "stark-ai-de/agent-skills"
+ },
+ {
+  "name": "mermaid-design-review",
+  "err": "no-upstream"
+ },
+ {
+  "name": "migrate-to-codex",
+  "repo": "openai/skills",
+  "sub": "skills/.curated/migrate-to-codex/",
+  "only_local": [
+   "references/upstream-SKILL.md"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "codex"
+  ]
+ },
+ {
+  "name": "migration-buddy",
+  "err": "no-dir",
+  "repo": "alirezarezvani/claude-skills"
+ },
+ {
+  "name": "nightly-runner",
+  "err": "head-fail",
+  "repo": "addyosmani/agent-skills, monivibe/headlessrebuildtool"
+ },
+ {
+  "name": "node-inspect-debugger",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "optional-skills/software-development/node-inspect-debugger/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [],
+  "deployed": []
+ },
+ {
+  "name": "omh-agent-ops-review",
+  "err": "head-fail",
+  "repo": "oh-my-hermes/oh-my-hermes v5.0.1"
+ },
+ {
+  "name": "omh-buzz",
+  "err": "head-fail",
+  "repo": "oh-my-hermes/oh-my-hermes v5.0.1"
+ },
+ {
+  "name": "omh-cancel",
+  "err": "head-fail",
+  "repo": "oh-my-hermes/oh-my-hermes v5.0.1"
+ },
+ {
+  "name": "omh-doctor",
+  "err": "head-fail",
+  "repo": "oh-my-hermes/oh-my-hermes v5.0.1"
+ },
+ {
+  "name": "omh-executor-runtime-readiness",
+  "err": "head-fail",
+  "repo": "oh-my-hermes/oh-my-hermes v5.0.1"
+ },
+ {
+  "name": "omh-gateway-intent-card",
+  "err": "head-fail",
+  "repo": "oh-my-hermes/oh-my-hermes v5.0.1"
+ },
+ {
+  "name": "omh-ops-observability-card",
+  "err": "head-fail",
+  "repo": "oh-my-hermes/oh-my-hermes v5.0.1"
+ },
+ {
+  "name": "omh-plan",
+  "err": "head-fail",
+  "repo": "oh-my-hermes/oh-my-hermes v5.0.1"
+ },
+ {
+  "name": "omh-routing",
+  "err": "head-fail",
+  "repo": "oh-my-hermes/oh-my-hermes v5.0.1"
+ },
+ {
+  "name": "omh-skill",
+  "err": "head-fail",
+  "repo": "oh-my-hermes/oh-my-hermes v5.0.1"
+ },
+ {
+  "name": "onboarding-map",
+  "err": "head-fail",
+  "repo": "alirezarezvani/claude-skills, contexory/skills"
+ },
+ {
+  "name": "open-code-review",
+  "repo": "alibaba/open-code-review",
+  "sub": "skills/open-code-review/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "codex",
+   "hermes",
+   "opencode"
+  ]
+ },
+ {
+  "name": "open-code-review-delegate",
+  "repo": "alibaba/open-code-review",
+  "sub": "skills/open-code-review-delegate/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "codex",
+   "hermes",
+   "opencode"
+  ]
+ },
+ {
+  "name": "p5js",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "skills/creative/p5js/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md",
+   "references/export-pipeline.md",
+   "references/troubleshooting.md",
+   "scripts/export-frames.js",
+   "scripts/serve.sh",
+   "scripts/setup.sh"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "pdf-ocr",
+  "err": "no-dir",
+  "repo": "openai/skills"
+ },
+ {
+  "name": "pick-ui-library",
+  "repo": "emilkowalski/skills",
+  "sub": "skills/pick-ui-library/",
+  "only_local": [
+   "agents/openai.yaml"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "claude_code",
+   "codex",
+   "opencode"
+  ]
+ },
+ {
+  "name": "planning-with-files",
+  "repo": "othmanadi/planning-with-files",
+  "sub": "skills/planning-with-files/",
+  "only_local": [
+   "references/examples.md",
+   "references/plan-inventory.md",
+   "references/reference.md"
+  ],
+  "only_up": [
+   "evals/planning-with-files.eval.yaml",
+   "examples.md",
+   "plan-inventory.md",
+   "reference.md",
+   "scripts/ledger-append.ps1",
+   "scripts/ledger-append.sh",
+   "scripts/ledger-summary.ps1",
+   "scripts/phase-status.ps1",
+   "scripts/phase-status.sh",
+   "templates/task_plan_autonomous.md"
+  ],
+  "body_diff": [
+   "SKILL.md",
+   "scripts/attest-plan.sh",
+   "scripts/check-complete.ps1",
+   "scripts/check-complete.sh",
+   "scripts/init-session.sh",
+   "scripts/inject-plan.py",
+   "scripts/inject-plan.sh",
+   "scripts/ledger-summary.sh",
+   "scripts/plan-doctor.sh",
+   "scripts/session-catchup.py",
+   "scripts/set-active-plan.ps1",
+   "scripts/set-active-plan.sh",
+   "scripts/skill-hook.sh",
+   "templates/analytics_task_plan.md",
+   "templates/loop.md",
+   "templates/task_plan.md"
+  ],
+  "deployed": [
+   "codex"
+  ]
+ },
+ {
+  "name": "ponytail-review",
+  "repo": "dietrichgebert/ponytail",
+  "sub": "skills/ponytail-review/",
+  "only_local": [
+   "references/operating-contract.md"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ]
+ },
+ {
+  "name": "popular-web-designs",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "skills/creative/popular-web-designs/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [],
+  "deployed": []
+ },
+ {
+  "name": "pr-narrator",
+  "err": "no-dir",
+  "repo": "warpdotdev/common-skills"
+ },
+ {
+  "name": "productivity-first-resource-governance",
+  "err": "no-upstream"
+ },
+ {
+  "name": "prompt-harness",
+  "err": "no-dir",
+  "repo": "daymade/claude-code-skills"
+ },
+ {
+  "name": "prompt-red-team",
+  "err": "no-dir",
+  "repo": "promptfoo/promptfoo"
+ },
+ {
+  "name": "prototype",
+  "repo": "emilkowalski/skills",
+  "sub": "skills/prototype/",
+  "only_local": [
+   "agents/openai.yaml"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "claude_code",
+   "codex",
+   "opencode"
+  ]
+ },
+ {
+  "name": "public-market-data-ingestion",
+  "err": "no-dir",
+  "repo": "succ985/openclaw-akshare-skill"
+ },
+ {
+  "name": "python-debugpy",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "optional-skills/software-development/python-debugpy/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "pytorch-fsdp",
+  "err": "head-fail",
+  "repo": "nousresearch/hermes-agent, orchestra-research/ai-research-skills"
+ },
+ {
+  "name": "quant-data-lineage",
+  "err": "head-fail",
+  "repo": "e-eight/scicomp-skills, j4flmao/agent-skills"
+ },
+ {
+  "name": "quant-experiment-admission",
+  "err": "no-dir",
+  "repo": "viprasol-tech/trading-strategy-review"
+ },
+ {
+  "name": "quant-research-writer",
+  "err": "no-dir",
+  "repo": "wshobson/agents"
+ },
+ {
+  "name": "reddit-reading",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "optional-skills/social-media/reddit-reading/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "scripts/reddit.py"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "refactor-lens",
+  "err": "head-fail",
+  "repo": "addyosmani/agent-skills, github/awesome-copilot"
+ },
+ {
+  "name": "release-notes",
+  "repo": "phuryn/pm-skills",
+  "sub": "pm-execution/skills/release-notes/",
+  "only_local": [
+   "agents/openai.yaml"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "codex",
+   "hermes"
+  ]
+ },
+ {
+  "name": "remotion-best-practices",
+  "repo": "remotion-dev/skills",
+  "sub": "skills/remotion-best-practices/",
+  "only_local": [
+   "SOURCE.md",
+   "remotion-maps/techniques/mapbox/references/render-stability.md",
+   "remotion-maps/techniques/maplibre/references/render-stability.md",
+   "remotion-markup/remotion-maps/techniques/mapbox/references/render-stability.md",
+   "remotion-markup/remotion-maps/techniques/maplibre/references/render-stability.md"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md",
+   "remotion-captions/REFERENCE.md",
+   "remotion-captions/display-captions.md",
+   "remotion-captions/transcribe-captions.md",
+   "remotion-create/REFERENCE.md",
+   "remotion-docs/REFERENCE.md",
+   "remotion-elements/REFERENCE.md",
+   "remotion-interactivity/REFERENCE.md",
+   "remotion-license/REFERENCE.md",
+   "remotion-license/agents/openai.yaml",
+   "remotion-maps/REFERENCE.md",
+   "remotion-maps/techniques/mapbox/TECHNIQUE.md",
+   "remotion-maps/techniques/maplibre/TECHNIQUE.md",
+   "remotion-markup/REFERENCE.md",
+   "remotion-markup/color-correction.md",
+   "remotion-markup/effects.md",
+   "remotion-markup/remotion-maps/REFERENCE.md",
+   "remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md",
+   "remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md",
+   "remotion-markup/video-editing.md",
+   "remotion-multimedia/REFERENCE.md",
+   "remotion-render/REFERENCE.md",
+   "remotion-saas/REFERENCE.md",
+   "remotion-studio/REFERENCE.md",
+   "remotion-upgrade/REFERENCE.md"
+  ],
+  "deployed": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ]
+ },
+ {
+  "name": "repo-cartographer",
+  "err": "head-fail",
+  "repo": "github/awesome-copilot, harzva/gh-repo-cartographer, henrique-all/skills, ixoworld/docs"
+ },
+ {
+  "name": "requesting-code-review",
+  "err": "head-fail",
+  "repo": "nousresearch/hermes-agent, obra/superpowers"
+ },
+ {
+  "name": "research-paper-writing",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "optional-skills/research/research-paper-writing/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [],
+  "deployed": []
+ },
+ {
+  "name": "research-synthesis-writer",
+  "err": "no-dir",
+  "repo": "andreaswasita/copilot-cowork-dojo"
+ },
+ {
+  "name": "review-animations",
+  "repo": "emilkowalski/skills",
+  "sub": "skills/review-animations/",
+  "only_local": [
+   "references/LICENSE",
+   "references/STANDARDS.md",
+   "references/UPSTREAM.md"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "claude_code",
+   "codex"
+  ]
+ },
+ {
+  "name": "review-router",
+  "err": "no-dir",
+  "repo": "anthropics/claude-plugins-official"
+ },
+ {
+  "name": "risk-aging-review",
+  "err": "no-upstream"
+ },
+ {
+  "name": "risk-register",
+  "err": "head-fail",
+  "repo": "/Users/yheng/projects/personal-agent-skills, mohitagw15856/pm-claude-skills"
+ },
+ {
+  "name": "router-benchmark-curator",
+  "err": "head-fail",
+  "repo": "daymade/claude-code-skills, wshobson/agents"
+ },
+ {
+  "name": "rss-feeds",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "optional-skills/research/rss-feeds/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "scripts/feed.py"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "screenshot-qa",
+  "err": "head-fail",
+  "repo": "maximilianfalco/skills, terminalskills/skills"
+ },
+ {
+  "name": "security-and-hardening",
+  "repo": "addyosmani/agent-skills",
+  "sub": "skills/security-and-hardening/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "references/hardening-patterns.md"
+  ],
+  "deployed": [
+   "codex",
+   "hermes",
+   "opencode"
+  ]
+ },
+ {
+  "name": "security-threat-model",
+  "repo": "openai/skills",
+  "sub": "skills/.curated/security-threat-model/",
+  "only_local": [
+   "references/stride-analysis-patterns/references/details.md",
+   "references/stride-analysis-patterns/stride-analysis-patterns.md",
+   "references/threat-mitigation-mapping/references/details.md",
+   "references/threat-mitigation-mapping/threat-mitigation-mapping.md"
+  ],
+  "only_up": [
+   "agents/openai.yaml",
+   "references/prompt-template.md",
+   "references/security-controls-and-assets.md"
+  ],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "codex",
+   "hermes"
+  ]
+ },
+ {
+  "name": "serving-llms-vllm",
+  "err": "head-fail",
+  "repo": "nousresearch/hermes-agent, orchestra-research/ai-research-skills"
+ },
+ {
+  "name": "ship-checklist",
+  "err": "head-fail",
+  "repo": "alfred-lau/skills, briascoi/skillgrab-essentials, solvemotive/claude-project-kit"
+ },
+ {
+  "name": "sketch",
+  "err": "head-fail",
+  "repo": "gsd-build/get-shit-done, nousresearch/hermes-agent"
+ },
+ {
+  "name": "skill-stack-doctor",
+  "err": "no-upstream"
+ },
+ {
+  "name": "spec-aligner",
+  "err": "no-dir",
+  "repo": "warpdotdev/common-skills"
+ },
+ {
+  "name": "spec-driven-development",
+  "repo": "addyosmani/agent-skills",
+  "sub": "skills/spec-driven-development/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": [
+   "codex",
+   "hermes",
+   "opencode"
+  ]
+ },
+ {
+  "name": "spike",
+  "err": "head-fail",
+  "repo": "gsd-build/get-shit-done, nousresearch/hermes-agent"
+ },
+ {
+  "name": "subagent-driven-development",
+  "err": "head-fail",
+  "repo": "gsd-build/get-shit-done, nousresearch/hermes-agent, obra/superpowers"
+ },
+ {
+  "name": "systematic-debugging",
+  "err": "head-fail",
+  "repo": "nousresearch/hermes-agent, obra/superpowers"
+ },
+ {
+  "name": "technical-writing-architect",
+  "err": "no-dir",
+  "repo": "riekelt/technical-writer"
+ },
+ {
+  "name": "terminal-sense",
+  "err": "no-upstream"
+ },
+ {
+  "name": "test-pilot",
+  "err": "no-dir",
+  "repo": "phuryn/pm-skills"
+ },
+ {
+  "name": "ui-ux-pro-max",
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "sub": ".claude/skills/ui-ux-pro-max/",
+  "only_local": [],
+  "only_up": [
+   "data/stacks/pyside6-qss.csv",
+   "scripts/preview.py",
+   "scripts/tests/test_ambient_motion.py",
+   "scripts/tests/test_ansi_display_width.py",
+   "scripts/tests/test_catalog_summary_line_endings.py",
+   "scripts/tests/test_chinese_script_locale.py",
+   "scripts/tests/test_cjk_search_aliases.py",
+   "scripts/tests/test_design_system_density.py",
+   "scripts/tests/test_design_system_preview.py",
+   "scripts/tests/test_design_system_stack.py",
+   "scripts/tests/test_design_system_tokens.py",
+   "scripts/tests/test_detect_page_type.py",
+   "scripts/tests/test_form_error_handling.py",
+   "scripts/tests/test_ime_composition.py",
+   "scripts/tests/test_map_guidance.py",
+   "scripts/tests/test_map_product_types.py",
+   "scripts/tests/test_rtl_support.py",
+   "scripts/tests/test_search_cli_options.py",
+   "scripts/tests/test_skill_script_paths.py"
+  ],
+  "body_diff": [
+   "SKILL.md",
+   "data/catalog-summary.json",
+   "data/charts.csv",
+   "data/colors.csv",
+   "data/data-provenance.json",
+   "data/motion.csv",
+   "data/products.csv",
+   "data/stacks/jetpack-compose.csv",
+   "data/stacks/nuxt-ui.csv",
+   "data/stacks/react.csv",
+   "data/stacks/threejs.csv",
+   "data/styles.csv",
+   "data/ui-reasoning.csv",
+   "data/ux-guidelines.csv",
+   "references/pro-rules.md",
+   "references/quick-reference.md",
+   "scripts/core.py",
+   "scripts/design_system.py",
+   "scripts/search.py",
+   "scripts/tests/fixtures/relevance-baseline.json",
+   "scripts/tests/fixtures/relevance-cases.json",
+   "scripts/tests/fixtures/relevance-thresholds.json",
+   "scripts/tests/test_core.py",
+   "scripts/tests/test_data_contracts.py",
+   "scripts/tests/test_design_system_mode.py",
+   "scripts/tests/test_native_desktop_stack_freshness.py",
+   "scripts/tests/test_style_taxonomy.py",
+   "scripts/tests/test_web_stack_freshness.py",
+   "scripts/validate_data.py"
+  ],
+  "deployed": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ]
+ },
+ {
+  "name": "weekly-local-ops-sweep",
+  "err": "no-dir",
+  "repo": "nousresearch/hermes-agent"
+ },
+ {
+  "name": "weekly-review-planning",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "skills/productivity/weekly-review-planning/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "worktree-guardian",
+  "err": "head-fail",
+  "repo": "nashgao/opencode-worktree-guardian, obra/superpowers, tarrragon/ccsession"
+ },
+ {
+  "name": "xurl",
+  "err": "head-fail",
+  "repo": "nousresearch/hermes-agent, openclaw/openclaw"
+ },
+ {
+  "name": "youtube-content",
+  "repo": "nousresearch/hermes-agent",
+  "sub": "skills/media/youtube-content/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ],
+  "deployed": []
+ },
+ {
+  "name": "yuanbao",
+  "err": "no-dir",
+  "repo": "nousresearch/hermes-agent"
+ }
+]

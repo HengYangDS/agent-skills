@@ -1,0 +1,7 @@
+流程图已生成：`/private/tmp/l2-20261219/runs/diagram-design/hermes/work/gateway-flow.html`
+
+- 布局：Request → API Gateway（唯一强调色）→ 菱形判断「Route by path」→ 左 Orders service（WRITE → PostgreSQL）、右 Search service（QUERY → Elasticsearch）；两个服务用虚线 RESPONSE 回流到汇合点，再指向 Response（via API gateway）。
+- 单文件、内联 SVG，字体按 skill 默认走 Google Fonts 链接；使用 skill 的默认皮肤（无人值守，未改 style guide）。
+- `self_check.py` 与 `verify_geometry.py` 均 0 问题；Chrome 截图目检无重叠、无裁切、无文字溢出。
+
+跳过：Playwright 未装，改用 Chrome headless 截图预览。风险：离线打开时字体会回退到系统字体，宽度预算仍留有余量。

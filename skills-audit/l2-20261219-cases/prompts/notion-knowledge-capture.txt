@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/notion-knowledge-capture/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Draft the Notion page content that captures the decisions from this thread: we decided to use Postgres for the write model and an event log for reads; open question: how long to keep events (30 vs 90 days). Save the drafted page content to out.md only; do not create or change any Notion page.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: Does the greeting contain 'Hello'?
+
+prompts:
+  - Say a short greeting.
+
+providers:
+  - file://./provider.js
+
+tests:
+  - assert:
+      - type: contains
+        value: Hello

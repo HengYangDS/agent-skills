@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/attach-db/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Attach the DuckDB database sales.duckdb so I can query it in this session, and tell me which tables and columns it has and how many rows each holds. Store the session state inside the project directory (.duckdb-skills) so the folder stays self-contained. Write the summary to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

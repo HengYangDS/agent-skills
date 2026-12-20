@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T23:12:13+08:00",
+ "ended": "2026-12-19T23:12:49+08:00",
+ "seconds": 35.9,
+ "exit": 0,
+ "session_id": "local-501b6242910ab25be606b47fd1f043b9402b18c1a731cfb871fcd56b6517a3a7",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1567 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "code-review",
+ "harness": "hermes"
+}

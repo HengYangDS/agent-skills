@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/public-market-data-ingestion/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Fetch public daily OHLCV data for AAPL for the first week of December 2026 from a public source that needs no login, keep the exact source URL and fetch time, and write the rows and the source note to out.md. If the data cannot be fetched, say exactly why.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

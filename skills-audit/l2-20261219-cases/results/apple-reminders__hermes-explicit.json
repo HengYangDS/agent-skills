@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:27:40+08:00",
+ "ended": "2026-12-19T23:28:13+08:00",
+ "seconds": 33.2,
+ "exit": 0,
+ "session_id": "local-dc8a21537fccfacc8b339f773ebf558e33bfc7fd7602fd7da6bb5fad477a9e72",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/apple-reminders\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (14 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "apple-reminders",
+ "harness": "hermes-explicit"
+}

@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:41:55+08:00",
+ "ended": "2026-12-19T23:48:44+08:00",
+ "seconds": 409.2,
+ "exit": 0,
+ "session_id": "local-944e546a43f497d265e0db07112acb606625bed8a11f1bb0b68aa4c7b6cc8e5b",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/screenshot-qa\", \"linked_files\": {\"scripts\": [\"scripts/imgdiff.py\"]}, \"usage_hint\": \"To view li",
+  "assistant/None: guments\": \"{\\\"command\\\": \\\"ls ~/.hermes/skills/screenshot-qa/ 2>/dev/null; ls ${XDG_DATA_HOME:-$HOME/.local/share}/skill-runtimes/ 2>/dev/nul"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3251 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "screenshot-qa",
+ "harness": "hermes-explicit"
+}

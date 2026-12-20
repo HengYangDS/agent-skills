@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/ce-handoff/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write a handoff for another agent that takes over this work: we're building an inventory dashboard. Done: the API endpoint returns stock levels. Next: add the low-stock alert. Open question: email or Slack for alerts. Save the handoff as handoff.md in this directory.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

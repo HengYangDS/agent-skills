@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:50+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(obsidian-markdown)",
+  "Skill(obsidian-markdown)",
+  "Bash: {\"command\": \"cat /Users/yheng/.claude/skills/obsidian-markdown/references/CALLOUTS.md 2>/dev/null | head -80\", \"description\": \"Read callout reference for valid "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "meeting-notes.md: ok (510 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/af5d708b41656ce4d.output",
+ "package": "obsidian-markdown",
+ "harness": "claude_code"
+}

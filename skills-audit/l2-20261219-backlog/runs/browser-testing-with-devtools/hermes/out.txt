@@ -1,0 +1,7 @@
+**结论**：我已在真实 Chrome 里复现并修好了页面问题。点击 Book 按钮会抛出 `ReferenceError: trackAnalytics is not defined`，出错位置是 `site/index.html` 第 12 行：`confirmBooking()` 调用了页面里并不存在的 `trackAnalytics`。我删掉这处调用后，重新加载页面并点击按钮，状态文字变成「Booked!」，而且控制台没有任何消息。完整的发现过程和浏览器证据写在 `out.md`。
+
+**已发生**：修复前我点击按钮，浏览器报出 `Uncaught ReferenceError: trackAnalytics is not defined`，调用栈显示它来自 `index.html:12:3`；修复后我重新加载页面并点击按钮，页面没有报错，状态显示「Booked!」。
+
+**未证实**：页面原本是否打算接入某个分析脚本。页面和目录里都没有相关文件，所以我按死代码删除了这处调用；如果以后要接分析，需要另外加回并接入。
+
+没有额外检查页面在别的浏览器里的行为；改动只涉及这一个文件。

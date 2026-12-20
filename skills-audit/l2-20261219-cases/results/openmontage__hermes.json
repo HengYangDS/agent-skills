@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:30:55+08:00",
+ "ended": "2026-12-19T23:32:43+08:00",
+ "seconds": 108.2,
+ "exit": 0,
+ "session_id": "local-0a158577f22aad52c675985f35d611780a700ffa298500f5f52f2e5fa0d17e6d",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/openmontage\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3815 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "openmontage",
+ "harness": "hermes"
+}

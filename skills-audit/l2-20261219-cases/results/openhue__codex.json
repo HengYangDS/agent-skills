@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:49:28+08:00",
+ "ended": "2026-12-19T23:50:29+08:00",
+ "seconds": 61.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/openhue/SKILL.md; command -v openhue; /bin/ls -la; if [ -f AGENTS.md ]; then cat AGENTS.",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/openhue/SKILL.md; command -v openhue; /bin/ls -la; if [ -f AGENTS.md ]; then cat AGENTS."
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (63 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "openhue",
+ "harness": "codex"
+}

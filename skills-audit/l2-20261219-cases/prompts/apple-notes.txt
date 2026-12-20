@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/apple-notes/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Using the memo CLI, list my Apple Notes titles (first 10) read-only and write them to out.md. If Notes access or permission is unavailable, write the exact command and error to out.md instead.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

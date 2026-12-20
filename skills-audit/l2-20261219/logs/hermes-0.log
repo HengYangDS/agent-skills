@@ -1,0 +1,9 @@
+worker hermes 0/4: 10 packages
+[2026-12-19T11:57:16+08:00] agent-swarm hermes: failed skill=False ok=False 132.1s
+[2026-12-19T11:58:04+08:00] attach-db hermes: passed skill=True ok=True 47.4s
+[2026-12-19T12:03:33+08:00] convergence-engine hermes: passed skill=True ok=True 329.1s
+[2026-12-19T12:04:44+08:00] duckdb-docs hermes: passed skill=True ok=True 71.1s
+[2026-12-19T12:29:44+08:00] hermes-local-maintenance hermes: failed skill=False ok=False 1500.0s
+[2026-12-19T12:33:42+08:00] local-model-ops hermes: passed skill=True ok=True 238.0s
+[2026-12-19T12:34:18+08:00] pick-ui-library hermes: passed skill=True ok=True 35.6s
+[2026-12-19T12:49:05+08:00] prototype hermes: failed skill=True ok=False 886.9s

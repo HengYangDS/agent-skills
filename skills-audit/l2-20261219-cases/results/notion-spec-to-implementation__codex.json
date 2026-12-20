@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:48:20+08:00",
+ "ended": "2026-12-19T23:49:57+08:00",
+ "seconds": 97.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/notion-spec-to-implementation/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/notion-spec-to-implementation/SKILL.md'\", \"aggregated_output\": \"nice: setpriority: Operation not permitted\\n--",
+  "6 spec.md; rtk read /Users/yheng/.codex/skills/notion-spec-to-implementation/reference/{spec-parsing,quick-implementation-plan}.md'\", \"aggregated_output\": \"\""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2587 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "notion-spec-to-implementation",
+ "harness": "codex"
+}

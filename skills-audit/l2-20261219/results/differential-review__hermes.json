@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:14:01+08:00",
+ "ended": "2026-12-19T12:15:59+08:00",
+ "seconds": 117.9,
+ "exit": 0,
+ "session_id": "local-fee6b235b1c296f8936008940e72d22bd59c759b1a39893ed5f4e326275f97e7",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/differential-review\", \"linked_files\": {\"assets\": [\"assets/trail-of-bits-mark.svg\"]}, \"usage_hint\": \""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4890 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "differential-review",
+ "harness": "hermes"
+}

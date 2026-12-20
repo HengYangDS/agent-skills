@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:55:23+08:00",
+ "ended": "2026-12-19T23:58:39+08:00",
+ "seconds": 196.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/skill-stack-doctor/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/skill-stack-doctor/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/skill-stack-doc",
+  "    89 Dec 17 21:17 /Users/yheng/.codex/skills/skill-stack-doctor -> /Users/yheng/Library/Application Support/skills-manager/library/skills/skill-"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1802 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "skill-stack-doctor",
+ "harness": "codex"
+}

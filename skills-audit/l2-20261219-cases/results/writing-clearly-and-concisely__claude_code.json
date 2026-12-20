@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:51+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(writing-clearly-and-concisely)",
+  "Skill(writing-clearly-and-concisely)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (239 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a4c68d8348836b585.output",
+ "package": "writing-clearly-and-concisely",
+ "harness": "claude_code"
+}

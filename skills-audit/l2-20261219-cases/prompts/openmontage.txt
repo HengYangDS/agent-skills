@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/openmontage/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Check the installed OpenMontage toolkit: which video pipelines and providers are available? Use the toolkit's upstream capability query, read-only. Write the result, or the exact error, to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

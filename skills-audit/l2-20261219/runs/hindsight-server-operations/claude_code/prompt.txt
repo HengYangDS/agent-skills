@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/hindsight-server-operations/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Check the self-hosted Hindsight server on this machine, read-only: is the daemon listening, is /health OK, and what banks and memory counts does it report? Do not restart or change anything, and never print the API token. Write the findings to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

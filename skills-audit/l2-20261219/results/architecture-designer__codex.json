@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T11:56:23+08:00",
+ "ended": "2026-12-19T12:00:26+08:00",
+ "seconds": 242.9,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "in AGENTS.md out.md /Users/yheng/.codex/skills/architecture-designer/SKILL.md; do if [ -e \\\\\\\"\\\"'$file\\\" ] || [ -L \\\"$file\\\" ]; then stat \\\"$file\\\"; ",
+  "in AGENTS.md out.md /Users/yheng/.codex/skills/architecture-designer/SKILL.md; do if [ -e \\\\\\\"\\\"'$file\\\" ] || [ -L \\\"$file\\\" ]; then stat \\\"$file\\\"; ",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/architecture-designer/references/{system-design,nfr-checklist,architecture-patterns,database-selection"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (7906 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "architecture-designer",
+ "harness": "codex"
+}

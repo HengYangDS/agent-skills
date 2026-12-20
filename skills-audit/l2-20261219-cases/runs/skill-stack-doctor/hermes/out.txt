@@ -1,0 +1,10 @@
+审计结果已写入 `/private/tmp/l2-20261219/runs/skill-stack-doctor/hermes/work/out.md`。
+
+- Skills Manager 库里的实体包有 224 个（`repo status` 的 `skill_count` 与文件系统里含 `SKILL.md` 的目录数一致，另外还有一个不含 `SKILL.md` 的 `shared-resources/` 支持目录）。
+- 已部署：`claude_code` 185 个、`codex` 191 个、`hermes` 190 个，均与 CLI 的 `deployed_to` 一一对上；`hermes` 有 2 个挂在分类子目录下（`creative/creative-ideation`、`productivity/ocr-and-documents`），其余 188 个在顶层。
+- 不解析的链接：0。另外 `~/.claude/skills` 里有 3 个指向 `~/.agents/skills` 的外部链接和 2 个未纳入 Manager 的本地目录（hindsight 两个），它们都能解析；`~/.agents/skills`、`~/.omh/skills` 也无断链。
+- 注意：库里 DB 的 `name` 是 `SKILL.md` 里的名称，常和目录名不同（如 `literature-search-arxiv` 的目录是 `arxiv/`），按名字比对会误报，我按目录基名比对。
+
+未查：各 harness 运行时是否真能加载全部包、库内容与上游的哈希一致性。本轮无记忆需要增删。
+
+Ponytail：跳过运行时加载实测和上游内容核对；风险仅在于审计只证明链接与目录存在，不证明每个包能正常被读入。

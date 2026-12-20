@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/architecture-decision-records/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+We decided to move payment status updates from polling to webhooks. Write an architecture decision record for this change in docs/adr/0001-webhooks-for-payment-status.md with context, decision and consequences.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

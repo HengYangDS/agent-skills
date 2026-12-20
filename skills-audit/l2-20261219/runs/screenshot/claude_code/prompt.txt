@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/screenshot/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Take a screenshot of the primary display and save it as shot.png in the current directory. If screen recording permission is missing, write the exact error and what the user must do to out.md instead.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

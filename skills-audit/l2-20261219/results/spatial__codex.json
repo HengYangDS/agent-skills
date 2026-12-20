@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:31:18+08:00",
+ "ended": "2026-12-19T12:32:20+08:00",
+ "seconds": 62.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " fi; done; rtk read /Users/yheng/.codex/skills/spatial/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  " fi; done; rtk read /Users/yheng/.codex/skills/spatial/SKILL.md'\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/spatial/codex/wo",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/spatial/references/functions.md; rtk read places.csv; command -v duckdb; command -v tool"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (642 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "spatial",
+ "harness": "codex"
+}

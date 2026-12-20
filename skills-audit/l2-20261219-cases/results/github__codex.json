@@ -1,0 +1,15 @@
+{
+ "started": "2026-12-19T23:32:58+08:00",
+ "ended": "2026-12-19T23:34:09+08:00",
+ "seconds": 70.2,
+ "exit": 0,
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (51 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "github",
+ "harness": "codex"
+}

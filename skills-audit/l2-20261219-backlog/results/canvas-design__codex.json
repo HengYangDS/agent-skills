@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:24:30+08:00",
+ "ended": "2026-12-19T19:34:40+08:00",
+ "seconds": 609.9,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "rule in ./AGENTS.md /Users/yheng/.codex/skills/canvas-design/SKILL.md; do if test -f \\\"$rule\\\"; then cat \\\"$rule\\\"; else printf '\\\"'Missing: ",
+  "rule in ./AGENTS.md /Users/yheng/.codex/skills/canvas-design/SKILL.md; do if test -f \\\"$rule\\\"; then cat \\\"$rule\\\"; else printf '\\\"'Missing: ",
+  "-design; /bin/ls -1 /Users/yheng/.codex/skills/canvas-design/canvas-fonts; /bin/ls -ld ./canvas-fonts /private/tmp/AGENTS.md /private/tmp/l2-"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob *.pdf: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "canvas-design",
+ "harness": "codex"
+}

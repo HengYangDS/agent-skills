@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/writing-postmortems/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write a postmortem for the incident in incident/ into POSTMORTEM.md, following the postmortem skeleton: facts from evidence, causes from mechanisms, lessons from both, and no names of people.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

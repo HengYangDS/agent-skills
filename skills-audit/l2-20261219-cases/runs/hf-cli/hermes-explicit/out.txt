@@ -1,0 +1,4 @@
+已用 `hf datasets ls stanfordnlp/imdb -R --human-readable` 列出文件与大小，没有下载任何文件；命令和结果（含精确字节数）已写入 `/private/tmp/l2-20261219/runs/hf-cli/hermes-explicit/work/out.md`。
+
+- 未做额外验证：只看了列表输出，未核对 Hub 上其他 revision。
+- 风险：无。

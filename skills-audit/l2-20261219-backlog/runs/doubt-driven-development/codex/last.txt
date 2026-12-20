@@ -1,0 +1,5 @@
+**结论：否决原方案。** `localStorage` 中的令牌可被同源脚本读取，且没有原生过期机制。OWASP 明确建议不要在其中存储会话凭据。([cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html))
+
+我完成了三轮独立、上下文隔离的对抗性评审，已将否决理由、替代方案和五项验收条件写入 `out.md:1`，格式检查通过。
+
+**未证实**：没有应用代码或性能数据，无法证明缓存令牌能提速。本次未调用其他模型，也未修改应用。

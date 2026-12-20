@@ -1,0 +1,7 @@
+Review done with OCR's native pipeline (`ocr review --commit HEAD --analysis`, model suheai-claude/claude-code-fable-5-2), written to `/private/tmp/l2-20261219/runs/open-code-review/hermes/work/out.md`.
+
+- Critical: `add()` now returns `a - b`—verified at runtime, `add(5, 3)` gives 2; no in-repo callers.
+- Medium: `divide(a, b)` has no zero-divisor guard—verified, `divide(1, 0)` raises `ZeroDivisionError`.
+- Full OCR analysis is included verbatim in out.md; raw JSON at `/Users/yheng/.hermes/cache/scratch/ocr_out.json`.
+
+Skipped: I didn't fix the code (review-only request). Risk: the subtraction change may be intentional per the commit message, so check before reverting.

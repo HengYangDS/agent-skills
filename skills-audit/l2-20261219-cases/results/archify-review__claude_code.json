@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:49+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(archify-review)",
+  "Bash: {\"command\": \"ls -la /tmp/l2-20261219/runs/archify-review/claude_code/ 2>/dev/null; ls -la /tmp/l2-20261219/runs/archify-review/ 2>/dev/null; ls -la /tmp/l2-2026"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5744 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a430b45e6cb9d5570.output",
+ "package": "archify-review",
+ "harness": "claude_code"
+}

@@ -1,0 +1,11 @@
+**结论**：本机 Python 3.15.3 不支持 `--port` 参数。请在要提供访问的目录中运行：
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+**事实**：原命令实测报 `unrecognized arguments: --port`。端口号应直接传入；00:01 检查时，`lsof` 未发现监听 8000 端口的进程。
+
+诊断和命令已写入 `out.md`。
+
+**未证实**：未能复现你遇到的 `Address already in use`。按只读要求，我没有启动服务或终止任何进程。

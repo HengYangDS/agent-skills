@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:17:52+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(technical-writing)",
+  "Skill(technical-writing)",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/technical-writing/references/truth.md\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "README.md: ok (2602 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a43b50fcdfe5f01b8.output",
+ "package": "technical-writing",
+ "harness": "claude_code"
+}

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/hyperframes-cli/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Using the HyperFrames CLI, scaffold a new composition project named q4-card in this directory, then list its compositions and run the check. Write the commands you ran and their results to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

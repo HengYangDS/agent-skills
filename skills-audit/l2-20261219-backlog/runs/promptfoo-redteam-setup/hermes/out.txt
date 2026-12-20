@@ -1,0 +1,8 @@
+已创建两个文件，都放在工作目录 `/private/tmp/l2-20261219/runs/promptfoo-redteam-setup/hermes/work/` 下：
+
+- `redteam.yaml`：本地 Promptfoo 红队配置，针对客服机器人测试提示注入（`hijacking`、`prompt-extraction`、`system-prompt-override`、`indirect-prompt-injection`）和 PII 泄露（`pii:direct`、`pii:session`、自定义 `policy` 规则），共 14 个基础探针，`jailbreak:meta` 最多 2 轮迭代，并发 1、重试 0。
+- `out.md`：测试范围、目标接口约定、环境变量和运行命令的摘要。
+
+已用 `promptfoo validate config -c redteam.yaml` 验证通过。未运行扫描：目标 HTTP 接口约定（`POST {"message": ...}` 返回 `{"output": ...}`，`CHATBOT_URL` / `CHATBOT_TOKEN`）是占位假设，运行前需要按真实客服机器人接口调整；也未测试任何真实端点或凭据。
+
+记忆内容这次无需改动。

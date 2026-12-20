@@ -1,0 +1,5 @@
+out.md 已写好：/private/tmp/l2-20261219/runs/data-lineage/hermes/work/out.md
+
+内容分五节：采集约定（namespace 与模型名的命名规则，以及由 dbt 集成或 sqlglot 生成 facet，不手写）、OpenLineage RunEvent 与 1-2-0 `columnLineage` facet 的字段表（具体规范链接已核对可访问）、`stg_orders` 的 COMPLETE 示例事件（已用 json.loads 验过，含 `amount_usd` 派生依赖和 `status` 的 dataset 级 FILTER）、针对 `raw.orders.amount_cents` 改名的 Marquez 影响查询（`GET /api/v1/column-lineage` 配 `datasetField:` 节点与 `withDownstream=true`，附 jq 过滤和预期命中三条：`stg_orders.amount_cents`、`amount_usd`、`fct_revenue.revenue_usd`），最后列出列名级血缘的局限（改名是新的字段节点；INDIRECT 依赖不挂在输出列上）。
+
+未测：没有跑起 Marquez，jq 依赖的 `data.facets.columnLineage` 路径按 openapi 的 Dataset schema 写，第一次用真实响应核对一下。本轮没有需要新增或删减的记忆条目。

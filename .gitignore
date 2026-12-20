@@ -1,1 +1,4 @@
 __pycache__/
+skills-audit/**/node_modules/
+skills-audit/backups/
+skills-audit/rollback-*.tgz

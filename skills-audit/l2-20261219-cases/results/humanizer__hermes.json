@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:20:38+08:00",
+ "ended": "2026-12-19T23:21:14+08:00",
+ "seconds": 35.9,
+ "exit": 0,
+ "session_id": "local-29de934ac9ca29aa630363c8dcf5c2f66d33fde0f77240032c49f05285590243",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/humanizer\", \"linked_files\": {\"scripts\": [\"scripts/validate-package.py\"]}, \"usage_hint\": \"T"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (280 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "humanizer",
+ "harness": "hermes"
+}

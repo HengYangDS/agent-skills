@@ -1,0 +1,5 @@
+设计写到了 `/private/tmp/l2-20261219/runs/codebase-design/hermes-explicit/work/out.md`。
+
+要点：把 `notify(user, kind, msg)` 收成一个 `Notifier.notify(user, msg)`，渠道和地址由 `User` 自带，调用方不再知道 `kind` 字符串和每个渠道读哪个字段。接缝放在注入的 `Transport` 端口（每个渠道一个生产适配器加一个测试用的记录适配器），路由、消息封装、连接关闭和统一的 `DeliveryError` 都藏在模块里。测试直接走 `notify` 这个接口，用记录适配器断言发给了谁、发了什么、失败时抛什么，不再 monkeypatch `smtplib` 和 `requests`。
+
+跳过的：没有改 `notify.py`，没有加重试、模板或按消息强制指定渠道。风险：设计假设每个用户只有一个渠道，如果实际有同时存邮箱和手机号的用户，`User` 的形状要改成映射。

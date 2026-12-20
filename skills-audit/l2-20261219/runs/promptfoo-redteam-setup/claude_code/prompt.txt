@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/promptfoo-redteam-setup/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Create a Promptfoo red team scan config for our customer-support chatbot that tests for prompt injection and PII leakage, using a local YAML config (no enterprise server). Save redteam.yaml and write a summary of what will be tested to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

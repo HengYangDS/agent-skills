@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:49:36+08:00",
+ "ended": "2026-12-19T23:50:21+08:00",
+ "seconds": 44.8,
+ "exit": 0,
+ "session_id": "local-6bf47053fb8899e364c450f452c3e49734f85cb24671f393456c34b1c0d1ecc8",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/weekly-review-planning\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1643 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "weekly-review-planning",
+ "harness": "hermes-explicit"
+}

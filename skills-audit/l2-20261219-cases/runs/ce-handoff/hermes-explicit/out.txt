@@ -1,0 +1,9 @@
+交接文档已写好。它记录了：库存接口已完成；下一步是为低库存告警接线，但还要等你决定用 email 还是 Slack。该目录是空的，也不是 git 仓库，接口和告警的代码在哪里都没有查。文件没有加权限限制，同机用户可读。
+
+文件：/private/tmp/l2-20261219/runs/ce-handoff/hermes-explicit/work/handoff.md
+
+```text
+/ce-handoff resume /private/tmp/l2-20261219/runs/ce-handoff/hermes-explicit/work/handoff.md
+```
+
+跳过：没去找项目代码，也没核对接口实际返回什么。风险：如果告警渠道你其实已经定了，要改一下文档里的「待定」那一项。

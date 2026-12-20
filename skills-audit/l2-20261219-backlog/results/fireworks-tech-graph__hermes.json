@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-19T19:45:12+08:00",
+ "ended": "2026-12-19T20:04:17+08:00",
+ "seconds": 1145.2,
+ "exit": 0,
+ "session_id": "local-3ef92ed0d3a7562f84518fce9592f57779c04ad9ed704cf7f334214b08412d1f",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/fireworks-tech-graph\", \"linked_files\": {\"references\": [\"references/style-diagram-matrix.md\", \"referen",
+  "assistant/None:  \\\\\\\"---\\\\\\\" && SK=/Users/yheng/.hermes/skills/fireworks-tech-graph && python3 \\\\\\\"$SK/scripts/fireworks.py\\\\\\\" --help 2>&1 | head -60\\\"}\"}}, {\"id\":",
+  "tool/terminal: {\"output\": \"/Users/yheng/.hermes/skills/fireworks-tech-graph -> /Users/yheng/Library/Application Support/skills-manager/library/skills/firewo"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4274 bytes)",
+  "glob *.svg: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "fireworks-tech-graph",
+ "harness": "hermes"
+}

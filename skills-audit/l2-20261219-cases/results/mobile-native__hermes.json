@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:55:33+08:00",
+ "ended": "2026-12-19T19:56:30+08:00",
+ "seconds": 56.6,
+ "exit": 0,
+ "session_id": "local-a5905d5972d6e3673886b85870c92a2a08cdaecb99d2aed7308d6e52e4a084b7",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/mobile-native\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "style.css: ok (340 bytes)",
+  "out.md: ok (2462 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "mobile-native",
+ "harness": "hermes"
+}

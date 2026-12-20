@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:50+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Bash: {\"command\": \"ls -la /Users/yheng/.claude/skills/arxiv /Users/yheng/.claude/skills/arxiv/scripts 2>&1; cat /Users/yheng/.claude/skills/arxiv/references/query_syn",
+  "Bash: {\"command\": \"cd /tmp/l2-20261219/runs/literature-search-arxiv/claude_code/work && uv run /Users/yheng/.claude/skills/arxiv/scripts/search_arxiv.py --query '(ti:"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1228 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/af1db8011dc2372ec.output",
+ "package": "literature-search-arxiv",
+ "harness": "claude_code"
+}

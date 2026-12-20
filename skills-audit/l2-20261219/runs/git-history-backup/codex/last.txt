@@ -1,0 +1,10 @@
+**已完成备份，恢复验证通过。**
+
+- [history.bundle](backups/history.bundle) 保存了两个分支和一条 stash。
+- [verify/](verify/) 已从备份克隆。`main` 和 `experiment` 的提交 ID 完全一致，5 个提交、11 个 Git 对象全部匹配。
+- 实际应用了恢复后的 stash，确认 `wip.py` 内容逐字节一致。
+- [out.md](out.md) 记录了完整命令、验证结果和 SHA-256 校验值。
+
+原仓库的分支和 stash 保持不变。
+
+**风险**：备份仍在原仓库目录内，尚无异地副本。

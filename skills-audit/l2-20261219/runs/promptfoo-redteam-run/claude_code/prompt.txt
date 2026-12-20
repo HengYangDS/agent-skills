@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/promptfoo-redteam-run/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+We already ran a Promptfoo red team scan against our support bot; the exported results are in redteam-results.json. Summarize the attack success rate overall and by plugin, list the grader and target errors, and say which tests should be rerun. Write the summary to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

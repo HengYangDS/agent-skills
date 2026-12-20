@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T23:46:47+08:00",
+ "ended": "2026-12-19T23:48:53+08:00",
+ "seconds": 126.9,
+ "exit": 0,
+ "session_id": "local-9cfcb2b1694a3a7f09adf951039804eaaa61e738356f553688ab5bf505914217",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (9414 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "ui-ux-pro-max",
+ "harness": "hermes"
+}

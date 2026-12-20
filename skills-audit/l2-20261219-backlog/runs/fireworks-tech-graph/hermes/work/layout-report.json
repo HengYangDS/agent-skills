@@ -1,0 +1,190 @@
+{
+  "canvas": {
+    "height": 730.0,
+    "width": 960.0
+  },
+  "composition": {
+    "limits": {
+      "max_bends_per_edge": 2,
+      "max_bridged_crossings": 0,
+      "max_route_stretch": 1.35,
+      "max_total_bends": 8,
+      "min_container_gutter": 20.0,
+      "min_label_clearance": 4.0,
+      "min_node_gap": 40.0,
+      "min_segment_length": 16.0,
+      "profile": "showcase"
+    },
+    "metrics": {
+      "bridged_crossings": 0,
+      "max_route_stretch": 1.0,
+      "minimum_container_gutter": 24.0,
+      "minimum_node_gap": 100.0,
+      "shortest_segment": 100.0,
+      "total_bends": 0
+    },
+    "ok": true,
+    "profile": "showcase",
+    "score": 100,
+    "violations": []
+  },
+  "edges": [
+    {
+      "bends": 0,
+      "bridges": [],
+      "crossings": [],
+      "id": "https-request",
+      "length": 100.0,
+      "route": [
+        [
+          480.0,
+          224.0
+        ],
+        [
+          480.0,
+          324.0
+        ]
+      ],
+      "route_stretch": 1.0,
+      "source": "browser",
+      "source_port": [
+        480.0,
+        224.0
+      ],
+      "target": "api",
+      "target_port": [
+        480.0,
+        324.0
+      ],
+      "waypoints": []
+    },
+    {
+      "bends": 0,
+      "bridges": [],
+      "crossings": [],
+      "id": "sql-query",
+      "length": 108.0,
+      "route": [
+        [
+          480.0,
+          404.0
+        ],
+        [
+          480.0,
+          512.0
+        ]
+      ],
+      "route_stretch": 1.0,
+      "source": "api",
+      "source_port": [
+        480.0,
+        404.0
+      ],
+      "target": "postgres",
+      "target_port": [
+        480.0,
+        512.0
+      ],
+      "waypoints": []
+    },
+    {
+      "bends": 0,
+      "bridges": [],
+      "crossings": [],
+      "id": "cache-read",
+      "length": 110.0,
+      "route": [
+        [
+          690.0,
+          355.0
+        ],
+        [
+          580.0,
+          355.0
+        ]
+      ],
+      "route_stretch": 1.0,
+      "source": "redis",
+      "source_port": [
+        690.0,
+        355.0
+      ],
+      "target": "api",
+      "target_port": [
+        580.0,
+        355.0
+      ],
+      "waypoints": []
+    },
+    {
+      "bends": 0,
+      "bridges": [],
+      "crossings": [],
+      "id": "cache-write",
+      "length": 110.0,
+      "route": [
+        [
+          580.0,
+          373.0
+        ],
+        [
+          690.0,
+          373.0
+        ]
+      ],
+      "route_stretch": 1.0,
+      "source": "api",
+      "source_port": [
+        580.0,
+        373.0
+      ],
+      "target": "redis",
+      "target_port": [
+        690.0,
+        373.0
+      ],
+      "waypoints": []
+    }
+  ],
+  "input_schema": "v1",
+  "issues": [],
+  "mode": "architecture",
+  "ok": true,
+  "placements": {
+    "legend": {
+      "actual": [
+        48.0,
+        640.0
+      ],
+      "bounds": [
+        38.0,
+        626.0,
+        625.44,
+        672.0
+      ],
+      "moved": false,
+      "requested": [
+        48.0,
+        640.0
+      ]
+    }
+  },
+  "schema_version": 1,
+  "semantics": {
+    "details": {},
+    "ok": true,
+    "profile": "generic",
+    "style": 1,
+    "visual_theme": "Flat Icon"
+  },
+  "style": {
+    "id": 1,
+    "name": "Flat Icon"
+  },
+  "summary": {
+    "bridged_crossings": 0,
+    "edges": 4,
+    "nodes": 4
+  },
+  "text_metrics": "heuristic-v1"
+}

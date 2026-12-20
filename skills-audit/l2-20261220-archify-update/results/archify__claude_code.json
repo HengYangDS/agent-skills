@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-20T13:41:06+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(archify)",
+  "Bash: {\"command\": \"mkdir -p /tmp/l2-20261220c/runs/archify/claude_code/work && cd /tmp/l2-20261220c/runs/archify/claude_code/work && node /Users/yheng/.claude/skills/",
+  "Bash: {\"command\": \"ls /Users/yheng/.claude/skills/archify/ /Users/yheng/.claude/skills/archify/examples /Users/yheng/.claude/skills/archify/references 2>&1 | head -80"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/ab2ef669a1194f83d.output",
+ "package": "archify",
+ "harness": "claude_code"
+}

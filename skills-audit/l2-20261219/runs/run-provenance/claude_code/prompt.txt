@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/run-provenance/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Add run provenance to this simulation script: before each run it should record the git commit and dirty diff, resolved parameters, RNG seeds, dependency and compiler versions, hardware, wall time and input/output hashes into a manifest. Use the run-provenance manifest script and write the integration in sim.py plus a note to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

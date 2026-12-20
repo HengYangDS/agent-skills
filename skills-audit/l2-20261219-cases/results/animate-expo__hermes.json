@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:06:52+08:00",
+ "ended": "2026-12-19T23:08:34+08:00",
+ "seconds": 101.2,
+ "exit": 0,
+ "session_id": "local-a6973802ba3337c2332b86700bdb6a1a6c928660040b431c536ee32558d78351",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/animate-expo\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "tool/skill_view: {\"success\": true, \"name\": \"animate-expo\", \"file\": \"RECIPES.md\", \"content\": \"# Expo Animation Recipes\\n\\nReady-to-build i"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "app/index.tsx: ok (1075 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "animate-expo",
+ "harness": "hermes"
+}

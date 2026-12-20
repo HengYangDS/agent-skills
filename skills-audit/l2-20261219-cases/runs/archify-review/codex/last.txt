@@ -1,0 +1,7 @@
+评审已写入 `out.md:1`，并核对了价值、成本、影响和替代方案四部分。
+
+**结论：延迟问题值得查，但暂不建议采用每条写入路径都加 Redis 缓存失效钩子的方案。** 它会增加长期维护成本，而且即使覆盖全部写入路径，并发读写仍可能让旧数据重新进入缓存。([learn.microsoft.com](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside?utm_source=openai))
+
+建议先定位性能瓶颈，优先验证查询或索引优化，必要时再选一个高频读取场景试用缓存。
+
+**未证实**：工作区没有源码和性能数据，实际延迟收益及改造工作量尚无法量化。

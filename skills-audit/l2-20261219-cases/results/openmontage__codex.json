@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:49:57+08:00",
+ "ended": "2026-12-19T23:52:23+08:00",
+ "seconds": 146.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/openmontage/SKILL.md; if test -f AGENTS.md; then cat AGENTS.md; fi; if test -f out.md; then ",
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/openmontage/SKILL.md; if test -f AGENTS.md; then cat AGENTS.md; fi; if test -f out.md; then "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4344 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "openmontage",
+ "harness": "codex"
+}

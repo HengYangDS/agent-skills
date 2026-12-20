@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-19T23:05:57+08:00",
+ "ended": "2026-12-19T23:09:31+08:00",
+ "seconds": 214.0,
+ "exit": 0,
+ "session_id": "local-6004c1493da78c7012f2f93eeb644d7840464f4c4f0dd7d887aef6d22cc38a01",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "toast.html: ok (2245 bytes)",
+  "out.md: ok (910 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "animate",
+ "harness": "hermes"
+}

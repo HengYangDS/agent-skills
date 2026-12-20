@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:10:48+08:00",
+ "ended": "2026-12-19T23:11:56+08:00",
+ "seconds": 67.6,
+ "exit": 0,
+ "session_id": "local-775e7778edfd48c2697c7518bf1b291d1e56e15178754834b37c784ca17078a2",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/blogwatcher\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (427 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "blogwatcher",
+ "harness": "hermes"
+}

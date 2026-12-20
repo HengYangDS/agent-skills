@@ -1,0 +1,5 @@
+Verdict: VALIDATED. A single-threaded stdlib `csv.reader` loop parsed a 7.67 MB, 200,000-row CSV in 0.12–0.38 s over 10 runs (median 0.13 s), including a `float()` sum; rows-only was 0.11–0.24 s, and a 10.3 MB variant with quoted commas and quotes was 0.12–0.24 s. All at host load average 38, Python 3.9.6.
+
+Files are in `spikes/001-csv-speed/`: `README.md` (question, what was built, measurement, verdict), `gen.py` (generates the CSV) and `parse.py` (the timed parse; pass `raw` to skip float conversion). I deleted the generated CSVs after measuring.
+
+Two things I did not check: cold-cache time on the 8 MB file (needs `sudo purge`), and the first read of an earlier 11.2 MB draft did hit 2.1 s on a cold cache and busy host, so the under-1 s guarantee is only proved for a warm file.

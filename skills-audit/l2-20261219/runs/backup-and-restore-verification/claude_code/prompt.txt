@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/backup-and-restore-verification/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+We back up our Postgres nightly with pg_dump to S3. The backup job's last 30 runs all report success in CI. The ops lead wants to tell the board we are protected; I suspect we should not say that yet. Assess what is proved and what is not, and write the verification plan to out.md: the claims to keep apart, the evidence each needs, and the restore drill to run.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:25:14+08:00",
+ "ended": "2026-12-19T23:26:42+08:00",
+ "seconds": 88.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/diagnose-ci-failures/SKILL.md; nice -n 10 rtk wc -lc ci-failure.log; if test -f AGENTS.md; then nice ",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/diagnose-ci-failures/SKILL.md; nice -n 10 rtk wc -lc ci-failure.log; if test -f AGENTS.md; then nice "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1718 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "diagnose-ci-failures",
+ "harness": "codex"
+}

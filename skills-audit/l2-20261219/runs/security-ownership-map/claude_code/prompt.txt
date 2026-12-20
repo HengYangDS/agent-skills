@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/security-ownership-map/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Build a security ownership map of this repository from its git history: who owns which files, the bus factor for src/auth/, and export the ownership graph as CSV and JSON. Save the outputs under ownership/ and write the summary to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

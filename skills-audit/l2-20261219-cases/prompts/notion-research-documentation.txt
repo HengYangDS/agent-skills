@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/notion-research-documentation/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write a short research brief answering which notification channel we should use for password resets, using only the sources in sources.md, with a citation to each source used. Save the brief to out.md only; do not create any Notion page.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

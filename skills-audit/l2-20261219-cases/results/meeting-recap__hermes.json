@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T19:54:17+08:00",
+ "ended": "2026-12-19T19:54:50+08:00",
+ "seconds": 33.8,
+ "exit": 0,
+ "session_id": "local-d1b91fdf60aff222b5fca115fd295acfa9f7fb4b804501601e7a1a1217b5de82",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/meeting-recap\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (909 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "meeting-recap",
+ "harness": "hermes"
+}

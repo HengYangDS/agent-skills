@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-20T12:21:54+08:00",
+ "ended": "2026-12-20T12:29:23+08:00",
+ "seconds": 449.5,
+ "exit": 0,
+ "session_id": "local-f2391a8823f2d4d4fab567cdf0f48d08325d087171eb811c2efdbf6bfce7e90b",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/hyperframes\", \"linked_files\": {\"references\": [\"references/storyboard-format.md\", \"references",
+  "assistant/None: nd\\\": \\\"ls -la; ls /Users/yheng/.hermes/skills/hyperframes/scripts/; cat /Users/yheng/.hermes/skills/hyperframes/references/plugin-installa",
+  "tool/terminal:  or directory\\nls: /Users/yheng/.hermes/skills/hyperframes/plugin.json: No such file or directory\\nls: /Users/yheng/.hermes/skills/plugin.j"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3086 bytes)",
+  "glob **/*.html: 1/2 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "hyperframes",
+ "harness": "hermes-explicit"
+}

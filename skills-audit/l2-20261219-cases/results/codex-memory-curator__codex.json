@@ -1,0 +1,15 @@
+{
+ "started": "2026-12-19T23:21:11+08:00",
+ "ended": "2026-12-19T23:29:12+08:00",
+ "seconds": 480.7,
+ "exit": 0,
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5201 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "codex-memory-curator",
+ "harness": "codex"
+}

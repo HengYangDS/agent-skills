@@ -1,0 +1,5 @@
+Guide written to `/private/tmp/l2-20261219/runs/codebase-onboarding/hermes/work/out.md`.
+
+It covers: layout, how the four modules depend on each other, the path of one order from `cli.main` to `store.ORDERS`, the test and how to run it (I ran it: 1 passed; `PYTHONPATH=.` is needed because there's no packaging config), a reading order, and the rough edges I noticed (`argv[1]` unguarded, no discount validation, global mutable store). I also removed the `.pytest_cache` my test run created.
+
+Skipped: writing new tests or fixing the rough edges, since you only asked for the guide.

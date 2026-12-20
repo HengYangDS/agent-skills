@@ -1,0 +1,7 @@
+已写入 `out.md`，仅新增该文件，未更改任何技能或部署配置。
+
+**事实**：23:44 用 Skills Manager CLI 查询并复核：`claude_code` 185 个、`codex` 191 个、`hermes` 190 个，其余 53 个代理各 0 个。
+
+Claude Code 的技能示例包括 `accessibility-audit`、`code-review`、`manage-skills` 和 `technical-writing`。
+
+**范围**：仅统计 Skills Manager 管理的全局部署，不含项目级部署。

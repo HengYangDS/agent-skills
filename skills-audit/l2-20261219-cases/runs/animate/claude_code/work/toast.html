@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saved toast</title>
+<style>
+  :root {
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --toast-in: 400ms;
+    --toast-out: 280ms;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    font: 16px/1.4 system-ui, sans-serif;
+    background: #f4f4f5;
+    color: #18181b;
+  }
+
+  button {
+    padding: 10px 18px;
+    font: inherit;
+    font-weight: 600;
+    color: #fff;
+    background: #18181b;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 120ms var(--ease-out);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    button:hover { background: #27272a; }
+  }
+
+  button:active { transform: scale(0.97); }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    padding: 12px 18px;
+    border-radius: 10px;
+    background: #18181b;
+    color: #fff;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 0.2);
+    opacity: 0;
+    transform: translate(-50%, 100%);
+    transition:
+      opacity var(--toast-out) var(--ease-out),
+      transform var(--toast-out) var(--ease-out);
+    pointer-events: none;
+  }
+
+  .toast[data-shown] {
+    opacity: 1;
+    transform: translate(-50%, 0);
+    transition:
+      opacity var(--toast-in) var(--ease-out),
+      transform var(--toast-in) var(--ease-out);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .toast,
+    .toast[data-shown] {
+      transform: translate(-50%, 0);
+      transition: opacity var(--toast-out) var(--ease-out);
+    }
+    .toast[data-shown] {
+      transition: opacity var(--toast-in) var(--ease-out);
+    }
+    button { transition: none; }
+  }
+</style>
+</head>
+<body>
+<button id="save" type="button">Save</button>
+<div class="toast" id="toast" role="status" aria-live="polite">Saved</div>
+<script>
+  const button = document.getElementById('save');
+  const toast = document.getElementById('toast');
+  let timer;
+
+  button.addEventListener('click', () => {
+    toast.dataset.shown = '';
+    clearTimeout(timer);
+    timer = setTimeout(() => delete toast.dataset.shown, 3000);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T12:38:19+08:00",
+ "ended": "2026-12-19T12:53:10+08:00",
+ "seconds": 891.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/theme-factory/SKILL.md\\nnice -n 10 rtk rg -n -i 'theme-factory|HTML marketing one-pager' /User",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/theme-factory/SKILL.md\\nnice -n 10 rtk rg -n -i 'theme-factory|HTML marketing one-pager' /User",
+  "; done\\n/bin/ls -la /Users/yheng/.codex/skills/theme-factory/ /Users/yheng/.codex/skills/theme-factory/themes\\ndate '\\\"'+%F %T %z'\\ncommand -"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "page.html: ok (71332 bytes)",
+  "out.md: ok (148 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "theme-factory",
+ "harness": "codex"
+}

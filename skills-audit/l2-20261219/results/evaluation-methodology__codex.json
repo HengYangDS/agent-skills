@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:10:17+08:00",
+ "ended": "2026-12-19T12:11:44+08:00",
+ "seconds": 86.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "e -n 10 /bin/ls -la /Users/yheng/.codex/skills/evaluation-methodology/\\nnice -n 10 rtk read /Users/yheng/.codex/skills/evaluation-methodology/SKILL.md",
+  "e -n 10 /bin/ls -la /Users/yheng/.codex/skills/evaluation-methodology/\\nnice -n 10 rtk read /Users/yheng/.codex/skills/evaluation-methodology/SKILL.md",
+  "sh -lc '/bin/ls -la /Users/yheng/.codex/skills/evaluation-methodology/references\\ncat /Users/yheng/.codex/skills/evaluation-methodology/references/rub"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3538 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "evaluation-methodology",
+ "harness": "codex"
+}

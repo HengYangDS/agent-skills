@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/figma/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Set up this HyperFrames project to import our brand assets from a Figma file. If no Figma token is configured, tell me exactly what is needed and stop. Write what you did, or the exact missing-token message, to out.md. Do not create, ask for or print any token.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

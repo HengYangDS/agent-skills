@@ -1,0 +1,6 @@
+文件名是 why-planes-board-back-to-front.html，已经存到当前目录，生成工具报告没有错误：
+/private/tmp/l2-20261219/runs/answer-me-with-html/hermes/work/why-planes-board-back-to-front.html
+
+页面是英文的，结论是：从后往前登机，本意是让先上的人不挡后上的人。但 2011 年有一次 72 名乘客的实测（Steffen 与 Hotchkiss，发表在 Journal of Air Transport Management），严格从后往前要 371 秒，按随机顺序登机只要 284 秒，最快的 Steffen 法是 216 秒。原因是大家都挤在同一小段过道里放行李。
+
+我没在浏览器里打开过页面看显示效果。页面数据只来自这一次实验，每种方法只测了一轮，作者自己估计每个结果约有 10% 误差。「航空公司为什么仍然按区登机」那几条理由是我的归纳，没有引用来源。

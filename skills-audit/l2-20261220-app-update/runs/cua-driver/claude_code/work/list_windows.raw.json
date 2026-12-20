@@ -1,0 +1,415 @@
+{
+  "current_space_id": 106,
+  "windows": [
+    {
+      "app_name": "skills-manager",
+      "bounds": {
+        "height": 32.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 3945,
+      "space_ids": [
+        1
+      ],
+      "title": "",
+      "window_id": 4230,
+      "z_index": null
+    },
+    {
+      "app_name": "skills-manager",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 3945,
+      "space_ids": [
+        1
+      ],
+      "title": "Skills Manager",
+      "window_id": 4227,
+      "z_index": null
+    },
+    {
+      "app_name": "Claude",
+      "bounds": {
+        "height": 32.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": true,
+      "layer": 0,
+      "on_current_space": true,
+      "pid": 38394,
+      "space_ids": [
+        106
+      ],
+      "title": "",
+      "window_id": 4195,
+      "z_index": 1
+    },
+    {
+      "app_name": "WebThumbnailExte",
+      "bounds": {
+        "height": 0.0,
+        "width": 0.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "current_space_id": null,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": null,
+      "pid": 455,
+      "space_ids": null,
+      "title": "",
+      "window_id": 4092,
+      "z_index": null
+    },
+    {
+      "app_name": "WindowManager",
+      "bounds": {
+        "height": 1082.0,
+        "width": 1709.0,
+        "x": 2.0,
+        "y": 39.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 710,
+      "space_ids": [
+        1
+      ],
+      "title": "Gesture Blocking Overlay",
+      "window_id": 3767,
+      "z_index": null
+    },
+    {
+      "app_name": "WindowManager",
+      "bounds": {
+        "height": 806.0,
+        "width": 1276.0,
+        "x": 217.0,
+        "y": 35.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 710,
+      "space_ids": [
+        1
+      ],
+      "title": "Gesture Blocking Overlay",
+      "window_id": 3065,
+      "z_index": null
+    },
+    {
+      "app_name": "WindowManager",
+      "bounds": {
+        "height": 952.0,
+        "width": 1512.0,
+        "x": 105.0,
+        "y": 35.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 710,
+      "space_ids": [
+        1
+      ],
+      "title": "Gesture Blocking Overlay",
+      "window_id": 2956,
+      "z_index": null
+    },
+    {
+      "app_name": "Claude",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": null,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": null,
+      "pid": 38394,
+      "space_ids": null,
+      "title": "Claude",
+      "window_id": 2945,
+      "z_index": null
+    },
+    {
+      "app_name": "WindowManager",
+      "bounds": {
+        "height": 1081.0,
+        "width": 739.0,
+        "x": 134.0,
+        "y": 36.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 710,
+      "space_ids": [
+        1
+      ],
+      "title": "Gesture Blocking Overlay",
+      "window_id": 60,
+      "z_index": null
+    },
+    {
+      "app_name": "Bitwarden",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1510.0,
+        "x": 218.0,
+        "y": 33.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 974,
+      "space_ids": [
+        1
+      ],
+      "title": "Bitwarden",
+      "window_id": 59,
+      "z_index": null
+    },
+    {
+      "app_name": "贝锐向日葵",
+      "bounds": {
+        "height": 640.0,
+        "width": 1000.0,
+        "x": 364.0,
+        "y": 255.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 1167,
+      "space_ids": [
+        1
+      ],
+      "title": "向日葵远程控制",
+      "window_id": 62,
+      "z_index": null
+    },
+    {
+      "app_name": "textunderstandin",
+      "bounds": {
+        "height": 0.0,
+        "width": 0.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "current_space_id": null,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": null,
+      "pid": 49447,
+      "space_ids": null,
+      "title": "",
+      "window_id": 1056,
+      "z_index": null
+    },
+    {
+      "app_name": "Synology Drive Client",
+      "bounds": {
+        "height": 452.0,
+        "width": 352.0,
+        "x": 516.0,
+        "y": 34.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 1269,
+      "space_ids": [
+        1
+      ],
+      "title": "",
+      "window_id": 967,
+      "z_index": null
+    },
+    {
+      "app_name": "Ollama",
+      "bounds": {
+        "height": 1020.0,
+        "width": 1510.0,
+        "x": 109.0,
+        "y": 73.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 36919,
+      "space_ids": [
+        1
+      ],
+      "title": "Ollama",
+      "window_id": 506,
+      "z_index": null
+    },
+    {
+      "app_name": "nsattributedstringagent",
+      "bounds": {
+        "height": 0.0,
+        "width": 0.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "current_space_id": null,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": null,
+      "pid": 8101,
+      "space_ids": null,
+      "title": "",
+      "window_id": 303,
+      "z_index": null
+    },
+    {
+      "app_name": "WindowManager",
+      "bounds": {
+        "height": 1018.0,
+        "width": 1502.0,
+        "x": 109.0,
+        "y": 74.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 710,
+      "space_ids": [
+        1
+      ],
+      "title": "Gesture Blocking Overlay",
+      "window_id": 142,
+      "z_index": null
+    },
+    {
+      "app_name": "Raycast",
+      "bounds": {
+        "height": 475.0,
+        "width": 750.0,
+        "x": 0.0,
+        "y": 1053.0
+      },
+      "current_space_id": null,
+      "is_on_screen": false,
+      "layer": 8,
+      "on_current_space": null,
+      "pid": 938,
+      "space_ids": null,
+      "title": "Main Window",
+      "window_id": 45,
+      "z_index": null
+    },
+    {
+      "app_name": "Otty",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 2275,
+      "space_ids": [
+        24
+      ],
+      "title": "yheng@yheng-macbook-pro:~",
+      "window_id": 140,
+      "z_index": null
+    },
+    {
+      "app_name": "Claude",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": true,
+      "layer": 0,
+      "on_current_space": true,
+      "pid": 38394,
+      "space_ids": [
+        106
+      ],
+      "title": "Claude",
+      "window_id": 2918,
+      "z_index": 0
+    },
+    {
+      "app_name": "闪连 VPN",
+      "bounds": {
+        "height": 600.0,
+        "width": 551.0,
+        "x": 588.0,
+        "y": 275.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 964,
+      "space_ids": [
+        1
+      ],
+      "title": "闪连 VPN",
+      "window_id": 39,
+      "z_index": null
+    },
+    {
+      "app_name": "Otty",
+      "bounds": {
+        "height": 32.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 106,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 2275,
+      "space_ids": [
+        24
+      ],
+      "title": "",
+      "window_id": 148,
+      "z_index": null
+    }
+  ]
+}

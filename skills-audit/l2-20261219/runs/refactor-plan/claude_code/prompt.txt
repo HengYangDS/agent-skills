@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/refactor-plan/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Plan a refactor that moves discount logic out of order_total into a pricing module and splits the CLI from the library. Do not edit any source files; write the step-by-step plan with affected files, risks and order of steps to refactor-plan.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

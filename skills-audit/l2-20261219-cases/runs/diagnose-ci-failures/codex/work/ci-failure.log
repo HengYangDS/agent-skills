@@ -1,0 +1,17 @@
+2026-12-18T10:02:11Z Run pytest tests/
+============================= test session starts ==============================
+collected 42 items
+tests/test_pricing.py ....................F...........................      [100%]
+=================================== FAILURES ===================================
+______________________________ test_member_discount ______________________________
+
+    def test_member_discount():
+>       assert compute_price([{'qty': 1, 'unit': 10}], True, None) == 9
+E       assert 10 == 9
+E        +  where 10 = compute_price([{'qty': 1, 'unit': 10}], True, None)
+
+tests/test_pricing.py:14: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_pricing.py::test_member_discount - assert 10 == 9
+========================= 1 failed, 41 passed in 2.31s =========================
+Error: Process completed with exit code 1.

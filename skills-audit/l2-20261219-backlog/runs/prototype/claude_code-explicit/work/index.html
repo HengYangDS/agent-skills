@@ -1,0 +1,1675 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rivet pricing card — three prototypes</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --serif: ui-serif, "New York", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --accent: #2f5bff;
+      --accent-strong: #2449e0;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      min-height: 100vh;
+      background: #f3f2ee;
+      font-family: var(--sans);
+      color: #14161a;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    button, input { font: inherit; }
+    [hidden] { display: none !important; }
+    #stage { min-height: 100vh; }
+
+    .scene button:focus-visible {
+      outline: 2px solid var(--focus, var(--accent));
+      outline-offset: 2px;
+    }
+    .scene .check { flex: none; }
+
+    @keyframes dialogIn {
+      from { opacity: 0; transform: translateY(8px) scale(0.98); }
+      to { opacity: 1; transform: none; }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes priceIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: none; }
+    }
+    @keyframes priceTick {
+      from { opacity: 0.2; transform: translateY(5px); }
+      to { opacity: 1; transform: none; }
+    }
+    @keyframes eRise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: none; }
+    }
+    @keyframes tRise {
+      from { opacity: 0; transform: translateY(14px) scale(0.985); }
+      to { opacity: 1; transform: none; }
+    }
+
+    /* ============================================================
+       Shared plan dialog (styled per scene through --d-* tokens)
+       ============================================================ */
+    .plan-dialog {
+      padding: 0;
+      border: 0;
+      width: min(440px, calc(100vw - 32px));
+      max-height: calc(100vh - 32px);
+      overflow: auto;
+      background: var(--d-bg);
+      color: var(--d-ink);
+      border-radius: var(--d-radius);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.3), 0 0 0 1px var(--d-line);
+      font-family: var(--sans);
+    }
+    .plan-dialog::backdrop { background: rgba(10, 12, 16, 0.52); }
+    .plan-dialog[open] { animation: dialogIn 220ms cubic-bezier(0.23, 1, 0.32, 1); }
+    .plan-dialog[open]::backdrop { animation: fadeIn 200ms ease-out; }
+    .dialog-body { position: relative; padding: 28px; }
+    .dialog-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--d-muted);
+      cursor: pointer;
+      transition: background-color 140ms ease-out, color 140ms ease-out, transform 120ms ease-out;
+    }
+    .dialog-close:hover { background: var(--d-hover); color: var(--d-ink); }
+    .dialog-close:active { transform: scale(0.94); }
+    .dialog-eyebrow {
+      margin: 0 0 12px;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--d-muted);
+      font-weight: 600;
+    }
+    .dialog-title {
+      margin: 0 0 8px;
+      padding-right: 28px;
+      font-size: 22px;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 650;
+    }
+    .dialog-summary {
+      margin: 0 0 20px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--d-muted);
+    }
+    .dialog-label {
+      display: block;
+      margin: 0 0 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--d-muted);
+    }
+    .dialog-input {
+      width: 100%;
+      height: 44px;
+      padding: 0 12px;
+      border-radius: 8px;
+      border: 1px solid var(--d-line);
+      background: var(--d-input-bg);
+      color: var(--d-ink);
+      font: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 140ms ease-out, box-shadow 140ms ease-out;
+    }
+    .dialog-input::placeholder { color: var(--d-muted); opacity: 0.7; }
+    .dialog-input:focus-visible {
+      outline: none;
+      border-color: var(--d-focus);
+      box-shadow: 0 0 0 3px var(--d-focus-ring);
+    }
+    .dialog-submit {
+      width: 100%;
+      height: 44px;
+      margin-top: 12px;
+      border: 0;
+      border-radius: 8px;
+      background: var(--d-btn);
+      color: var(--d-btn-ink);
+      font: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 140ms ease-out, transform 120ms ease-out;
+    }
+    .dialog-submit:hover { background: var(--d-btn-hover); }
+    .dialog-submit:active { transform: scale(0.985); }
+    .dialog-submit:focus-visible {
+      outline: 2px solid var(--d-focus);
+      outline-offset: 2px;
+    }
+    .dialog-fine {
+      margin: 12px 0 0;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: var(--d-muted);
+    }
+    .dialog-check {
+      width: 40px;
+      height: 40px;
+      margin-bottom: 16px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--d-check-bg);
+      color: var(--d-check-ink);
+    }
+    .dialog-summary strong { color: var(--d-ink); font-weight: 600; }
+
+    /* ============================================================
+       Variant 1 — Ledger: dense, restrained, borders over shadows
+       ============================================================ */
+    .scene--ledger {
+      --bg: #f3f2ee;
+      --surface: #ffffff;
+      --ink: #14161a;
+      --muted: #5c6270;
+      --faint: #626876;
+      --line: #deddd7;
+      --line-strong: #b9b8b0;
+      --accent-ink: #2449e0;
+      --focus: #2f5bff;
+      --d-bg: #ffffff;
+      --d-ink: #14161a;
+      --d-muted: #5c6270;
+      --d-line: #deddd7;
+      --d-radius: 12px;
+      --d-hover: #f1f1ed;
+      --d-input-bg: #ffffff;
+      --d-focus: #2f5bff;
+      --d-focus-ring: rgba(47, 91, 255, 0.22);
+      --d-btn: #2f5bff;
+      --d-btn-hover: #2449e0;
+      --d-btn-ink: #ffffff;
+      --d-check-bg: #eaf0ff;
+      --d-check-ink: #2449e0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      padding: 0 24px 116px;
+      min-height: 100vh;
+    }
+    .l-wrap { max-width: 1080px; margin: 0 auto; }
+    .l-nav {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 1px solid var(--line);
+      font-size: 13px;
+    }
+    .l-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 16px;
+      font-weight: 650;
+      letter-spacing: -0.015em;
+    }
+    .l-mark {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+      background: var(--ink);
+      position: relative;
+    }
+    .l-mark::after {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border-radius: 2px;
+      background: var(--accent);
+    }
+    .l-links { display: flex; gap: 26px; color: var(--muted); }
+    .l-links .is-current { color: var(--ink); font-weight: 550; }
+    .l-signin { color: var(--muted); }
+
+    .l-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding: 40px 0 28px;
+    }
+    .l-eyebrow {
+      margin: 0 0 8px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .l-title {
+      margin: 0 0 8px;
+      font-size: 32px;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      font-weight: 650;
+    }
+    .l-lede {
+      margin: 0;
+      max-width: 52ch;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .l-toggle {
+      display: inline-flex;
+      padding: 3px;
+      gap: 2px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+    .l-toggle button {
+      height: 30px;
+      padding: 0 12px;
+      border: 0;
+      border-radius: 5px;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 550;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 140ms ease-out, color 140ms ease-out;
+    }
+    .l-toggle button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+    .l-toggle .save { font-size: 11px; font-weight: 600; color: var(--accent-ink); }
+    .l-toggle button[aria-pressed="true"] .save { color: #a9bbff; }
+
+    .l-cards {
+      display: grid;
+      grid-template-columns: 1fr 1.12fr 1fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+    .l-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 22px;
+      font-variant-numeric: tabular-nums;
+      transition: border-color 140ms ease-out;
+    }
+    .l-card:hover { border-color: var(--line-strong); }
+    .l-card--featured {
+      border: 1px solid var(--ink);
+      border-top: 3px solid var(--accent);
+    }
+    .l-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 22px;
+    }
+    .l-plan { margin: 0; font-size: 15px; font-weight: 650; letter-spacing: -0.01em; }
+    .l-flag {
+      font-size: 10px;
+      font-weight: 650;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--accent-ink);
+      background: #eef2ff;
+      border: 1px solid #c9d5ff;
+      border-radius: 4px;
+      padding: 3px 6px;
+      line-height: 1;
+    }
+    .l-desc {
+      margin: 6px 0 18px;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--muted);
+      min-height: 2.9em;
+    }
+    .l-price-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 2px;
+      height: 46px;
+    }
+    .l-cur { font-size: 18px; font-weight: 600; margin-top: 7px; color: var(--muted); }
+    .l-amount {
+      font-size: 42px;
+      line-height: 1;
+      font-weight: 650;
+      letter-spacing: -0.035em;
+    }
+    .l-amount--free { font-size: 36px; letter-spacing: -0.03em; }
+    .l-unit {
+      margin: 4px 0 0;
+      font-size: 12px;
+      line-height: 1.4;
+      color: var(--faint);
+      min-height: 2.8em;
+    }
+    .l-features {
+      list-style: none;
+      margin: 14px 0 20px;
+      padding: 14px 0 0;
+      border-top: 1px solid var(--line);
+      display: grid;
+      gap: 9px;
+      align-content: start;
+      flex: 1;
+      font-size: 13px;
+      line-height: 1.35;
+      color: #333842;
+    }
+    .l-features li { display: flex; align-items: flex-start; gap: 8px; }
+    .l-features .check { width: 12px; height: 12px; margin-top: 2px; color: var(--faint); }
+    .l-card--featured .l-features .check { color: var(--accent); }
+    .l-features--cols { grid-template-columns: 1fr 1fr; column-gap: 14px; font-size: 12.5px; }
+    .l-cta {
+      width: 100%;
+      height: 40px;
+      border: 1px solid var(--ink);
+      border-radius: 7px;
+      background: transparent;
+      color: var(--ink);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 140ms ease-out, color 140ms ease-out, transform 120ms ease-out;
+    }
+    .l-cta:hover { background: var(--ink); color: #fff; }
+    .l-cta:active { transform: scale(0.98); }
+    .l-card--featured .l-cta {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .l-card--featured .l-cta:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
+    .l-foot {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 20px;
+      margin: 20px 0 0;
+      font-size: 12px;
+      color: var(--faint);
+    }
+
+    /* ============================================================
+       Variant 2 — Editorial: large serif type, generous whitespace
+       ============================================================ */
+    .scene--editorial {
+      --bg: #f5f2ec;
+      --paper: #fdfcf9;
+      --ink: #1c1a16;
+      --muted: #5f594e;
+      --faint: #6c6558;
+      --line: #dcd5c7;
+      --accent-ink: #2449e0;
+      --focus: #1c1a16;
+      --d-bg: #fdfcf9;
+      --d-ink: #1c1a16;
+      --d-muted: #5f594e;
+      --d-line: #cfc7b6;
+      --d-radius: 3px;
+      --d-hover: #f0ece2;
+      --d-input-bg: #ffffff;
+      --d-focus: #1c1a16;
+      --d-focus-ring: rgba(28, 26, 22, 0.14);
+      --d-btn: #1c1a16;
+      --d-btn-hover: #000000;
+      --d-btn-ink: #fdfcf9;
+      --d-check-bg: #ece6d9;
+      --d-check-ink: #1c1a16;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      padding: 0 24px 122px;
+      min-height: 100vh;
+    }
+    .e-wrap { max-width: 1140px; margin: 0 auto; }
+    .e-nav {
+      height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+    .e-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-family: var(--serif);
+      font-size: 22px;
+      letter-spacing: -0.02em;
+    }
+    .e-mark { width: 11px; height: 11px; border-radius: 50%; background: var(--ink); }
+    .e-links {
+      display: flex;
+      gap: 28px;
+      font-size: 11px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .e-links .is-current { color: var(--ink); }
+    .e-signin {
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 2px;
+    }
+
+    .e-intro {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 48px;
+      align-items: end;
+      padding: 58px 0 42px;
+      border-bottom: 1px solid var(--line);
+    }
+    .e-eyebrow {
+      margin: 0 0 20px;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .e-title {
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(42px, 6.2vw, 78px);
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+    .e-title em { font-style: italic; }
+    .e-lede {
+      margin: 0 0 24px;
+      max-width: 42ch;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+    .e-toggle { display: flex; gap: 26px; }
+    .e-toggle button {
+      position: relative;
+      padding: 0 0 7px;
+      border: 0;
+      background: none;
+      font-size: 13px;
+      color: var(--muted);
+      cursor: pointer;
+      transition: color 160ms ease-out;
+    }
+    .e-toggle button::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1px;
+      background: var(--ink);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .e-toggle button[aria-pressed="true"] { color: var(--ink); }
+    .e-toggle button[aria-pressed="true"]::after { transform: scaleX(1); }
+    @media (hover: hover) and (pointer: fine) {
+      .e-toggle button:hover { color: var(--ink); }
+    }
+
+    .e-cards {
+      display: grid;
+      grid-template-columns: 1fr 1.42fr 1fr;
+      gap: 0;
+      padding-top: 38px;
+      align-items: stretch;
+    }
+    .e-card {
+      display: flex;
+      flex-direction: column;
+      padding: 26px 26px 28px;
+      border-top: 1px solid var(--line);
+      font-variant-numeric: tabular-nums;
+    }
+    .e-card:first-child { padding-left: 0; }
+    .e-card:last-of-type { padding-right: 0; }
+    .e-card--featured {
+      margin-top: -14px;
+      padding: 38px 38px 32px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      box-shadow: 0 1px 0 rgba(28, 26, 22, 0.04), 0 22px 44px -32px rgba(28, 26, 22, 0.28);
+    }
+    .e-feat-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .e-plan {
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 25px;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+    }
+    .e-flag {
+      font-size: 10px;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--ink);
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 2px;
+      white-space: nowrap;
+    }
+    .e-desc {
+      margin: 7px 0 22px;
+      max-width: 30ch;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .e-price {
+      display: flex;
+      align-items: flex-start;
+      gap: 5px;
+      margin: 0 0 4px;
+      font-family: var(--serif);
+      font-variant-numeric: tabular-nums;
+    }
+    .e-price.swap { animation: priceIn 220ms cubic-bezier(0.23, 1, 0.32, 1); }
+    .e-cur { font-size: 22px; margin-top: 10px; color: var(--muted); }
+    .e-amt {
+      font-size: clamp(36px, 3.6vw, 46px);
+      line-height: 0.92;
+      letter-spacing: -0.045em;
+    }
+    .e-card--featured .e-amt { font-size: clamp(52px, 5vw, 66px); }
+    .e-amt--sm { font-size: 40px; }
+    .e-bill {
+      margin: 0 0 22px;
+      font-size: 12px;
+      letter-spacing: 0.02em;
+      color: var(--faint);
+    }
+    .e-cta {
+      width: 100%;
+      height: 48px;
+      border: 0;
+      border-radius: 3px;
+      background: var(--ink);
+      color: var(--paper);
+      font-size: 13.5px;
+      font-weight: 550;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: background-color 160ms ease-out, transform 120ms ease-out;
+    }
+    .e-cta:hover { background: #000; }
+    .e-cta:active { transform: scale(0.985); }
+    .e-list { list-style: none; margin: 0; padding: 0; }
+    .e-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 11px 0;
+      border-top: 1px solid var(--line);
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: #3b372f;
+    }
+    .e-list li:last-child { border-bottom: 1px solid var(--line); }
+    .e-list .check { width: 12px; height: 12px; margin-top: 3px; color: var(--ink); }
+    .e-card--featured .e-list { margin-top: 26px; margin-bottom: 26px; }
+    .e-link-cta {
+      margin-top: auto;
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 0 0 4px;
+      border: 0;
+      border-bottom: 1px solid var(--ink);
+      background: none;
+      color: var(--ink);
+      font-size: 13.5px;
+      cursor: pointer;
+      transition: color 150ms ease-out, border-color 150ms ease-out, transform 120ms ease-out;
+    }
+    .e-link-cta span {
+      display: inline-block;
+      transition: transform 180ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .e-link-cta:hover span { transform: translateX(4px); }
+    .e-link-cta:active { transform: scale(0.98); }
+    .e-quote {
+      margin: 0;
+      margin-top: auto;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+    .e-quote blockquote {
+      margin: 0 0 10px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 19px;
+      line-height: 1.4;
+      letter-spacing: -0.01em;
+    }
+    .e-quote figcaption {
+      font-size: 10.5px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .e-foot {
+      margin: 26px 0 0;
+      font-size: 12px;
+      letter-spacing: 0.02em;
+      color: var(--faint);
+    }
+    .e-reveal {
+      animation: eRise 280ms cubic-bezier(0.23, 1, 0.32, 1) both;
+      animation-delay: var(--d, 0ms);
+    }
+    .dialog--editorial .dialog-title {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .dialog--editorial .dialog-submit,
+    .dialog--editorial .dialog-input { border-radius: 3px; }
+
+    /* ============================================================
+       Variant 3 — Tactile: dark, interactive (seats + billing), motion
+       ============================================================ */
+    .scene--tactile {
+      --bg: #0b0c0f;
+      --surface: #101216;
+      --ink: #f2f4f9;
+      --muted: #9aa1b1;
+      --faint: #808797;
+      --line: rgba(255, 255, 255, 0.09);
+      --line-strong: rgba(255, 255, 255, 0.17);
+      --accent: #2f5bff;
+      --accent-2: #8399ff;
+      --focus: #8399ff;
+      --d-bg: #17191e;
+      --d-ink: #f2f4f9;
+      --d-muted: #9aa1b1;
+      --d-line: rgba(255, 255, 255, 0.13);
+      --d-radius: 20px;
+      --d-hover: rgba(255, 255, 255, 0.07);
+      --d-input-bg: rgba(255, 255, 255, 0.045);
+      --d-focus: #8399ff;
+      --d-focus-ring: rgba(131, 153, 255, 0.25);
+      --d-btn: #2f5bff;
+      --d-btn-hover: #3d66ff;
+      --d-btn-ink: #ffffff;
+      --d-check-bg: rgba(47, 91, 255, 0.22);
+      --d-check-ink: #9fb2ff;
+      background: radial-gradient(1000px 520px at 50% -10%, rgba(47, 91, 255, 0.2), transparent 62%), var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      padding: 0 24px 122px;
+      min-height: 100vh;
+    }
+    .t-wrap { max-width: 1120px; margin: 0 auto; }
+    .t-nav {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 1px solid var(--line);
+      font-size: 13px;
+    }
+    .t-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15.5px;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+    }
+    .t-mark {
+      width: 17px;
+      height: 17px;
+      border-radius: 5px;
+      background: linear-gradient(145deg, #8fa5ff, #2f5bff);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+    .t-links { display: flex; gap: 26px; color: var(--muted); }
+    .t-links .is-current { color: var(--ink); }
+    .t-signin { color: var(--muted); }
+
+    .t-intro {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 54px 0 34px;
+    }
+    .t-eyebrow {
+      margin: 0 0 14px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+    .t-title {
+      margin: 0 0 14px;
+      max-width: 18ch;
+      font-size: clamp(34px, 4.6vw, 52px);
+      line-height: 1.04;
+      font-weight: 650;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+    .t-lede {
+      margin: 0 0 26px;
+      max-width: 56ch;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .t-bill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 6px 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.035);
+      color: var(--muted);
+      font-size: 13px;
+      cursor: pointer;
+      transition: border-color 150ms ease-out, background-color 150ms ease-out, transform 120ms ease-out;
+    }
+    .t-bill:hover { border-color: var(--line-strong); background: rgba(255, 255, 255, 0.06); }
+    .t-bill:active { transform: scale(0.985); }
+    .t-opt { transition: color 160ms ease-out; }
+    .t-opt.is-on { color: var(--ink); font-weight: 550; }
+    .t-opt em { font-style: normal; font-size: 11.5px; color: var(--accent-2); margin-left: 2px; }
+    .t-switch {
+      position: relative;
+      flex: none;
+      width: 38px;
+      height: 22px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      transition: background-color 180ms ease-out;
+    }
+    .t-switch::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+      transition: transform 200ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .t-bill[aria-checked="true"] .t-switch { background: var(--accent); }
+    .t-bill[aria-checked="true"] .t-switch::after { transform: translateX(16px); }
+
+    .t-cards {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr 1fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+    .t-card {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 26px 24px;
+      font-variant-numeric: tabular-nums;
+    }
+    .t-card--featured {
+      background-color: #171a21;
+      background-image:
+        radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(127, 151, 255, 0.17), transparent 62%),
+        radial-gradient(620px 200px at 50% 0%, rgba(47, 91, 255, 0.22), transparent 70%);
+      border-color: var(--line-strong);
+      border-radius: 22px;
+      padding: 30px 30px 28px;
+      box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+    }
+    .t-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 24px;
+    }
+    .t-plan { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
+    .t-flag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(127, 151, 255, 0.28);
+      background: rgba(47, 91, 255, 0.16);
+      color: #b7c4ff;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1;
+    }
+    .t-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent-2);
+      box-shadow: 0 0 0 3px rgba(127, 151, 255, 0.18);
+    }
+    .t-desc {
+      margin: 7px 0 20px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .t-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
+      font-variant-numeric: tabular-nums;
+    }
+    .t-price {
+      font-size: 46px;
+      line-height: 1;
+      font-weight: 650;
+      letter-spacing: -0.035em;
+    }
+    .t-card--featured .t-price { font-size: 58px; }
+    .t-price--free { font-size: 40px; }
+    .t-price.tick { animation: priceTick 200ms cubic-bezier(0.23, 1, 0.32, 1); }
+    .t-per { font-size: 14px; color: var(--muted); }
+    .t-break {
+      margin: 8px 0 0;
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: var(--muted);
+      min-height: 1.4em;
+    }
+    .t-save {
+      margin: 6px 0 0;
+      min-height: 1.35em;
+      font-size: 12px;
+      color: var(--accent-2);
+    }
+    .t-seats {
+      margin: 18px 0 2px;
+      padding: 13px 14px 8px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.035);
+    }
+    .t-seats-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 4px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .t-seats-head label { font-weight: 550; }
+    .t-seats-val { color: var(--ink); font-weight: 650; font-size: 13px; font-variant-numeric: tabular-nums; }
+    .t-range {
+      -webkit-appearance: none;
+      appearance: none;
+      display: block;
+      width: 100%;
+      height: 28px;
+      margin: 0;
+      background: transparent;
+      cursor: pointer;
+      --fill: 10.3%;
+    }
+    .t-range:focus-visible { outline: none; }
+    .t-range::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 999px;
+      background: linear-gradient(to right, var(--accent) 0 var(--fill), rgba(255, 255, 255, 0.12) var(--fill) 100%);
+    }
+    .t-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      margin-top: -7px;
+      border: 0;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    }
+    .t-range::-moz-range-track {
+      height: 6px;
+      border-radius: 999px;
+      background: linear-gradient(to right, var(--accent) 0 var(--fill), rgba(255, 255, 255, 0.12) var(--fill) 100%);
+    }
+    .t-range::-moz-range-thumb {
+      width: 20px;
+      height: 20px;
+      border: 0;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    }
+    .t-range:focus-visible::-webkit-slider-thumb {
+      box-shadow: 0 0 0 4px rgba(131, 153, 255, 0.45), 0 2px 6px rgba(0, 0, 0, 0.45);
+    }
+    .t-range:focus-visible::-moz-range-thumb {
+      box-shadow: 0 0 0 4px rgba(131, 153, 255, 0.45), 0 2px 6px rgba(0, 0, 0, 0.45);
+    }
+    .t-scale {
+      display: flex;
+      justify-content: space-between;
+      padding: 0 2px;
+      font-size: 10.5px;
+      color: var(--faint);
+      font-variant-numeric: tabular-nums;
+    }
+    .t-chips {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 18px 0 24px;
+      padding: 0;
+      flex: 1;
+      align-content: flex-start;
+    }
+    .t-chips li {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.045);
+      font-size: 12px;
+      line-height: 1.3;
+      color: #c7cddb;
+    }
+    .t-chips li::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent-2);
+      flex: none;
+    }
+    .t-list {
+      list-style: none;
+      display: grid;
+      gap: 9px;
+      align-content: start;
+      flex: 1;
+      margin: 18px 0 24px;
+      padding: 16px 0 0;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      line-height: 1.35;
+      color: #b9bfce;
+    }
+    .t-list li { display: flex; align-items: flex-start; gap: 8px; }
+    .t-list .check { width: 12px; height: 12px; margin-top: 2px; color: var(--accent-2); }
+    .t-cta {
+      width: 100%;
+      height: 46px;
+      border: 1px solid transparent;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 10px 26px -10px rgba(47, 91, 255, 0.65);
+      transition: background-color 150ms ease-out, transform 120ms ease-out;
+    }
+    .t-cta:hover { background: #3d66ff; }
+    .t-cta:active { transform: scale(0.98); }
+    .t-cta--ghost {
+      border-color: var(--line-strong);
+      background: transparent;
+      color: var(--ink);
+      box-shadow: none;
+    }
+    .t-cta--ghost:hover { background: rgba(255, 255, 255, 0.06); }
+    .t-foot {
+      margin: 22px 0 0;
+      text-align: center;
+      font-size: 12px;
+      color: var(--faint);
+    }
+    .t-rise {
+      animation: tRise 260ms cubic-bezier(0.23, 1, 0.32, 1) both;
+      animation-delay: var(--d, 0ms);
+    }
+    .dialog--tactile .dialog-title { font-size: 24px; }
+    .dialog--tactile .dialog-input,
+    .dialog--tactile .dialog-submit { border-radius: 12px; }
+    .dialog--tactile .dialog-close { border-radius: 50%; }
+
+    /* ============================================================
+       Responsive
+       ============================================================ */
+    @media (max-width: 940px) {
+      .l-cards,
+      .e-cards,
+      .t-cards { grid-template-columns: 1fr; }
+      .l-card--featured,
+      .t-card--featured { order: -1; }
+      .e-card--featured { order: -1; margin-top: 0; }
+      .e-intro { grid-template-columns: 1fr; gap: 28px; align-items: start; }
+      .e-card { padding: 24px 0; }
+      .e-card:last-of-type { padding-right: 0; }
+      .e-card--featured { padding: 30px 26px 28px; }
+      .e-cards { gap: 18px; padding-top: 30px; }
+    }
+    @media (max-width: 720px) {
+      .l-links, .e-links, .t-links { display: none; }
+      .l-head { padding-top: 30px; }
+      .l-features--cols { grid-template-columns: 1fr; }
+      .scene--ledger, .scene--editorial, .scene--tactile { padding-left: 16px; padding-right: 16px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .e-reveal,
+      .t-rise,
+      .e-price.swap,
+      .t-price.tick,
+      .plan-dialog[open],
+      .plan-dialog[open]::backdrop { animation: none !important; }
+      .e-toggle button::after,
+      .e-link-cta span,
+      .t-switch,
+      .t-switch::after,
+      .t-card,
+      .proto-picker[data-ready] .proto-picker-highlight { transition: none !important; }
+    }
+
+    /* ============================================================
+       Prototype picker — copied verbatim from PICKER.md
+       ============================================================ */
+    .proto-picker {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2147483647;
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      padding: 4px;
+      border-radius: 999px;
+      background: rgba(10, 10, 10, 0.82);
+      -webkit-backdrop-filter: blur(12px) saturate(1.4);
+      backdrop-filter: blur(12px) saturate(1.4);
+      box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.08) inset,
+        0 8px 24px rgba(0, 0, 0, 0.24),
+        0 2px 6px rgba(0, 0, 0, 0.12);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 13px;
+      line-height: 1;
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .proto-picker-highlight {
+      position: absolute;
+      top: 4px;
+      left: 0;
+      height: 28px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    /* The slide is enabled only after first paint (data-ready), so load doesn't animate. */
+    .proto-picker[data-ready] .proto-picker-highlight {
+      transition:
+        transform 250ms cubic-bezier(0.23, 1, 0.32, 1),
+        width 250ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .proto-picker[data-ready] .proto-picker-highlight { transition: none; }
+    }
+
+    .proto-picker-item {
+      position: relative; /* sits above the highlight */
+      display: flex;
+      align-items: center;
+      height: 28px;
+      padding: 0 12px;
+      border: 0;
+      border-radius: 999px;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.55);
+      font: inherit;
+      cursor: pointer;
+      transition:
+        color 150ms ease-out,
+        transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .proto-picker-item:hover {
+        color: rgba(255, 255, 255, 0.85);
+      }
+    }
+
+    .proto-picker-item:active {
+      transform: scale(0.97);
+    }
+
+    .proto-picker-item:focus-visible {
+      outline: 2px solid rgba(255, 255, 255, 0.4);
+      outline-offset: 2px;
+    }
+
+    .proto-picker-item[data-active] {
+      color: #fff;
+    }
+
+    .proto-picker-divider {
+      width: 1px;
+      height: 16px;
+      margin: 0 4px;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .proto-picker-replay {
+      padding: 0 10px;
+      font-size: 14px;
+    }
+
+    .proto-picker[data-position="top"] {
+      bottom: auto;
+      top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main id="stage"></main>
+
+  <nav class="proto-picker" aria-label="Prototype variants">
+    <span class="proto-picker-highlight" aria-hidden="true"></span>
+    <button class="proto-picker-item" data-active aria-current="true">Ledger</button>
+    <button class="proto-picker-item">Editorial</button>
+    <button class="proto-picker-item">Tactile</button>
+    <span class="proto-picker-divider" aria-hidden="true"></span>
+    <button class="proto-picker-item proto-picker-replay" aria-label="Replay animation (R)">↻</button>
+  </nav>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const PLANS = {
+        starter: {
+          name: 'Starter', monthly: 0, yearly: 0,
+          dialogTitle: 'Create your free workspace',
+          submit: 'Create workspace',
+          fine: 'Free forever for up to 2 seats. No card required.'
+        },
+        team: {
+          name: 'Team', monthly: 29, yearly: 23,
+          dialogTitle: 'Start your Team trial',
+          submit: 'Start my trial',
+          fine: '14 days free. No card required. Cancel anytime.'
+        },
+        scale: {
+          name: 'Scale', monthly: 79, yearly: 63,
+          dialogTitle: 'Talk to our sales team',
+          submit: 'Request a demo',
+          fine: 'We usually reply within one business day.'
+        }
+      };
+
+      const state = { period: 'monthly', seats: 5 };
+
+      const CHECK = '<svg class="check" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 6.2 4.9 8.7l4.8-5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      const list = (items) => items.map((t) => `<li>${CHECK}${t}</li>`).join('');
+      const plainList = (items) => items.map((t) => `<li>${t}</li>`).join('');
+
+      function dialogHTML(v) {
+        return `
+        <dialog class="plan-dialog dialog--${v}" data-dialog aria-labelledby="dlg-title-${v}">
+          <div class="dialog-body">
+            <button type="button" class="dialog-close" data-dialog-close aria-label="Close">
+              <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </button>
+            <div data-dialog-form-view>
+              <p class="dialog-eyebrow">Rivet</p>
+              <h2 class="dialog-title" id="dlg-title-${v}" data-dialog-title>Start your Team trial</h2>
+              <p class="dialog-summary" data-dialog-summary>Team · $29 / seat / month</p>
+              <form data-dialog-form>
+                <label class="dialog-label" for="email-${v}">Work email</label>
+                <input class="dialog-input" id="email-${v}" type="email" name="email" placeholder="you@company.com" autocomplete="email" required data-dialog-email>
+                <button type="submit" class="dialog-submit" data-dialog-submit>Start my trial</button>
+              </form>
+              <p class="dialog-fine" data-dialog-fine>14 days free. No card required. Cancel anytime.</p>
+            </div>
+            <div data-dialog-success hidden>
+              <div class="dialog-check" aria-hidden="true"><svg viewBox="0 0 16 16" width="18" height="18"><path d="M3.5 8.4 6.7 11.5 12.5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <h2 class="dialog-title">Check your inbox</h2>
+              <p class="dialog-summary">We sent a setup link to <strong data-dialog-sent></strong>.</p>
+              <button type="button" class="dialog-submit" data-dialog-close>Done</button>
+            </div>
+          </div>
+        </dialog>`;
+      }
+
+      function renderLedger() {
+        state.period = 'monthly'; state.seats = 5;
+        return `
+        <div class="scene scene--ledger">
+          <div class="l-wrap">
+            <header class="l-nav">
+              <span class="l-brand"><span class="l-mark" aria-hidden="true"></span>Rivet</span>
+              <nav class="l-links" aria-label="Primary"><span>Product</span><span class="is-current">Pricing</span><span>Customers</span><span>Docs</span></nav>
+              <span class="l-signin">Sign in</span>
+            </header>
+            <section class="l-head" aria-labelledby="l-title">
+              <div class="l-head-copy">
+                <p class="l-eyebrow">Pricing</p>
+                <h1 class="l-title" id="l-title">Plans that scale with your team.</h1>
+                <p class="l-lede">Every plan includes unlimited feedback capture and the integrations your team already uses.</p>
+              </div>
+              <div class="l-toggle" role="group" aria-label="Billing period">
+                <button type="button" data-action="period" data-period="monthly" aria-pressed="true">Monthly</button>
+                <button type="button" data-action="period" data-period="yearly" aria-pressed="false">Yearly <span class="save">−20%</span></button>
+              </div>
+            </section>
+            <div class="l-cards">
+              <article class="l-card" aria-labelledby="l-plan-starter">
+                <div class="l-card-top"><h2 class="l-plan" id="l-plan-starter">Starter</h2></div>
+                <p class="l-desc">For trying Rivet on one project.</p>
+                <div class="l-price-row"><span class="l-amount l-amount--free">Free</span></div>
+                <p class="l-unit">forever · 2 seats included</p>
+                <ul class="l-features">${list(['3 projects', '200 feedback items / mo', '2 seats included', 'Email support'])}</ul>
+                <button type="button" class="l-cta" data-action="cta" data-plan="starter">Start free</button>
+              </article>
+
+              <article class="l-card l-card--featured" aria-labelledby="l-plan-team">
+                <div class="l-card-top"><h2 class="l-plan" id="l-plan-team">Team</h2><span class="l-flag">Most popular</span></div>
+                <p class="l-desc">For product teams that ship every week.</p>
+                <div class="l-price-row"><span class="l-cur">$</span><span class="l-amount" data-price-plan="team">29</span></div>
+                <p class="l-unit" data-unit-plan="team" data-monthly="per seat / month · billed monthly" data-yearly="per seat / month · billed yearly · save 20%">per seat / month · billed monthly</p>
+                <ul class="l-features l-features--cols">${list(['Unlimited projects', '5,000 feedback items / mo', 'Unlimited seats', 'Slack &amp; Linear sync', 'Roadmap views &amp; custom fields', 'Priority support'])}</ul>
+                <button type="button" class="l-cta" data-action="cta" data-plan="team">Start 14-day trial</button>
+              </article>
+
+              <article class="l-card" aria-labelledby="l-plan-scale">
+                <div class="l-card-top"><h2 class="l-plan" id="l-plan-scale">Scale</h2></div>
+                <p class="l-desc">For larger orgs with security reviews.</p>
+                <div class="l-price-row"><span class="l-cur">$</span><span class="l-amount" data-price-plan="scale">79</span></div>
+                <p class="l-unit" data-unit-plan="scale" data-monthly="per seat / month · billed monthly" data-yearly="per seat / month · billed yearly · save 20%">per seat / month · billed monthly</p>
+                <ul class="l-features">${list(['Everything in Team', 'SSO &amp; SAML', 'Audit log', '99.9% uptime SLA', 'Dedicated success manager'])}</ul>
+                <button type="button" class="l-cta" data-action="cta" data-plan="scale">Talk to sales</button>
+              </article>
+            </div>
+            <p class="l-foot"><span>Prices in USD, per seat.</span><span>14-day trial on Team and Scale.</span><span>Change or cancel anytime.</span></p>
+          </div>
+          ${dialogHTML('ledger')}
+        </div>`;
+      }
+
+      function renderEditorial() {
+        state.period = 'monthly'; state.seats = 5;
+        return `
+        <div class="scene scene--editorial">
+          <div class="e-wrap">
+            <header class="e-nav">
+              <span class="e-brand"><span class="e-mark" aria-hidden="true"></span>Rivet</span>
+              <nav class="e-links" aria-label="Primary"><span>Product</span><span class="is-current">Pricing</span><span>Customers</span><span>Docs</span></nav>
+              <span class="e-signin">Sign in</span>
+            </header>
+            <section class="e-intro" aria-labelledby="e-title">
+              <div>
+                <p class="e-eyebrow e-reveal" style="--d:0ms">Pricing</p>
+                <h1 class="e-title e-reveal" id="e-title" style="--d:34ms">A price for every <em>stage</em> of the work.</h1>
+              </div>
+              <div class="e-intro-side e-reveal" style="--d:68ms">
+                <p class="e-lede">Start free. Move to Team when feedback becomes a shared habit, and to Scale when security joins the conversation.</p>
+                <div class="e-toggle" role="group" aria-label="Billing period">
+                  <button type="button" data-action="period" data-period="monthly" aria-pressed="true">Monthly</button>
+                  <button type="button" data-action="period" data-period="yearly" aria-pressed="false">Yearly · save 20%</button>
+                </div>
+              </div>
+            </section>
+            <div class="e-cards">
+              <article class="e-card e-reveal" style="--d:96ms" aria-labelledby="e-plan-starter">
+                <h2 class="e-plan" id="e-plan-starter">Starter</h2>
+                <p class="e-desc">For trying Rivet on one project.</p>
+                <div class="e-price"><span class="e-amt e-amt--sm">Free</span></div>
+                <p class="e-bill">forever · 2 seats included</p>
+                <ul class="e-list">${list(['3 projects', '200 feedback items / mo', '2 seats included', 'Email support'])}</ul>
+                <button type="button" class="e-link-cta" data-action="cta" data-plan="starter">Start free <span aria-hidden="true">→</span></button>
+              </article>
+
+              <article class="e-card e-card--featured e-reveal" style="--d:126ms" aria-labelledby="e-plan-team">
+                <div class="e-feat-head"><h2 class="e-plan" id="e-plan-team">Team</h2><span class="e-flag">Most popular</span></div>
+                <p class="e-desc">For product teams that ship every week.</p>
+                <div class="e-price" data-price-wrap><span class="e-cur">$</span><span class="e-amt" data-price-plan="team">29</span></div>
+                <p class="e-bill" data-unit-plan="team" data-monthly="Billed monthly · per seat" data-yearly="Billed yearly · save 20%">Billed monthly · per seat</p>
+                <button type="button" class="e-cta" data-action="cta" data-plan="team">Start 14-day trial</button>
+                <ul class="e-list">${list(['Unlimited projects', '5,000 feedback items / mo', 'Unlimited seats', 'Slack &amp; Linear sync', 'Roadmap views &amp; custom fields', 'Priority support'])}</ul>
+                <figure class="e-quote">
+                  <blockquote>“Triage went from a full day to twenty minutes.”</blockquote>
+                  <figcaption>Maya Chen · Lead PM, Northwind</figcaption>
+                </figure>
+              </article>
+
+              <article class="e-card e-reveal" style="--d:156ms" aria-labelledby="e-plan-scale">
+                <h2 class="e-plan" id="e-plan-scale">Scale</h2>
+                <p class="e-desc">For larger orgs with security reviews.</p>
+                <div class="e-price" data-price-wrap><span class="e-cur">$</span><span class="e-amt" data-price-plan="scale">79</span></div>
+                <p class="e-bill" data-unit-plan="scale" data-monthly="Billed monthly · per seat" data-yearly="Billed yearly · save 20%">Billed monthly · per seat</p>
+                <ul class="e-list">${list(['Everything in Team', 'SSO &amp; SAML', 'Audit log', '99.9% uptime SLA', 'Dedicated success manager'])}</ul>
+                <button type="button" class="e-link-cta" data-action="cta" data-plan="scale">Talk to sales <span aria-hidden="true">→</span></button>
+              </article>
+            </div>
+            <p class="e-foot e-reveal" style="--d:186ms">Prices in USD, per seat. 14-day trial on Team and Scale. Change or cancel anytime.</p>
+          </div>
+          ${dialogHTML('editorial')}
+        </div>`;
+      }
+
+      function renderTactile() {
+        state.period = 'monthly'; state.seats = 5;
+        return `
+        <div class="scene scene--tactile">
+          <div class="t-wrap">
+            <header class="t-nav">
+              <span class="t-brand"><span class="t-mark" aria-hidden="true"></span>Rivet</span>
+              <nav class="t-links" aria-label="Primary"><span>Product</span><span class="is-current">Pricing</span><span>Customers</span><span>Docs</span></nav>
+              <span class="t-signin">Sign in</span>
+            </header>
+            <section class="t-intro" aria-labelledby="t-title">
+              <p class="t-eyebrow t-rise" style="--d:0ms">Pricing</p>
+              <h1 class="t-title t-rise" id="t-title" style="--d:36ms">Pricing that moves with your team.</h1>
+              <p class="t-lede t-rise" style="--d:72ms">Start free, add seats as you grow, and switch billing whenever it suits you. Every plan includes a 14-day Team trial.</p>
+              <button type="button" class="t-bill t-rise" style="--d:108ms" data-action="toggle-period" role="switch" aria-checked="false" aria-label="Bill yearly and save 20%">
+                <span class="t-opt is-on" data-period-label="monthly">Monthly</span>
+                <span class="t-switch" aria-hidden="true"></span>
+                <span class="t-opt" data-period-label="yearly">Yearly <em>−20%</em></span>
+              </button>
+            </section>
+            <div class="t-cards">
+              <article class="t-card t-rise" style="--d:84ms" aria-labelledby="t-plan-starter">
+                <div class="t-card-head"><h2 class="t-plan" id="t-plan-starter">Starter</h2></div>
+                <p class="t-desc">For trying Rivet on one project.</p>
+                <div class="t-price-row"><span class="t-price t-price--free">Free</span></div>
+                <p class="t-break">forever · 2 seats included</p>
+                <ul class="t-list">${list(['3 projects', '200 feedback items / mo', '2 seats included', 'Email support'])}</ul>
+                <button type="button" class="t-cta t-cta--ghost" data-action="cta" data-plan="starter">Start free</button>
+              </article>
+
+              <article class="t-card t-card--featured t-rise" style="--d:130ms" aria-labelledby="t-plan-team">
+                <div class="t-card-head"><h2 class="t-plan" id="t-plan-team">Team</h2><span class="t-flag"><span class="t-dot" aria-hidden="true"></span>Most popular</span></div>
+                <p class="t-desc">For product teams that ship every week.</p>
+                <div class="t-price-row"><span class="t-price" data-team-total>145</span><span class="t-per">/mo</span></div>
+                <p class="t-break" data-team-break>5 seats × $29 · billed monthly</p>
+                <p class="t-save" data-team-save>Switch to yearly and save 20%</p>
+                <div class="t-seats">
+                  <div class="t-seats-head"><label for="t-seats">Seats</label><output class="t-seats-val" for="t-seats" data-seats-out>5</output></div>
+                  <input id="t-seats" class="t-range" style="--fill: 10.3%" type="range" min="1" max="40" step="1" value="5" data-seats>
+                  <div class="t-scale" aria-hidden="true"><span>1</span><span>40</span></div>
+                </div>
+                <ul class="t-chips">${plainList(['Unlimited projects', '5,000 feedback items / mo', 'Unlimited seats', 'Slack &amp; Linear sync', 'Roadmap views &amp; custom fields', 'Priority support'])}</ul>
+                <button type="button" class="t-cta" data-action="cta" data-plan="team">Start 14-day trial</button>
+              </article>
+
+              <article class="t-card t-rise" style="--d:176ms" aria-labelledby="t-plan-scale">
+                <div class="t-card-head"><h2 class="t-plan" id="t-plan-scale">Scale</h2></div>
+                <p class="t-desc">For larger orgs with security reviews.</p>
+                <div class="t-price-row"><span class="t-price">$<span data-price-plan="scale">79</span></span></div>
+                <p class="t-break" data-unit-plan="scale" data-monthly="per seat / month · billed monthly" data-yearly="per seat / month · billed yearly · save 20%">per seat / month · billed monthly</p>
+                <ul class="t-list">${list(['Everything in Team', 'SSO &amp; SAML', 'Audit log', '99.9% uptime SLA', 'Dedicated success manager'])}</ul>
+                <button type="button" class="t-cta t-cta--ghost" data-action="cta" data-plan="scale">Talk to sales</button>
+              </article>
+            </div>
+            <p class="t-foot t-rise" style="--d:210ms">Prices in USD. 14-day trial on Team and Scale. Change or cancel anytime.</p>
+          </div>
+          ${dialogHTML('tactile')}
+        </div>`;
+      }
+
+      // `variants` is an array of render functions, one per variant, in picker order.
+      const variants = [renderLedger, renderEditorial, renderTactile];
+      const stage = document.getElementById('stage');
+      const picker = document.querySelector('.proto-picker');
+      const highlight = picker.querySelector('.proto-picker-highlight');
+      const items = [...picker.querySelectorAll('.proto-picker-item:not(.proto-picker-replay)')];
+      const replay = picker.querySelector('.proto-picker-replay');
+      let current = 0;
+
+      function moveHighlight() {
+        const el = items[current];
+        highlight.style.width = el.offsetWidth + 'px';
+        highlight.style.transform = `translateX(${el.offsetLeft}px)`;
+      }
+
+      function mount(i) {
+        stage.innerHTML = '';
+        // Clear first, render next frame, so entrance animations re-run.
+        requestAnimationFrame(() => { stage.innerHTML = variants[i](); });
+      }
+
+      function setActive(i) {
+        if (i < 0 || i >= variants.length) return;
+        current = i;
+        items.forEach((el, j) => {
+          el.toggleAttribute('data-active', j === i);
+          if (j === i) el.setAttribute('aria-current', 'true');
+          else el.removeAttribute('aria-current');
+        });
+        moveHighlight();
+        const url = new URL(location);
+        url.searchParams.set('v', i + 1);
+        history.replaceState(null, '', url);
+        mount(i);
+      }
+
+      items.forEach((el, i) => el.addEventListener('click', () => setActive(i)));
+      replay?.addEventListener('click', () => mount(current));
+      window.addEventListener('resize', moveHighlight);
+
+      document.addEventListener('keydown', (e) => {
+        if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable) return;
+        if (e.metaKey || e.ctrlKey || e.altKey) return;
+        const num = parseInt(e.key, 10);
+        if (num >= 1 && num <= variants.length) setActive(num - 1);
+        else if (e.key === 'ArrowRight') setActive((current + 1) % variants.length);
+        else if (e.key === 'ArrowLeft') setActive((current - 1 + variants.length) % variants.length);
+        else if (e.key === 'r' || e.key === 'R') mount(current);
+      });
+
+      const requested = parseInt(new URLSearchParams(location.search).get('v'), 10);
+      setActive(requested >= 1 && requested <= variants.length ? requested - 1 : 0);
+      // Enable the slide only after first paint, so load doesn't animate.
+      requestAnimationFrame(() => requestAnimationFrame(() => picker.setAttribute('data-ready', '')));
+
+      /* ---------- Prototype interactions (state lives per mounted variant) ---------- */
+
+      function retrigger(el, cls) {
+        el.classList.remove(cls);
+        void el.offsetWidth;
+        el.classList.add(cls);
+      }
+
+      function applyPeriodUI() {
+        stage.querySelectorAll('[data-action="period"]').forEach((b) => {
+          b.setAttribute('aria-pressed', b.dataset.period === state.period ? 'true' : 'false');
+        });
+        const bill = stage.querySelector('[data-action="toggle-period"]');
+        if (bill) bill.setAttribute('aria-checked', state.period === 'yearly' ? 'true' : 'false');
+        stage.querySelectorAll('[data-period-label]').forEach((el) => {
+          el.classList.toggle('is-on', el.dataset.periodLabel === state.period);
+        });
+      }
+
+      function syncTactile(animate) {
+        const price = state.period === 'monthly' ? PLANS.team.monthly : PLANS.team.yearly;
+        const seats = state.seats;
+        const total = price * seats;
+        const totalEl = stage.querySelector('[data-team-total]');
+        if (totalEl && totalEl.textContent !== String(total)) {
+          totalEl.textContent = total;
+          if (animate) retrigger(totalEl, 'tick');
+        }
+        const breakEl = stage.querySelector('[data-team-break]');
+        if (breakEl) breakEl.textContent = `${seats} ${seats === 1 ? 'seat' : 'seats'} × $${price} · billed ${state.period}`;
+        const saveEl = stage.querySelector('[data-team-save]');
+        if (saveEl) {
+          const saved = (PLANS.team.monthly - PLANS.team.yearly) * seats * 12;
+          saveEl.textContent = state.period === 'yearly'
+            ? `You save $${saved} a year`
+            : 'Switch to yearly and save 20%';
+        }
+        const out = stage.querySelector('[data-seats-out]');
+        if (out) out.textContent = seats;
+        const range = stage.querySelector('[data-seats]');
+        if (range) {
+          range.value = seats;
+          range.style.setProperty('--fill', (((seats - 1) / 39) * 100).toFixed(1) + '%');
+        }
+      }
+
+      function setPeriod(period) {
+        if (period !== 'monthly' && period !== 'yearly') return;
+        state.period = period;
+        applyPeriodUI();
+        stage.querySelectorAll('[data-price-plan]').forEach((el) => {
+          const plan = PLANS[el.dataset.pricePlan];
+          if (plan) el.textContent = plan[period];
+        });
+        stage.querySelectorAll('[data-unit-plan]').forEach((el) => {
+          const text = period === 'yearly' ? el.dataset.yearly : el.dataset.monthly;
+          if (text) el.textContent = text;
+        });
+        stage.querySelectorAll('[data-price-wrap]').forEach((el) => retrigger(el, 'swap'));
+        if (stage.querySelector('[data-team-total]')) syncTactile(true);
+      }
+
+      function summaryFor(planKey) {
+        const plan = PLANS[planKey];
+        const price = plan[state.period];
+        if (planKey === 'starter') return 'Starter · Free forever · up to 2 seats';
+        if (planKey === 'team' && stage.querySelector('[data-team-total]')) {
+          const total = price * state.seats;
+          return `Team · ${state.seats} ${state.seats === 1 ? 'seat' : 'seats'} × $${price} = $${total} / month, billed ${state.period}`;
+        }
+        return `${plan.name} · $${price} / seat / month, billed ${state.period}`;
+      }
+
+      function openDialog(planKey) {
+        const dlg = stage.querySelector('dialog[data-dialog]');
+        const plan = PLANS[planKey];
+        if (!dlg || !plan) return;
+        dlg.querySelector('[data-dialog-title]').textContent = plan.dialogTitle;
+        dlg.querySelector('[data-dialog-summary]').textContent = summaryFor(planKey);
+        dlg.querySelector('[data-dialog-fine]').textContent = plan.fine;
+        dlg.querySelector('[data-dialog-submit]').textContent = plan.submit;
+        dlg.querySelector('[data-dialog-form]').reset();
+        dlg.querySelector('[data-dialog-form-view]').hidden = false;
+        dlg.querySelector('[data-dialog-success]').hidden = true;
+        dlg.showModal();
+        const email = dlg.querySelector('[data-dialog-email]');
+        requestAnimationFrame(() => email.focus());
+      }
+
+      stage.addEventListener('click', (e) => {
+        const closeEl = e.target.closest('[data-dialog-close]');
+        if (closeEl) { closeEl.closest('dialog').close(); return; }
+        if (e.target.matches('dialog[data-dialog]')) { e.target.close(); return; }
+        const actionEl = e.target.closest('[data-action]');
+        if (!actionEl) return;
+        const action = actionEl.dataset.action;
+        if (action === 'period') setPeriod(actionEl.dataset.period);
+        else if (action === 'toggle-period') setPeriod(state.period === 'monthly' ? 'yearly' : 'monthly');
+        else if (action === 'cta') openDialog(actionEl.dataset.plan);
+      });
+
+      stage.addEventListener('input', (e) => {
+        const range = e.target.closest('[data-seats]');
+        if (!range) return;
+        const n = parseInt(range.value, 10);
+        if (!Number.isFinite(n)) return;
+        state.seats = Math.min(40, Math.max(1, n));
+        syncTactile(false);
+      });
+
+      stage.addEventListener('submit', (e) => {
+        const form = e.target.closest('[data-dialog-form]');
+        if (!form) return;
+        e.preventDefault();
+        const dlg = form.closest('dialog');
+        const email = form.querySelector('[data-dialog-email]');
+        dlg.querySelector('[data-dialog-form-view]').hidden = true;
+        const success = dlg.querySelector('[data-dialog-success]');
+        success.hidden = false;
+        dlg.querySelector('[data-dialog-sent]').textContent = email.value.trim();
+        success.querySelector('[data-dialog-close]').focus();
+      });
+
+      stage.addEventListener('pointermove', (e) => {
+        const card = e.target.closest('.t-card--featured');
+        if (!card) return;
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+    })();
+  </script>
+</body>
+</html>

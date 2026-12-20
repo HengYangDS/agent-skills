@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:18:33+08:00",
+ "ended": "2026-12-19T23:19:36+08:00",
+ "seconds": 62.9,
+ "exit": 0,
+ "session_id": "local-d5d7ed8c8c0f69154d6fc3ab270f62c84e4ea68d3734521415bff517178e19dd",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/find-animation-opportunities\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3738 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "find-animation-opportunities",
+ "harness": "hermes"
+}

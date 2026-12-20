@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:49+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(domain-modeling)",
+  "Skill(domain-modeling)",
+  "Bash: {\"command\": \"cat /tmp/l2-20261219/runs/domain-modeling/claude_code/work/src/models.py; echo ---; cat /Users/yheng/.claude/skills/domain-modeling/GLOSSARY-FORMAT"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "GLOSSARY.md: ok (907 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a795f69f06b5afae4.output",
+ "package": "domain-modeling",
+ "harness": "claude_code"
+}

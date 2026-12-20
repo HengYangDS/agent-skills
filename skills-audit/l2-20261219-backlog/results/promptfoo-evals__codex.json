@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:19:22+08:00",
+ "ended": "2026-12-19T20:23:06+08:00",
+ "seconds": 224.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/promptfoo-evals/SKILL.md; nice -n 10 rtk rg -n -i 'promptfoo' /Users/yheng/.codex/memories/MEMOR",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/promptfoo-evals/SKILL.md; nice -n 10 rtk rg -n -i 'promptfoo' /Users/yheng/.codex/memories/MEMOR",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/promptfoo-evals/references/eval-patterns.md /Users/yheng/.codex/skills/promptfoo-provider-setup/"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "eval.yaml: ok (258 bytes)",
+  "out.md: ok (398 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "promptfoo-evals",
+ "harness": "codex"
+}

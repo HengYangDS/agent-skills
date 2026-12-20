@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:38:34+08:00",
+ "ended": "2026-12-19T19:41:21+08:00",
+ "seconds": 167.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "ls -la; for item in /Users/yheng/.codex/skills/config-doctor/SKILL.md \\\\\\\"\\\"'$HOME/.codex/skills/config-doctor/SKILL.md\\\"; do if test -f \\\"$i",
+  "ls -la; for item in /Users/yheng/.codex/skills/config-doctor/SKILL.md \\\\\\\"\\\"'$HOME/.codex/skills/config-doctor/SKILL.md\\\"; do if test -f \\\"$i",
+  "-n config.yaml; dir=/Users/yheng/.codex/skills/config-doctor/references; rtk wc -l \\\\\\\"\\\"'$dir\\\"/{*.md} 2>/dev/null || rtk wc -l \\\"$dir\\\"/*.m"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6602 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "config-doctor",
+ "harness": "codex"
+}

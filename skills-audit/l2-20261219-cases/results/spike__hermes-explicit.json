@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:46:49+08:00",
+ "ended": "2026-12-19T23:49:33+08:00",
+ "seconds": 163.4,
+ "exit": 0,
+ "session_id": "local-863bbba7b84464e6823894c038b163478eaafb38093d5c77588dd0a168d5d1d6",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/spike\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob spikes/**/README.md: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "spike",
+ "harness": "hermes-explicit"
+}

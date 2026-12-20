@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:35:35+08:00",
+ "ended": "2026-12-19T23:36:30+08:00",
+ "seconds": 54.4,
+ "exit": 0,
+ "session_id": "local-c4e18b6c45b4eb994eefd7abd3fb515613895b2428035919fa76083570a41c29",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/python-debugpy\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "script.py: ok (174 bytes)",
+  "out.md: ok (1234 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "python-debugpy",
+ "harness": "hermes-explicit"
+}

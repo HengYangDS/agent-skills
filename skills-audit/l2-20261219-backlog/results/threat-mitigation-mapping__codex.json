@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:47:39+08:00",
+ "ended": "2026-12-19T20:50:22+08:00",
+ "seconds": 163.5,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/threat-mitigation-mapping/SKILL.md; nice -n 10 rtk rg -n -i 'threat-mitigation-mapping|stolen session cook",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/threat-mitigation-mapping/SKILL.md; nice -n 10 rtk rg -n -i 'threat-mitigation-mapping|stolen session cook",
+  " \"/bin/zsh -lc 'cat /Users/yheng/.codex/skills/threat-mitigation-mapping/references/details.md; for parent in / /private /private/tmp /private/tmp/l2-202"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4412 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "threat-mitigation-mapping",
+ "harness": "codex"
+}

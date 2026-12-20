@@ -1,0 +1,7 @@
+已写入 out.md（`/private/tmp/l2-20261219/runs/animation-vocabulary/hermes/work/out.md`）。
+
+- **Pop in**—Element appears with a slight overshoot, like it bounces into place.（弹出层的轻微回弹）
+- **Accordion / Collapse**—A section smoothly expands and collapses its height to show or hide content.（卡片收起）
+- 另附两个近似说法：**Bounce**（弹簧过冲回稳）和 **Enter / Exit**（元素出现或移除时的动画）。
+
+未做：没查证这两个术语在具体设计工具里的参数写法。风险：若卡片收起实际是缩放消失而非高度收缩，应改用 Exit 加 Scale。

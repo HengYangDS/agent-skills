@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:18:40+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(hermes-agent)",
+  "Skill(hermes-agent)",
+  "Bash: {\"command\": \"grep -n -iE 'skill|learn' ~/.claude/skills/hermes-agent/references/slash-commands.md 2>/dev/null | head -30; echo ===; grep -n -A30 '^skills:' ~/.h"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (7604 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a325909257ab0794c.output",
+ "package": "hermes-agent",
+ "harness": "claude_code"
+}

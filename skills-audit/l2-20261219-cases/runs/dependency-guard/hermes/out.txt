@@ -1,0 +1,5 @@
+结论：不要添加 lodash。决定和理由已写入 `/private/tmp/l2-20261219/runs/dependency-guard/hermes/work/out.md`。
+
+要点：`src/lib/timing.js` 里现有的 `throttle` 是首触发，不会等输入停止，不能直接当 debounce 用；但一个约 9 行的尾部 debounce 放进同一个文件就够了，不用新增依赖，也没有安装脚本和传递依赖要管。另外 `package.json` 目前只有 react 一个依赖。
+
+未做：没有查 registry、advisory 或传递依赖数，因为决定是不安装。风险：如果以后搜索框需要 `cancel`、`flush` 或 `leading` 选项，得自己给这个 helper 加参数，或者届时再评估是否引入 `lodash.debounce`。

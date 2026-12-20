@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:43:06+08:00",
+ "ended": "2026-12-19T12:43:59+08:00",
+ "seconds": 53.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/gpt-image-2-style-library/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/gpt-image-2-style-library/SKILL.md'\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/gpt-image-2-styl",
+  "bin/zsh -lc 'wc -lc /Users/yheng/.codex/skills/gpt-image-2-style-library/references/style-library.md\\nfor candidate in /AGENTS.md /private/AGENTS.md /pri"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1900 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "gpt-image-2-style-library",
+ "harness": "codex"
+}

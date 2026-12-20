@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-19T19:36:47+08:00",
+ "ended": "2026-12-19T19:37:23+08:00",
+ "seconds": 36.3,
+ "exit": 0,
+ "session_id": "local-04a47f6354362409b643edb1f83d96735de90b48bd59d0e3d73edf7a75b3f23e",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4742 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "deprecation-and-migration",
+ "harness": "hermes",
+ "rejudged": "2026-12-19T20:25:10+08:00"
+}

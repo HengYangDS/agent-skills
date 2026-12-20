@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:10:49+08:00",
+ "ended": "2026-12-19T12:13:07+08:00",
+ "seconds": 138.3,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/improve-skill/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/improve-skill/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/improve-skill/c",
+  "ff  84 Dec 19 05:17 /Users/yheng/.codex/skills/improve-skill -> /Users/yheng/Library/Application Support/skills-manager/library/skills/improv"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1584 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "improve-skill",
+ "harness": "codex"
+}

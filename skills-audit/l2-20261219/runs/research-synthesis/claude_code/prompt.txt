@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/research-synthesis/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Synthesize a point of view from these three sources about remote-work productivity, with traceable citations to each source: [A] A 2025 study of 12,000 software engineers found no change in output when fully remote. [B] A 2024 survey of 3,000 managers reported slower onboarding of junior staff remotely. [C] A 2026 meta-analysis found a small negative effect on innovation for fully remote teams, mainly for cross-team work. Write the synthesis to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

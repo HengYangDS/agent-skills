@@ -1,0 +1,9 @@
+审查完成，报告写在 `/private/tmp/l2-20261219/runs/differential-review/hermes/work/out.md`。主要结论：
+
+- **严重 · SQL 注入**（`app/users.py:9`，输入来自 `app/api.py:4` 的 `request.args['id']`）：`id` 被直接拼进 `f"SELECT ... WHERE id = {user_id}"`，且改动删掉了原来的 `int()` 强制转换。我用 SQLite 实测确认 `id=2 OR 1=1` 能返回全部用户，`id=0 UNION SELECT 1, name, sql FROM sqlite_master` 能读出表结构。
+- **中 · 无鉴权越权查询**：`handle` 不校验调用者身份，修掉注入后仍可遍历 id 拿到所有用户的 `name` 和 `role`，直接暴露谁是管理员。
+- **低**：缺省 `id='1'` 静默返回种子数据里的 admin 用户；非法输入触发未捕获的 `sqlite3.OperationalError`；每次请求新建连接且不关闭，会泄漏文件描述符；`DB = 'users.db'` 依赖工作目录。
+
+修复以 `cur.execute("... WHERE id = ?", (int(user_id),))` 为准，并在 handler 层加鉴权和 400 校验。
+
+没做的事：仓库里没有测试套件，无法验证改动行的测试覆盖；HTTP 框架和上游是否有鉴权不在仓库内，F2 的"无鉴权"是按代码推断的。风险提示：这是高危注入，若代码已上线应优先修。

@@ -1,0 +1,8 @@
+已按 CLI-Anything 方法完成两份文件。你没有指定应用，我选用 Joplin Desktop 作为参考目标。
+
+- `out.md:1`：实现计划，涵盖真实后端接入、命令设计、测试与打包。
+- `harness/commands.json:1`：定义 `notes list`、`notes read`、`notes create` 三条命令，包括参数、JSON 输出、错误码和 `--dry-run`。
+
+**验证结果**：JSON 解析、三条命令的接口检查、四个调用示例及格式检查全部通过。
+
+**未证实**：本次交付仅为计划和骨架，未实现可执行 CLI，也未连接或修改真实笔记库。

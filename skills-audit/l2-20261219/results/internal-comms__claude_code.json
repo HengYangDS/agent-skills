@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:04:40+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(internal-comms)",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/internal-comms/examples/3p-updates.md\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (181 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a07576b215304952f.output",
+ "package": "internal-comms",
+ "harness": "claude_code",
+ "rejudged": "2026-12-19T12:05:07+08:00"
+}

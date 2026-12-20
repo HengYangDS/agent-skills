@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:50:09+08:00",
+ "ended": "2026-12-19T23:55:19+08:00",
+ "seconds": 310.2,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " --branch; rtk read /Users/yheng/.codex/skills/performance-optimization/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  " --branch; rtk read /Users/yheng/.codex/skills/performance-optimization/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/performance-opt",
+  " timeout; rtk wc -l /Users/yheng/.codex/skills/performance-optimization/references/shared/performance-checklist.md\\\"\", \"aggregated_output\": \"\", \"exit_co"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1714 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "performance-optimization",
+ "harness": "codex"
+}

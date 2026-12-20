@@ -1,0 +1,3 @@
+arxiv	dry=True	apply=ok	check=up_to_date
+pretext	dry=True	apply=ok	check=up_to_date
+teams-meeting-pipeline	dry=True	apply=ok	check=up_to_date

@@ -1,0 +1,14 @@
+**结论**：七个方向已写入 `/private/tmp/l2-20261220d/runs/creative-ideation/hermes/work/out.md`。每个方向都从一个明确的「横向刺激」（de Bono 的 PO 手法）出发，并用 Jobs to Be Done 的「四种力量」加以说明，文末给出四步选择法。
+
+**文件内容**
+
+- 方法：先用横向刺激（Escape、Reversal、Exaggeration、Distortion、Wishful thinking）打破「AI 工具推荐」的固定思路，再用 Jobs to Be Done 说明读者要完成的任务，最后用「事前验尸」（Premortem）和反向检验来筛选。
+- 先否掉的五个常见想法（工具推荐、提示词库、AI 新闻汇总、案例介绍、AI 入门讲解）；其中三个已有资源更充足的现成产品，包括 Artefacto 的 AI for Libraries 周报（2026-06-09 上线）、Center for Rural AI 的 RAIN，以及各州图书馆的继续教育列表。
+- 七个方向：① The Refusal（只讲「本周别用这个」）② The Twenty-Minute Try（一个限时二十分钟、在真实图书馆电脑上跑通的任务）③ The Board Packet（读者是理事会，按月出版）④ The Desk Script（读者提问、馆员答法）⑤ The Failure Log（只登失败）⑥ The Swap（转发别馆现成文本，附作者邮箱）⑦ The Drive-In Tape（九十秒车内音频）。
+- 选择法：两道通过与否的关卡 → 按四种力量加「每期不超过两小时」打分（附我给的初评分，最高是 ② 和 ⑤，各 13 分）→ 对前三名做「事前验尸」→ 反向检验 → 跑四期再定。
+
+**待你**：选哪个方向开始，我建议 ②，备选 ①。
+
+**未证实**：四种力量是我从场景推断的，不是访谈得来的；US 公立小馆的假设（理事会、州图书馆继续教育）如果不成立，任务陈述那段要重写。
+
+跳过的：没做真实访谈，也没验证七个方向的实际读者需求；评分表只是起点，不是结论。风险在 ②：「二十分钟」这个承诺要每周在别人的旧机器上兑现。

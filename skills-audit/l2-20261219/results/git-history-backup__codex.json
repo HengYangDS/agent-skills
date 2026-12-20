@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T12:11:46+08:00",
+ "ended": "2026-12-19T12:15:16+08:00",
+ "seconds": 210.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  ".md\\nnice -n 10 cat /Users/yheng/.codex/skills/git-history-backup/SKILL.md\\n/bin/ls -la\\nfor rule in /AGENTS.md /tmp/AGENTS.md /private/AGENTS.md ",
+  ".md\\nnice -n 10 cat /Users/yheng/.codex/skills/git-history-backup/SKILL.md\\n/bin/ls -la\\nfor rule in /AGENTS.md /tmp/AGENTS.md /private/AGENTS.md ",
+  "e= -p $$ \\nrtk read /Users/yheng/.codex/skills/git-history-backup/references/partial-clones.md /Users/yheng/.codex/skills/git-history-backup/scrip"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4496 bytes)",
+  "glob backups/*.bundle: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "git-history-backup",
+ "harness": "codex"
+}

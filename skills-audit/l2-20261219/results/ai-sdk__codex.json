@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T11:52:39+08:00",
+ "ended": "2026-12-19T11:56:23+08:00",
+ "seconds": 223.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "-la\\nnice -n 10 cat /Users/yheng/.codex/skills/ai-sdk/SKILL.md\\nfor file in /AGENTS.md /private/AGENTS.md /private/tmp/AGENTS.md /tmp/",
+  "-la\\nnice -n 10 cat /Users/yheng/.codex/skills/ai-sdk/SKILL.md\\nfor file in /AGENTS.md /private/AGENTS.md /private/tmp/AGENTS.md /tmp/"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1773 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "ai-sdk",
+ "harness": "codex"
+}

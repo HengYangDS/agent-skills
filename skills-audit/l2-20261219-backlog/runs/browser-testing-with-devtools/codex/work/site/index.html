@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset='utf-8'><title>Book</title></head><body>
+<h1>Book a table</h1>
+<button id='book'>Book</button>
+<p id='status'>Not booked</p>
+<script>
+document.getElementById('book').addEventListener('click', function () {
+  confirmBooking();
+});
+function confirmBooking() {
+  document.getElementById('status').textContent = 'Booked!';
+  if (typeof trackAnalytics === 'function') {
+    trackAnalytics('book_click');
+  }
+}
+</script>
+</body></html>

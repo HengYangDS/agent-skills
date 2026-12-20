@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:34:45+08:00",
+ "ended": "2026-12-19T12:35:34+08:00",
+ "seconds": 49.2,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " fi; done; rtk read /Users/yheng/.codex/skills/read-file/SKILL.md'\\\"'\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progr",
+  " fi; done; rtk read /Users/yheng/.codex/skills/read-file/SKILL.md'\\\"'\\\"\", \"aggregated_output\": \"nice: setpriority: Operation not permitte",
+  "ny/,/''^  );$/p'\\\"' /Users/yheng/.codex/skills/read-file/SKILL.md)\\nCREATE TEMP TABLE sales AS FROM read_any('/private/tmp/l2-20261219/ru"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (237 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "read-file",
+ "harness": "codex"
+}

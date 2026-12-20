@@ -1,0 +1,7 @@
+`Todo.swift` 和 `out.md` 已写到 `/private/tmp/l2-20261219/runs/write-swift/hermes/work/`。我做了两项类型检查，都用 `swiftc -typecheck -swift-version 6`，且都通过：单独检查 `Todo.swift`，以及加一个 `actor` 实现的 `TodoService` 和 `@MainActor` 调用的场景。
+
+- 模型：`Todo` 是 `struct`，带 `Identifiable, Hashable, Sendable`，字段 `id`、`title`、`isDone`。
+- 服务：`protocol TodoService: Sendable`，一个 `loadTodos() async throws -> [Todo]`。
+- 视图模型：`@MainActor @Observable final class TodoViewModel`，持有 `any TodoService`，`load()` 设置 `isLoading`、写 `todos` 或 `errorMessage`，状态用 `private(set)` 对外只读。
+
+跳过：取消处理、`isLoading` 并发重入保护、`#Preview` 和测试。风险：`load()` 在第一次 `await` 之前不改状态，但如果连续调用两次，后返回的结果会覆盖先返回的；需要时再加请求序号。

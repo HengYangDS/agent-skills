@@ -1,0 +1,3 @@
+审查结果已写入 `/private/tmp/l2-20261219/runs/code-review/hermes/work/out.md`。共列出 5 个问题：f-string 拼接 SQL 的注入风险（`src/orders.py:2`）、未命中时 `rows[0]` 抛出 `IndexError`、`total()` 只计第一件商品且空订单会崩溃、提交里混入了与标题无关的改动、缺少测试。
+
+未运行代码，仓库里也没有测试可跑；风险在于项目是否另有约束（比如订单恒为单件商品）我没法从现有文件确认。

@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "kind": "pr-pack",
+  "title": "Async billing: move charging from api.handle to a queue worker",
+  "summary": "feature/async-billing replaces the synchronous billing.charge call inside api.handle with queue.publish(\"charge\", request.order) and an immediate {\"status\": \"accepted\"} reply. A new worker.consume(message) calls gateway.charge(message.order.total). billing.charge stays in the tree with no remaining caller.",
+  "baseRef": "main",
+  "headRef": "feature/async-billing",
+  "baseSha": "cf6bd73391bb19fe45802924dcc1837f683da561",
+  "headSha": "9cbe12354417646ba2c1a7db323352d83bba18fb",
+  "platform": "generic",
+  "theme": "light",
+  "preset": "signal-flow",
+  "stats": {
+    "filesChanged": 2,
+    "additions": 6,
+    "deletions": 1,
+    "filesAdded": 1
+  },
+  "views": [
+    {
+      "id": "before",
+      "title": "main: synchronous charging",
+      "caption": "Baseline for the walkthrough: api.handle -> billing.charge -> gateway.charge inside one request.",
+      "type": "architecture",
+      "input": "src/before.architecture.json",
+      "storyOnly": true,
+      "preset": "signal-flow"
+    },
+    {
+      "id": "after",
+      "title": "Feature branch: queued charging topology",
+      "caption": "queue and worker.consume are added between api.handle and gateway.charge. billing.charge stays in the tree, but the api -> billing call is removed.",
+      "type": "architecture",
+      "input": "src/after.architecture.json",
+      "preset": "signal-flow"
+    },
+    {
+      "id": "flow",
+      "title": "Call sequence: inline charge vs. queued charge",
+      "caption": "Removed messages show billing.charge and gateway.charge(order.total) inside handle(); added messages show queue.publish, the accepted reply, worker delivery and gateway.charge(message.order.total).",
+      "type": "sequence",
+      "input": "src/flow.sequence.json",
+      "collapsed": true,
+      "preset": "signal-flow"
+    },
+    {
+      "id": "focus",
+      "title": "Feature branch: handle() and worker() call sites",
+      "caption": "Focus view for the code stage: api.handle publishes to the queue, worker.consume charges through the gateway, billing.charge has no caller.",
+      "type": "architecture",
+      "input": "src/focus.architecture.json",
+      "storyOnly": true,
+      "preset": "signal-flow"
+    }
+  ],
+  "changes": [
+    {
+      "subject": "src/api.py \u2014 import queue",
+      "kind": "file",
+      "change": "added",
+      "detail": "new import for queue.publish",
+      "path": "src/api.py",
+      "line": 1,
+      "view": "flow"
+    },
+    {
+      "subject": "api.handle",
+      "kind": "function",
+      "change": "modified",
+      "detail": "publishes to queue and returns {\"status\": \"accepted\"} instead of calling billing.charge",
+      "path": "src/api.py",
+      "line": 3,
+      "baseLine": 1,
+      "view": "after"
+    },
+    {
+      "subject": "api -> billing call",
+      "kind": "call",
+      "change": "removed",
+      "detail": "billing.charge(request.order) is no longer invoked from handle()",
+      "path": "src/api.py",
+      "baseLine": 2,
+      "view": "after"
+    },
+    {
+      "subject": "api -> queue publish",
+      "kind": "call",
+      "change": "added",
+      "detail": "queue.publish(\"charge\", request.order)",
+      "path": "src/api.py",
+      "line": 4,
+      "view": "after"
+    },
+    {
+      "subject": "src/worker.py \u2014 worker.consume",
+      "kind": "file",
+      "change": "added",
+      "detail": "calls gateway.charge(message.order.total) for each delivered message",
+      "path": "src/worker.py",
+      "line": 1,
+      "view": "after"
+    }
+  ],
+  "story": {
+    "id": "walkthrough",
+    "title": "From synchronous charge to queued charging",
+    "caption": "main -> feature/async-billing: api.handle publishes to a queue, a worker calls the gateway, and billing.charge loses its caller.",
+    "duration": 26,
+    "loop": true,
+    "nodeBadges": "labeled",
+    "stages": [
+      {
+        "view": "before",
+        "start": 0,
+        "end": 4.6
+      },
+      {
+        "view": "after",
+        "start": 4.0,
+        "end": 14.4
+      },
+      {
+        "view": "flow",
+        "start": 13.2,
+        "end": 18.6
+      },
+      {
+        "view": "focus",
+        "start": 18.2,
+        "end": 26
+      }
+    ],
+    "pair": {
+      "before": "before",
+      "after": "after",
+      "at": 4.0,
+      "until": 14.4,
+      "duration": 1.6,
+      "shared": [
+        {
+          "id": "client"
+        },
+        {
+          "id": "api"
+        },
+        {
+          "id": "billing"
+        },
+        {
+          "id": "gateway"
+        }
+      ]
+    },
+    "enter": [
+      {
+        "view": "after",
+        "nodes": [
+          "queue",
+          "worker"
+        ],
+        "at": 5.0,
+        "stagger": 0.35
+      }
+    ],
+    "connect": [
+      {
+        "view": "after",
+        "edges": [
+          "api-queue",
+          "queue-worker",
+          "worker-gateway"
+        ],
+        "at": 5.8,
+        "stagger": 0.35
+      }
+    ],
+    "traces": [
+      {
+        "view": "after",
+        "edges": [
+          "api-queue",
+          "queue-worker",
+          "worker-gateway"
+        ],
+        "times": [
+          8.0,
+          10.0,
+          12.0
+        ],
+        "end": 13.6
+      }
+    ],
+    "metrics": [
+      {
+        "view": "focus",
+        "node": "api",
+        "label": "work before reply",
+        "before": "charge",
+        "after": "publish",
+        "at": 18.8,
+        "slot": "center"
+      }
+    ],
+    "detail": {
+      "view": "focus",
+      "nodes": [
+        "api",
+        "worker"
+      ],
+      "start": 18.2,
+      "end": 26,
+      "mode": "diff",
+      "title": "src/api.py \u2014 handle() diff",
+      "note": "main cf6bd73 -> feature/async-billing 9cbe123",
+      "path": "src/api.py",
+      "baseLines": [
+        1,
+        2
+      ],
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "highlight": [
+        4
+      ]
+    },
+    "steps": [
+      {
+        "at": 0,
+        "title": "main: handle() charges before replying",
+        "body": "api.handle calls billing.charge(request.order); billing.charge calls gateway.charge(order.total) and the caller waits for the result.",
+        "path": "src/api.py",
+        "baseLine": 2
+      },
+      {
+        "at": 4.2,
+        "title": "handle() publishes a charge message",
+        "body": "The branch imports queue, calls queue.publish(\"charge\", request.order), and returns {\"status\": \"accepted\"}.",
+        "path": "src/api.py",
+        "line": 4
+      },
+      {
+        "at": 7.4,
+        "title": "A worker charges the order later",
+        "body": "worker.consume(message) calls gateway.charge(message.order.total). billing.charge is still in the tree, but handle() no longer calls it.",
+        "path": "src/worker.py",
+        "line": 2
+      },
+      {
+        "at": 13.4,
+        "title": "The synchronous billing hop leaves the call path",
+        "body": "The request returns after queue.publish; billing.charge and its gateway hop remain only as removed messages in the sequence view.",
+        "path": "src/api.py",
+        "line": 4
+      },
+      {
+        "at": 18.4,
+        "title": "What the diff changes in code",
+        "body": "api.py gains import queue plus the publish and accepted-return lines; worker.py is a new file. billing.py is unchanged and has no caller left.",
+        "path": "src/worker.py",
+        "line": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:00:37+08:00",
+ "ended": "2026-12-19T12:02:06+08:00",
+ "seconds": 88.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/codebase-onboarding/SKILL.md\\n/bin/ls -la\\nrtk git --no-optional-locks status --short --branch\\\"\", \"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/codebase-onboarding/SKILL.md\\n/bin/ls -la\\nrtk git --no-optional-locks status --short --branch\\\"\", \"",
+  " \"/bin/zsh -lc 'cat /Users/yheng/.codex/skills/codebase-onboarding/references/{onboarding-template,output-format-templates}.md\\nwc -l /Users/yheng/"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1653 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "codebase-onboarding",
+ "harness": "codex"
+}

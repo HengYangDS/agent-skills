@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:35:54+08:00",
+ "ended": "2026-12-19T20:44:33+08:00",
+ "seconds": 519.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/run-provenance/SKILL.md; nice -n 10 rtk rg -n 'run-provenance|simulation script|sim\\\\\\\\.py' /Us",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/run-provenance/SKILL.md; nice -n 10 rtk rg -n 'run-provenance|simulation script|sim\\\\\\\\.py' /Us",
+  "sim.py; /bin/ls -la /Users/yheng/.codex/skills/run-provenance/ /Users/yheng/.codex/skills/run-provenance/scripts/; rtk read /Users/yheng/.code"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "sim.py: ok (1565 bytes)",
+  "out.md: ok (1323 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "run-provenance",
+ "harness": "codex"
+}

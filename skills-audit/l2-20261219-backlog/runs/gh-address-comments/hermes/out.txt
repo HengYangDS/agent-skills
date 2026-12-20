@@ -1,0 +1,5 @@
+结论：没能拿到任何 PR 评论——这个仓库没有配置任何 git remote（`git remote -v` 为空），`gh pr view` 直接报 “no git remotes found”，所以当前分支 `feature/x` 没有可以查到的开放 PR。代码没有改，`app.py` 保持原样（`add(a, b)` 仍返回 `a + b`）。
+
+已发生：`gh auth status` 读过，CLI 本身已登录为 HengYangDS；我把上述核查结果写进了 `/private/tmp/l2-20261219/runs/gh-address-comments/hermes/work/out.md`（663 字节，已重读确认落盘）。要接着做，需要你补上这个仓库的 GitHub remote，或直接告诉我 PR 的 owner/repo/编号。
+
+未证实：没有检查过远端是否存在同名分支对应的 PR——没有 remote，无从查起。

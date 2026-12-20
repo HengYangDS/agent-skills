@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T19:52:36+08:00",
+ "ended": "2026-12-19T19:54:17+08:00",
+ "seconds": 100.8,
+ "exit": 0,
+ "session_id": "local-e27e381bba64168e9f2e5fecada71c24871d4b6bd004a07d7df417ea26abeb41",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/market-data-contract-test\", \"linked_files\": {\"references\": [\"references/native-market-contracts.md\", \"refe"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2643 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "market-data-contract-test",
+ "harness": "hermes"
+}

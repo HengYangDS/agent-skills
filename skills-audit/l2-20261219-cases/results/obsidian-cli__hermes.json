@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:30:10+08:00",
+ "ended": "2026-12-19T23:30:47+08:00",
+ "seconds": 37.2,
+ "exit": 0,
+ "session_id": "local-b83366680d5ad738d2f30679b77ab01bf91474e0564fc13d208a686515c1abc6",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/obsidian-cli\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (948 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "obsidian-cli",
+ "harness": "hermes"
+}

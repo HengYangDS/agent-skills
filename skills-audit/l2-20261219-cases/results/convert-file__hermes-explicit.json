@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:29:19+08:00",
+ "ended": "2026-12-19T23:29:41+08:00",
+ "seconds": 21.9,
+ "exit": 0,
+ "session_id": "local-c1eaabe2484d3aca6668b899d8a1cd15b7b840447f84e4b9190f34a08d744636",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/convert-file\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "data.parquet: ok (563 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "convert-file",
+ "harness": "hermes-explicit"
+}

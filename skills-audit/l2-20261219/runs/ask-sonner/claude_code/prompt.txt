@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/ask-sonner/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+In my React app with Sonner toasts, two problems: toasts render behind my modal dialog, and a toast created inside an async action loses its loading state and styling. How do I fix both? Write the corrected code and a short explanation to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:58:39+08:00",
+ "ended": "2026-12-19T23:59:58+08:00",
+ "seconds": 78.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/spec-aligner/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/spec-aligner/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/spec-aligner/co",
+  " 10 sh -c 'rtk read /Users/yheng/.codex/skills/spec-aligner/references/operating-contract.md; git rev-parse --show-toplevel; /bin/ls -la src"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3283 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "spec-aligner",
+ "harness": "codex"
+}

@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+    }
+    #title {
+      margin: 0;
+      color: #faf7ee;
+      font: 700 196px/1.1 Inter, sans-serif;
+      letter-spacing: -0.055em;
+    }
+    #quarters {
+      display: flex;
+      gap: 12px;
+    }
+    #quarters span {
+      width: 80px;
+      height: 8px;
+      background: #506782;
+      transform-origin: left;
+    }
+    #quarters span:last-child {
+      background: #ffbc5c;
+    }
+  </style>
+  <div id="root" data-composition-id="card" data-width="1920" data-height="1080">
+    <h1 id="title" data-var-text="headline">Q4 Review</h1>
+    <div id="quarters" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+  <script>
+    const timeline = gsap.timeline({ paused: true });
+    timeline.fromTo(
+      "#quarters span",
+      { scaleX: 0 },
+      { scaleX: 1, duration: 0.6, stagger: 0.23, ease: "power3.out" },
+      0.15,
+    );
+    window.__timelines["card"] = timeline;
+  </script>
+</template>

@@ -1,0 +1,19 @@
+**结论**：这个目录里还没能建起 Collage Explainer 项目。本机没有登录 HeyGen（`auth status` 返回 Not signed in），`templates pull collage-explainer` 因此被拒，模板没有下载；模板结构、场景计划都还没法写，我也没有渲染任何东西。已把这些情况写进 `/private/tmp/l2-20261219/runs/style-sampling/hermes/work/out.md`。
+
+**待你**：请在会话里运行登录命令，完成后告诉我一声：
+
+```
+! node ~/.hermes/skills/hyperframes/scripts/plugin-cli.mjs auth login
+```
+
+（等价写法 `! npx hyperframes auth login`。）登录是 HyperFrames Pro 功能的一部分；模板只能在登录后通过 pull 拿到，我不会凭记忆或网上的副本来拼。
+
+**已发生**：
+- 跑了 `auth status`，确认未登录；`templates list` 能列出五个模板，其中包括 `collage-explainer`（35.0 MB）。
+- 跑了 `templates pull collage-explainer`，返回 "Not signed in"，没有生成 `templates/`；只留下一个空的 `.hyperframes/template-pulls/` 暂存目录。
+- 查过本机 HyperFrames 缓存、技能库和 Spotlight，没有现成的模板副本。
+- 登录后我会接着 pull 模板，读 CHANNEL.md、TEMPLATE.md、REMIX.md，先判断 "how tides work" 是否符合这个系列，再走事实与脚本、分镜停靠点这些步骤。
+
+跳过没做的：模板结构、场景计划、脚本与事实核查都等模板到手再做。风险：你登录前这一步无法推进。
+
+记忆：没有需要保存或删改的内容。

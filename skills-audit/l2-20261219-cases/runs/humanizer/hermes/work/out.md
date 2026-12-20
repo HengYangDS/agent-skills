@@ -1,0 +1,1 @@
+Our team looked into incident response, and one finding stood out: 47% of rollbacks happened on days when the on-call engineer had slept fewer than 4 hours without interruption. Rest is part of reliability. If we want fewer rollbacks, sleep is one of the first things to protect.

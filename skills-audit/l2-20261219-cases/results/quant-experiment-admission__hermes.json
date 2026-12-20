@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:33:35+08:00",
+ "ended": "2026-12-19T23:34:38+08:00",
+ "seconds": 62.5,
+ "exit": 0,
+ "session_id": "local-87de702d7f1e1d01469787ef2c2567ec48bfbb428feaece772b2e48ad59e118b",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/quant-experiment-admission\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "assistant/None: \"command\\\": \\\"find /Users/yheng/.hermes/skills/quant-experiment-admission -type f | head -50; wc -l /Users/yheng/.hermes/skills/quant-experiment-admission",
+  "assistant/None: ts\": \"{\\\"path\\\": \\\"/Users/yheng/.hermes/skills/quant-experiment-admission/references/trading-strategy-review/skill.md\\\"}\"}}]"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3135 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "quant-experiment-admission",
+ "harness": "hermes"
+}

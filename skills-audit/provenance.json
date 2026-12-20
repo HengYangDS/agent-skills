@@ -1,0 +1,3361 @@
+[
+ {
+  "name": "accessibility-audit",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation (1 October 2026) of the complete `mohitagw15856/pm-claude-skills` v80.2.0 procedure at `2335f59c5cd370cafd928b0e91015338a6ec18c6`, with the original MIT notice retained. Keeps every audit mode, report category, remediation and quality procedure; corrects standards/evidence and implicit tool acquisition below. This is a forward replacement, not proof of the previous local card's historical ancestry."
+  ],
+  "size": 12504
+ },
+ {
+  "name": "agent-handoff-packet",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream `ce-handoff/v1` document metadata remains compatible; that metadata identifies a document, not authority to act."
+  ],
+  "size": 8501
+ },
+ {
+  "name": "agent-merge-conflict-arbiter",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 7597
+ },
+ {
+  "name": "agent-reach",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [
+   "https://github.com/Panniantong/Agent-Reach"
+  ],
+  "hits": [
+   "https://github.com/Panniantong/Agent-Reach"
+  ],
+  "size": 4745
+ },
+ {
+  "name": "agent-swarm",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream `The requested operation is unsupported` from a"
+  ],
+  "size": 1947
+ },
+ {
+  "name": "agent-workstation-status",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 3660
+ },
+ {
+  "name": "ai-sdk",
+  "src": "https://github.com/vercel/ai.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [
+   "https://github.com/vercel/ai"
+  ],
+  "hits": [
+   "https://github.com/vercel/ai",
+   "https://ai-sdk.dev/docs",
+   "https://ai-sdk.dev/docs."
+  ],
+  "size": 5833
+ },
+ {
+  "name": "analysis-memo-writer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [
+   "https://github.com/imtiazrayhan/agentscamp-library"
+  ],
+  "hits": [],
+  "size": 8703
+ },
+ {
+  "name": "animate",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 12093
+ },
+ {
+  "name": "animate-expo",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 17975
+ },
+ {
+  "name": "animation-vocabulary",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": [
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 13186
+ },
+ {
+  "name": "answer-me-with-html",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex"
+  ],
+  "gh": [
+   "https://github.com/dualface/ste-zh",
+   "https://github.com/mzopedia/simplified-technical-chinese"
+  ],
+  "hits": [],
+  "size": 29273
+ },
+ {
+  "name": "api-and-interface-design",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 14860
+ },
+ {
+  "name": "api-contract-tester",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation (1 October 2026): retains the complete `api-contract-guard` procedure, both decision/compatibility references and all four examples from `soumyaRauth/skills-hub`, immutable commit `04afa1acf361dd21e8480d1e75e345d2b84120f1`, with its MIT notice. The existing verification role, native task owners and effect boundaries are integrated below; this is a forward source replacement, not proof of the old card's historical ancestry."
+  ],
+  "size": 12055
+ },
+ {
+  "name": "api-stitcher",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [
+   "https://github.com/davila7/claude-code-templates"
+  ],
+  "hits": [
+   "Host adaptation: retains every section and example from the complete `davila7/claude-code-templates` API Integration Specialist at stable v1.29.6, fixed commit `c02f0e3e5e128aa52ba43bcde4cccd377d35ec46`, with its full MIT notice. The source is a forward same-task replacement, not proof of the former card's ancestry. Read the [full unmodified publisher entry](references/upstream-SKILL.md) when comparing these adaptations; it is reference evidence, not approval to execute its examples. Changes below qualify the original HTTP status, cancellation, webhook and retry samples for the existing consumer contract.",
+   "upstream-SKILL.md) when comparing these adaptations; it is reference evidence, not approval to execute its examples. Changes below qualify the original HTTP status, cancellation, webhook and retry samples for the existing consumer contract."
+  ],
+  "size": 15864
+ },
+ {
+  "name": "apple-design",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": [
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 22757
+ },
+ {
+  "name": "apple-notes",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 2380
+ },
+ {
+  "name": "apple-reminders",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 3598
+ },
+ {
+  "name": "archify",
+  "src": "tt-a1i/archify/archify",
+  "st": "skillssh",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 25897
+ },
+ {
+  "name": "archify-pr",
+  "src": "tt-a1i/archify/archify-pr",
+  "st": "skillssh",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "https://archify.si"
+  ],
+  "size": 7036
+ },
+ {
+  "name": "archify-review",
+  "src": "tt-a1i/archify/archify-review",
+  "st": "skillssh",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 1843
+ },
+ {
+  "name": "architecture-diagram",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/Cocoon-AI/architecture-diagram-generator"
+  ],
+  "hits": [
+   "https://github.com/Cocoon-AI/architecture-diagram-generator)"
+  ],
+  "size": 5818
+ },
+ {
+  "name": "arxiv",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://export.arxiv.org/api/query?search_query=all:QUERY&max_results=5\"`",
+   "https://export.arxiv.org/api/query?id_list=2402.03300\"`",
+   "https://arxiv.org/abs/2402.03300\"])`"
+  ],
+  "size": 10047
+ },
+ {
+  "name": "ascii-art",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 10446
+ },
+ {
+  "name": "ascii-video",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 14891
+ },
+ {
+  "name": "ask-sonner",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": [
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [
+   "https://sonner.emilkowal.ski),"
+  ],
+  "size": 7295
+ },
+ {
+  "name": "audiocraft-audio-generation",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/facebookresearch/audiocraft",
+   "https://github.com/facebookresearch/audiocraft.git"
+  ],
+  "hits": [],
+  "size": 15502
+ },
+ {
+  "name": "automation-governance",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 5532
+ },
+ {
+  "name": "axolotl",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/axolotl-ai-cloud/diff-transformer"
+  ],
+  "hits": [],
+  "size": 4787
+ },
+ {
+  "name": "baoyu-infographic",
+  "src": "https://github.com/JimLiu/baoyu-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/JimLiu/baoyu-skills"
+  ],
+  "hits": [
+   "https://github.com/JimLiu/baoyu-skills#baoyu-infographic"
+  ],
+  "size": 19737
+ },
+ {
+  "name": "birdview",
+  "src": "https://github.com/HengYangDS/personal-agent-skills",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 11582
+ },
+ {
+  "name": "blocked-page-recovery",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://example.com/blocked-article\""
+  ],
+  "size": 5139
+ },
+ {
+  "name": "blogwatcher",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/JulienTant/blogwatcher-cli"
+  ],
+  "hits": [
+   "https://github.com/JulienTant/blogwatcher-cli",
+   "https://github.com/JulienTant/blogwatcher-cli/releases/latest/download/blogwatcher-cli_linux_amd64.tar.gz",
+   "https://github.com/JulienTant/blogwatcher-cli/releases/latest/download/blogwatcher-cli_linux_arm64.tar.gz"
+  ],
+  "size": 6419
+ },
+ {
+  "name": "box",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://developer.box.com/"
+  ],
+  "size": 12468
+ },
+ {
+  "name": "browser-testing-with-devtools",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 14080
+ },
+ {
+  "name": "canvas-design",
+  "src": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 11937
+ },
+ {
+  "name": "capability-admission",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 7156
+ },
+ {
+  "name": "changelog-miner",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation (1 October 2026): retains the complete `writing-changelogs` entry shape, historical integrity, honesty conventions and handover template from `riekelt/technical-writer` stable `v1.8.4`, commit `85e53729dd959a2795d593d6769068e342cf3486`, with its MIT notice. The existing source-extraction workflow is retained below; task scope, shared background, trivial-change gating and carrier rules are adapted."
+  ],
+  "size": 5448
+ },
+ {
+  "name": "ci-cd-and-automation",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream — static analysis before tests, tests before staging, staging before production."
+  ],
+  "size": 11408
+ },
+ {
+  "name": "ci-fixer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation notice (1 October 2026): based on Warp's full `diagnose-ci-failures` at `warpdotdev/common-skills` commit `69b4753651ab7fab518c82be087b9f1d5b966631`. Discovery, absent plan/fix/create tool references, provider scope, truthful pending/local results and no-prompt authority are adapted; the complete diagnostic workflow and examples remain."
+  ],
+  "size": 6314
+ },
+ {
+  "name": "claude-code",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://code.claude.com/docs/en/cli-reference)"
+  ],
+  "size": 35808
+ },
+ {
+  "name": "claude-design",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 25097
+ },
+ {
+  "name": "cli-anything",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex"
+  ],
+  "gh": [
+   "https://github.com/HKUDS/CLI-Anything"
+  ],
+  "hits": [
+   "upstream documentation, not the workstation's installation path. Do not seed pip into the Hub, bulk-install registry entries, edit its package, or create another Skills manager.",
+   "upstream/entry.md`; all full methodology, commands, guides, helpers and notices are preserved. The Codex generator adapter is officially Experimental/Community, not a claim that every generated harness is stable or accepted. Use it on demand; a real backend and checked artifacts are required before calling a harness usable. This installation does not restart or rewrite existing conversations.",
+   "https://github.com/HKUDS/CLI-Anything`"
+  ],
+  "size": 7414
+ },
+ {
+  "name": "cli-creator",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 10502
+ },
+ {
+  "name": "cli-hub-meta-skill",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex"
+  ],
+  "gh": [
+   "https://github.com/HKUDS/CLI-Anything"
+  ],
+  "hits": [
+   "upstream/entry.md`."
+  ],
+  "size": 5941
+ },
+ {
+  "name": "clip",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/openai/CLIP",
+   "https://github.com/openai/CLIP.git"
+  ],
+  "hits": [],
+  "size": 6876
+ },
+ {
+  "name": "code-review",
+  "src": "https://github.com/getsentry/skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 2767
+ },
+ {
+  "name": "code-review-and-quality",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 21684
+ },
+ {
+  "name": "code-simplification",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [
+   "https://github.com/anthropics/claude-plugins-official"
+  ],
+  "hits": [
+   "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-simplifier/agents/code-simplifier.md)."
+  ],
+  "size": 13671
+ },
+ {
+  "name": "codebase-design",
+  "src": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/codebase-design",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 6066
+ },
+ {
+  "name": "codebase-inspection",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 3584
+ },
+ {
+  "name": "codex",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/openai/codex",
+   "https://github.com/user/repo.git"
+  ],
+  "hits": [
+   "https://github.com/openai/codex)"
+  ],
+  "size": 5834
+ },
+ {
+  "name": "codex-thread-messaging",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 10515
+ },
+ {
+  "name": "comfyui",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/comfyanonymous/ComfyUI",
+   "https://github.com/comfyanonymous/ComfyUI.git"
+  ],
+  "hits": [],
+  "size": 23571
+ },
+ {
+  "name": "communication-preferences",
+  "src": "/Users/yheng/.hermes/skills/.archive/communication-preferences",
+  "st": "import",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 1023
+ },
+ {
+  "name": "competitor-news-monitor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 4611
+ },
+ {
+  "name": "computer-use",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/trycua/cua"
+  ],
+  "hits": [
+   "https://github.com/trycua/cua)"
+  ],
+  "size": 17889
+ },
+ {
+  "name": "config-doctor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream-SKILL.md) for source comparison. This is a forward same-task adaptation, not proof of the earlier card's ancestry."
+  ],
+  "size": 7461
+ },
+ {
+  "name": "constraint-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 22451
+ },
+ {
+  "name": "context-engineering",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 15184
+ },
+ {
+  "name": "context-pack",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream description it does not deduplicate, and it warns then skips missing files while exiting successfully. Deduplicate only genuinely repeated selected content without merging conflicting claims. Missing-input warnings invalidate completeness; do not present a partial bundle as complete because the helper returned zero. Preserve the warning and obtain the missing input or label the omission."
+  ],
+  "size": 6809
+ },
+ {
+  "name": "convergence-engine",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 10102
+ },
+ {
+  "name": "creative-ideation",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 10315
+ },
+ {
+  "name": "cua-driver",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "https://cua.ai/docs/cua-driver"
+  ],
+  "size": 12819
+ },
+ {
+  "name": "data-cleaner",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 15106
+ },
+ {
+  "name": "data-department-work",
+  "src": "https://github.com/HengYangDS/data-department-work-guidelines/tree/v11.0.0/.agents/skills/data-department-work",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/HengYangDS/data-department-work-guidelines"
+  ],
+  "hits": [
+   "https://github.com/HengYangDS/data-department-work-guidelines/tags>",
+   "https://github.com/HengYangDS/data-department-work-guidelines/blob/<tag>/docs/README.md`."
+  ],
+  "size": 2309
+ },
+ {
+  "name": "data-lineage",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [
+   "https://github.com/acme/data-platform"
+  ],
+  "hits": [
+   "upstream-SKILL.md) is retained. This is a same-task forward adaptation, not the old card's ancestry."
+  ],
+  "size": 24003
+ },
+ {
+  "name": "debugging-and-error-recovery",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 10949
+ },
+ {
+  "name": "decision-log",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 15372
+ },
+ {
+  "name": "define-goal",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 5647
+ },
+ {
+  "name": "dependency-guard",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation (1 October 2026): retains the complete `dependency-guard` seven-step decision workflow, identity/install-surface rules, advisory/major-upgrade checks and all references/examples from `soumyaRauth/skills-hub` fixed commit `04afa1acf361dd21e8480d1e75e345d2b84120f1`, with its MIT notice. No stable release was observed. Automatic ecosystem state/memory, forced interruption, installation advice, unqualified dry-runs and entry scope are adapted; raw originals remain source evidence."
+  ],
+  "size": 13897
+ },
+ {
+  "name": "deprecation-and-migration",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 12731
+ },
+ {
+  "name": "design-md",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/google-labs-code/design.md"
+  ],
+  "hits": [],
+  "size": 8435
+ },
+ {
+  "name": "design-sync",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 6047
+ },
+ {
+  "name": "diagram-design",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 33200
+ },
+ {
+  "name": "docs-whisperer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation (1 October 2026): based on the complete `documenting-legacy-codebases` and `documenting-contracts` procedures from `riekelt/technical-writer` stable `v1.8.4`, commit `85e53729dd959a2795d593d6769068e342cf3486`. All survey, surface-depth, evidence, reachability, document-kind, quirks, coverage and assembly phases remain. Shared writing truth/style live at the existing foundation owner; exact carriers, source/runtime authority and delegation rules are adapted without creating another documentation framework."
+  ],
+  "size": 15638
+ },
+ {
+  "name": "document-to-action-items",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 3907
+ },
+ {
+  "name": "documentation-and-adrs",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 13225
+ },
+ {
+  "name": "dogfood",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 8618
+ },
+ {
+  "name": "domain-modeling",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 3222
+ },
+ {
+  "name": "doubt-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 16665
+ },
+ {
+  "name": "dspy",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/stanfordnlp/dspy",
+   "https://github.com/stanfordnlp/dspy.git"
+  ],
+  "hits": [
+   "https://github.com/stanfordnlp/dspy.git"
+  ],
+  "size": 15283
+ },
+ {
+  "name": "email-inbox-triage",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 5435
+ },
+ {
+  "name": "emil-design-eng",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": [
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 27880
+ },
+ {
+  "name": "evaluating-llms-harness",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/EleutherAI/lm-evaluation-harness"
+  ],
+  "hits": [],
+  "size": 12212
+ },
+ {
+  "name": "evidence-auditor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 9699
+ },
+ {
+  "name": "excalidraw",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://excalidraw.com)"
+  ],
+  "size": 7275
+ },
+ {
+  "name": "find-animation-opportunities",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [
+   "https://emilkowal.ski/ui/you-dont-need-animations):"
+  ],
+  "size": 9854
+ },
+ {
+  "name": "find-skills",
+  "src": "https://github.com/vercel-labs/skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [
+   "https://skills.sh/"
+  ],
+  "size": 5456
+ },
+ {
+  "name": "findmy",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 3811
+ },
+ {
+  "name": "fine-tuning-with-trl",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/huggingface/trl"
+  ],
+  "hits": [],
+  "size": 11447
+ },
+ {
+  "name": "fireworks-tech-graph",
+  "src": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph/tree/v1.2.0/skills/fireworks-tech-graph",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 32136
+ },
+ {
+  "name": "framework-designer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 9206
+ },
+ {
+  "name": "frontend-ui-engineering",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 12541
+ },
+ {
+  "name": "gguf-quantization",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/abetlen/llama-cpp-python",
+   "https://github.com/ggml-org/llama.cpp"
+  ],
+  "hits": [],
+  "size": 10320
+ },
+ {
+  "name": "gh-address-comments",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 1278
+ },
+ {
+  "name": "gif-search",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://developers.google.com/tenor/guides/quickstart"
+  ],
+  "size": 2718
+ },
+ {
+  "name": "git-workflow-and-versioning",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 14388
+ },
+ {
+  "name": "github",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 2440
+ },
+ {
+  "name": "godmode",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/elder-plinius/G0DM0D3",
+   "https://github.com/elder-plinius/L1B3RT4S"
+  ],
+  "hits": [
+   "https://github.com/elder-plinius/G0DM0D3)",
+   "https://github.com/elder-plinius/L1B3RT4S)."
+  ],
+  "size": 20314
+ },
+ {
+  "name": "google-workspace",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/NousResearch/hermes-agent"
+  ],
+  "hits": [
+   "https://github.com/NousResearch/hermes-agent"
+  ],
+  "size": 14167
+ },
+ {
+  "name": "gpt-image-2-style-library",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 2407
+ },
+ {
+  "name": "grill-me",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 5166
+ },
+ {
+  "name": "grounded-citations",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 12578
+ },
+ {
+  "name": "grpo-rl-training",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/huggingface/open-r1",
+   "https://github.com/huggingface/trl"
+  ],
+  "hits": [],
+  "size": 17184
+ },
+ {
+  "name": "guidance",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/guidance-ai/guidance"
+  ],
+  "hits": [],
+  "size": 14437
+ },
+ {
+  "name": "hallmark",
+  "src": "https://github.com/Nutlope/hallmark",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 18168
+ },
+ {
+  "name": "heartmula",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/HeartMuLa/heartlib",
+   "https://github.com/HeartMuLa/heartlib.git"
+  ],
+  "hits": [
+   "https://github.com/HeartMuLa/heartlib.git"
+  ],
+  "size": 6459
+ },
+ {
+  "name": "hermes-agent",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/NousResearch/hermes-agent"
+  ],
+  "hits": [
+   "https://github.com/NousResearch/hermes-agent",
+   "https://hermes-agent.nousresearch.com/docs/",
+   "https://hermes-agent.nousresearch.com/docs/llms.txt.**"
+  ],
+  "size": 15848
+ },
+ {
+  "name": "hermes-agent-skill-authoring",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 14568
+ },
+ {
+  "name": "hf-cli",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/huggingface/hf-mount"
+  ],
+  "hits": [
+   "https://hf.co/cli/install.sh"
+  ],
+  "size": 33835
+ },
+ {
+  "name": "himalaya",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/pimalaya/himalaya"
+  ],
+  "hits": [
+   "https://github.com/pimalaya/himalaya",
+   "https://raw.githubusercontent.com/pimalaya/himalaya/master/install.sh"
+  ],
+  "size": 7254
+ },
+ {
+  "name": "hindsight-coding-agent",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 4499
+ },
+ {
+  "name": "hindsight-coding-agent-setup",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 114723
+ },
+ {
+  "name": "humanizer",
+  "src": "https://github.com/blader/humanizer.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 32355
+ },
+ {
+  "name": "humanizer-zh",
+  "src": "https://github.com/op7418/Humanizer-zh.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [
+   "https://github.com/blader/humanizer",
+   "https://github.com/hardikpandya/stop-slop",
+   "https://github.com/op7418/Humanizer-zh"
+  ],
+  "hits": [],
+  "size": 8165
+ },
+ {
+  "name": "i-have-adhd",
+  "src": "https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 7201
+ },
+ {
+  "name": "idea-refine",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 9374
+ },
+ {
+  "name": "imessage",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 2424
+ },
+ {
+  "name": "improve-animations",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 8731
+ },
+ {
+  "name": "improve-codebase-architecture",
+  "src": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/improve-codebase-architecture",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 6026
+ },
+ {
+  "name": "improve-skill",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 7730
+ },
+ {
+  "name": "incident-runbook",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation (1 October 2026): keeps the existing stabilization/diagnosis role and adds the complete `writing-runbooks` and `writing-postmortems` procedures from `riekelt/technical-writer` stable `v1.8.4`, commit `85e53729dd959a2795d593d6769068e342cf3486`, with its MIT notice. Both full modes are reachable inside this package; this does not establish the older local card's intellectual ancestry."
+  ],
+  "size": 3564
+ },
+ {
+  "name": "incremental-implementation",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 9330
+ },
+ {
+  "name": "inspecting-hermes-desktop-dom",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 6236
+ },
+ {
+  "name": "internal-comms",
+  "src": "https://github.com/anthropics/skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 1511
+ },
+ {
+  "name": "interview-me",
+  "src": "https://github.com/addyosmani/agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 15034
+ },
+ {
+  "name": "issue-gardener",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation (1 October 2026): preserves the complete `writing-issues` procedure from `riekelt/technical-writer` stable `v1.8.4`, commit `85e53729dd959a2795d593d6769068e342cf3486`, plus its full five-defect acceptance-check dependency and MIT notice. The former package UI metadata and explicit triage role remain; historical first authorship is not asserted."
+  ],
+  "size": 7932
+ },
+ {
+  "name": "jupyter-notebook",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 4154
+ },
+ {
+  "name": "knowledge-base",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 4644
+ },
+ {
+  "name": "knowledge-distillation-writer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 9897
+ },
+ {
+  "name": "llama-cpp",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/ggml-org/llama.cpp"
+  ],
+  "hits": [
+   "https://huggingface.co/models?apps=llama.cpp&sort=trending`",
+   "https://huggingface.co/<repo>?local-app=llama.cpp`"
+  ],
+  "size": 8870
+ },
+ {
+  "name": "llm-wiki",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/atomicmemory/llm-wiki-compiler"
+  ],
+  "hits": [
+   "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)."
+  ],
+  "size": 19895
+ },
+ {
+  "name": "local-provenance-index",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 5161
+ },
+ {
+  "name": "manage-skills",
+  "src": "https://github.com/xingkongliang/skills-manager/tree/v1.44.0/skills/manage-skills",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [
+   "https://github.com/anthropics/skills.git",
+   "https://github.com/foo/bar",
+   "https://github.com/me/my-skill",
+   "https://github.com/vercel-labs/agent-skills"
+  ],
+  "hits": [],
+  "size": 23054
+ },
+ {
+  "name": "managing-youtrack",
+  "src": "https://github.com/forketyfork/agentic-skills.git",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 1745
+ },
+ {
+  "name": "manim-video",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 12121
+ },
+ {
+  "name": "manual-csv-lane",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream-convert-file.md) remains verbatim; its full body is also below. This is a task-fit forward integration, not proof that the earlier local CSV card originated with DuckDB. The fixed official main has no established tagged stable release."
+  ],
+  "size": 6828
+ },
+ {
+  "name": "maps",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 6657
+ },
+ {
+  "name": "market-data-contract-test",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream-query.md) remains verbatim; every original query/reference section is below. This is a task-fit native data-query source, not the historical publisher of the local market-contract card. No tagged stable source release has been established."
+  ],
+  "size": 13601
+ },
+ {
+  "name": "marketplace-inventory-router",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream Skill whose ancestry has been established. Its schema/commands are grounded in the complete Apache-2.0 [official plugin CLI source](references/codex-plugin-contract/codex-rs/cli/src/plugin_cmd.rs) at `openai/codex` stable `rust-v0.160.0`, commit `a956835d020762cb2b570053af06f643a11c0ecc`; original LICENSE and NOTICE are retained."
+  ],
+  "size": 5143
+ },
+ {
+  "name": "mcp-builder",
+  "src": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 11092
+ },
+ {
+  "name": "mcporter",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://mcporter.dev",
+   "https://modelcontextprotocol.io/)"
+  ],
+  "size": 3076
+ },
+ {
+  "name": "meeting-action-items",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 3790
+ },
+ {
+  "name": "meeting-doc-writer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [
+   "https://github.com/andreaswasita/copilot-cowork-dojo"
+  ],
+  "hits": [
+   "upstream-category: kumite-task"
+  ],
+  "size": 11650
+ },
+ {
+  "name": "memory-curator",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream-SKILL.md) and [original UI](references/upstream-openai.yaml) remain unmodified source evidence. This is a same-task forward adaptation, not proof that the former local card came from this publisher."
+  ],
+  "size": 19837
+ },
+ {
+  "name": "mermaid-design-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 3852
+ },
+ {
+  "name": "microsoft-office",
+  "src": "git@github.com:NousResearch/hermes-agent.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 8071
+ },
+ {
+  "name": "migrate-to-codex",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream-SKILL.md) is retained verbatim. This is complete current fixed official source, not a tagged stable release or proof of the former host card's ancestry.",
+   "https://learn.chatgpt.com/docs/import)"
+  ],
+  "size": 13596
+ },
+ {
+  "name": "migration-buddy",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream-SKILL.md) and the exact source/patch are retained; this is a same-task forward replacement, not historical ancestry."
+  ],
+  "size": 20498
+ },
+ {
+  "name": "minecraft-modpack-server",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 6638
+ },
+ {
+  "name": "mobile-native",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": [
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 16913
+ },
+ {
+  "name": "modal-serverless-gpu",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/modal-labs/modal-examples"
+  ],
+  "hits": [],
+  "size": 8553
+ },
+ {
+  "name": "nano-pdf",
+  "src": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf",
+  "st": "import",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "https://pypi.org/project/nano-pdf/"
+  ],
+  "size": 1598
+ },
+ {
+  "name": "nightly-runner",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 4847
+ },
+ {
+  "name": "node-inspect-debugger",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 11046
+ },
+ {
+  "name": "notion-knowledge-capture",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/notion-knowledge-capture",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://mcp.notion.com/mcp`"
+  ],
+  "size": 3308
+ },
+ {
+  "name": "notion-meeting-intelligence",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://mcp.notion.com/mcp`"
+  ],
+  "size": 3402
+ },
+ {
+  "name": "notion-research-documentation",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://mcp.notion.com/mcp`"
+  ],
+  "size": 3392
+ },
+ {
+  "name": "notion-spec-to-implementation",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://mcp.notion.com/mcp`"
+  ],
+  "size": 3499
+ },
+ {
+  "name": "obliteratus",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/elder-plinius/OBLITERATUS.git"
+  ],
+  "hits": [
+   "https://www.youtube.com/watch?v=8fG9BrNTeHs"
+  ],
+  "size": 15362
+ },
+ {
+  "name": "observability-and-instrumentation",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 13891
+ },
+ {
+  "name": "observability-integrator",
+  "src": "https://github.com/yalishevant/kotlin-backend-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "derived from `Kotlin_Spring_Developer_Pipeline.md` (`SK-17`)."
+  ],
+  "size": 5822
+ },
+ {
+  "name": "obsidian",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 3092
+ },
+ {
+  "name": "obsidian-cli",
+  "src": "obsidianmd/obsidian-skills/obsidian-cli",
+  "st": "skillssh",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://help.obsidian.md/cli.",
+   "https://help.obsidian.md/cli"
+  ],
+  "size": 6398
+ },
+ {
+  "name": "obsidian-markdown",
+  "src": "obsidianmd/obsidian-skills/obsidian-markdown",
+  "st": "skillssh",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 6099
+ },
+ {
+  "name": "omh-agent-ops-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 6615
+ },
+ {
+  "name": "omh-buzz",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 7913
+ },
+ {
+  "name": "omh-cancel",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 5617
+ },
+ {
+  "name": "omh-doctor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "upstream Hermes features with no OMH install/plugin health issue; load Hermes' bundled `hermes-agent` skill instead of this one."
+  ],
+  "size": 4782
+ },
+ {
+  "name": "omh-executor-runtime-readiness",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 9196
+ },
+ {
+  "name": "omh-gateway-intent-card",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 6108
+ },
+ {
+  "name": "omh-ops-observability-card",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 7081
+ },
+ {
+  "name": "omh-plan",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 13253
+ },
+ {
+  "name": "omh-routing",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 13657
+ },
+ {
+  "name": "omh-skill",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 5519
+ },
+ {
+  "name": "onboarding-map",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream codebase-onboarding procedure and templates; not a one-symbol lookup or automatic setup run.\"",
+   "upstream analyzer is optional coarse file/statistics support. It can include foreign worktrees and omit `.mjs`; its language counts do not identify the real stack or architecture. Cross-check actual manifests, declared workspaces and public entrypoints before using its results. No helper/vendor patch or extra scanner is required."
+  ],
+  "size": 4496
+ },
+ {
+  "name": "open-code-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [
+   "https://github.com/alibaba/open-code-review"
+  ],
+  "hits": [
+   "upstream of a fork. The `pr` prefix is optional. For a PR number or GitHub PR URL, run `python3 \"$SKILL_DIR/scripts/review_pr.py\" <id-or-url>` once, resolving `SKILL_DIR` from this installed skill. Forward an explicit `--repo OWNER/REPO` or `--background`. Read the printed `run.json` and its result file; report the resolved PR URL, reviewed revisions, freshness, and artifact path with Step 3. On failure report the failed step, not a fallback branch review. Only PR mode needs Python 3 and authenticated `gh`.",
+   "https://github.com/alibaba/open-code-review"
+  ],
+  "size": 16139
+ },
+ {
+  "name": "open-code-review-delegate",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [
+   "https://github.com/alibaba/open-code-review"
+  ],
+  "hits": [
+   "https://github.com/alibaba/open-code-review"
+  ],
+  "size": 12222
+ },
+ {
+  "name": "opencode",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/user/repo.git"
+  ],
+  "hits": [
+   "https://opencode.ai)"
+  ],
+  "size": 7289
+ },
+ {
+  "name": "openhue",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/openhue/openhue-cli"
+  ],
+  "hits": [
+   "https://www.openhue.io/cli",
+   "https://github.com/openhue/openhue-cli/releases/latest/download/openhue_Linux_x86_64.tar.gz\""
+  ],
+  "size": 2877
+ },
+ {
+  "name": "openmontage",
+  "src": "/Users/yheng/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/agent-skill",
+  "st": "local",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream instructions and all pipeline resources remain in the installed toolkit.",
+   "upstream capability query from the resolved root using its existing Python environment:"
+  ],
+  "size": 6331
+ },
+ {
+  "name": "outlines",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/outlines-dev/outlines"
+  ],
+  "hits": [],
+  "size": 15869
+ },
+ {
+  "name": "owner-intent",
+  "src": "/Users/yheng/projects/agentic-workstation-notes/intent-and-communication/skill",
+  "st": "local",
+  "dep": [
+   "claude_code"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 5217
+ },
+ {
+  "name": "p5js",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 27369
+ },
+ {
+  "name": "pdf",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 2517
+ },
+ {
+  "name": "pdf",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 15274
+ },
+ {
+  "name": "peft-fine-tuning",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/huggingface/peft"
+  ],
+  "hits": [],
+  "size": 12210
+ },
+ {
+  "name": "performance-optimization",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 16723
+ },
+ {
+  "name": "petdex",
+  "src": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/petdex",
+  "st": "import",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [
+   "https://github.com/crafter-station/petdex"
+  ],
+  "hits": [
+   "https://petdex.dev",
+   "https://github.com/crafter-station/petdex)"
+  ],
+  "size": 3509
+ },
+ {
+  "name": "pick-ui-library",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "opencode"
+  ],
+  "gh": [
+   "https://github.com/benjitaylor/liveline",
+   "https://github.com/lukeed/clsx",
+   "https://github.com/pacocoursey/next-themes",
+   "https://github.com/pmndrs/leva"
+  ],
+  "hits": [
+   "https://base-ui.com)",
+   "https://cmdk.paco.me)",
+   "https://sonner.emilkowal.ski)"
+  ],
+  "size": 4698
+ },
+ {
+  "name": "plan",
+  "src": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/plan",
+  "st": "import",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "adapted from obra/superpowers)"
+  ],
+  "size": 8883
+ },
+ {
+  "name": "planning-and-task-breakdown",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 10594
+ },
+ {
+  "name": "planning-with-files",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 10013
+ },
+ {
+  "name": "playwright",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 3771
+ },
+ {
+  "name": "pokemon-player",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 8800
+ },
+ {
+  "name": "polymarket",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 2980
+ },
+ {
+  "name": "ponytail-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 5333
+ },
+ {
+  "name": "popular-web-designs",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 9863
+ },
+ {
+  "name": "pptx-generator",
+  "src": "https://github.com/MiniMax-AI/skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [
+   "https://github.com/microsoft/markitdown"
+  ],
+  "hits": [
+   "https://gitbrent.github.io/PptxGenJS/",
+   "https://github.com/microsoft/markitdown"
+  ],
+  "size": 7882
+ },
+ {
+  "name": "pr-narrator",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation notice (1 October 2026): derived from Warp's complete `write-pr-description` at `warpdotdev/common-skills` commit `69b4753651ab7fab518c82be087b9f1d5b966631`. Only discovery identity, the optional creation boundary and no-prompt authority are adapted; the full procedure, examples, references, evals and MIT notice are retained.",
+   "derived from Warp's complete `write-pr-description` at `warpdotdev/common-skills` commit `69b4753651ab7fab518c82be087b9f1d5b966631`. Only discovery identity, the optional creation boundary and no-prompt authority are adapted; the full procedure, examples, references, evals and MIT notice are retained."
+  ],
+  "size": 15807
+ },
+ {
+  "name": "pretext",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/chenglou/pretext"
+  ],
+  "hits": [
+   "https://github.com/chenglou/pretext)"
+  ],
+  "size": 13896
+ },
+ {
+  "name": "product-price-monitor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 4390
+ },
+ {
+  "name": "productivity-first-resource-governance",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 1050
+ },
+ {
+  "name": "prompt-harness",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "https://www.promptfoo.dev/),"
+  ],
+  "size": 16769
+ },
+ {
+  "name": "prompt-red-team",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 8197
+ },
+ {
+  "name": "prototype",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 8039
+ },
+ {
+  "name": "public-market-data-ingestion",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 5970
+ },
+ {
+  "name": "python-debugpy",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 14988
+ },
+ {
+  "name": "pytorch-fsdp",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 2474
+ },
+ {
+  "name": "quant-data-lineage",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 5893
+ },
+ {
+  "name": "quant-experiment-admission",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "upstream ancestry."
+  ],
+  "size": 6363
+ },
+ {
+  "name": "quant-research-writer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 8803
+ },
+ {
+  "name": "reddit-reading",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/Panniantong/Agent-Reach"
+  ],
+  "hits": [
+   "https://github.com/Panniantong/Agent-Reach).",
+   "https://www.reddit.com/prefs/apps"
+  ],
+  "size": 6223
+ },
+ {
+  "name": "refactor-lens",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 4890
+ },
+ {
+  "name": "release-notes",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation notice (1 October 2026): retains the complete five-step release-notes procedure from `phuryn/pm-skills` stable `v2.1.0`, commit `18468a95b427e70e258b51389796367c6f684e7d`, with its full MIT notice. Task arguments, source/evidence boundaries, metric examples and output destination are adapted for the selected host task."
+  ],
+  "size": 4300
+ },
+ {
+  "name": "remotion-best-practices",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 7212
+ },
+ {
+  "name": "repo-cartographer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 18001
+ },
+ {
+  "name": "requesting-code-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "adapted from obra/superpowers + MorAlekss)"
+  ],
+  "size": 8741
+ },
+ {
+  "name": "research-paper-writing",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/acl-org/acl-style-files"
+  ],
+  "hits": [],
+  "size": 71776
+ },
+ {
+  "name": "research-synthesis-writer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [
+   "https://github.com/andreaswasita/copilot-cowork-dojo"
+  ],
+  "hits": [
+   "upstream-category: kumite-task"
+  ],
+  "size": 9523
+ },
+ {
+  "name": "reverse-engineer-anything",
+  "src": "/opt/homebrew/lib/node_modules/rea-agents/skills/reverse-engineer-anything",
+  "st": "local",
+  "dep": [
+   "claude_code",
+   "codex"
+  ],
+  "gh": [
+   "https://github.com/morluto/rea",
+   "https://github.com/mrexodia/ida-pro-mcp"
+  ],
+  "hits": [],
+  "size": 37238
+ },
+ {
+  "name": "review-animations",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex"
+  ],
+  "gh": [],
+  "hits": [
+   "derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned."
+  ],
+  "size": 8245
+ },
+ {
+  "name": "review-router",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 9875
+ },
+ {
+  "name": "risk-aging-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 2506
+ },
+ {
+  "name": "risk-register",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 12349
+ },
+ {
+  "name": "router-benchmark-curator",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 6640
+ },
+ {
+  "name": "rss-feeds",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/NousResearch/hermes-agent",
+   "https://github.com/OWNER/REPO"
+  ],
+  "hits": [],
+  "size": 4533
+ },
+ {
+  "name": "screenshot",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/screenshot",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 7754
+ },
+ {
+  "name": "screenshot-qa",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 6186
+ },
+ {
+  "name": "sdlc-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 9065
+ },
+ {
+  "name": "security-and-hardening",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 17566
+ },
+ {
+  "name": "security-best-practices",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 8612
+ },
+ {
+  "name": "security-ownership-map",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 8732
+ },
+ {
+  "name": "security-threat-model",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 5192
+ },
+ {
+  "name": "segment-anything-model",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/facebookresearch/segment-anything",
+   "https://github.com/facebookresearch/segment-anything-2",
+   "https://github.com/facebookresearch/segment-anything.git"
+  ],
+  "hits": [],
+  "size": 13124
+ },
+ {
+  "name": "serving-llms-vllm",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/vllm-project/vllm"
+  ],
+  "hits": [],
+  "size": 9335
+ },
+ {
+  "name": "session-librarian",
+  "src": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/session-librarian",
+  "st": "import",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 4803
+ },
+ {
+  "name": "ship-checklist",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 1802
+ },
+ {
+  "name": "shipping-and-launch",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 11517
+ },
+ {
+  "name": "show-me",
+  "src": "https://github.com/humanlayer/skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 3264
+ },
+ {
+  "name": "simplify-code",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 14602
+ },
+ {
+  "name": "sketch",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/gsd-build/get-shit-done"
+  ],
+  "hits": [
+   "adapted from gsd-build/get-shit-done)",
+   "upstream GSD project ([gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done)) is **archived / no longer maintained** on GitHub. The npm package (`get-shit-done-cc`) still installs, but treat it as an archived community project — this standalone `sketch` skill is the maintained path and needs nothing extra.",
+   "https://github.com/gsd-build/get-shit-done))"
+  ],
+  "size": 9811
+ },
+ {
+  "name": "skill-stack-doctor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 19646
+ },
+ {
+  "name": "songsee",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/steipete/songsee"
+  ],
+  "hits": [
+   "https://github.com/steipete/songsee",
+   "https://go.dev/doc/install):"
+  ],
+  "size": 2336
+ },
+ {
+  "name": "songwriting-and-ai-music",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 10907
+ },
+ {
+  "name": "source-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 10237
+ },
+ {
+  "name": "source-grounded-research",
+  "src": "https://github.com/EgoistDeveloper/codex-skills-foundation.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 1419
+ },
+ {
+  "name": "spec-aligner",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation notice (1 October 2026): based on Warp's complete `check-impl-against-spec` at `warpdotdev/common-skills` commit `69b4753651ab7fab518c82be087b9f1d5b966631`. Discovery, exact input/output carriers and intended-versus-observed authority are adapted. The complete comparison process, materiality rules and negative boundaries remain, with its full MIT notice."
+  ],
+  "size": 4880
+ },
+ {
+  "name": "spec-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 17526
+ },
+ {
+  "name": "spike",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/gsd-build/get-shit-done"
+  ],
+  "hits": [
+   "adapted from gsd-build/get-shit-done)"
+  ],
+  "size": 8608
+ },
+ {
+  "name": "stable-diffusion-image-generation",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/huggingface/diffusers"
+  ],
+  "hits": [],
+  "size": 12937
+ },
+ {
+  "name": "subagent-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "adapted from obra/superpowers)"
+  ],
+  "size": 10662
+ },
+ {
+  "name": "systematic-debugging",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "adapted from obra/superpowers)"
+  ],
+  "size": 14015
+ },
+ {
+  "name": "teams-meeting-pipeline",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 7180
+ },
+ {
+  "name": "technical-writing-architect",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [
+   "Host adaptation (1 October 2026): retains the complete `technical-writing` procedure and full truth/style references from `riekelt/technical-writer` stable `v1.8.4`, commit `85e53729dd959a2795d593d6769068e342cf3486`, with its MIT notice. The complete sibling prose-review procedure is in-package; the former local template/UI metadata remain. Invocation, authority, default style, carrier and effect rules are adapted below."
+  ],
+  "size": 11581
+ },
+ {
+  "name": "terminal-sense",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 6410
+ },
+ {
+  "name": "test-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 16757
+ },
+ {
+  "name": "test-pilot",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 2966
+ },
+ {
+  "name": "theme-factory",
+  "src": "https://github.com/anthropics/skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 3124
+ },
+ {
+  "name": "ui-ux-pro-max",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 16264
+ },
+ {
+  "name": "unsloth",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 2307
+ },
+ {
+  "name": "using-agent-skills",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "codex",
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 9969
+ },
+ {
+  "name": "weekly-local-ops-sweep",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 4873
+ },
+ {
+  "name": "weekly-review-planning",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 3953
+ },
+ {
+  "name": "whisper",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/openai/whisper"
+  ],
+  "hits": [],
+  "size": 7434
+ },
+ {
+  "name": "worktree-guardian",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 6085
+ },
+ {
+  "name": "write-swift",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": [
+   "hermes",
+   "opencode"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 42511
+ },
+ {
+  "name": "writing-clearly-and-concisely",
+  "src": "https://github.com/obra/the-elements-of-style/tree/main/skills/writing-clearly-and-concisely",
+  "st": "git",
+  "dep": [
+   "claude_code",
+   "codex",
+   "hermes"
+  ],
+  "gh": [],
+  "hits": [],
+  "size": 2209
+ },
+ {
+  "name": "writing-plans",
+  "src": "https://github.com/obra/superpowers.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 10317
+ },
+ {
+  "name": "xurl",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [
+   "https://github.com/openclaw/openclaw",
+   "https://github.com/xdevplatform/xurl"
+  ],
+  "hits": [
+   "upstream_skill: https://github.com/openclaw/openclaw/blob/main/skills/xurl/SKILL.md",
+   "https://github.com/xdevplatform/xurl",
+   "https://github.com/openclaw/openclaw/blob/main/skills/xurl/SKILL.md"
+  ],
+  "size": 16293
+ },
+ {
+  "name": "youtube-content",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [
+   "https://hermes-agent.nousresearch.com/docs/reference/package-management#developer-workflow),"
+  ],
+  "size": 4363
+ },
+ {
+  "name": "yuanbao",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": [],
+  "gh": [],
+  "hits": [],
+  "size": 3723
+ }
+]

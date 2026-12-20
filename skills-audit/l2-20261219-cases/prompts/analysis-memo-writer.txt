@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/analysis-memo-writer/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write a stakeholder memo from these findings: an A/B test of a new checkout button. 12,400 users per arm over 14 days; conversion 4.2% in the new-button group vs 3.8% in control; the test was randomized; revenue per user rose 1.9%. The growth lead wants a short writeup. Write the memo to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

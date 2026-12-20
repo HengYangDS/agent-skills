@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/stride-analysis-patterns/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Threat model this design with STRIDE: a user uploads a PDF to an API, the file is stored in S3, a worker extracts the text and saves it, and an admin reviews the extracted text. Write the STRIDE threats and mitigations for each category to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

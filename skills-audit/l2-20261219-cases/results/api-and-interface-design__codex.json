@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T19:18:30+08:00",
+ "ended": "2026-12-19T19:22:28+08:00",
+ "seconds": 237.5,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/api-and-interface-design/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/api-and-interface-design/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/api-and-interfa"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (9407 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "api-and-interface-design",
+ "harness": "codex"
+}

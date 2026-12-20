@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:07:49+08:00",
+ "ended": "2026-12-19T20:09:06+08:00",
+ "seconds": 76.7,
+ "exit": 0,
+ "session_id": "local-ff1df46bc928410277d0f81acd80d3f6074cca55c52fa367aad42c3d4658138c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/ship-checklist\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5446 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "ship-checklist",
+ "harness": "hermes"
+}

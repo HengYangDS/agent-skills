@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:22:48+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(documenting-legacy-codebases)",
+  "Skill(documenting-legacy-codebases)",
+  "Bash: {\"command\": \"ls -R /Users/yheng/.claude/skills/documenting-legacy-codebases /Users/yheng/.claude/skills/technical-writing 2>/dev/null; echo \\\"---\\\"; ls /Users/y"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob docs/**/*.md: 11/13 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a8899244281ac1e97.output",
+ "package": "documenting-legacy-codebases",
+ "harness": "claude_code"
+}

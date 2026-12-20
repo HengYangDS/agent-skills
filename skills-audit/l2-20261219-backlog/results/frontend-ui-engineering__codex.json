@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:01:41+08:00",
+ "ended": "2026-12-19T20:16:13+08:00",
+ "seconds": 872.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/frontend-ui-engineering/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/frontend-ui-engineering/SKILL.md'\", \"aggregated_output\": \"---\\nname: frontend-ui-engineering\\ndescriptio",
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/frontend-ui-engineering/references/shared/accessibility-checklist.md; /bin/ls -la /Users/yheng/.codex/sk"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "pricing.html: ok (12404 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "frontend-ui-engineering",
+ "harness": "codex"
+}

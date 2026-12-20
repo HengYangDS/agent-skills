@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/capability-admission/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+A teammate wants to add a new skill called 'sql-formatter' to our agent setup that promises 'smarter SQL everywhere'. Decide whether it should be admitted to the always-on set. Write the admission decision to out.md: what evidence each claim needs, what a useful admission test looks like, and what you would recommend given that the only evidence so far is the skill's own README.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

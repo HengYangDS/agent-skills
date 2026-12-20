@@ -1,0 +1,7 @@
+已使用 `literature-search-arxiv` 完成检索，前三篇论文的标题、完整作者名单、首次提交日期和 arXiv 链接均已写入 `out.md`，并逐篇核对原页。
+
+1. **Deepchecks: Evaluating Retrieval-Augmented Generation (RAG)** — 2026-05-14。([arxiv.org](https://arxiv.org/abs/2605.14488))
+2. **Unanswerability Evaluation for Retrieval Augmented Generation** — 2024-12-16。([arxiv.org](https://arxiv.org/abs/2412.12300))
+3. **Evaluation of Retrieval-Augmented Generation: A Survey** — 2024-05-13。([arxiv.org](https://arxiv.org/abs/2405.07437))
+
+排名采用 arXiv 检索相关性，未按引用量或学术影响力排序。

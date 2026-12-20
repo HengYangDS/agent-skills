@@ -1,0 +1,7 @@
+三个文件都已生成在当前目录：
+
+- report.pdf：A4 单页，标题为 Invoice 1042，内容有 Acme Ltd、Design 1200、Hosting 300、Total 1500。该文件由 typst 从 invoice.typ 编译生成，pdfinfo 显示共 1 页。
+- extracted.txt：用 pdftotext -layout 从 report.pdf 提取出的文本，上述内容都在其中。
+- out.md：记录了以上步骤和所用命令。
+
+没有检查生成的 PDF 页面显示效果，只核对了页数和提取出的文字；没有用其他 PDF 阅读器打开核对版面。

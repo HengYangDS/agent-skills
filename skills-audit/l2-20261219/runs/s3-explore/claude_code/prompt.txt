@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/s3-explore/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Explore the public S3 bucket at s3://noaa-ghcn-pds/ and tell me its top-level prefixes and a few sample file names. Write the findings to out.md; if access fails, record the exact error.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

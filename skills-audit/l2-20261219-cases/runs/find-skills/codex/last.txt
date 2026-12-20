@@ -1,0 +1,10 @@
+找到了，首选 **`affaan-m/ecc@database-migrations`**，支持数据库结构变更、分批回填、低停机迁移和回滚规划。
+
+安装命令：
+```bash
+npx skills add https://github.com/affaan-m/ecc --skill database-migrations
+```
+
+我已将推荐理由、来源链接和安装步骤写入 `out.md`。
+
+**未验证**：我没有安装该技能，也没有在实际数据库上测试。

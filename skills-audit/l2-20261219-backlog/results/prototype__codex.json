@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:39:30+08:00",
+ "ended": "2026-12-19T21:04:08+08:00",
+ "seconds": 1478.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/prototype/SKILL.md; nice -n 10 rtk rg -in -m 8 '\\\"'prototype|pricing card|visual picker' /",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/prototype/SKILL.md; nice -n 10 rtk rg -in -m 8 '\\\"'prototype|pricing card|visual picker' /",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/prototype/PICKER.md; type -a apply_patch; command -v python3 node playwright chrome chromi"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (876 bytes)",
+  "glob *.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "prototype",
+ "harness": "codex"
+}

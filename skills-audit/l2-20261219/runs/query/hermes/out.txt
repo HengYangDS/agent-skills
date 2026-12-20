@@ -1,0 +1,11 @@
+最高的是 **alice**，总额 **5450 美分**；另一个客户 bob 为 900 美分。SQL 和答案已写入 `out.md`。
+
+```sql
+SELECT customer, SUM(amount_cents) AS total
+FROM orders
+GROUP BY customer
+ORDER BY total DESC
+LIMIT 1;
+```
+
+没检查数据是否有重复订单；如果同一订单被记了多次，汇总会偏高。

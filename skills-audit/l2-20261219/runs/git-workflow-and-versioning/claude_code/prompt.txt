@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/git-workflow-and-versioning/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Our working tree has unrelated changes: a bug fix in shop/pricing.py, a typo fix in README.md, and an untracked debug.log that should not be committed. Make clean, separate commits for the changes that belong together, and write what you committed and why to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

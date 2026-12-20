@@ -1,0 +1,14 @@
+已写好两个文件，配置校验通过。
+
+- [provider.yaml](./provider.yaml) — 使用 HTTP POST 发送 `prompt`，提取响应中的 `text`，并检查文本非空。
+- [out.md](./out.md) — 包含运行步骤、预期结果和故障排查。
+
+启动本地 API 后，在当前目录运行冒烟测试：
+
+```bash
+promptfoo eval -c provider.yaml --no-cache --no-share --no-write
+```
+
+**验证结果**：Promptfoo 0.128.0 配置校验通过，模拟服务的正常响应和三种异常响应均符合预期。
+
+**未证实**：真实接口 `127.0.0.1:8099` 拒绝连接，尚未完成实际服务的端到端验证。

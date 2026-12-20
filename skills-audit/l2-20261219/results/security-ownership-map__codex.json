@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T12:35:35+08:00",
+ "ended": "2026-12-19T12:38:19+08:00",
+ "seconds": 163.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/security-ownership-map/SKILL.md\\nnice -n 10 /bin/ls -la\\nnice -n 10 git rev-parse --show-toplevel --git",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/security-ownership-map/SKILL.md\\nnice -n 10 /bin/ls -la\\nnice -n 10 git rev-parse --show-toplevel --git",
+  "; done\\n/bin/ls -la /Users/yheng/.codex/skills/security-ownership-map/scripts\\ncommand -v python3\\npython3 -B -c '\\\"'import networkx;print(networkx.__"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2133 bytes)",
+  "files ownership/*: 7"
+ ],
+ "verdict": "passed",
+ "package": "security-ownership-map",
+ "harness": "codex"
+}

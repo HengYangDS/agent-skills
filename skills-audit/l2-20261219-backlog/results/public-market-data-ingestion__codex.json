@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:23:06+08:00",
+ "ended": "2026-12-19T20:27:31+08:00",
+ "seconds": 264.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/public-market-data-ingestion/SKILL.md; nice -n 10 rtk rg -n -i 'public-market-data-ingestion|AAPL|public dail",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/public-market-data-ingestion/SKILL.md; nice -n 10 rtk rg -n -i 'public-market-data-ingestion|AAPL|public dail",
+  " \"/bin/zsh -lc 'ref=/Users/yheng/.codex/skills/public-market-data-ingestion/references/akshare; rtk wc -l \\\"$ref/akshare.md\\\" \\\"$ref/references/akshare_api."
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (988 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "public-market-data-ingestion",
+ "harness": "codex"
+}

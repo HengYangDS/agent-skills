@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:00:57+08:00",
+ "ended": "2026-12-19T20:06:58+08:00",
+ "seconds": 361.0,
+ "exit": 0,
+ "session_id": "local-f0822fb3bb28589d437979d9db0770ad47e2b55539c450d35b546bf27e8eef25",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/public-market-data-ingestion\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2031 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "public-market-data-ingestion",
+ "harness": "hermes"
+}

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/differential-review/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Do a security-focused review of the latest commit (HEAD) in this repository. Write the findings to out.md, each with severity, the vulnerable lines and a concrete attack scenario.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

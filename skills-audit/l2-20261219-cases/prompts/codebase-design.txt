@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/codebase-design/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Design a better module interface for this notification code: propose a deep module with a small interface, say where the seam goes and how it becomes testable. Write the design to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

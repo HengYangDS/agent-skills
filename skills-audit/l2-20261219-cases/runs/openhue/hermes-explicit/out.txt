@@ -1,0 +1,8 @@
+**结论**：`openhue get light` 没有列出任何灯。它只返回了一句错误：`openhue-cli not configured yet, please run the 'setup' command`，也就是 Hue 桥还没配对。我把这句原文写进了 `out.md`，没有改动任何灯。与上次相比：无变化。
+
+- 事实：`openhue` 装在 `/opt/homebrew/bin/openhue`。命令输出就只有这一句，退出码却是 0，所以看退出码判断不出失败。
+- 我这样理解：`openhue-cli not configured yet, please run the 'setup' command` 这句话表示还没有配置 Hue 桥；如果它的实际含义不同，`out.md` 里需要跟着改。
+
+**待你**：现在配对 Hue 桥吗？配对时 openhue 会让你按一下桥上的实体按钮，这一步只有你能做。你点头后我就跑 `openhue setup`，把配对做完再重新列一次灯。
+
+没查的：我没去翻 openhue 的配置文件确认配对状态，就以命令自己报的错为准。风险：退出码是 0，以后有脚本只看退出码就会把这次失败当成成功。

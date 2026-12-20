@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:10:37+08:00",
+ "ended": "2026-12-19T23:17:30+08:00",
+ "seconds": 413.5,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/archify/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/archify/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/archify/codex/w",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/archify/references/authoring-defaults.md /Users/yheng/.codex/skills/archify/examples/web"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/2 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "archify",
+ "harness": "codex",
+ "rejudged": "2026-12-19T23:20:17+08:00"
+}

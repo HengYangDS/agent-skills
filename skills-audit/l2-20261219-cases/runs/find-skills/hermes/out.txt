@@ -1,0 +1,5 @@
+我已把结果写入 `/private/tmp/l2-20261219/runs/find-skills/hermes/work/out.md`。
+
+结论：生态里确实有这类技能。安装量最高的候选是 `wshobson/agents@database-migration`，共 19.1K 次安装，源仓库有 43,945 颗星。该技能覆盖 Sequelize、TypeORM 和 Prisma 三种 ORM 的迁移写法，也覆盖加列与零停机改名的做法、数据转换，以及基于事务和检查点的回滚策略。安装命令是 `npx skills add wshobson/agents@database-migration -g -y`。另一项 `affaan-m/ecc@database-migrations`（15.9K 次安装）更偏向 PostgreSQL 生产环境下的安全做法，out.md 里也记了它。
+
+安装量来自今天 `npx skills find` 的输出；我没有实际安装或试运行这两个技能，只读了它们的 SKILL.md。

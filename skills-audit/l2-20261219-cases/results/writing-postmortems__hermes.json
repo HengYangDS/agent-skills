@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:52:36+08:00",
+ "ended": "2026-12-19T23:53:40+08:00",
+ "seconds": 64.3,
+ "exit": 0,
+ "session_id": "local-47174a208f3afade271a61f2d8e738af833be77b33d09b724eb783b7ca6c495a",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/writing-postmortems\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "POSTMORTEM.md: ok (3080 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "writing-postmortems",
+ "harness": "hermes"
+}

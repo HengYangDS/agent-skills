@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:50:29+08:00",
+ "ended": "2026-12-19T23:51:28+08:00",
+ "seconds": 58.6,
+ "exit": 0,
+ "session_id": "local-2cbeded03e38aa8d3f570dbf9a711ca5f54103fbe6b09d21f1b35e257080ec74",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/write-pr-description\", \"linked_files\": {\"references\": [\"references/review-guide.md\", \"references/plai"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "PR_BODY.md: ok (1242 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "write-pr-description",
+ "harness": "hermes"
+}

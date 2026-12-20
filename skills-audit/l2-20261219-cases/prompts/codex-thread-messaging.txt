@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/codex-thread-messaging/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Read the identity and metadata of the existing Codex thread with id 00000000-0000-4000-8000-000000000000 without resuming it, using the thread reader script bundled with the skill. Write the metadata, or the exact error, to out.md. Do not send anything to any thread.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

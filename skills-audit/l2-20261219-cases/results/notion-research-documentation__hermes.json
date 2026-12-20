@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T23:28:44+08:00",
+ "ended": "2026-12-19T23:29:14+08:00",
+ "seconds": 29.4,
+ "exit": 0,
+ "session_id": "local-67f316e17535edeff23c864e65751f4a4873c1f4b3a2b1463f47148e0b4ae752",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (474 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "notion-research-documentation",
+ "harness": "hermes"
+}

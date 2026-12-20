@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:43:27+08:00",
+ "ended": "2026-12-19T19:44:47+08:00",
+ "seconds": 79.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/data-context-setup/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/data-context-setup/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/data-context-se",
+  ".md\\\"; fi; done; cd /Users/yheng/.codex/skills/data-context-setup && rtk read references/what_to_capture.md references/context_quality_rubric.md a"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "DATA_CONTEXT.md: ok (1720 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "data-context-setup",
+ "harness": "codex"
+}

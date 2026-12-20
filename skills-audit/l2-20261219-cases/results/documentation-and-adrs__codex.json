@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:53:54+08:00",
+ "ended": "2026-12-19T19:57:45+08:00",
+ "seconds": 230.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/documentation-and-adrs/SKILL.md; command -v prettier; command -v apply_patch'\", \"aggregated_output\": \"\"",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/documentation-and-adrs/SKILL.md; command -v prettier; command -v apply_patch'\", \"aggregated_output\": \"-"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (702 bytes)",
+  "glob docs/adr/*.md: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "documentation-and-adrs",
+ "harness": "codex"
+}

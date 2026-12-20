@@ -1,0 +1,270 @@
+skill	files	matched	status	repo	subpath
+accessibility-audit	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/accessibility-audit
+agent-handoff-packet	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/agent-handoff-packet
+agent-reach	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/agent-reach
+agent-swarm	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/agent-swarm
+agent-workstation-status	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/agent-workstation-status
+ai-sdk	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/ai-sdk/primary-original
+analysis-memo-writer	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/analysis-memo-writer
+animate	2	0	none		
+animate-expo	2	0	none		
+animation-vocabulary	1	0	none		
+answer-me-with-html	7	7	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/answer-me-with-html
+api-and-interface-design	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/api-and-interface-design
+api-contract-tester	9	9	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/api-contract-tester
+api-stitcher	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/api-stitcher
+apple-design	1	0	none		
+apple-notes	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/apple-notes
+apple-reminders	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/apple-reminders
+archify	671	462	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+archify-pr	4	1	partial	https://github.com/openai/skills.git	
+archify-review	1	0	none		
+architecture-diagram	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/architecture-diagram
+arxiv	2	2	full_head	https://github.com/nousresearch/hermes-agent.git	skills/research/arxiv
+ascii-art	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/ascii-art
+ascii-video	10	10	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/ascii-video
+ask-sonner	2	0	none		
+audiocraft-audio-generation	4	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+automation-governance	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/automation-governance
+axolotl	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/axolotl/primary-original
+baoyu-infographic	52	44	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+birdview	220	220	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/birdview
+blocked-page-recovery	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/blocked-page-recovery
+blogwatcher	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/blogwatcher
+box	11	11	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/box
+browser-testing-with-devtools	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/browser-testing-with-devtools
+canvas-design	83	83	full_head	https://github.com/anthropics/skills.git	skills/canvas-design
+capability-admission	10	10	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/capability-admission
+changelog-miner	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/changelog-miner
+ci-cd-and-automation	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/ci-cd-and-automation
+ci-fixer	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/ci-fixer
+claude-code	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/claude-code
+claude-design	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/claude-design
+cli-anything	26	26	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/cli-anything
+cli-creator	4	4	full_head	https://github.com/openai/skills.git	skills/.curated/cli-creator
+cli-hub-meta-skill	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/cli-hub-meta-skill
+clip	3	2	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+code-review	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/code-review/publisher-original-sentry
+code-review-and-quality	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/code-review-and-quality
+code-simplification	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/code-simplification
+codebase-design	4	4	full_head	https://github.com/mattpocock/skills.git	skills/engineering/codebase-design
+codebase-inspection	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/codebase-inspection
+codex	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/codex
+codex-thread-messaging	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/codex-thread-messaging
+comfyui	34	34	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/comfyui
+competitor-news-monitor	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/competitor-news-monitor
+computer-use	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/computer-use
+config-doctor	13	13	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/config-doctor
+constraint-driven-development	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/constraint-driven-development
+context-engineering	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/context-engineering
+context-pack	9	9	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/context-pack
+convergence-engine	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/convergence-engine
+cua-driver	12	12	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/cua-driver
+data-cleaner	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/data-cleaner
+data-department-work	2	0	none		
+data-lineage	12	12	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/data-lineage
+debugging-and-error-recovery	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/debugging-and-error-recovery
+decision-log	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/decision-log
+define-goal	3	3	full_head	https://github.com/openai/skills.git	skills/.curated/define-goal
+dependency-guard	10	10	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/dependency-guard
+deprecation-and-migration	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/deprecation-and-migration
+design-md	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/design-md
+design-sync	7	7	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/design-sync
+diagram-design	328	328	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/diagram-design
+docs-whisperer	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/docs-whisperer
+document-to-action-items	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/document-to-action-items
+documentation-and-adrs	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/documentation-and-adrs
+docx	30	29	partial	https://github.com/nousresearch/hermes-agent.git	
+dogfood	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/dogfood
+domain-modeling	4	4	full_head	https://github.com/mattpocock/skills.git	skills/engineering/domain-modeling
+doubt-driven-development	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/doubt-driven-development
+dspy	5	4	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+email-inbox-triage	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/email-inbox-triage
+emil-design-eng	1	0	none		
+evaluating-llms-harness	7	7	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/evaluating-llms-harness
+evidence-auditor	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/evidence-auditor
+excalidraw	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/excalidraw
+find-animation-opportunities	1	0	none		
+find-skills	2	2	full_anywhere_not_same_layout	https://github.com/HengYangDS/personal-agent-skills.git	
+findmy	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/findmy
+fine-tuning-with-trl	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/fine-tuning-with-trl/primary-original
+fireworks-tech-graph	122	0	none		
+framework-designer	34	34	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/framework-designer
+frontend-ui-engineering	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/frontend-ui-engineering
+gguf-quantization	4	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+gh-address-comments	7	6	partial	https://github.com/openai/skills.git	
+gif-search	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/gif-search
+git-workflow-and-versioning	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/git-workflow-and-versioning
+github	17	17	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/github
+godmode	12	12	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/godmode
+google-workspace	9	9	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/google-workspace
+gpt-image-2-style-library	6	6	full_head	https://github.com/freestylefly/awesome-gpt-image-2.git	agents/skills/gpt-image-2-style-library
+grill-me	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/grill-me
+grounded-citations	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/grounded-citations
+grpo-rl-training	5	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+guidance	5	4	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+hallmark	187	0	none		
+heartmula	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/heartmula
+hermes-agent	24	24	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/hermes-agent
+hermes-agent-skill-authoring	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/hermes-agent-skill-authoring
+himalaya	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/himalaya
+hindsight-coding-agent	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/hindsight-coding-agent
+hindsight-coding-agent-setup	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/hindsight-coding-agent-setup
+huggingface-hub	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/hf-cli
+humanizer	15	8	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+humanizer-zh	9	0	none		
+i-have-adhd	3	1	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+idea-refine	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/idea-refine
+ideation	29	29	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/ideation
+imessage	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/imessage
+improve-animations	3	0	none		
+improve-codebase-architecture	3	3	full_head	https://github.com/mattpocock/skills.git	skills/engineering/improve-codebase-architecture
+improve-skill	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/improve-skill
+incident-runbook	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/incident-runbook
+incremental-implementation	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/incremental-implementation
+inspecting-hermes-desktop-dom	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/inspecting-hermes-desktop-dom
+internal-comms	6	6	full_head	https://github.com/anthropics/skills.git	skills/internal-comms
+interview-me	2	2	full_anywhere_not_same_layout	https://github.com/addyosmani/agent-skills.git	
+issue-gardener	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/issue-gardener
+jupyter-notebook	12	12	full_head	https://github.com/openai/skills.git	skills/.curated/jupyter-notebook
+knowledge-base	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/knowledge-base
+knowledge-distillation-writer	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/knowledge-distillation-writer
+llama-cpp	9	9	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/llama-cpp
+llm-wiki	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/llm-wiki
+local-provenance-index	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/local-provenance-index
+manage-skills	1	0	none		
+managing-youtrack	5	0	none		
+manim-video	17	17	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/manim-video
+manual-csv-lane	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/manual-csv-lane
+maps	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/maps
+market-data-contract-test	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/market-data-contract-test
+marketplace-inventory-router	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/marketplace-inventory-router
+mcp-builder	11	11	full_head	https://github.com/anthropics/skills.git	skills/mcp-builder
+mcporter	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/mcporter
+meeting-action-items	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/meeting-action-items
+meeting-doc-writer	9	9	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/meeting-doc-writer
+memory-curator	20	20	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/memory-curator
+merge-reconciler	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/merge-reconciler
+mermaid-design-review	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/mermaid-design-review
+migrate-to-codex	20	20	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/migrate-to-codex
+migration-buddy	23	23	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/migration-buddy
+minecraft-modpack-server	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/minecraft-modpack-server
+mobile-native	1	0	none		
+modal-serverless-gpu	4	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+nano-pdf	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/nano-pdf/fixture-final/nano-pdf
+nightly-runner	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/nightly-runner
+node-inspect-debugger	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/node-inspect-debugger
+notion-knowledge-capture	18	18	full_head	https://github.com/openai/skills.git	skills/.curated/notion-knowledge-capture
+notion-meeting-intelligence	19	19	full_head	https://github.com/openai/skills.git	skills/.curated/notion-meeting-intelligence
+notion-research-documentation	23	23	full_head	https://github.com/openai/skills.git	skills/.curated/notion-research-documentation
+notion-spec-to-implementation	19	19	full_head	https://github.com/openai/skills.git	skills/.curated/notion-spec-to-implementation
+obliteratus	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/obliteratus
+observability-and-instrumentation	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/observability-and-instrumentation
+observability-integrator	2	0	none		
+obsidian	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/obsidian
+obsidian-cli	1	0	none		
+obsidian-markdown	4	0	none		
+ocr-and-documents	21	21	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/ocr-and-documents
+omh-agent-ops-review	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-agent-ops-review
+omh-buzz	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-buzz
+omh-cancel	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-cancel
+omh-doctor	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-doctor
+omh-executor-runtime-readiness	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-executor-runtime-readiness
+omh-gateway-intent-card	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-gateway-intent-card
+omh-ops-observability-card	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-ops-observability-card
+omh-plan	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-plan
+omh-routing	14	14	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-routing
+omh-skill	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-skill
+onboarding-map	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/onboarding-map
+open-code-review	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/open-code-review
+open-code-review-delegate	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/open-code-review-delegate
+opencode	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/opencode
+openhue	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/openhue
+openmontage	1	0	none		
+outlines	5	4	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+owner-intent	1	0	none		
+p5js	18	18	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/p5js
+pdf	4	4	full_head	https://github.com/openai/skills.git	skills/.curated/pdf
+peft-fine-tuning	4	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+performance-optimization	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/performance-optimization
+petdex	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/petdex/publisher-original
+pick-ui-library	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/pick-ui-library
+plan	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/plan/publisher-original
+planning-and-task-breakdown	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/planning-and-task-breakdown
+planning-with-files	28	28	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/planning-with-files
+playwright	9	9	full_head	https://github.com/openai/skills.git	skills/.curated/playwright
+pokemon-player	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/pokemon-player
+polymarket	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/polymarket
+ponytail-review	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/ponytail-review
+popular-web-designs	57	57	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/popular-web-designs
+pptx-generator	7	6	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+pr-narrator	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/pr-narrator
+pretext	4	4	full_head	https://github.com/nousresearch/hermes-agent.git	optional-skills/creative/pretext
+product-price-monitor	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/product-price-monitor
+productivity-first-resource-governance	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/productivity-first-resource-governance
+prompt-harness	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/prompt-harness
+prompt-red-team	25	25	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/prompt-red-team
+prototype	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/prototype
+public-market-data-ingestion	18	18	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/public-market-data-ingestion
+python-debugpy	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/python-debugpy
+pytorch-fsdp	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/pytorch-fsdp
+quant-data-lineage	16	16	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/quant-data-lineage
+quant-experiment-admission	11	11	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/quant-experiment-admission
+quant-research-writer	13	13	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/quant-research-writer
+reddit-reading	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/reddit-reading
+refactor-lens	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/refactor-lens
+release-notes	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/release-notes
+remotion-best-practices	135	135	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/remotion-best-practices
+repo-cartographer	16	16	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/repo-cartographer
+research-paper-writing	59	59	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/research-paper-writing
+research-synthesis-writer	8	8	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/research-synthesis-writer
+reverse-engineer-anything	9	0	none		
+review-animations	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/review-animations
+review-router	14	14	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/review-router
+risk-aging-review	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/risk-aging-review
+risk-register	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/risk-register
+router-benchmark-curator	14	14	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/router-benchmark-curator
+rss-feeds	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/rss-feeds
+screenshot	11	11	full_head	https://github.com/openai/skills.git	skills/.curated/screenshot
+screenshot-qa	9	9	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/screenshot-qa
+sdlc-review	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/sdlc-review
+security-and-hardening	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/security-and-hardening
+security-best-practices	13	13	full_head	https://github.com/openai/skills.git	skills/.curated/security-best-practices
+security-ownership-map	8	8	full_head	https://github.com/openai/skills.git	skills/.curated/security-ownership-map
+security-threat-model	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/security-threat-model
+segment-anything-model	4	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+serving-llms-vllm	7	7	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/serving-llms-vllm
+session-librarian	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/session-librarian/publisher-original
+shared-resources	22	6	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+ship-checklist	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/ship-checklist
+shipping-and-launch	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/shipping-and-launch
+show-me	3	3	full_anywhere_not_same_layout	https://github.com/HengYangDS/personal-agent-skills.git	
+simplify-code	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/simplify-code
+sketch	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/sketch
+skill-stack-doctor	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/skill-stack-doctor
+songsee	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/songsee
+songwriting-and-ai-music	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/songwriting-and-ai-music
+source-driven-development	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/source-driven-development
+source-grounded-research	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/source-grounded-research/publisher-foundation-v0.2.1
+spec-aligner	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/spec-aligner
+spec-driven-development	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/spec-driven-development
+spike	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/spike
+stable-diffusion-image-generation	4	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+teams-meeting-pipeline	1	1	full_head	https://github.com/nousresearch/hermes-agent.git	skills/productivity/teams-meeting-pipeline
+technical-writing-architect	7	7	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/technical-writing-architect
+terminal-sense	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/terminal-sense
+test-driven-development	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/test-driven-development
+test-pilot	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/test-pilot
+theme-factory	13	13	full_head	https://github.com/anthropics/skills.git	skills/theme-factory
+ui-ux-pro-max	71	71	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/ui-ux-pro-max
+unsloth	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/unsloth/primary-original
+using-agent-skills	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/using-agent-skills
+weekly-local-ops-sweep	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/weekly-local-ops-sweep
+weekly-review-planning	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/weekly-review-planning
+whisper	3	2	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+worktree-guardian	4	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
+write-swift	1	0	none		
+writing-clearly-and-concisely	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/writing-clearly-and-concisely/publisher-original
+xurl	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/xurl
+youtube-content	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/youtube-content
+yuanbao	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/yuanbao

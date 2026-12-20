@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/threat-mitigation-mapping/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Map these threats to mitigations and say which are covered, partial or missing: T1 stolen session cookie, T2 SQL injection in search, T3 misconfigured S3 bucket, T4 admin brute force. Write the mapping and prioritised gaps to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

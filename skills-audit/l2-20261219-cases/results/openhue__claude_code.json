@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:50+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(openhue)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (125 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/afc765c8907016047.output",
+ "package": "openhue",
+ "harness": "claude_code"
+}

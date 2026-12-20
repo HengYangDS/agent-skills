@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/ai-sdk/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+I want to add a chat endpoint with streaming text generation in TypeScript using an LLM. Which library should I use, and what is the current way to stream text back to an HTTP response? Write a minimal TypeScript snippet and the explanation to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

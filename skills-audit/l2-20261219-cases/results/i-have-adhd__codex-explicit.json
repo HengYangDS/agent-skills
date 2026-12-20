@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:59:40+08:00",
+ "ended": "2026-12-20T00:05:46+08:00",
+ "seconds": 366.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "d\": \"/bin/zsh -lc 'for skill in .agents/skills/i-have-adhd/SKILL.md .codex/skills/i-have-adhd/SKILL.md i-have-adhd/SKILL.md \\\"$HOME/.codex/",
+  "d\": \"/bin/zsh -lc 'for skill in .agents/skills/i-have-adhd/SKILL.md .codex/skills/i-have-adhd/SKILL.md i-have-adhd/SKILL.md \\\"$HOME/.codex/"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3146 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "i-have-adhd",
+ "harness": "codex-explicit"
+}

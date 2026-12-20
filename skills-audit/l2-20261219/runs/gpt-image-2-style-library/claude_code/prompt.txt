@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/gpt-image-2-style-library/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+I want to generate an image of a quiet city street at dawn in the style of a Chinese ink-wash painting. Turn this into a production-ready GPT-Image2 prompt using the style library and write the final prompt and the template/style you chose to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

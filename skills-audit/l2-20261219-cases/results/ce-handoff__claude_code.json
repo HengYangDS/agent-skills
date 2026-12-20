@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:49+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(ce-handoff)",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/ce-handoff/references/create.md\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "handoff.md: ok (1978 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/af5e49a821fbcfd01.output",
+ "package": "ce-handoff",
+ "harness": "claude_code"
+}

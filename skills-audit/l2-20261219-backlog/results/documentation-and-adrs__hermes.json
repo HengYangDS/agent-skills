@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:37:23+08:00",
+ "ended": "2026-12-19T19:38:24+08:00",
+ "seconds": 60.8,
+ "exit": 0,
+ "session_id": "local-da70d6c79ad3cb8a7813cf4edff86c9d2123eb160341ffcc78c985c50381a955",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/documentation-and-adrs\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1211 bytes)",
+  "glob docs/adr/*.md: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "documentation-and-adrs",
+ "harness": "hermes"
+}

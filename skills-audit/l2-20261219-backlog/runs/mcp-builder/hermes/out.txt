@@ -1,0 +1,5 @@
+**结论**：服务器已经写好并通过真实客户端验证：`server.ts` 用 MCP TypeScript SDK v2（`@modelcontextprotocol/server` 2.6）起一个 stdio 服务器，只注册一个 `get_time` 工具，无参数，返回当前 UTC 时间的 ISO 8601 文本（如 `2026-12-19T11:54:23.470Z`）。`package.json` 和 `out.md` 都在工作目录 `/private/tmp/l2-20261219/runs/mcp-builder/hermes/work/`，`out.md` 写了运行方式、客户端 JSON 配置和 Claude Code / Codex 的注册命令。没有需要你定的事。
+
+**已验证**：`node smoke.mjs` 用官方 `Client` 通过 stdio 启动服务器，确认工具列表恰好是 `["get_time"]`，返回文本匹配 ISO 8601 且时间落在调用前后范围内；`tsc --noEmit --strict` 无错误。Node 26 直接运行 `.ts`，不需要构建步骤。SDK 的 v2 是当前稳定版，v1（`@modelcontextprotocol/sdk`）只收修复补丁，所以用了 v2。
+
+**未证实**：`out.md` 里的 Inspector 用法和各客户端的注册命令没有实际执行，只验证了 `smoke.mjs` 这条路径。另外目录里留了 `node_modules`、`package-lock.json` 和我加的 `smoke.mjs`（客户端包是 `--no-save` 装的，没写进 `package.json`）；不需要的话可以删。

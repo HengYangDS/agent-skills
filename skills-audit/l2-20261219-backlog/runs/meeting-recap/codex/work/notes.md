@@ -1,0 +1,1 @@
+Platform sync, 10:00-10:30. Priya said the billing retries shipped Monday. Tom asked to move the usage dashboard review to Thursday; Priya will send the metrics spec by Wednesday. There was a long discussion about CI speed but no decision; Sam will gather timings. Nobody questioned keeping the Friday release date.

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/constraint-driven-development/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+We keep lowering our quality bar: skipped tests, new # type: ignore comments and loosened thresholds slip through review. Set up a written quality-bar contract for this project: pick the dimensions that matter for this codebase, give each a concrete threshold, and add a way to check the diff against it. Write CONSTRAINTS.md and any checker script you recommend, and summarise in out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

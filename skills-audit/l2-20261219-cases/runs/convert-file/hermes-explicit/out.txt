@@ -1,0 +1,3 @@
+已用 DuckDB 把 data.csv 转成 data.parquet。data.parquet 共 563 B，含 5 行，列为 id、name、amount，读回后的值与源文件一致。
+
+未做：未设置压缩或分区；未检查大文件的性能。

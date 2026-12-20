@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/mobile-native/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Make this web app feel native on a phone: fix the mobile problems in index.html and style.css (viewport height jumps with the browser bar, tap highlight flashes, hover state sticks after tap, inputs zoom on focus). Write the revised files and what you changed to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

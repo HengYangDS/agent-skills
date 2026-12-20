@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:37:07+08:00",
+ "ended": "2026-12-19T23:45:11+08:00",
+ "seconds": 483.8,
+ "exit": 0,
+ "session_id": "local-d993f32be3a7966cefcacfc408976d03031d744012719077196d3c58f0bff73c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/reverse-any-video\", \"linked_files\": {\"references\": [\"references/people.md\", \"references/match.md\",",
+  "assistant/None: ommand\\\": \\\"ls -la /Users/yheng/.hermes/skills/reverse-any-video /Users/yheng/.hermes/skills/hyperframes 2>&1 | head -60; which hyperframes npx n",
+  "tool/skill_view: {\"success\": true, \"name\": \"reverse-any-video\", \"file\": \"references/start.md\", \"content\": \"# Opening a Reverse\\n\\nWhat the per"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6409 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "reverse-any-video",
+ "harness": "hermes"
+}

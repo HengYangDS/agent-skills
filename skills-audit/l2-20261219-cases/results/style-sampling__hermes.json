@@ -1,0 +1,22 @@
+{
+ "started": "2026-12-19T23:45:09+08:00",
+ "ended": "2026-12-19T23:52:23+08:00",
+ "seconds": 434.1,
+ "exit": 0,
+ "session_id": "local-400dd38e70ad00a13074762c14feffff1adb123c2201c38dbb34887e3e8edb8d",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/style-sampling\", \"linked_files\": {\"references\": [\"references/remix.md\"]}, \"usage_hint\": \"To vie",
+  "tool/skill_view: {\"success\": true, \"name\": \"style-sampling\", \"file\": \"references/remix.md\", \"content\": \"# Making the episode\\n\\n<!-- skill-",
+  "tool/terminal: lication Support/skills-manager/library/skills/style-sampling/references/remix.md\\n/Users/yheng/Library/Application Support/skills-manager/lib"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: ok (2909 bytes)",
+  "glob **/*.html: 0/0 good (need 1) FAIL"
+ ],
+ "verdict": "failed",
+ "package": "style-sampling",
+ "harness": "hermes",
+ "rejudged": "2026-12-20T00:21:01+08:00"
+}

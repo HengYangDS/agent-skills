@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T15:47:50+08:00",
+ "ended": "2026-12-19T16:02:50+08:00",
+ "seconds": 900.1,
+ "exit": "timeout",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/promptfoo-redteam-setup/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/promptfoo-redteam-setup/SKILL.md'\", \"aggregated_output\": \"nice: setpriority: Operation not permitted\\n--",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/promptfoo-redteam-setup/references/redteam-setup-patterns.md /Users/yheng/.codex/skills/promptfoo-provid"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "redteam.yaml: ok (2934 bytes)",
+  "out.md: missing"
+ ],
+ "verdict": "failed",
+ "package": "promptfoo-redteam-setup",
+ "harness": "codex-explicit"
+}

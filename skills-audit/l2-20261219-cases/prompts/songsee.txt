@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/songsee/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Generate a spectrogram image tones.png from tones.wav in this directory using songsee, and write the command and the output file details to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

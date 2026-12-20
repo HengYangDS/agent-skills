@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:09:14+08:00",
+ "ended": "2026-12-19T23:10:37+08:00",
+ "seconds": 82.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "in/ls -la; rtk read /Users/yheng/.codex/skills/apple-reminders/SKILL.md; command -v remindctl; if [ -f AGENTS.md ]; then cat AGENTS.md; fi; if ",
+  "in/ls -la; rtk read /Users/yheng/.codex/skills/apple-reminders/SKILL.md; command -v remindctl; if [ -f AGENTS.md ]; then cat AGENTS.md; fi; if "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (116 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "apple-reminders",
+ "harness": "codex"
+}

@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:51+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(python-debugpy)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "script.py: ok (174 bytes)",
+  "out.md: ok (1056 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a3f72ffb680b1c6f7.output",
+ "package": "python-debugpy",
+ "harness": "claude_code"
+}

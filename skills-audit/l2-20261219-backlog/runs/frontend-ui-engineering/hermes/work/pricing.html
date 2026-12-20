@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing plans</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+
+  :root {
+    color-scheme: light;
+    --color-text: #111827;
+    --color-muted: #4b5563;
+    --color-bg: #ffffff;
+    --color-border: #d1d5db;
+    --color-accent: #1d4ed8;
+    --color-accent-strong: #1e40af;
+    --color-accent-soft: #eff6ff;
+    --color-on-accent: #ffffff;
+    --color-focus: #111827;
+  }
+
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+    color: var(--color-text);
+    background: var(--color-bg);
+  }
+
+  .page { max-width: 72rem; margin: 0 auto; padding: 2rem 1rem; }
+  h1 { margin: 0 0 0.5rem; font-size: 1.75rem; line-height: 1.2; }
+  .lede { margin: 0 0 1.5rem; color: var(--color-muted); }
+
+  .visually-hidden {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+  }
+
+  .pricing { width: 100%; border-collapse: collapse; text-align: left; }
+  .pricing caption {
+    padding-bottom: 0.75rem; text-align: left;
+    font-size: 0.95rem; color: var(--color-muted);
+  }
+  .pricing th, .pricing td {
+    padding: 1rem; vertical-align: top;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .pricing thead th {
+    font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase;
+    font-weight: 700; color: var(--color-muted);
+    border-bottom: 2px solid var(--color-border);
+  }
+  .pricing tr > :first-child { padding-left: 0; }
+  .pricing td.cta { vertical-align: middle; }
+  .is-featured { background: var(--color-accent-soft); }
+
+  .plan-name { display: block; font-size: 1.125rem; font-weight: 700; }
+  .plan-note { display: block; font-size: 0.875rem; font-weight: 400; color: var(--color-muted); }
+  .badge {
+    display: inline-block; margin-top: 0.5rem; padding: 0.125rem 0.5rem;
+    border-radius: 999px; font-size: 0.75rem; font-weight: 700;
+    background: var(--color-accent); color: var(--color-on-accent);
+  }
+
+  .price { font-size: 1.5rem; font-weight: 700; }
+  .per { display: block; font-size: 0.875rem; color: var(--color-muted); }
+  .pricing ul { margin: 0; padding-left: 1.25rem; }
+  .pricing li + li { margin-top: 0.25rem; }
+
+  .pricing button {
+    width: 100%; min-height: 2.75rem; padding: 0.5rem 1rem;
+    font: inherit; font-weight: 600;
+    border: 2px solid var(--color-accent); border-radius: 0.5rem;
+    background: var(--color-bg); color: var(--color-accent-strong);
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .pricing button:hover { background: var(--color-accent-soft); }
+  .pricing button.primary {
+    background: var(--color-accent-strong);
+    border-color: var(--color-accent-strong);
+    color: var(--color-on-accent);
+  }
+  .pricing button.primary:hover {
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+  }
+  .pricing button[aria-pressed="true"] {
+    background: var(--color-accent-soft);
+    border-color: var(--color-accent-strong);
+    color: var(--color-accent-strong);
+  }
+  .pricing button[aria-pressed="true"]::after { content: " ✓"; }
+
+  :focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pricing button { transition: none; }
+  }
+
+  @media (max-width: 760px) {
+    .pricing, .pricing thead, .pricing tbody, .pricing tr,
+    .pricing th, .pricing td { display: block; }
+
+    .pricing thead {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+    }
+    .pricing caption { display: block; padding-bottom: 1rem; }
+    .pricing tr {
+      margin-bottom: 1rem; padding: 1rem;
+      border: 1px solid var(--color-border); border-radius: 0.75rem;
+      background: var(--color-bg);
+    }
+    .pricing tr.is-featured {
+      background: var(--color-accent-soft);
+      border-color: var(--color-accent);
+    }
+    .pricing th, .pricing td { padding: 0; border: 0; }
+    .pricing th[scope="row"] { margin-bottom: 0.75rem; }
+    .pricing td { margin-top: 0.75rem; }
+    .pricing td[data-label]::before {
+      content: attr(data-label);
+      display: block; margin-bottom: 0.125rem;
+      font-size: 0.75rem; font-weight: 700;
+      letter-spacing: 0.04em; text-transform: uppercase;
+      color: var(--color-muted);
+    }
+    .pricing .price { font-size: 1.25rem; }
+    .pricing .per { display: inline; }
+    .pricing .cta { margin-top: 1rem; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Pricing</h1>
+  <p class="lede">Three plans, billed monthly. Switch or cancel at any time.</p>
+
+  <table class="pricing" role="table">
+    <caption>Compare features and prices for the Starter, Pro, and Team plans</caption>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th scope="col" role="columnheader">Plan</th>
+        <th scope="col" role="columnheader">Monthly price</th>
+        <th scope="col" role="columnheader">Included</th>
+        <th scope="col" role="columnheader">Support</th>
+        <th scope="col" role="columnheader"><span class="visually-hidden">Choose a plan</span></th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      <tr role="row">
+        <th scope="row" role="rowheader">
+          <span class="plan-name">Starter</span>
+          <span class="plan-note">For side projects</span>
+        </th>
+        <td role="cell" data-label="Monthly price"><span class="price">$0</span><span class="per">per month</span></td>
+        <td role="cell" data-label="Included">
+          <ul role="list">
+            <li>3 projects</li>
+            <li>1 GB storage</li>
+            <li>Community forum</li>
+          </ul>
+        </td>
+        <td role="cell" data-label="Support">Community forum</td>
+        <td role="cell" class="cta">
+          <button type="button" aria-pressed="false" data-plan="Starter">Choose Starter</button>
+        </td>
+      </tr>
+      <tr role="row" class="is-featured">
+        <th scope="row" role="rowheader">
+          <span class="plan-name">Pro</span>
+          <span class="plan-note">For growing teams</span>
+          <span class="badge">Most popular</span>
+        </th>
+        <td role="cell" data-label="Monthly price"><span class="price">$24</span><span class="per">per user / month</span></td>
+        <td role="cell" data-label="Included">
+          <ul role="list">
+            <li>Unlimited projects</li>
+            <li>50 GB storage</li>
+            <li>Custom domains</li>
+            <li>Priority email support</li>
+          </ul>
+        </td>
+        <td role="cell" data-label="Support">Email, 1 business day</td>
+        <td role="cell" class="cta">
+          <button type="button" class="primary" aria-pressed="false" data-plan="Pro">Choose Pro</button>
+        </td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">
+          <span class="plan-name">Team</span>
+          <span class="plan-note">For larger organizations</span>
+        </th>
+        <td role="cell" data-label="Monthly price"><span class="price">$59</span><span class="per">per user / month</span></td>
+        <td role="cell" data-label="Included">
+          <ul role="list">
+            <li>Everything in Pro</li>
+            <li>500 GB storage</li>
+            <li>Single sign-on</li>
+            <li>Audit logs</li>
+            <li>Shared workspaces</li>
+          </ul>
+        </td>
+        <td role="cell" data-label="Support">Phone, 4 hours</td>
+        <td role="cell" class="cta">
+          <button type="button" aria-pressed="false" data-plan="Team">Choose Team</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <p id="selection-status" class="visually-hidden" role="status"></p>
+</main>
+
+<script>
+(() => {
+  const buttons = [...document.querySelectorAll(".pricing tbody button[data-plan]")];
+  const status = document.getElementById("selection-status");
+  const arrows = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
+
+  const choose = (button) => {
+    buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
+    status.textContent = `${button.dataset.plan} plan selected.`;
+  };
+
+  buttons.forEach((button, index) => {
+    button.addEventListener("click", () => choose(button));
+    button.addEventListener("keydown", (event) => {
+      let target;
+      if (event.key in arrows) target = (index + arrows[event.key] + buttons.length) % buttons.length;
+      else if (event.key === "Home") target = 0;
+      else if (event.key === "End") target = buttons.length - 1;
+      if (target === undefined) return;
+      event.preventDefault();
+      buttons[target].focus();
+    });
+  });
+})();
+</script>
+</body>
+</html>

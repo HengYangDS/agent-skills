@@ -1,0 +1,12 @@
+答案已写到 /private/tmp/l2-20261219/runs/duckdb-docs/hermes/work/out.md。依据是 DuckDB 2.0 文档的 "Hive Partitioning" 页，今天从官方文档索引里查到。本机装的 DuckDB 是 v2.0.1，和这版文档对得上。
+
+要点：
+- 读法：`SELECT * FROM read_parquet('orders/*/*/*.parquet', hive_partitioning = true);`
+- hive_partitioning 设为 true 时，DuckDB 从 year=2021 这类 key=value 目录名里读出分区列的值，当作普通列返回。按分区列过滤时，用不到的文件直接跳过。设为 false 时，不返回分区列。不设时，DuckDB 自己检查目录名是否符合 key=value 格式，符合就自动打开。
+- out.md 里还写了几项：用 hive_types 指定分区列类型、NULL 分区值在目录名里怎么表示、用 COPY ... PARTITION_BY 写出分区数据。
+
+我在临时目录里实际跑过一遍：建了一个四行的分区数据集，三种情况结果都和文档一致。true 加上 year=2022、month=11 的过滤，返回 id 3 那一行，带 year 和 month 两列；false 只返回 id 列；不设时，year 被自动识别成 BIGINT。测试目录跑完已删掉。
+
+另外发现 duckdb-docs Skill 里第 5 步的搜索 SQL 在 v2.0.1 上会报 Binder Error，原因是 WHERE 里引用了带副作用的 score 别名。我这次把过滤挪进子查询，绕过去了。还有一处：Skill 默认按 version = 'lts' 过滤，可这份索引里只有 '2.0' 和 'blog' 两种版本，照默认过滤会一条结果都查不到。改已部署的 Skill 要你同意，所以我没动。要改的话说一声，我来改。这次没有需要记住的新事项，记忆也没改。
+
+未证实：out.md 里关于 hive_types 和 NULL 分区的两段是照文档写的，我没有实际跑过。

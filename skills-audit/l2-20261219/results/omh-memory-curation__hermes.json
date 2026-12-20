@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:17:35+08:00",
+ "ended": "2026-12-19T12:23:41+08:00",
+ "seconds": 365.8,
+ "exit": 0,
+ "session_id": "local-bdc04a35c3a07bfd7764c8ec6d7c81dd55a668a52d4c7b0041ab0b2385925e6c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/omh-memory-curation\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (7488 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "omh-memory-curation",
+ "harness": "hermes"
+}

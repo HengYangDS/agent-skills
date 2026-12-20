@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:26:42+08:00",
+ "ended": "2026-12-19T23:36:19+08:00",
+ "seconds": 577.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/documenting-legacy-codebases/SKILL.md; /bin/ls -la; nice -n 10 rtk git --no-optional-locks status --short --b",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/documenting-legacy-codebases/SKILL.md; /bin/ls -la; nice -n 10 rtk git --no-optional-locks status --short --b",
+  ": no matches found: /Users/yheng/.codex/skills/documenting-legacy-codebases/references*\\n2026-12-19 23:30:39 CST\\ntotal 8\\ndrwxr-xr-x@ 4 yheng  wheel  128 D"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob docs/**/*.md: 6/6 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "documenting-legacy-codebases",
+ "harness": "codex"
+}

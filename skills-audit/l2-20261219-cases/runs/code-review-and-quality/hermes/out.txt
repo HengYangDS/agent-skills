@@ -1,0 +1,3 @@
+评审已写入 /private/tmp/l2-20261219/runs/code-review-and-quality/hermes/work/out.md，结论 **BLOCK**。所有调用都会崩溃：`range(len(items) + 1)` 多读一位，`apply_discount([50, 60])` 和 `apply_discount([])` 都抛 IndexError（已实际运行确认）。另外两处阻塞问题：源码里提交了 `API_KEY`，以及旧函数 `discount(total)` 被改名删除却没有迁移说明。其余是 100 阈值边界、浮点算钱的精度和缺测试。
+
+跳过的：没改仓库代码，只写了评审文件；也没检查仓库外是否有调用方。

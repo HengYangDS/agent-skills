@@ -1,0 +1,70 @@
+class	name	deployed	upstream_repo	upstream_subpath	reason
+keep	remotion-best-practices	3	remotion-dev/skills	skills/remotion-best-practices	Load-bearing: export must use the existing Chrome Headless Shell with --chrome-mode=headless-shell (Chrome-for-Testing listed compositions, failed the
+keep	spec-aligner	3	warpdotdev/common-skills	.agents/skills/check-impl-against-spec	Upstream only runs inside Warp's PR-review harness; its required files (spec_context.md, pr_diff.txt, review.json) do not exist on this machine
+no-upstream	decision-log	3	none	none	Skill identity is local (kernel-derived, authorship unresolved); wshobson is a role-matched add-on, not the origin of decision-log
+no-upstream	market-data-contract-test	2	none	none	No repository publishes a market-data contract test; the DuckDB part is an inherited query procedure, not this skill's source
+no-upstream	marketplace-inventory-router	1	none (openai/codex is a source reference only)	n/a	Locally authored procedure grounded in a Codex source file; the upstream repo publishes no such Skill
+no-upstream	public-market-data-ingestion	2	succ985/openclaw-akshare-skill	repo root (SKILL.md is named akshare)	Upstream publishes akshare; this package name and entry are local
+no-upstream	quant-experiment-admission	3	Viprasol-Tech/trading-strategy-review	(repo root; vendored at references/trading-strategy-review/)	No repo publishes quant-experiment-admission; the entry is authored here and the Viprasol review is vendored verbatim, so publisher updates never flow
+no-upstream	quant-research-writer	2	none	none	Locally authored; no publisher repository exists to take updates from
+no-upstream	review-router	2	anthropics/claude-plugins-official (plugin, not a skill)	plugins/pr-review-toolkit	Upstream ships a plugin, not an installable skill, so no skill source can update this card
+no-upstream	screenshot-qa	2	TerminalSkills/skills	skills/image-compare	Upstream publishes image-compare only; the entry and the pinned uv runtime are authored here
+no-upstream	skill-stack-doctor	3			Locally authored; no external source claimed or found
+no-upstream	test-pilot	2	none: locally authored	-	No publisher ships a test-pilot skill; the SKILL.md is locally written and only the reference is publisher text
+no-upstream	worktree-guardian	3	obra/superpowers	skills/using-git-worktrees and skills/finishing-a-development-branch	No upstream skill of this name; the entry is a local composition over two verbatim superpowers procedures
+publisher was a personal mirror and its path was deleted at HEAD; entry authored here	capability-admission	2	supplefrog/agent-sync	recovery/current/hosts/hermes/skills/devops/agent-capability-engineering/references/capability-admission	no-upstream
+revert+pr-renames	api-stitcher	2	davila7/claude-code-templates	cli-tool/components/skills/development/api-integration-specialist	Fix: the upstream Stripe example verifies webhooks with a plain HMAC-SHA256 of the raw body, not Stripe's timestamped scheme, and samples lack deadlin
+revert+pr-renames	config-doctor	2	aj-geddes/useful-ai-prompts	skills/configuration-management	"Fix: bundled scripts/validate-schema.sh uses ${{1:...}} and exits ""bad substitution"" yet prints ""Schema validation complete."""
+revert+pr-renames	knowledge-distillation-writer	2	JaimeParker/stable-jarvis	skills/knowledge-distillation-from-discussion	Fix: make the Obsidian store and the source-note archive step optional instead of hard-coding an MCP and an automatic move
+revert+pr-renames	local-provenance-index	2	e-eight/scicomp-skills	skills/run-provenance	Wrapper, but its helper notes correct a misleading default and belong upstream
+revert+pr-renames	memory-curator	1	stark-ai-de/agent-skills	skills/codex-operations/codex-memory-curator	Helper limits are genuine defects any user hits; the note-only rule is already covered by upstream's own host-restriction line
+revert+pr-renames	migration-buddy	1	alirezarezvani/claude-skills	engineering/skills/migration-architect	PR: an exit-0 field-presence checker must not approve a migration; require the real contract diff and consumer checks
+revert+pr-renames	onboarding-map	1	alirezarezvani/claude-skills	engineering/skills/codebase-onboarding	Upstream runs scripts/codebase_analyzer.py relative to cwd, which is the user's project, not the skill directory
+revert+pr-same-name	accessibility-audit	3	mohitagw15856/pm-claude-skills	plugins/pm-design/skills/accessibility-audit	PR: upstream still tells agents to run npx --yes notugly and calls 18px large text
+revert+pr-same-name	ci-cd-and-automation	3	addyosmani/agent-skills	skills/ci-cd-and-automation	Generic fix: a deploy token in argv is visible to other processes; the env-only form is the correct example
+revert+pr-same-name	constraint-driven-development	3	addyosmani/agent-skills	skills/constraint-driven-development	Generic fix: the table's bare `depcruise src` ignores a project's configured invocation and config path
+revert+pr-same-name	data-lineage	2	j4flmao/agent-skills	skills/data/data-lineage	PR: drop the no-preamble rule, 300-line cap and fixed depth/TTL limits that misfire in any repository
+revert+pr-same-name	improve-skill	1	openai/plugins	plugins/plugin-eval/skills/improve-skill	Fix: replace the hard-coded foreign path /Users/benlesh/.codex/skills/skill-creator/SKILL.md with a skill-creator resolved from the consumer
+revert+pr-same-name	migrate-to-codex	1	openai/skills	skills/.curated/migrate-to-codex	Preamble restates general rules except the native /import route, which belongs upstream as the documented default over the legacy migrator
+revert+pr-same-name	repo-cartographer	3	Henrique-All/skills	repo-cartographer	Report upstream: cartographer.js mermaid writes then throws, preview writes .code-map/preview.html with remote fonts, install.js replaces target dirs
+revert+pr-same-name	security-and-hardening	3	addyosmani/agent-skills	skills/security-and-hardening	The pointer to a 2021 table is wrong for the 2025-numbered checklist the skill links to
+revert+pr-same-name	spec-driven-development	3	addyosmani/agent-skills	skills/spec-driven-development	Generic fix: defer to an existing spec store instead of forcing spec/ filenames and a root capability map
+revert-renames	agent-handoff-packet	3	EveryInc/compound-engineering-plugin	skills/ce-handoff	Additions are general authorization restatement plus a locally invented packet template; upstream body unchanged
+revert-renames	agent-reach	4	Panniantong/Agent-Reach	agent_reach/skill	The local copy is the older official render; upstream has moved to v1.6.2, so an update restores authority
+revert-renames	api-contract-tester	2	soumyaRauth/skills-hub	skills/api-contract-guard	Rename, description rewrite and restructuring; upstream api-contract-guard is current and complete
+revert-renames	changelog-miner	3	riekelt/technical-writer	plugins/technical-writer/skills/writing-changelogs	Rename, description rewrite and restated evidence rules; only the background skill name is host-specific
+revert-renames	ci-fixer	2	warpdotdev/common-skills	.agents/skills/diagnose-ci-failures	Rename and description rewrite plus restated general agent rules; the provider section is an addition, not a fix
+revert-renames	context-pack	2	nimrodfisher/data-analytics-skills	06-workflow-optimization/data-context-setup	Upstream moved ahead and redefined the skill; the local copy is an older body with a wrapper
+revert-renames	design-sync	2	github/awesome-copilot	skills/web-design-reviewer	Local entry replaces an unchanged upstream procedure with a general restatement; the name-collision note is host trivia
+revert-renames	docs-whisperer	3	riekelt/technical-writer	plugins/technical-writer/skills/documenting-legacy-codebases	Reword and restructure of current upstream text; nothing in upstream fails here
+revert-renames	evidence-auditor	3	obra/superpowers	skills/verification-before-completion	Local preamble restates evidence rules already in the global AGENTS.md, and the copied body is behind obra/superpowers v7.1.0
+revert-renames	framework-designer	2	framework-creator/framework-builder	repo root	Name, description and local card replacement; the upstream method is unchanged and complete
+revert-renames	incident-runbook	3	riekelt/technical-writer	plugins/technical-writer/skills/writing-runbooks + writing-postmortems	Redirects point at skills the riekelt plugin itself provides; the entry is a restructure of general incident discipline
+revert-renames	issue-gardener	3	riekelt/technical-writer	plugins/technical-writer/skills/writing-issues	The absent siblings ship in the same riekelt plugin, and upstream explicitly scopes out triage and prioritization
+revert-renames	manual-csv-lane	1	duckdb/duckdb-skills	skills/convert-file	Rename and restructure; the upstream convert-file works as published
+revert-renames	meeting-doc-writer	2	andreaswasita/copilot-cowork-dojo	skills/meeting-recap	Rewording plus general preserve/verify rules; no broken command or path
+revert-renames	nightly-runner	1	addyosmani/agent-skills	skills/ci-cd-and-automation	Wrapper over an unchanged upstream procedure; added text restates general automation discipline
+revert-renames	pr-narrator	2	warpdotdev/common-skills	.agents/skills/write-pr-description	Rename, description rewrite and restated general agent rules; no machine-specific defect
+revert-renames	prompt-harness	2	daymade/claude-code-skills	promptfoo-evaluation	Rename, description rewrite and wrapper; upstream promptfoo-evaluation is current
+revert-renames	prompt-red-team	1	promptfoo/promptfoo	plugins/promptfoo/skills	Upstream's plugin ships the same four Skills; the aggregate duplicates the plugin and adds general rules
+revert-renames	quant-data-lineage	2	j4flmao/agent-skills	skills/data/data-lineage	Wrapper combining two unchanged upstream procedures; no upstream defect and no host-only path
+revert-renames	refactor-lens	2	addyosmani/agent-skills	skills/code-simplification	Wrapper over two unchanged upstream procedures; no wrong command or path, and no upstream skill named refactor-lens exists at any tag
+revert-renames	research-synthesis-writer	2	andreaswasita/copilot-cowork-dojo	skills/research-synthesis	Rewording and restated evidence/preserve rules; no command, path or tool call is corrected
+revert-renames	router-benchmark-curator	1	daymade/claude-code-skills	promptfoo-evaluation (+ wshobson/agents plugin-eval)	Wrapper over two unchanged upstream procedures; no host-specific breakage
+revert-renames	security-threat-model	2	wshobson/agents	plugins/security-scanning/skills/stride-analysis-patterns + threat-mitigation-mapping	Composite entry is a local restructure; both upstream procedures and their detail files are unchanged and already cover the task
+revert-renames	technical-writing-architect	3	riekelt/technical-writer	plugins/technical-writer/skills/technical-writing	Rename, description rewrite and restructuring; upstream still publishes the skill and has moved past v1.8.4; no wrong command or missing path
+revert-renames	weekly-local-ops-sweep	1	NousResearch/hermes-agent	skills/productivity/weekly-review-planning	Wrapper; added text restates evidence and automation-discipline rules already in global policy
+revert-same-name	analysis-memo-writer	3	imtiazrayhan/agentscamp-library	skills/analysis-memo-writer	Description rewrite plus restructure and merged second source; upstream is current and complete
+revert-same-name	automation-governance	3	monoes/monomind	packages/@monomind/cli/org-skills/automation-governance	Entry restates general agent rules over an unchanged procedure; the monitor defaults are user policy, not an upstream defect
+revert-same-name	dependency-guard	3	soumyaRauth/skills-hub	skills/dependency-guard	Removal only suppresses the publisher's cross-skill ceremony and restates host rules already in AGENTS.md; no broken command or path
+revert-same-name	documentation-and-adrs	3	addyosmani/agent-skills	skills/documentation-and-adrs	Upstream moved ahead and the local version drops the shallow-clone and merge-base precision
+revert-same-name	grill-me	3	mattpocock/skills	skills/productivity/grill-me	Upstream design is a deliberate thin wrapper; the local rewrite adds pacing and trigger phrasing nothing here requires
+revert-same-name	open-code-review-delegate	3	alibaba/open-code-review	plugins/open-code-review/skills/open-code-review-delegate	The local fix has landed upstream; the local copy now adds nothing but drift
+revert-same-name	pick-ui-library	3	emilkowalski/skills	skills/pick-ui-library	Codex UI metadata plus an older revision; the publisher has moved ahead
+revert-same-name	planning-with-files	1	OthmanAdi/planning-with-files	.codex/skills/planning-with-files	Local is three minor versions behind and the rest restates host ledger rules; upstream still ships this variant and its scripts
+revert-same-name	ponytail-review	3	DietrichGebert/ponytail	.openclaw/skills/ponytail-review	Description rewrite and a local-only section; the v5.3.3 body is already current
+revert-same-name	prototype	3	emilkowalski/skills	skills/prototype	Same shape as pick-ui-library: one Codex metadata file plus aging text
+revert-same-name	release-notes	2	phuryn/pm-skills	pm-execution/skills/release-notes	Description rewrite plus restated general agent rules over an otherwise unchanged publisher body
+revert-same-name	review-animations	2	emilkowalski/skills	skills/review-animations	Local copy is an older publisher revision; upstream rewrote the opening and dropped the (REQUIRED) labels
+revert-same-name	risk-register	2	mohitagw15856/pm-claude-skills	plugins/pm-operations/skills/risk-register	Rewording and de-scoping of a working PM procedure; upstream v84.1.0 already contains the assumptions rule this change was made for
+revert-same-name	ui-ux-pro-max	3	nextlevelbuilder/ui-ux-pro-max-skill	.claude/skills/ui-ux-pro-max	Local copy is stale; upstream now solves the same path problem by naming the installed skill's absolute path

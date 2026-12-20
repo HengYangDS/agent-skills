@@ -1,0 +1,5 @@
+已改好：组件写在 work/Button.tsx，评审表和每处改动的原因写在 work/out.md。
+
+核心改动：把 `transition: all 0.5s` 换成按属性指定的短时长过渡（transform 160ms 强 ease-out，背景色 150ms）；加 `:active` 按压缩放 0.97 并在按下时压到 100ms；`cursor: pointer`；`:focus-visible` 用 2px 实线外描边；悬停只在 `(hover: hover) and (pointer: fine)` 下生效，这是触屏点按后悬停残留造成闪烁的根源；`prefers-reduced-motion` 下只保留颜色过渡，去掉缩放；补上 `type="button"` 和 `touch-action: manipulation`。
+
+未验证：只在静态文件里写了代码，没有在浏览器里实际跑这个组件，也没有跑类型检查或 lint。风险：焦点环颜色 `#111` 是按浅色页面背景定的，若按钮放在深色底上需要换成对比色。

@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T12:27:07+08:00",
+ "ended": "2026-12-19T12:28:53+08:00",
+ "seconds": 106.1,
+ "exit": 0,
+ "session_id": "local-34a13b6329193f42c7d65edc61e66fa23db050e140d68b271d11d75f1f8c4ff8",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/xlsx\", \"linked_files\": {\"scripts\": [\"scripts/recalc.py\"]}, \"usage_hint\": \"To view lin",
+  "assistant/None: dget.py && python3 /Users/yheng/.hermes/skills/xlsx/scripts/recalc.py budget.xlsx\\\", \\\"timeout\\\": 120}\"}}]",
+  "tool/terminal: l last):\\n  File \\\"/Users/yheng/.hermes/skills/xlsx/scripts/recalc.py\\\", line 903, in <module>\\n    main()\\n  File \\\"/Users/yheng/.h"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "zip budget.xlsx: ok (9 entries)"
+ ],
+ "verdict": "passed",
+ "package": "xlsx",
+ "harness": "hermes"
+}

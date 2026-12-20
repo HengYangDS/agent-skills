@@ -1,0 +1,5 @@
+已写好 `/private/tmp/l2-20261219/runs/apple-design/hermes/work/out.md`：修订后的 CSS 和逐条理由。
+
+要点：CSS 无法实现可中断的弹簧拖拽与橡皮筋，这段样式只负责材质、安全区、状态变量（`--sheet-y`）和降级媒体查询；拖拽、速度投影、弹簧和边界阻尼所需的 JS 接口约定写在文档里。
+
+跳过的部分：没有提供或测试 JS 实现，也没有在真实设备上测量 `backdrop-filter` 的帧率；`prefers-reduced-motion` 下不做过冲这一点要靠 JS 读取同一媒体查询才会生效。

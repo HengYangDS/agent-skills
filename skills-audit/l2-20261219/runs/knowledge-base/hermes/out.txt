@@ -1,0 +1,5 @@
+建议已经写入 `/private/tmp/l2-20261219/runs/knowledge-base/hermes/work/out.md`（共 120 行，英文）。核心结论：决策继续保存在所属仓库的 `docs/decisions/dr-NNNN-*.md` 中，全机 48 个仓库已按同一套格式维护这些记录；不新建数据库或服务，只新增一个从各仓库 `README` 表生成跨仓库目录的小脚本（`decisions-index.py`），查询按目录 → 记录文件 → 该仓库 Hindsight 历史这三步进行。文中写了为何不放在 Hindsight、OMH 记忆、Obsidian 或 Qdrant 中。
+
+要点说明：我只读了文件和本地进程状态，没有改任何代码，也没有运行那个尚不存在的脚本；`docs/adr` 只有 `context-mode` 一个例外。
+
+我检查了近期记忆，没有需要改动的内容。

@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:26:07+08:00",
+ "ended": "2026-12-19T23:28:44+08:00",
+ "seconds": 156.8,
+ "exit": 0,
+ "session_id": "local-891c7a87e7c501ebfaf41c35e61aa719747dce63e9f23ef0a158ffac2abeb060",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/media-use\", \"linked_files\": {\"references\": [\"references/operations.md\", \"references/mixing",
+  "tool/skill_view: {\"success\": true, \"name\": \"media-use\", \"file\": \"references/resolve.md\", \"content\": \"# Resolve — command, flags, reuse",
+  "tool/terminal: {\"output\": \"755  /Users/yheng/.hermes/skills/media-use -> /Users/yheng/Library/Application Support/skills-manager/library/skills/media-"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1507 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "media-use",
+ "harness": "hermes"
+}

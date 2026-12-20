@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T12:39:48+08:00",
+ "ended": "2026-12-19T12:43:09+08:00",
+ "seconds": 200.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  ".md\\nnice -n 10 cat /Users/yheng/.codex/skills/supply-chain-risk-auditor/SKILL.md\\n/bin/ls -la\\nfor path in \\\\\\\"\\\"'$PWD\\\"/AGENTS.md \\\"$PWD\\\"/../AGENTS.md",
+  ".md\\nnice -n 10 cat /Users/yheng/.codex/skills/supply-chain-risk-auditor/SKILL.md\\n/bin/ls -la\\nfor path in \\\\\\\"\\\"'$PWD\\\"/AGENTS.md \\\"$PWD\\\"/../AGENTS.md",
+  "imeout\\n/bin/ls -la /Users/yheng/.codex/skills/supply-chain-risk-auditor/scripts\\nrtk wc -l /Users/yheng/.codex/skills/supply-chain-risk-auditor/scripts/"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (7503 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "supply-chain-risk-auditor",
+ "harness": "codex"
+}

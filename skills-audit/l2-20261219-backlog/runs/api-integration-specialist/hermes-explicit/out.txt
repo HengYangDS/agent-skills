@@ -1,0 +1,5 @@
+`client.py`、配套的 15 项测试 `test_client.py` 和用法说明 `out.md` 已写好并放在工作目录，上一轮测试全部通过（`python3 -m unittest test_client` 返回 OK，耗时约 7 秒）。
+
+- 客户端只使用标准库，因为这台机器没有安装 requests 和 httpx。它支持 Bearer 方式的 API 密钥认证，也可以用 `auth_header` 和 `auth_scheme` 改成 `X-API-Key` 这类请求头。错误类型齐全：`AuthError`、`NotFoundError`、`RateLimitError`、`ClientError`、`ServerError`、`APITimeoutError`、`APIConnectionError`，统一继承 `APIError`，并带有 `status`、`body`、`retry_after` 字段。
+- 重试策略：GET、PUT、DELETE 遇到 5xx、超时和连接错误时会退避重试；POST 和 PATCH 只在收到 429，或收到带 `Retry-After` 的 503 时重试，因为超时后重发 POST 可能重复写入。429 和 503 的 `Retry-After` 同时支持秒数和 HTTP 日期；如果它超过 `max_delay`，客户端会直接抛出 `RateLimitError`，不进入长时间等待。
+- 没有请求真实的 `api.example.com`，因为它是占位域名，认证头和重试路径只在本地搭的 HTTP 模拟服务器上验证过；也没有做客户端侧的限速器，只依赖服务端返回的 429 和 `Retry-After`。风险是：429 后重试 POST 的假设是服务端没有处理这次请求，这符合常规做法，但并非所有 API 都保证这一点。

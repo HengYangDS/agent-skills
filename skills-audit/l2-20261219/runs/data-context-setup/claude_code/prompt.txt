@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/data-context-setup/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Set up a data context document for this folder so an analyst does not get our numbers wrong. Known facts: orders.amount_cents is in integer cents; customer 'test_account' is an internal test row; refunds are negative amount_cents; revenue counts only status='paid'. Write DATA_CONTEXT.md here (grain, keys, joins, metric definitions, gotchas).
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T23:48:53+08:00",
+ "ended": "2026-12-19T23:49:34+08:00",
+ "seconds": 40.4,
+ "exit": 0,
+ "session_id": "local-5e735f0c2dbaf502b2477c86ed02ad6bdb7b5584a0933919685188fb01fbecec",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1235 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "weekly-review-planning",
+ "harness": "hermes"
+}

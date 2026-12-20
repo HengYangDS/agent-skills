@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/agent-swarm/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+I need to split this work so several agents can do it in parallel without stepping on each other: (a) add CSV export to shop/orders.py, (b) rewrite README.md for new users, (c) fix the discount rounding bug in order_total, (d) rename the module shop/orders.py to shop/sales.py. For each task state inputs, outputs, limits, stop condition and the merge boundary; also say which tasks are NOT independent and must run in order. Write the split to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T19:26:38+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(grilling)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4987 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a9bcd511255c602fa.output",
+ "package": "grilling",
+ "harness": "claude_code",
+ "rejudged": "2026-12-19T19:27:47+08:00"
+}

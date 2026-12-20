@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:45:52+08:00",
+ "ended": "2026-12-19T23:50:44+08:00",
+ "seconds": 291.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/migrate-to-codex/SKILL.md; /bin/ls -la; git rev-parse --show-toplevel; rtk git --no-optional-lock",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/migrate-to-codex/SKILL.md; /bin/ls -la; git rev-parse --show-toplevel; rtk git --no-optional-lock",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/migrate-to-codex/references/differences.md; /bin/ls -la /Users/yheng/.codex/skills/migrate-to-cod"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "AGENTS.md: ok (275 bytes)",
+  "out.md: ok (433 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "migrate-to-codex",
+ "harness": "codex"
+}

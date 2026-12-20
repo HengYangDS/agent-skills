@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-20T14:26:59+08:00",
+ "ended": "2026-12-20T14:33:20+08:00",
+ "seconds": 380.7,
+ "exit": 0,
+ "session_id": "local-617dee949143c8662b57fe427307dd7fc5d1b4ffdcc1d0f1cc6bac68d70337fc",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: {\"success\": true, \"name\": \"creative-ideation\", \"description\": \"Generate ideas via named methods from creative practice.\", \"ta",
+  "tool/skill_view: {\"success\": true, \"name\": \"creative-ideation\", \"file\": \"references/anti-slop.md\", \"content\": \"# Anti-Slop Rules\\n\\nApply to e",
+  "tool/skill_view: {\"success\": true, \"name\": \"creative-ideation\", \"file\": \"references/methods/jobs-to-be-done.md\", \"content\": \"# Jobs to Be Done"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (14646 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "creative-ideation",
+ "harness": "hermes"
+}

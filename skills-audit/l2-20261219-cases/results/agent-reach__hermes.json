@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:05:54+08:00",
+ "ended": "2026-12-19T23:07:06+08:00",
+ "seconds": 71.6,
+ "exit": 0,
+ "session_id": "local-387559e81828f2ea1fbfb3d93f6cee40e93ff8eb93c2a5ce1a332ac95362ccd9",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/agent-reach\", \"linked_files\": {\"references\": [\"references/capabilities.md\", \"references/sess"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1280 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "agent-reach",
+ "harness": "hermes"
+}

@@ -1,0 +1,270 @@
+skill	files	matched_any	matched_in_HEAD	best_repo
+accessibility-audit	2	0	0	
+agent-handoff-packet	4	0	0	
+agent-reach	6	0	0	
+agent-swarm	1	0	0	
+agent-workstation-status	1	0	0	
+ai-sdk	3	1	1	https://github.com/nousresearch/hermes-agent.git
+analysis-memo-writer	4	0	0	
+animate	2	0	0	
+animate-expo	2	0	0	
+animation-vocabulary	1	0	0	
+answer-me-with-html	7	0	0	
+api-and-interface-design	1	1	1	https://github.com/addyosmani/agent-skills.git
+api-contract-tester	9	0	0	
+api-stitcher	4	0	0	
+apple-design	1	0	0	
+apple-notes	1	1	1	https://github.com/nousresearch/hermes-agent.git
+apple-reminders	1	1	1	https://github.com/nousresearch/hermes-agent.git
+archify	671	5	5	https://github.com/nousresearch/hermes-agent.git
+archify-pr	4	1	1	https://github.com/nousresearch/hermes-agent.git
+archify-review	1	0	0	
+architecture-diagram	4	3	2	https://github.com/nousresearch/hermes-agent.git
+arxiv	2	2	2	https://github.com/nousresearch/hermes-agent.git
+ascii-art	1	1	1	https://github.com/nousresearch/hermes-agent.git
+ascii-video	10	10	10	https://github.com/nousresearch/hermes-agent.git
+ask-sonner	2	0	0	
+audiocraft-audio-generation	4	2	0	https://github.com/nousresearch/hermes-agent.git
+automation-governance	3	0	0	
+axolotl	6	2	1	https://github.com/nousresearch/hermes-agent.git
+baoyu-infographic	52	44	43	https://github.com/nousresearch/hermes-agent.git
+birdview	220	0	0	
+blocked-page-recovery	2	2	2	https://github.com/nousresearch/hermes-agent.git
+blogwatcher	1	1	1	https://github.com/nousresearch/hermes-agent.git
+box	11	11	11	https://github.com/nousresearch/hermes-agent.git
+browser-testing-with-devtools	1	1	1	https://github.com/addyosmani/agent-skills.git
+canvas-design	83	1	1	https://github.com/nousresearch/hermes-agent.git
+capability-admission	10	0	0	
+changelog-miner	3	0	0	
+ci-cd-and-automation	2	1	1	https://github.com/addyosmani/agent-skills.git
+ci-fixer	3	1	1	https://github.com/warpdotdev/common-skills.git
+claude-code	2	2	1	https://github.com/nousresearch/hermes-agent.git
+claude-design	1	1	1	https://github.com/nousresearch/hermes-agent.git
+cli-anything	26	0	0	
+cli-creator	4	1	4	https://github.com/openai/skills.git
+cli-hub-meta-skill	3	0	0	
+clip	3	1	0	https://github.com/nousresearch/hermes-agent.git
+code-review	2	0	0	
+code-review-and-quality	4	4	4	https://github.com/addyosmani/agent-skills.git
+code-simplification	1	1	1	https://github.com/addyosmani/agent-skills.git
+codebase-design	4	4	4	https://github.com/mattpocock/skills.git
+codebase-inspection	1	1	1	https://github.com/nousresearch/hermes-agent.git
+codex	1	1	1	https://github.com/nousresearch/hermes-agent.git
+codex-thread-messaging	4	0	0	
+comfyui	34	34	32	https://github.com/nousresearch/hermes-agent.git
+competitor-news-monitor	1	1	1	https://github.com/nousresearch/hermes-agent.git
+computer-use	1	1	1	https://github.com/nousresearch/hermes-agent.git
+config-doctor	13	0	0	
+constraint-driven-development	4	1	3	https://github.com/addyosmani/agent-skills.git
+context-engineering	2	2	2	https://github.com/addyosmani/agent-skills.git
+context-pack	9	0	0	
+convergence-engine	2	0	0	
+cua-driver	12	0	0	
+data-cleaner	3	0	0	
+data-department-work	2	0	0	
+data-lineage	12	0	0	
+debugging-and-error-recovery	2	2	2	https://github.com/addyosmani/agent-skills.git
+decision-log	5	0	0	
+define-goal	3	1	3	https://github.com/openai/skills.git
+dependency-guard	10	0	0	
+deprecation-and-migration	1	1	1	https://github.com/addyosmani/agent-skills.git
+design-md	2	2	2	https://github.com/nousresearch/hermes-agent.git
+design-sync	7	0	0	
+diagram-design	328	0	0	
+docs-whisperer	4	0	0	
+document-to-action-items	1	1	1	https://github.com/nousresearch/hermes-agent.git
+documentation-and-adrs	2	1	1	https://github.com/addyosmani/agent-skills.git
+docx	30	30	29	https://github.com/nousresearch/hermes-agent.git
+dogfood	3	3	3	https://github.com/nousresearch/hermes-agent.git
+domain-modeling	4	4	4	https://github.com/mattpocock/skills.git
+doubt-driven-development	2	2	2	https://github.com/addyosmani/agent-skills.git
+dspy	5	3	1	https://github.com/nousresearch/hermes-agent.git
+email-inbox-triage	2	2	0	https://github.com/nousresearch/hermes-agent.git
+emil-design-eng	1	0	0	
+evaluating-llms-harness	7	6	5	https://github.com/nousresearch/hermes-agent.git
+evidence-auditor	3	0	0	
+excalidraw	5	5	5	https://github.com/nousresearch/hermes-agent.git
+find-animation-opportunities	1	0	0	
+find-skills	2	0	0	
+findmy	1	1	1	https://github.com/nousresearch/hermes-agent.git
+fine-tuning-with-trl	6	4	0	https://github.com/nousresearch/hermes-agent.git
+fireworks-tech-graph	122	0	0	
+framework-designer	34	0	0	
+frontend-ui-engineering	3	2	2	https://github.com/addyosmani/agent-skills.git
+gguf-quantization	4	2	2	https://github.com/nousresearch/hermes-agent.git
+gh-address-comments	7	1	6	https://github.com/openai/skills.git
+gif-search	1	1	1	https://github.com/nousresearch/hermes-agent.git
+git-workflow-and-versioning	2	2	2	https://github.com/addyosmani/agent-skills.git
+github	17	17	17	https://github.com/nousresearch/hermes-agent.git
+godmode	12	10	9	https://github.com/nousresearch/hermes-agent.git
+google-workspace	9	9	5	https://github.com/nousresearch/hermes-agent.git
+gpt-image-2-style-library	6	6	6	https://github.com/freestylefly/awesome-gpt-image-2.git
+grill-me	5	1	2	https://github.com/mattpocock/skills.git
+grounded-citations	5	5	5	https://github.com/nousresearch/hermes-agent.git
+grpo-rl-training	5	2	0	https://github.com/nousresearch/hermes-agent.git
+guidance	5	3	0	https://github.com/nousresearch/hermes-agent.git
+hallmark	187	0	0	
+heartmula	1	1	1	https://github.com/nousresearch/hermes-agent.git
+hermes-agent	24	24	10	https://github.com/nousresearch/hermes-agent.git
+hermes-agent-skill-authoring	2	2	0	https://github.com/nousresearch/hermes-agent.git
+himalaya	3	3	3	https://github.com/nousresearch/hermes-agent.git
+hindsight-coding-agent	2	0	0	
+hindsight-coding-agent-setup	2	0	0	
+huggingface-hub	2	0	0	
+humanizer	15	1	1	https://github.com/nousresearch/hermes-agent.git
+humanizer-zh	9	0	0	
+i-have-adhd	3	0	0	
+idea-refine	5	5	5	https://github.com/addyosmani/agent-skills.git
+ideation	29	29	28	https://github.com/nousresearch/hermes-agent.git
+imessage	1	1	1	https://github.com/nousresearch/hermes-agent.git
+improve-animations	3	0	0	
+improve-codebase-architecture	3	3	3	https://github.com/mattpocock/skills.git
+improve-skill	4	1	2	https://github.com/openai/plugins.git
+incident-runbook	4	0	0	
+incremental-implementation	2	2	2	https://github.com/addyosmani/agent-skills.git
+inspecting-hermes-desktop-dom	2	2	1	https://github.com/nousresearch/hermes-agent.git
+internal-comms	6	0	0	
+interview-me	2	2	2	https://github.com/addyosmani/agent-skills.git
+issue-gardener	4	0	0	
+jupyter-notebook	12	1	12	https://github.com/openai/skills.git
+knowledge-base	1	0	0	
+knowledge-distillation-writer	4	0	0	
+llama-cpp	9	8	7	https://github.com/nousresearch/hermes-agent.git
+llm-wiki	2	2	0	https://github.com/nousresearch/hermes-agent.git
+local-provenance-index	5	0	0	
+manage-skills	1	0	0	
+managing-youtrack	5	0	0	
+manim-video	17	17	17	https://github.com/nousresearch/hermes-agent.git
+manual-csv-lane	4	0	0	
+maps	2	2	2	https://github.com/nousresearch/hermes-agent.git
+market-data-contract-test	4	0	0	
+marketplace-inventory-router	6	0	0	
+mcp-builder	11	0	0	
+mcporter	1	1	1	https://github.com/nousresearch/hermes-agent.git
+meeting-action-items	2	2	0	https://github.com/nousresearch/hermes-agent.git
+meeting-doc-writer	9	1	1	https://github.com/nousresearch/hermes-agent.git
+memory-curator	20	0	0	
+merge-reconciler	2	2	1	https://github.com/nousresearch/hermes-agent.git
+mermaid-design-review	1	0	0	
+migrate-to-codex	20	19	19	https://github.com/openai/skills.git
+migration-buddy	23	0	0	
+minecraft-modpack-server	1	1	1	https://github.com/nousresearch/hermes-agent.git
+mobile-native	1	0	0	
+modal-serverless-gpu	4	2	2	https://github.com/nousresearch/hermes-agent.git
+nano-pdf	2	2	0	https://github.com/nousresearch/hermes-agent.git
+nightly-runner	4	1	2	https://github.com/addyosmani/agent-skills.git
+node-inspect-debugger	2	2	1	https://github.com/nousresearch/hermes-agent.git
+notion-knowledge-capture	18	0	0	
+notion-meeting-intelligence	19	0	0	
+notion-research-documentation	23	0	0	
+notion-spec-to-implementation	19	0	0	
+obliteratus	6	6	6	https://github.com/nousresearch/hermes-agent.git
+observability-and-instrumentation	2	2	2	https://github.com/addyosmani/agent-skills.git
+observability-integrator	2	0	0	
+obsidian	1	1	1	https://github.com/nousresearch/hermes-agent.git
+obsidian-cli	1	0	0	
+obsidian-markdown	4	0	0	
+ocr-and-documents	21	21	21	https://github.com/HengYangDS/personal-agent-skills.git
+omh-agent-ops-review	4	0	0	
+omh-buzz	5	0	0	
+omh-cancel	3	0	0	
+omh-doctor	3	0	0	
+omh-executor-runtime-readiness	3	0	0	
+omh-gateway-intent-card	3	0	0	
+omh-ops-observability-card	3	0	0	
+omh-plan	5	0	0	
+omh-routing	14	0	0	
+omh-skill	3	0	0	
+onboarding-map	6	0	0	
+open-code-review	2	1	1	https://github.com/alibaba/open-code-review.git
+open-code-review-delegate	1	0	0	
+opencode	1	1	1	https://github.com/nousresearch/hermes-agent.git
+openhue	1	1	1	https://github.com/nousresearch/hermes-agent.git
+openmontage	1	0	0	
+outlines	5	3	0	https://github.com/nousresearch/hermes-agent.git
+owner-intent	1	0	0	
+p5js	18	18	11	https://github.com/nousresearch/hermes-agent.git
+pdf	4	1	4	https://github.com/openai/skills.git
+peft-fine-tuning	4	2	2	https://github.com/nousresearch/hermes-agent.git
+performance-optimization	3	3	3	https://github.com/addyosmani/agent-skills.git
+petdex	2	2	0	https://github.com/nousresearch/hermes-agent.git
+pick-ui-library	3	0	0	
+plan	3	2	0	https://github.com/nousresearch/hermes-agent.git
+planning-and-task-breakdown	2	2	2	https://github.com/addyosmani/agent-skills.git
+planning-with-files	28	0	0	
+playwright	9	0	0	
+pokemon-player	1	1	1	https://github.com/nousresearch/hermes-agent.git
+polymarket	3	3	3	https://github.com/nousresearch/hermes-agent.git
+ponytail-review	4	0	0	
+popular-web-designs	57	56	55	https://github.com/nousresearch/hermes-agent.git
+pptx-generator	7	0	0	
+pr-narrator	6	4	4	https://github.com/warpdotdev/common-skills.git
+pretext	4	4	4	https://github.com/nousresearch/hermes-agent.git
+product-price-monitor	1	1	1	https://github.com/nousresearch/hermes-agent.git
+productivity-first-resource-governance	1	0	0	
+prompt-harness	5	0	0	
+prompt-red-team	25	0	0	
+prototype	4	0	0	
+public-market-data-ingestion	18	0	0	
+python-debugpy	2	2	0	https://github.com/nousresearch/hermes-agent.git
+pytorch-fsdp	6	5	4	https://github.com/nousresearch/hermes-agent.git
+quant-data-lineage	16	0	0	
+quant-experiment-admission	11	0	0	
+quant-research-writer	13	0	0	
+reddit-reading	3	3	1	https://github.com/nousresearch/hermes-agent.git
+refactor-lens	6	2	2	https://github.com/addyosmani/agent-skills.git
+release-notes	3	1	1	https://github.com/phuryn/pm-skills.git
+remotion-best-practices	135	0	0	
+repo-cartographer	16	0	0	
+research-paper-writing	59	57	56	https://github.com/nousresearch/hermes-agent.git
+research-synthesis-writer	8	1	1	https://github.com/nousresearch/hermes-agent.git
+reverse-engineer-anything	9	0	0	
+review-animations	5	0	0	
+review-router	14	2	2	https://github.com/nousresearch/hermes-agent.git
+risk-aging-review	1	0	0	
+risk-register	2	0	0	
+router-benchmark-curator	14	0	0	
+rss-feeds	3	3	1	https://github.com/nousresearch/hermes-agent.git
+screenshot	11	1	11	https://github.com/openai/skills.git
+screenshot-qa	9	0	0	
+sdlc-review	1	1	1	https://github.com/nousresearch/hermes-agent.git
+security-and-hardening	4	2	3	https://github.com/addyosmani/agent-skills.git
+security-best-practices	13	1	13	https://github.com/openai/skills.git
+security-ownership-map	8	1	8	https://github.com/openai/skills.git
+security-threat-model	6	0	0	
+segment-anything-model	4	2	2	https://github.com/nousresearch/hermes-agent.git
+serving-llms-vllm	7	6	5	https://github.com/nousresearch/hermes-agent.git
+session-librarian	2	2	0	https://github.com/nousresearch/hermes-agent.git
+shared-resources	22	6	6	https://github.com/addyosmani/agent-skills.git
+ship-checklist	4	0	0	
+shipping-and-launch	5	5	5	https://github.com/addyosmani/agent-skills.git
+show-me	3	0	0	
+simplify-code	1	1	1	https://github.com/nousresearch/hermes-agent.git
+sketch	3	2	1	https://github.com/nousresearch/hermes-agent.git
+skill-stack-doctor	2	0	0	
+songsee	1	1	1	https://github.com/nousresearch/hermes-agent.git
+songwriting-and-ai-music	1	1	1	https://github.com/nousresearch/hermes-agent.git
+source-driven-development	1	1	1	https://github.com/addyosmani/agent-skills.git
+source-grounded-research	4	0	0	
+spec-aligner	3	1	1	https://github.com/warpdotdev/common-skills.git
+spec-driven-development	2	1	1	https://github.com/addyosmani/agent-skills.git
+spike	3	2	1	https://github.com/nousresearch/hermes-agent.git
+stable-diffusion-image-generation	4	2	0	https://github.com/nousresearch/hermes-agent.git
+teams-meeting-pipeline	1	1	1	https://github.com/nousresearch/hermes-agent.git
+technical-writing-architect	7	0	0	
+terminal-sense	1	0	0	
+test-driven-development	2	2	2	https://github.com/addyosmani/agent-skills.git
+test-pilot	4	1	1	https://github.com/phuryn/pm-skills.git
+theme-factory	13	0	0	
+ui-ux-pro-max	71	42	42	https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+unsloth	6	2	1	https://github.com/nousresearch/hermes-agent.git
+using-agent-skills	2	2	2	https://github.com/addyosmani/agent-skills.git
+weekly-local-ops-sweep	4	3	0	https://github.com/nousresearch/hermes-agent.git
+weekly-review-planning	2	2	0	https://github.com/nousresearch/hermes-agent.git
+whisper	3	1	0	https://github.com/nousresearch/hermes-agent.git
+worktree-guardian	4	0	0	
+write-swift	1	0	0	
+writing-clearly-and-concisely	2	0	0	
+xurl	4	2	1	https://github.com/nousresearch/hermes-agent.git
+youtube-content	4	4	2	https://github.com/nousresearch/hermes-agent.git
+yuanbao	2	2	0	https://github.com/nousresearch/hermes-agent.git

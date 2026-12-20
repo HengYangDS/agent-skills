@@ -1,0 +1,29 @@
+filters:
+  and:
+    - file.hasTag("task")
+    - 'file.ext == "md"'
+
+formulas:
+  days_until_due: 'if(due, (date(due) - today()).days, "")'
+
+properties:
+  note.due:
+    displayName: Due
+  note.status:
+    displayName: Status
+  formula.days_until_due:
+    displayName: Days Until Due
+
+views:
+  - type: table
+    name: Tasks
+    order:
+      - file.name
+      - status
+      - due
+      - formula.days_until_due
+    sort:
+      - property: due
+        direction: ASC
+      - property: file.name
+        direction: ASC

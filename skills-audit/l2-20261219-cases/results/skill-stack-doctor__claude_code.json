@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:17:52+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(skill-stack-doctor)",
+  "Bash: {\"command\": \"ls -la /tmp/l2-20261219/runs/skill-stack-doctor/claude_code/work 2>&1; echo ---; which manage-skills skills-manager-cli skills-manager 2>&1; echo -",
+  "Bash: {\"command\": \"ls -la /tmp/l2-20261219/runs/skill-stack-doctor/claude_code/work 2>&1; echo ---; which manage-skills skills-manager-cli skills-manager 2>&1; echo -"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3966 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a7093e62f2aa48cfe.output",
+ "package": "skill-stack-doctor",
+ "harness": "claude_code"
+}

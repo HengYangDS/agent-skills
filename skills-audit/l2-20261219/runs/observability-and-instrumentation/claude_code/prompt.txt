@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/observability-and-instrumentation/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Add structured logging, metrics and a trace span to this checkout handler so we can debug slow checkout requests in production. Write the instrumented handler.py and a short note on the signals you emit to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

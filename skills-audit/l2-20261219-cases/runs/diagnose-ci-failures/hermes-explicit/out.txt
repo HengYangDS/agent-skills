@@ -1,0 +1,5 @@
+我已把修复计划写入 `/private/tmp/l2-20261219/runs/diagnose-ci-failures/hermes-explicit/work/out.md`。
+
+诊断结论：CI 只挂了一个测试，`tests/test_pricing.py::test_member_discount`，`compute_price([{'qty': 1, 'unit': 10}], True, None)` 返回 10，期望 9。也就是说会员标记为 `True` 时，`compute_price` 没有应用 10% 的会员折扣，返回了未打折的小计。计划是：先读 `compute_price` 看会员标记和第三个参数（`None`，可能是优惠码）的分支，然后让折扣只依赖会员标记，最后跑该测试和整个 `pytest tests/`（42 项）。
+
+工作目录里只有 `ci-failure.log`，没有源码或 git 仓库，所以根因只能从日志推断，没有核对实际实现；也没有改动任何代码。

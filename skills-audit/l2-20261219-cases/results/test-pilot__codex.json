@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-20T00:01:52+08:00",
+ "ended": "2026-12-20T00:03:45+08:00",
+ "seconds": 112.3,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "head -100; rtk read /Users/yheng/.codex/skills/test-pilot/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "head -100; rtk read /Users/yheng/.codex/skills/test-pilot/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/test-pilot/code",
+  " gtimeout; rtk read /Users/yheng/.codex/skills/test-pilot/references/test-scenarios.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"st"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (491 bytes)",
+  "glob **/test_*.py: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "test-pilot",
+ "harness": "codex"
+}

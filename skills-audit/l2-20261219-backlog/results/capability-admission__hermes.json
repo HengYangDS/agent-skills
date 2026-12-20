@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-19T19:22:45+08:00",
+ "ended": "2026-12-19T19:23:51+08:00",
+ "seconds": 65.3,
+ "exit": 0,
+ "session_id": "local-bf18c25225b73d173306cb9563ffa9bbe0d3eab4054f3867c7b44a930dd08556",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/capability-admission\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "tool/skill_view: {\"success\": true, \"name\": \"capability-admission\", \"file\": \"references/capability-admission/references/evaluation-contract.md\", \"",
+  "tool/skill_view: {\"success\": true, \"name\": \"capability-admission\", \"file\": \"references/capability-admission/capability-admission.md\", \"content\": "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5593 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "capability-admission",
+ "harness": "hermes",
+ "rejudged": "2026-12-19T20:25:10+08:00"
+}

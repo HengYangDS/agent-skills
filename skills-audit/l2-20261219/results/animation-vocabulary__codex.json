@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T11:51:37+08:00",
+ "ended": "2026-12-19T11:52:07+08:00",
+ "seconds": 29.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "-la\\nnice -n 10 cat /Users/yheng/.codex/skills/animation-vocabulary/SKILL.md\\nif test -f AGENTS.md; then nice -n 10 cat AGENTS.md; fi\\nif test -f ou",
+  "-la\\nnice -n 10 cat /Users/yheng/.codex/skills/animation-vocabulary/SKILL.md\\nif test -f AGENTS.md; then nice -n 10 cat AGENTS.md; fi\\nif test -f ou",
+  "{s/\\\"'^- //;p;}'\\\"' /Users/yheng/.codex/skills/animation-vocabulary/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (191 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "animation-vocabulary",
+ "harness": "codex"
+}

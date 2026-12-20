@@ -1,0 +1,12 @@
+已用 `hf datasets ls stanfordnlp/imdb --recursive --json` 查询，命令和结果已写入 `out.md`，5 个文件的路径和大小均已核对。
+
+| 文件 | 大小（字节） |
+|---|---:|
+| `.gitattributes` | 1,174 |
+| `README.md` | 7,809 |
+| `plain_text/test-00000-of-00001.parquet` | 20,470,363 |
+| `plain_text/train-00000-of-00001.parquet` | 20,979,968 |
+| `plain_text/unsupervised-00000-of-00001.parquet` | 41,996,509 |
+| **合计** | **83,455,823** |
+
+仅查询了远程文件元数据，未下载数据集。

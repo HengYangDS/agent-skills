@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:27:31+08:00",
+ "ended": "2026-12-19T20:30:51+08:00",
+ "seconds": 200.2,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/refactor-plan/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/refactor-plan/SKILL.md'\", \"aggregated_output\": \"nice: setpriority: Operation not permitted\\n--"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "refactor-plan.md: ok (6033 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "refactor-plan",
+ "harness": "codex"
+}

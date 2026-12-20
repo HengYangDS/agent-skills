@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:12:04+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(security-best-practices)",
+  "Bash: {\"command\": \"/bin/ls /Users/yheng/.claude/skills/security-best-practices/references/\", \"description\": \"List the skill's reference files\"}",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/security-best-practices/references/javascript-express-web-server-security.md\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (10728 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/ac6bfb911eaf60130.output",
+ "package": "security-best-practices",
+ "harness": "claude_code"
+}

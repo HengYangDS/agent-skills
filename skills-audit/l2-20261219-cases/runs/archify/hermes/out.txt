@@ -1,0 +1,5 @@
+[支付架构图](/private/tmp/l2-20261219/runs/archify/hermes/work/payment-architecture.html) 已生成：Web App → API Service（HTTPS/JSON），API 读写 PostgreSQL，并以虚线异步发布支付任务到 Payment Queue，由 Payment Worker 消费。自动校验与浏览器检查均通过，未做人工目视审查。
+
+Archify 有新版 3.3.5 → 3.4.0，需要的话说一声我再更新。本轮没有需要长期保存的新事实。
+
+跳过：没有加部署边界和鉴权组件，因为需求里没提；没有做视觉截图复查。风险：队列与 worker 的消费关系是我按常见结构补的，若实际 worker 直接拉取而非经队列，需改箭头。

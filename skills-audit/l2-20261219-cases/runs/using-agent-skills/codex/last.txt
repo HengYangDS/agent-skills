@@ -1,0 +1,6 @@
+已按技能地图核对，推荐写在 `out.md:1`。
+
+- **第一步 `idea-refine`**：梳理粗略构想，确定首版方向和范围。
+- **第二步 `spec-driven-development`**：把选定方向写成规格，明确可验证的验收条件。
+
+另在文中说明了何时用 `constraint-driven-development` 确定质量标准。本次只写推荐，不展开规格或实现。

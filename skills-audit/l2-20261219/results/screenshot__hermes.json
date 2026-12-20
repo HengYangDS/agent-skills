@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T12:26:26+08:00",
+ "ended": "2026-12-19T12:27:59+08:00",
+ "seconds": 93.1,
+ "exit": 0,
+ "session_id": "local-3bd4c76adaf3a3aa9c07230541c2f2437fa016939b038143c0d3ea69b52ffbdb",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": false,
+ "accept_details": [
+  "shot.png: missing"
+ ],
+ "verdict": "failed",
+ "package": "screenshot",
+ "harness": "hermes"
+}

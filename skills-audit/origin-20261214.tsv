@@ -1,0 +1,269 @@
+name	source_type	source_ref	subpath	bucket	dir	in_repo	lineage	publisher
+ai-sdk	git	https://github.com/vercel/ai.git	skills/use-ai-sdk	A publisher repo	ai-sdk	-	lin	gh:vercel/ai.git
+animate	git	https://github.com/emilkowalski/skills.git	skills/animate	A publisher repo	animate	-	lin	gh:emilkowalski/skills.git
+animate-expo	git	https://github.com/emilkowalski/skills.git	skills/animate-expo	A publisher repo	animate-expo	-	lin	gh:emilkowalski/skills
+animation-vocabulary	git	https://github.com/emilkowalski/skills.git	skills/animation-vocabulary	A publisher repo	animation-vocabulary	-	lin	gh:emilkowalski/skills
+api-and-interface-design	git	https://github.com/addyosmani/agent-skills.git	skills/api-and-interface-design	A publisher repo	api-and-interface-design	in_repo	lin	gh:addyosmani/agent-skills
+apple-design	git	https://github.com/emilkowalski/skills.git	skills/apple-design	A publisher repo	apple-design	-	lin	gh:emilkowalski/skills
+apple-notes	git	https://github.com/NousResearch/hermes-agent.git	skills/apple/apple-notes	A publisher repo	apple-notes	in_repo	lin	gh:NousResearch/hermes-agent.git
+apple-reminders	git	https://github.com/NousResearch/hermes-agent.git	skills/apple/apple-reminders	A publisher repo	apple-reminders	in_repo	lin	gh:NousResearch/hermes-agent.git
+arxiv	git	https://github.com/NousResearch/hermes-agent.git	skills/research/arxiv	A publisher repo	arxiv	in_repo	lin	gh:NousResearch/hermes-agent.git
+ascii-art	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/creative/ascii-art	A publisher repo	ascii-art	in_repo	lin	gh:NousResearch/hermes-agent.git
+ascii-video	git	https://github.com/NousResearch/hermes-agent.git	skills/creative/ascii-video	A publisher repo	ascii-video	in_repo	lin	gh:NousResearch/hermes-agent.git
+ask-sonner	git	https://github.com/emilkowalski/skills.git	skills/ask-sonner	A publisher repo	ask-sonner	-	lin	gh:emilkowalski/skills
+audiocraft-audio-generation	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	18-multimodal/audiocraft	A publisher repo	audiocraft-audio-generation	-	lin	gh:Orchestra-Research/AI-Research-SKILLs.git
+axolotl	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	03-fine-tuning/axolotl	A publisher repo	axolotl	-	lin	gh:Orchestra-Research/AI-Research-SKILLs.git
+baoyu-infographic	git	https://github.com/JimLiu/baoyu-skills.git	skills/baoyu-infographic	A publisher repo	baoyu-infographic	-	lin	gh:JimLiu/baoyu-skills
+blocked-page-recovery	git	https://github.com/NousResearch/hermes-agent.git	skills/web/blocked-page-recovery	A publisher repo	blocked-page-recovery	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+blogwatcher	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/research/blogwatcher	A publisher repo	blogwatcher	in_repo	lin	gh:NousResearch/hermes-agent
+box	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/productivity/box	A publisher repo	box	in_repo	lin	gh:NousResearch/hermes-agent.git
+browser-testing-with-devtools	git	https://github.com/addyosmani/agent-skills.git	skills/browser-testing-with-devtools	A publisher repo	browser-testing-with-devtools	in_repo	lin	gh:addyosmani/agent-skills
+claude-design	git	https://github.com/NousResearch/hermes-agent.git	skills/creative/claude-design	A publisher repo	claude-design	in_repo	lin	gh:NousResearch/hermes-agent.git
+cli-creator	git	https://github.com/openai/skills.git	skills/.curated/cli-creator	A publisher repo	cli-creator	-	lin	gh:openai/skills
+clip	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	18-multimodal/clip	A publisher repo	clip	-	lin	gh:HengYangDS/personal-agent-skills.git
+code-review	git	https://github.com/getsentry/skills.git	skills/code-review	A publisher repo	code-review	-	lin	gh:getsentry/skills.git
+code-review-and-quality	git	https://github.com/addyosmani/agent-skills.git	skills/code-review-and-quality	A publisher repo	code-review-and-quality	in_repo	lin	gh:addyosmani/agent-skills
+code-simplification	git	https://github.com/addyosmani/agent-skills.git	skills/code-simplification	A publisher repo	code-simplification	in_repo	lin	gh:addyosmani/agent-skills
+codebase-design	git	https://github.com/mattpocock/skills.git	skills/engineering/codebase-design	A publisher repo	codebase-design	in_repo	lin	gh:mattpocock/skills
+codebase-inspection	git	https://github.com/NousResearch/hermes-agent.git	skills/software-development/codebase-inspection	A publisher repo	codebase-inspection	in_repo	lin	gh:NousResearch/hermes-agent.git
+codex	git	https://github.com/NousResearch/hermes-agent.git	skills/autonomous-ai-agents/codex	A publisher repo	codex	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+competitor-news-monitor	git	https://github.com/NousResearch/hermes-agent.git	skills/research/competitor-news-monitor	A publisher repo	competitor-news-monitor	in_repo	lin	gh:NousResearch/hermes-agent.git
+computer-use	git	https://github.com/NousResearch/hermes-agent.git	skills/autonomous-ai-agents/computer-use	A publisher repo	computer-use	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+context-engineering	git	https://github.com/addyosmani/agent-skills.git	skills/context-engineering	A publisher repo	context-engineering	in_repo	lin	gh:addyosmani/agent-skills
+debugging-and-error-recovery	git	https://github.com/addyosmani/agent-skills.git	skills/debugging-and-error-recovery	A publisher repo	debugging-and-error-recovery	in_repo	lin	gh:addyosmani/agent-skills
+define-goal	git	https://github.com/openai/skills.git	skills/.curated/define-goal	A publisher repo	define-goal	-	lin	gh:openai/skills
+deprecation-and-migration	git	https://github.com/addyosmani/agent-skills.git	skills/deprecation-and-migration	A publisher repo	deprecation-and-migration	in_repo	lin	gh:addyosmani/agent-skills
+design-md	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/creative/design-md	A publisher repo	design-md	in_repo	lin	gh:NousResearch/hermes-agent.git
+document-to-action-items	git	https://github.com/NousResearch/hermes-agent.git	skills/productivity/document-to-action-items	A publisher repo	document-to-action-items	in_repo	lin	gh:NousResearch/hermes-agent.git
+dogfood	git	https://github.com/NousResearch/hermes-agent.git	skills/software-development/dogfood	A publisher repo	dogfood	in_repo	lin	gh:NousResearch/hermes-agent.git
+domain-modeling	git	https://github.com/mattpocock/skills.git	skills/engineering/domain-modeling	A publisher repo	domain-modeling	in_repo	lin	gh:mattpocock/skills
+doubt-driven-development	git	https://github.com/addyosmani/agent-skills.git	skills/doubt-driven-development	A publisher repo	doubt-driven-development	in_repo	lin	gh:addyosmani/agent-skills
+dspy	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	16-prompt-engineering/dspy	A publisher repo	dspy	-	lin	gh:Orchestra-Research/AI-Research-SKILLs.git
+emil-design-eng	git	https://github.com/emilkowalski/skills.git	skills/emil-design-eng	A publisher repo	emil-design-eng	-	lin	gh:emilkowalski/skills.git
+excalidraw	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/creative/excalidraw	A publisher repo	excalidraw	in_repo	lin	gh:NousResearch/hermes-agent.git
+find-animation-opportunities	git	https://github.com/emilkowalski/skills.git	skills/find-animation-opportunities	A publisher repo	find-animation-opportunities	-	lin	gh:emilkowalski/skills
+find-skills	git	https://github.com/vercel-labs/skills.git	skills/find-skills	A publisher repo	find-skills	-	lin	gh:vercel-labs/skills
+findmy	git	https://github.com/NousResearch/hermes-agent.git	skills/apple/findmy	A publisher repo	findmy	in_repo	lin	gh:NousResearch/hermes-agent
+fine-tuning-with-trl	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	06-post-training/trl-fine-tuning	A publisher repo	fine-tuning-with-trl	-	lin	gh:HengYangDS/personal-agent-skills.git
+gguf-quantization	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	10-optimization/gguf	A publisher repo	gguf-quantization	-	lin	gh:HengYangDS/personal-agent-skills.git
+gh-address-comments	git	https://github.com/openai/skills.git	skills/.curated/gh-address-comments	A publisher repo	gh-address-comments	-	lin	gh:openai/skills.git
+gif-search	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/media/gif-search	A publisher repo	gif-search	in_repo	lin	gh:NousResearch/hermes-agent.git
+git-workflow-and-versioning	git	https://github.com/addyosmani/agent-skills.git	skills/git-workflow-and-versioning	A publisher repo	git-workflow-and-versioning	in_repo	lin	gh:addyosmani/agent-skills
+github	git	https://github.com/NousResearch/hermes-agent.git	skills/software-development/github	A publisher repo	github	in_repo	lin	gh:NousResearch/hermes-agent.git
+gpt-image-2-style-library	git	https://github.com/freestylefly/awesome-gpt-image-2.git	agents/skills/gpt-image-2-style-library	A publisher repo	gpt-image-2-style-library	in_repo	lin	gh:freestylefly/awesome-gpt-image-2
+grounded-citations	git	https://github.com/NousResearch/hermes-agent.git	skills/research/grounded-citations	A publisher repo	grounded-citations	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+grpo-rl-training	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	06-post-training/grpo-rl-training	A publisher repo	grpo-rl-training	-	lin	gh:HengYangDS/personal-agent-skills.git
+guidance	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	16-prompt-engineering/guidance	A publisher repo	guidance	-	lin	gh:Orchestra-Research/AI-Research-SKILLs.git
+hallmark	git	https://github.com/Nutlope/hallmark	skills/hallmark	A publisher repo	hallmark	-	lin	gh:Nutlope/hallmark
+heartmula	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/creative/heartmula	A publisher repo	heartmula	in_repo	lin	gh:NousResearch/hermes-agent
+himalaya	git	https://github.com/NousResearch/hermes-agent.git	skills/email/himalaya	A publisher repo	himalaya	in_repo	lin	gh:NousResearch/hermes-agent.git
+humanizer	git	https://github.com/blader/humanizer.git		A publisher repo	humanizer	-	lin	gh:blader/humanizer.git
+humanizer-zh	git	https://github.com/op7418/Humanizer-zh.git		A publisher repo	humanizer-zh	-	lin	gh:op7418/Humanizer-zh.git
+idea-refine	git	https://github.com/addyosmani/agent-skills.git	skills/idea-refine	A publisher repo	idea-refine	in_repo	lin	gh:addyosmani/agent-skills
+imessage	git	https://github.com/NousResearch/hermes-agent.git	skills/apple/imessage	A publisher repo	imessage	in_repo	lin	gh:NousResearch/hermes-agent.git
+improve-animations	git	https://github.com/emilkowalski/skills.git	skills/improve-animations	A publisher repo	improve-animations	-	lin	gh:emilkowalski/skills.git
+improve-codebase-architecture	git	https://github.com/mattpocock/skills.git	skills/engineering/improve-codebase-architecture	A publisher repo	improve-codebase-architecture	in_repo	lin	gh:mattpocock/skills
+incremental-implementation	git	https://github.com/addyosmani/agent-skills.git	skills/incremental-implementation	A publisher repo	incremental-implementation	in_repo	lin	gh:addyosmani/agent-skills
+internal-comms	git	https://github.com/anthropics/skills.git	skills/internal-comms	A publisher repo	internal-comms	-	lin	gh:anthropics/skills.git
+interview-me	git	https://github.com/addyosmani/agent-skills.git	skills/interview-me	A publisher repo	interview-me	-	lin	gh:addyosmani/agent-skills
+managing-youtrack	git	https://github.com/forketyfork/agentic-skills.git	skills/managing-youtrack/skills/managing-youtrack	A publisher repo	managing-youtrack	-	lin	gh:forketyfork/agentic-skills.git
+manim-video	git	https://github.com/NousResearch/hermes-agent.git	skills/creative/manim-video	A publisher repo	manim-video	in_repo	lin	gh:NousResearch/hermes-agent.git
+maps	git	https://github.com/NousResearch/hermes-agent.git	skills/productivity/maps	A publisher repo	maps	in_repo	lin	gh:NousResearch/hermes-agent.git
+mcporter	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/mcp/mcporter	A publisher repo	mcporter	in_repo	lin	gh:NousResearch/hermes-agent.git
+microsoft-office	git	git@github.com:NousResearch/hermes-agent.git	skills/productivity/microsoft-office	A publisher repo	docx	-	lin	gh:NousResearch/hermes-agent
+minecraft-modpack-server	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/gaming/minecraft-modpack-server	A publisher repo	minecraft-modpack-server	in_repo	lin	gh:NousResearch/hermes-agent.git
+mobile-native	git	https://github.com/emilkowalski/skills.git	skills/mobile-native	A publisher repo	mobile-native	-	lin	gh:emilkowalski/skills
+modal-serverless-gpu	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	09-infrastructure/modal	A publisher repo	modal-serverless-gpu	-	lin	gh:Orchestra-Research/AI-Research-SKILLs.git
+obliteratus	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/mlops/obliteratus	A publisher repo	obliteratus	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+observability-and-instrumentation	git	https://github.com/addyosmani/agent-skills.git	skills/observability-and-instrumentation	A publisher repo	observability-and-instrumentation	in_repo	lin	gh:addyosmani/agent-skills
+observability-integrator	git	https://github.com/yalishevant/kotlin-backend-agent-skills.git	.agents/skills/observability-integrator	A publisher repo	observability-integrator	-	lin	gh:yalishevant/kotlin-backend-agent-skills
+obsidian	git	https://github.com/NousResearch/hermes-agent.git	skills/note-taking/obsidian	A publisher repo	obsidian	in_repo	lin	gh:NousResearch/hermes-agent.git
+opencode	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/autonomous-ai-agents/opencode	A publisher repo	opencode	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+openhue	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/smart-home/openhue	A publisher repo	openhue	in_repo	lin	gh:NousResearch/hermes-agent.git
+outlines	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	16-prompt-engineering/outlines	A publisher repo	outlines	-	lin	gh:Orchestra-Research/AI-Research-SKILLs.git
+pdf	git	https://github.com/openai/skills.git	skills/.curated/pdf	A publisher repo	pdf	-	lin	gh:openai/skills.git
+peft-fine-tuning	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	03-fine-tuning/peft	A publisher repo	peft-fine-tuning	-	lin	gh:Orchestra-Research/AI-Research-SKILLs.git
+performance-optimization	git	https://github.com/addyosmani/agent-skills.git	skills/performance-optimization	A publisher repo	performance-optimization	in_repo	lin	gh:addyosmani/agent-skills
+planning-and-task-breakdown	git	https://github.com/addyosmani/agent-skills.git	skills/planning-and-task-breakdown	A publisher repo	planning-and-task-breakdown	in_repo	lin	gh:addyosmani/agent-skills
+playwright	git	https://github.com/openai/skills.git	skills/.curated/playwright	A publisher repo	playwright	-	lin	gh:openai/skills
+pokemon-player	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/gaming/pokemon-player	A publisher repo	pokemon-player	in_repo	lin	gh:NousResearch/hermes-agent.git
+polymarket	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/finance/polymarket	A publisher repo	polymarket	in_repo	lin	gh:NousResearch/hermes-agent.git
+pptx-generator	git	https://github.com/MiniMax-AI/skills.git	skills/pptx-generator	A publisher repo	pptx-generator	-	lin	gh:MiniMax-AI/skills.git
+pretext	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/creative/pretext	A publisher repo	pretext	in_repo	lin	gh:NousResearch/hermes-agent.git
+product-price-monitor	git	https://github.com/NousResearch/hermes-agent.git	skills/productivity/product-price-monitor	A publisher repo	product-price-monitor	in_repo	lin	gh:NousResearch/hermes-agent.git
+sdlc-review	git	https://github.com/NousResearch/hermes-agent.git	skills/devops/sdlc-review	A publisher repo	sdlc-review	in_repo	lin	gh:NousResearch/hermes-agent.git
+security-best-practices	git	https://github.com/openai/skills.git	skills/.curated/security-best-practices	A publisher repo	security-best-practices	-	lin	gh:openai/skills.git
+security-ownership-map	git	https://github.com/openai/skills.git	skills/.curated/security-ownership-map	A publisher repo	security-ownership-map	-	lin	gh:openai/skills.git
+segment-anything-model	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	18-multimodal/segment-anything	A publisher repo	segment-anything-model	-	lin	gh:Orchestra-Research/AI-Research-SKILLs.git
+shipping-and-launch	git	https://github.com/addyosmani/agent-skills.git	skills/shipping-and-launch	A publisher repo	shipping-and-launch	in_repo	lin	gh:addyosmani/agent-skills
+show-me	git	https://github.com/humanlayer/skills.git	plugins/show-me/skills/show-me	A publisher repo	show-me	-	lin	gh:humanlayer/skills
+simplify-code	git	https://github.com/NousResearch/hermes-agent.git	skills/software-development/simplify-code	A publisher repo	simplify-code	in_repo	lin	gh:NousResearch/hermes-agent.git
+songsee	git	https://github.com/NousResearch/hermes-agent.git	optional-skills/media/songsee	A publisher repo	songsee	in_repo	lin	gh:NousResearch/hermes-agent.git
+songwriting-and-ai-music	git	https://github.com/NousResearch/hermes-agent.git	skills/creative/songwriting-and-ai-music	A publisher repo	songwriting-and-ai-music	in_repo	lin	gh:NousResearch/hermes-agent.git
+source-driven-development	git	https://github.com/addyosmani/agent-skills.git	skills/source-driven-development	A publisher repo	source-driven-development	in_repo	lin	gh:addyosmani/agent-skills
+source-grounded-research	git	https://github.com/EgoistDeveloper/codex-skills-foundation.git	plugins/engineering-foundation-core/skills/source-grounded-research	A publisher repo	source-grounded-research	-	lin	gh:EgoistDeveloper/codex-skills-foundation.git
+stable-diffusion-image-generation	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	18-multimodal/stable-diffusion	A publisher repo	stable-diffusion-image-generation	-	lin	gh:Orchestra-Research/AI-Research-SKILLs.git
+teams-meeting-pipeline	git	https://github.com/NousResearch/hermes-agent.git	skills/productivity/teams-meeting-pipeline	A publisher repo	teams-meeting-pipeline	in_repo	lin	gh:NousResearch/hermes-agent.git
+test-driven-development	git	https://github.com/addyosmani/agent-skills.git	skills/test-driven-development	A publisher repo	test-driven-development	in_repo	lin	gh:addyosmani/agent-skills
+theme-factory	git	https://github.com/anthropics/skills.git	skills/theme-factory	A publisher repo	theme-factory	-	lin	gh:anthropics/skills.git
+unsloth	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	03-fine-tuning/unsloth	A publisher repo	unsloth	-	lin	gh:Orchestra-Research/AI-Research-SKILLs.git
+using-agent-skills	git	https://github.com/addyosmani/agent-skills.git	skills/using-agent-skills	A publisher repo	using-agent-skills	in_repo	lin	gh:addyosmani/agent-skills
+whisper	git	https://github.com/Orchestra-Research/AI-Research-SKILLs.git	18-multimodal/whisper	A publisher repo	whisper	-	lin	gh:HengYangDS/personal-agent-skills.git
+write-swift	git	https://github.com/emilkowalski/skills.git	skills/write-swift	A publisher repo	write-swift	-	lin	gh:emilkowalski/skills
+accessibility-audit	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/accessibility-audit	B own repo, lineage	accessibility-audit	in_repo	lin	
+agent-handoff-packet	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/agent-handoff-packet	B own repo, lineage	agent-handoff-packet	in_repo	lin	gh:EveryInc/compound-engineering-plugin
+agent-merge-conflict-arbiter	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/merge-reconciler	B own repo, lineage	merge-reconciler	in_repo	lin	gh:NousResearch/hermes-agent
+agent-reach	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/agent-reach	B own repo, lineage	agent-reach	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+agent-swarm	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/agent-swarm	B own repo, lineage	agent-swarm	in_repo	lin	gh:ruvnet/ruflo
+agent-workstation-status	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/agent-workstation-status	B own repo, lineage	agent-workstation-status	in_repo	lin	
+analysis-memo-writer	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/analysis-memo-writer	B own repo, lineage	analysis-memo-writer	in_repo	lin	gh:imtiazrayhan/agentscamp-library
+answer-me-with-html	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/answer-me-with-html	B own repo, lineage	answer-me-with-html	in_repo	lin	gh:QingYunA/answer-me-with-html.git
+api-contract-tester	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/api-contract-tester	B own repo, lineage	api-contract-tester	in_repo	lin	
+api-stitcher	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/api-stitcher	B own repo, lineage	api-stitcher	in_repo	lin	gh:davila7/claude-code-templates
+architecture-diagram	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/architecture-diagram	B own repo, lineage	architecture-diagram	in_repo	lin	gh:NousResearch/hermes-agent.git
+automation-governance	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/automation-governance	B own repo, lineage	automation-governance	in_repo	lin	
+birdview	git	https://github.com/HengYangDS/personal-agent-skills	skills/birdview	B own repo, lineage	birdview	in_repo	lin	gh:Qiuner/birdview
+capability-admission	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/capability-admission	B own repo, lineage	capability-admission	in_repo	lin	
+changelog-miner	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/changelog-miner	B own repo, lineage	changelog-miner	in_repo	lin	
+ci-cd-and-automation	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/ci-cd-and-automation	B own repo, lineage	ci-cd-and-automation	in_repo	lin	gh:addyosmani/agent-skills
+ci-fixer	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/ci-fixer	B own repo, lineage	ci-fixer	in_repo	lin	
+claude-code	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/claude-code	B own repo, lineage	claude-code	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+cli-anything	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/cli-anything	B own repo, lineage	cli-anything	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+cli-hub-meta-skill	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/cli-hub-meta-skill	B own repo, lineage	cli-hub-meta-skill	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+codex-thread-messaging	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/codex-thread-messaging	B own repo, lineage	codex-thread-messaging	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+comfyui	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/comfyui	B own repo, lineage	comfyui	in_repo	lin	gh:NousResearch/hermes-agent.git
+config-doctor	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/config-doctor	B own repo, lineage	config-doctor	in_repo	lin	gh:aj-geddes/useful-ai-prompts
+constraint-driven-development	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/constraint-driven-development	B own repo, lineage	constraint-driven-development	in_repo	lin	gh:addyosmani/agent-skills
+context-pack	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/context-pack	B own repo, lineage	context-pack	in_repo	lin	gh:nimrodfisher/data-analytics-skills
+convergence-engine	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/convergence-engine	B own repo, lineage	convergence-engine	in_repo	lin	gh:ekson73/multi-agent-os
+creative-ideation	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/ideation	B own repo, lineage	ideation	in_repo	lin	gh:NousResearch/hermes-agent
+cua-driver	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/cua-driver	B own repo, lineage	cua-driver	in_repo	lin	gh:trycua/cua.git
+data-cleaner	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/data-cleaner	B own repo, lineage	data-cleaner	in_repo	lin	gh:inbharatai/claude-skills
+data-lineage	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/data-lineage	B own repo, lineage	data-lineage	in_repo	lin	gh:j4flmao/agent-skills
+decision-log	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/decision-log	B own repo, lineage	decision-log	in_repo	lin	
+dependency-guard	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/dependency-guard	B own repo, lineage	dependency-guard	in_repo	lin	
+design-sync	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/design-sync	B own repo, lineage	design-sync	in_repo	lin	gh:github/awesome-copilot
+diagram-design	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/diagram-design	B own repo, lineage	diagram-design	in_repo	lin	
+docs-whisperer	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/docs-whisperer	B own repo, lineage	docs-whisperer	in_repo	lin	
+documentation-and-adrs	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/documentation-and-adrs	B own repo, lineage	documentation-and-adrs	in_repo	lin	gh:addyosmani/agent-skills
+email-inbox-triage	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/email-inbox-triage	B own repo, lineage	email-inbox-triage	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+evaluating-llms-harness	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/evaluating-llms-harness	B own repo, lineage	evaluating-llms-harness	in_repo	lin	gh:NousResearch/hermes-agent.git
+evidence-auditor	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/evidence-auditor	B own repo, lineage	evidence-auditor	in_repo	lin	gh:obra/superpowers
+framework-designer	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/framework-designer	B own repo, lineage	framework-designer	in_repo	lin	gh:majiayu000/claude-skill-registry-data
+frontend-ui-engineering	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/frontend-ui-engineering	B own repo, lineage	frontend-ui-engineering	in_repo	lin	gh:addyosmani/agent-skills
+godmode	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/godmode	B own repo, lineage	godmode	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+google-workspace	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/google-workspace	B own repo, lineage	google-workspace	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+grill-me	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/grill-me	B own repo, lineage	grill-me	in_repo	lin	
+hermes-agent	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/hermes-agent	B own repo, lineage	hermes-agent	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+hermes-agent-skill-authoring	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/hermes-agent-skill-authoring	B own repo, lineage	hermes-agent-skill-authoring	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+hf-cli	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/hf-cli	B own repo, lineage	huggingface-hub	-	lin	gh:huggingface/skills.git
+hindsight-coding-agent	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/hindsight-coding-agent	B own repo, lineage	hindsight-coding-agent	in_repo	lin	gh:vectorize-io/hindsight
+hindsight-coding-agent-setup	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/hindsight-coding-agent-setup	B own repo, lineage	hindsight-coding-agent-setup	in_repo	lin	
+improve-skill	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/improve-skill	B own repo, lineage	improve-skill	in_repo	lin	gh:openai/plugins
+incident-runbook	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/incident-runbook	B own repo, lineage	incident-runbook	in_repo	lin	
+inspecting-hermes-desktop-dom	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/inspecting-hermes-desktop-dom	B own repo, lineage	inspecting-hermes-desktop-dom	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+issue-gardener	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/issue-gardener	B own repo, lineage	issue-gardener	in_repo	lin	
+knowledge-base	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/knowledge-base	B own repo, lineage	knowledge-base	in_repo	lin	
+knowledge-distillation-writer	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/knowledge-distillation-writer	B own repo, lineage	knowledge-distillation-writer	in_repo	lin	gh:JaimeParker/stable-jarvis
+llama-cpp	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/llama-cpp	B own repo, lineage	llama-cpp	in_repo	lin	gh:NousResearch/hermes-agent.git
+llm-wiki	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/llm-wiki	B own repo, lineage	llm-wiki	in_repo	lin	gh:NousResearch/hermes-agent.git
+local-provenance-index	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/local-provenance-index	B own repo, lineage	local-provenance-index	in_repo	lin	gh:e-eight/scicomp-skills
+manual-csv-lane	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/manual-csv-lane	B own repo, lineage	manual-csv-lane	in_repo	lin	gh:duckdb/duckdb-skills
+market-data-contract-test	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/market-data-contract-test	B own repo, lineage	market-data-contract-test	in_repo	lin	gh:agiprolabs/claude-trading-skills
+marketplace-inventory-router	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/marketplace-inventory-router	B own repo, lineage	marketplace-inventory-router	in_repo	lin	gh:openai/codex
+meeting-action-items	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/meeting-action-items	B own repo, lineage	meeting-action-items	in_repo	lin	gh:NousResearch/hermes-agent.git
+meeting-doc-writer	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/meeting-doc-writer	B own repo, lineage	meeting-doc-writer	in_repo	lin	gh:andreaswasita/copilot-cowork-dojo
+memory-curator	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/memory-curator	B own repo, lineage	memory-curator	in_repo	lin	gh:stark-ai-de/agent-skills
+mermaid-design-review	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/mermaid-design-review	B own repo, lineage	mermaid-design-review	in_repo	lin	
+migrate-to-codex	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/migrate-to-codex	B own repo, lineage	migrate-to-codex	in_repo	lin	gh:openai/skills
+migration-buddy	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/migration-buddy	B own repo, lineage	migration-buddy	in_repo	lin	gh:alirezarezvani/claude-skills
+nightly-runner	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/nightly-runner	B own repo, lineage	nightly-runner	in_repo	lin	
+node-inspect-debugger	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/node-inspect-debugger	B own repo, lineage	node-inspect-debugger	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+omh-agent-ops-review	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-agent-ops-review	B own repo, lineage	omh-agent-ops-review	in_repo	lin	gh:rlaope/oh-my-hermes
+omh-buzz	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-buzz	B own repo, lineage	omh-buzz	in_repo	lin	gh:rlaope/oh-my-hermes
+omh-cancel	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-cancel	B own repo, lineage	omh-cancel	in_repo	lin	gh:rlaope/oh-my-hermes
+omh-doctor	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-doctor	B own repo, lineage	omh-doctor	in_repo	lin	gh:rlaope/oh-my-hermes
+omh-executor-runtime-readiness	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-executor-runtime-readiness	B own repo, lineage	omh-executor-runtime-readiness	in_repo	lin	gh:rlaope/oh-my-hermes
+omh-gateway-intent-card	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-gateway-intent-card	B own repo, lineage	omh-gateway-intent-card	in_repo	lin	gh:rlaope/oh-my-hermes
+omh-ops-observability-card	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-ops-observability-card	B own repo, lineage	omh-ops-observability-card	in_repo	lin	gh:rlaope/oh-my-hermes
+omh-plan	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-plan	B own repo, lineage	omh-plan	in_repo	lin	gh:rlaope/oh-my-hermes
+omh-routing	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-routing	B own repo, lineage	omh-routing	in_repo	lin	gh:rlaope/oh-my-hermes
+omh-skill	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/omh-skill	B own repo, lineage	omh-skill	in_repo	lin	gh:rlaope/oh-my-hermes
+onboarding-map	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/onboarding-map	B own repo, lineage	onboarding-map	in_repo	lin	
+open-code-review	git	https://github.com/HengYangDS/personal-agent-skills	skills/open-code-review	B own repo, lineage	open-code-review	in_repo	lin	gh:alibaba/open-code-review
+open-code-review-delegate	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/open-code-review-delegate	B own repo, lineage	open-code-review-delegate	in_repo	lin	gh:alibaba/open-code-review
+p5js	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/p5js	B own repo, lineage	p5js	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+pdf-ocr	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/ocr-and-documents	B own repo, lineage	ocr-and-documents	in_repo	lin	gh:NousResearch/hermes-agent
+pick-ui-library	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/pick-ui-library	B own repo, lineage	pick-ui-library	in_repo	lin	gh:emilkowalski/skills
+planning-with-files	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/planning-with-files	B own repo, lineage	planning-with-files	in_repo	lin	gh:OthmanAdi/planning-with-files
+ponytail-review	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/ponytail-review	B own repo, lineage	ponytail-review	in_repo	lin	
+popular-web-designs	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/popular-web-designs	B own repo, lineage	popular-web-designs	in_repo	lin	gh:NousResearch/hermes-agent.git
+pr-narrator	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/pr-narrator	B own repo, lineage	pr-narrator	in_repo	lin	
+productivity-first-resource-governance	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/productivity-first-resource-governance	B own repo, lineage	productivity-first-resource-governance	in_repo	lin	
+prompt-harness	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/prompt-harness	B own repo, lineage	prompt-harness	in_repo	lin	gh:danielbodnar/agent-plugins
+prompt-red-team	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/prompt-red-team	B own repo, lineage	prompt-red-team	in_repo	lin	gh:promptfoo/promptfoo
+prototype	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/prototype	B own repo, lineage	prototype	in_repo	lin	gh:emilkowalski/skills
+public-market-data-ingestion	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/public-market-data-ingestion	B own repo, lineage	public-market-data-ingestion	in_repo	lin	gh:succ985/openclaw-akshare-skill
+python-debugpy	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/python-debugpy	B own repo, lineage	python-debugpy	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+pytorch-fsdp	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/pytorch-fsdp	B own repo, lineage	pytorch-fsdp	in_repo	lin	gh:NousResearch/hermes-agent.git
+quant-data-lineage	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/quant-data-lineage	B own repo, lineage	quant-data-lineage	in_repo	lin	gh:e-eight/scicomp-skills
+quant-experiment-admission	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/quant-experiment-admission	B own repo, lineage	quant-experiment-admission	in_repo	lin	gh:Viprasol-Tech/trading-strategy-review
+quant-research-writer	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/quant-research-writer	B own repo, lineage	quant-research-writer	in_repo	lin	gh:wshobson/agents
+reddit-reading	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/reddit-reading	B own repo, lineage	reddit-reading	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+refactor-lens	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/refactor-lens	B own repo, lineage	refactor-lens	in_repo	lin	gh:addyosmani/agent-skills
+release-notes	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/release-notes	B own repo, lineage	release-notes	in_repo	lin	
+remotion-best-practices	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/remotion-best-practices	B own repo, lineage	remotion-best-practices	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+repo-cartographer	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/repo-cartographer	B own repo, lineage	repo-cartographer	in_repo	lin	gh:Henrique-All/skills
+research-paper-writing	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/research-paper-writing	B own repo, lineage	research-paper-writing	in_repo	lin	gh:NousResearch/hermes-agent.git
+research-synthesis-writer	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/research-synthesis-writer	B own repo, lineage	research-synthesis-writer	in_repo	lin	gh:YeDonS/codex-research-enhancement-pack
+review-animations	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/review-animations	B own repo, lineage	review-animations	in_repo	lin	
+review-router	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/review-router	B own repo, lineage	review-router	in_repo	lin	
+risk-aging-review	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/risk-aging-review	B own repo, lineage	risk-aging-review	in_repo	lin	
+risk-register	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/risk-register	B own repo, lineage	risk-register	in_repo	lin	
+router-benchmark-curator	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/router-benchmark-curator	B own repo, lineage	router-benchmark-curator	in_repo	lin	gh:daymade/claude-code-skills
+rss-feeds	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/rss-feeds	B own repo, lineage	rss-feeds	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+screenshot-qa	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/screenshot-qa	B own repo, lineage	screenshot-qa	in_repo	lin	gh:TerminalSkills/skills
+security-and-hardening	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/security-and-hardening	B own repo, lineage	security-and-hardening	in_repo	lin	gh:addyosmani/agent-skills
+security-threat-model	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/security-threat-model	B own repo, lineage	security-threat-model	in_repo	lin	
+serving-llms-vllm	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/serving-llms-vllm	B own repo, lineage	serving-llms-vllm	in_repo	lin	gh:NousResearch/hermes-agent.git
+ship-checklist	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/ship-checklist	B own repo, lineage	ship-checklist	in_repo	lin	
+sketch	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/sketch	B own repo, lineage	sketch	in_repo	lin	gh:NousResearch/hermes-agent.git
+skill-stack-doctor	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/skill-stack-doctor	B own repo, lineage	skill-stack-doctor	in_repo	lin	gh:xingkongliang/skills-manager
+spec-aligner	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/spec-aligner	B own repo, lineage	spec-aligner	in_repo	lin	
+spec-driven-development	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/spec-driven-development	B own repo, lineage	spec-driven-development	in_repo	lin	gh:addyosmani/agent-skills
+spike	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/spike	B own repo, lineage	spike	in_repo	lin	gh:NousResearch/hermes-agent.git
+technical-writing-architect	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/technical-writing-architect	B own repo, lineage	technical-writing-architect	in_repo	lin	
+terminal-sense	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/terminal-sense	B own repo, lineage	terminal-sense	in_repo	lin	
+test-pilot	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/test-pilot	B own repo, lineage	test-pilot	in_repo	lin	
+ui-ux-pro-max	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/ui-ux-pro-max	B own repo, lineage	ui-ux-pro-max	in_repo	lin	gh:nextlevelbuilder/ui-ux-pro-max-skill
+weekly-local-ops-sweep	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/weekly-local-ops-sweep	B own repo, lineage	weekly-local-ops-sweep	in_repo	lin	gh:NousResearch/hermes-agent
+weekly-review-planning	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/weekly-review-planning	B own repo, lineage	weekly-review-planning	in_repo	lin	gh:NousResearch/hermes-agent.git
+worktree-guardian	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/worktree-guardian	B own repo, lineage	worktree-guardian	in_repo	lin	gh:obra/superpowers
+xurl	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/xurl	B own repo, lineage	xurl	in_repo	lin	gh:NousResearch/hermes-agent
+youtube-content	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/youtube-content	B own repo, lineage	youtube-content	in_repo	lin	gh:HengYangDS/personal-agent-skills.git
+yuanbao	git	https://github.com/HengYangDS/personal-agent-skills.git	skills/yuanbao	B own repo, lineage	yuanbao	in_repo	lin	gh:NousResearch/hermes-agent.git
+archify	skillssh	tt-a1i/archify/archify	archify	C skillssh	archify	in_repo	lin	gh:tt-a1i/archify
+archify-pr	skillssh	tt-a1i/archify/archify-pr	archify-pr	C skillssh	archify-pr	-	-	
+archify-review	skillssh	tt-a1i/archify/archify-review	.agents/skills/archify-review	C skillssh	archify-review	-	-	
+obsidian-cli	skillssh	obsidianmd/obsidian-skills/obsidian-cli	plugins/obsidian/skills/obsidian-cli	C skillssh	obsidian-cli	-	-	
+obsidian-markdown	skillssh	obsidianmd/obsidian-skills/obsidian-markdown	plugins/obsidian/skills/obsidian-markdown	C skillssh	obsidian-markdown	-	-	
+nano-pdf	import	/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf		D non-git local	nano-pdf	-	lin	gh:NousResearch/hermes-agent
+openmontage	local	/Users/yheng/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/agent-skill		D non-git local	openmontage	-	lin	gh:calesthio/OpenMontage
+owner-intent	local	/Users/yheng/projects/agentic-workstation-notes/intent-and-communication/skill		D non-git local	owner-intent	-	-	
+petdex	import	/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/petdex		D non-git local	petdex	-	lin	gh:NousResearch/hermes-agent
+plan	import	/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/plan		D non-git local	plan	-	lin	gh:NousResearch/hermes-agent
+reverse-engineer-anything	local	/opt/homebrew/lib/node_modules/rea-agents/skills/reverse-engineer-anything		D non-git local	reverse-engineer-anything	-	-	
+session-librarian	import	/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/session-librarian		D non-git local	session-librarian	-	lin	gh:NousResearch/hermes-agent
+canvas-design	git	https://github.com/anthropics/skills/tree/main/skills/canvas-design	skills/canvas-design	E other	canvas-design	-	lin	gh:anthropics/skills
+data-department-work	git	https://github.com/HengYangDS/data-department-work-guidelines/tree/v11.0.0/.agents/skills/data-department-work	.agents/skills/data-department-work	E other	data-department-work	-	-	
+fireworks-tech-graph	git	https://github.com/yizhiyanhua-ai/fireworks-tech-graph/tree/v1.2.0/skills/fireworks-tech-graph	skills/fireworks-tech-graph	E other	fireworks-tech-graph	-	lin	gh:yizhiyanhua-ai/fireworks-tech-graph
+i-have-adhd	git	https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd	skills/i-have-adhd	E other	i-have-adhd	-	lin	gh:ayghri/i-have-adhd
+jupyter-notebook	git	https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook	skills/.curated/jupyter-notebook	E other	jupyter-notebook	-	lin	gh:openai/skills
+manage-skills	git	https://github.com/xingkongliang/skills-manager/tree/v1.44.0/skills/manage-skills	skills/manage-skills	E other	manage-skills	-	lin	gh:xingkongliang/skills-manager
+mcp-builder	git	https://github.com/anthropics/skills/tree/main/skills/mcp-builder	skills/mcp-builder	E other	mcp-builder	-	lin	gh:anthropics/skills
+notion-knowledge-capture	git	https://github.com/openai/skills/tree/main/skills/.curated/notion-knowledge-capture	skills/.curated/notion-knowledge-capture	E other	notion-knowledge-capture	-	lin	
+notion-meeting-intelligence	git	https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence	skills/.curated/notion-meeting-intelligence	E other	notion-meeting-intelligence	-	lin	
+notion-research-documentation	git	https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation	skills/.curated/notion-research-documentation	E other	notion-research-documentation	-	lin	
+notion-spec-to-implementation	git	https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation	skills/.curated/notion-spec-to-implementation	E other	notion-spec-to-implementation	-	lin	
+screenshot	git	https://github.com/openai/skills/tree/main/skills/.curated/screenshot	skills/.curated/screenshot	E other	screenshot	-	lin	gh:openai/skills
+writing-clearly-and-concisely	git	https://github.com/obra/the-elements-of-style/tree/main/skills/writing-clearly-and-concisely	skills/writing-clearly-and-concisely	E other	writing-clearly-and-concisely	-	lin	gh:obra/the-elements-of-style

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "Charge request — before and after",
+    "output": "flow.html",
+    "quality_profile": "showcase"
+  },
+  "participants": [
+    { "id": "client", "label": "API caller", "type": "frontend" },
+    { "id": "api", "label": "api.handle", "type": "backend", "change": "modified" },
+    { "id": "queue", "label": "queue", "type": "messagebus", "change": "added" },
+    { "id": "worker", "label": "worker.consume", "type": "backend", "change": "added" },
+    { "id": "billing", "label": "billing.charge", "type": "backend" },
+    { "id": "gateway", "label": "gateway.charge", "type": "external" }
+  ],
+  "messages": [
+    { "id": "request", "from": "client", "to": "api", "y": 160, "label": "handle(request)" },
+    { "id": "charge", "from": "api", "to": "billing", "y": 210, "label": "billing.charge(order)", "change": "removed" },
+    { "id": "charge-gw", "from": "billing", "to": "gateway", "y": 260, "label": "gateway.charge(order.total)", "change": "removed", "note": "billing.py is unchanged; its caller is gone" },
+    { "id": "old-return", "from": "api", "to": "client", "y": 310, "label": "return charge result", "variant": "return", "change": "removed" },
+    { "id": "publish", "from": "api", "to": "queue", "y": 360, "label": "publish(\"charge\", request.order)", "change": "added", "payload": { "summary": "request.order is published on topic \"charge\"" } },
+    { "id": "new-return", "from": "api", "to": "client", "y": 410, "label": "return {\"status\": \"accepted\"}", "variant": "return", "change": "added" },
+    { "id": "deliver", "from": "queue", "to": "worker", "y": 460, "label": "consume(message)", "change": "added", "payload": { "summary": "message.order.total is read by worker.consume; no wiring code exists in the repo" } },
+    { "id": "worker-gw", "from": "worker", "to": "gateway", "y": 510, "label": "gateway.charge(message.order.total)", "change": "added" }
+  ]
+}

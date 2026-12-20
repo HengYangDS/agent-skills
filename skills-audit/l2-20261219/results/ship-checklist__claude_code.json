@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:08:37+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(ship-checklist)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5736 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a31566ce21f1aa236.output",
+ "package": "ship-checklist",
+ "harness": "claude_code"
+}

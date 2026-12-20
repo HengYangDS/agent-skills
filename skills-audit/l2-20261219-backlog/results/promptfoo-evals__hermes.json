@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-19T19:59:28+08:00",
+ "ended": "2026-12-19T20:00:11+08:00",
+ "seconds": 42.6,
+ "exit": 0,
+ "session_id": "local-b9206931a356b2225c69752532d21d7af9db1a5620daab3ad03a9dc4e1dedaf2",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "eval.yaml: ok (244 bytes)",
+  "out.md: ok (257 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "promptfoo-evals",
+ "harness": "hermes"
+}

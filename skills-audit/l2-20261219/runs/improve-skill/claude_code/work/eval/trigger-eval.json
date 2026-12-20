@@ -1,0 +1,22 @@
+[
+  {"query": "can you pull together my weekly update for Dana? signups were 1,240 this week (last week 1,105), churn 2.1%, and we closed 14 support tickets. keep it short, she reads it on her phone", "should_trigger": true},
+  {"query": "It's Friday again. Here are the numbers from our Looker export: revenue 48.2k, orders 612, AOV 78.8, returns 23. Turn them into the end-of-week summary I send the team", "should_trigger": true},
+  {"query": "week in review for the growth team pls, weekly_kpis.xlsx is in ~/Downloads. compare against the prior week and call out anything that moved more than 10%", "should_trigger": true},
+  {"query": "I need to send our client their status for this week: 37 tickets resolved, 4 open P2s, uptime 99.97%, avg response 3h12m. Make it sound professional", "should_trigger": true},
+  {"query": "summarize this week's numbers for my manager: 9 PRs merged, 2 releases, p95 latency down from 410ms to 365ms, 1 sev3 incident", "should_trigger": true},
+  {"query": "roll up this week's sales figures by region into something short I can paste into slack: NA 120k, EMEA 88k, APAC 41k, all up vs last week except APAC", "should_trigger": true},
+  {"query": "draft the weekly report for the warehouse ops meeting tomorrow. shipments 3,402, on-time 96.1%, damages 11, overtime hours 64", "should_trigger": true},
+  {"query": "my weekly metrics email is due in an hour. raw mixpanel dump is events_w51.json, I need headline numbers and 3 bullets on what changed", "should_trigger": true},
+  {"query": "kpi_2026-w51.csv has columns week, channel, spend, leads, cpl. write up how this week went for the marketing channel owners", "should_trigger": true},
+  {"query": "where do we stand this week? support volume 412 (+8%), CSAT 4.6, first response 2h05m. give me the summary for the Monday leads sync", "should_trigger": true},
+  {"query": "build me a monthly revenue report for November from billing_2026_11.csv with one chart per product line", "should_trigger": false},
+  {"query": "write up the incident report for yesterday's outage: db failover at 14:02, 23 minutes of 5xx, root cause was an expired cert on the replica", "should_trigger": false},
+  {"query": "file a bug report for the login page crash on Safari 19, it happens right after the SSO redirect", "should_trigger": false},
+  {"query": "generate a coverage report for the pytest suite and tell me which modules are below 80%", "should_trigger": false},
+  {"query": "help me prep talking points for tomorrow's daily standup: finished the auth refactor, blocked on API keys from the vendor", "should_trigger": false},
+  {"query": "Q4 board deck: summarize the quarter's ARR, burn and headcount in 5 slides", "should_trigger": false},
+  {"query": "set up an airflow dag that emails the weekly report pdf to finance every monday at 9am", "should_trigger": false},
+  {"query": "recap the decisions and action items from this morning's weekly sync, transcript attached as sync-1219.txt", "should_trigger": false},
+  {"query": "my weekly hours timesheet won't add up in excel, the SUM in column F returns 0 even though the cells have numbers", "should_trigger": false},
+  {"query": "quick summary of this csv please, orders_export.csv, just tell me what columns it has and how many rows", "should_trigger": false}
+]

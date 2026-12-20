@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:59:58+08:00",
+ "ended": "2026-12-20T00:02:59+08:00",
+ "seconds": 181.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/technical-writing/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/technical-writing/SKILL.md'\", \"aggregated_output\": \"nice: setpriority: Operation not permitted\\n--",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/technical-writing/references/{truth,style}.md; for skill in reviewing-technical-prose documenting-"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "README.md: ok (1352 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "technical-writing",
+ "harness": "codex"
+}

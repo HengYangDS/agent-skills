@@ -1,0 +1,10 @@
+已挂载 `sales.duckdb`，别名为 `sales`，本次会话可以直接查询。摘要已写入 [out.md](./out.md)。
+
+| 表名 | 行数 | 列名及类型 |
+|---|---:|---|
+| `customers` | 2 | `customer VARCHAR`、`region VARCHAR` |
+| `orders` | 3 | `order_id INTEGER`、`customer VARCHAR`、`amount_cents BIGINT`、`created_at DATE` |
+
+会话状态保存在项目内的 [.duckdb-skills/state.sql](./.duckdb-skills/state.sql)。我已重新加载并用 `COUNT(*)` 核实行数，原数据库文件未改变。
+
+**注意**：会话文件使用绝对路径，移动项目目录后需要更新该路径。

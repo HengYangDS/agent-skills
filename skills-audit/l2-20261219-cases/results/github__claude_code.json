@@ -1,0 +1,14 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:50+08:00",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (69 bytes)"
+ ],
+ "verdict": "failed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a893548bc1bd8df96.output",
+ "package": "github",
+ "harness": "claude_code"
+}

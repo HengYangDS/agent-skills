@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T00:03:45+08:00",
+ "ended": "2026-12-20T00:05:19+08:00",
+ "seconds": 93.5,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/worktree-guardian/SKILL.md; /bin/ls -la; rtk git --no-optional-locks worktree list --porcelain; gi",
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/worktree-guardian/SKILL.md; /bin/ls -la; rtk git --no-optional-locks worktree list --porcelain; gi"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (979 bytes)",
+  "git commits=1 ok"
+ ],
+ "verdict": "passed",
+ "package": "worktree-guardian",
+ "harness": "codex"
+}

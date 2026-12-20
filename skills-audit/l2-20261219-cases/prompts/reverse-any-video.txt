@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/reverse-any-video/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Explain how I would rebuild a 10-second screen-recording.mp4 as an editable HyperFrames project, and check read-only whether the reverse feature is available on this machine. Write the steps and the availability result, or the exact error, to out.md. Do not purchase, upgrade or run billing.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

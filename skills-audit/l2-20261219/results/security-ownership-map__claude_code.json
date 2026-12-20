@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:12:04+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(security-ownership-map)",
+  "Bash: {\"command\": \"S=/Users/yheng/.claude/skills/security-ownership-map/scripts; grep -n 'networkx\\\\|nx\\\\.\\\\|import ' $S/build_ownership_map.py | head -40; grep -n 'n",
+  "Bash: {\"command\": \"S=/Users/yheng/.claude/skills/security-ownership-map/scripts; sed -n 900,960p $S/build_ownership_map.py; sed -n 125,215p $S/run_ownership_map.py\", "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3759 bytes)",
+  "files ownership/*: 8"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/ad17c9e3dcc54d2cd.output",
+ "package": "security-ownership-map",
+ "harness": "claude_code"
+}

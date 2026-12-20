@@ -1,0 +1,6 @@
+已将精选清单中的两项推荐写入 `out.md`，每项附一行理由：
+
+- **Toast 通知：Sonner**，接入简单，任意组件均可调用。([sonner.emilkowal.ski](https://sonner.emilkowal.ski/))
+- **拖放交互：dnd kit**，支持鼠标、触屏和键盘操作。([dndkit.com](https://dndkit.com/))
+
+已核验文件共两行，未安装任何依赖。

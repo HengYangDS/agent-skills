@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T19:24:50+08:00",
+ "ended": "2026-12-19T19:45:23+08:00",
+ "seconds": 1233.0,
+ "exit": 3,
+ "session_id": "local-1a917795a38efeb101e4ceda2e1f357bb92f7819a616b8b1b2c927f31891482c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/constraint-driven-development\", \"linked_files\": {\"references\": [\"references/floor-guard.md\"]}, \"usage_hint\": \"",
+  "tool/skill_view: {\"success\": true, \"name\": \"constraint-driven-development\", \"file\": \"references/floor-guard.md\", \"content\": \"# Floor guard: reference impl"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "CONSTRAINTS.md: ok (2159 bytes)",
+  "out.md: missing"
+ ],
+ "verdict": "failed",
+ "package": "constraint-driven-development",
+ "harness": "hermes"
+}

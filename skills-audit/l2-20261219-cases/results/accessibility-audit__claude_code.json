@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:18:40+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(accessibility-audit)",
+  "Skill(accessibility-audit)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (13282 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a5ff7a96ac2fbe5d1.output",
+ "package": "accessibility-audit",
+ "harness": "claude_code"
+}

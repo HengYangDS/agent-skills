@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/doubt-driven-development/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Before I commit to this plan, cross-examine it: we will cache user session tokens in localStorage for 30 days to make the SPA faster. Subject the decision to a fresh-context adversarial review and write the verdict and what would have to be true for it to be safe to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

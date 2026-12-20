@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:31:20+08:00",
+ "ended": "2026-12-19T23:32:18+08:00",
+ "seconds": 58.1,
+ "exit": 0,
+ "session_id": "local-f1d74cb7bfda04c871bf98149adbb3114633fcc65746c69e206c8b4fd45cbf27",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "report.pdf: ok (14548 bytes)",
+  "extracted.txt: ok (146 bytes)",
+  "out.md: ok (610 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "pdf",
+ "harness": "hermes"
+}

@@ -1,0 +1,2583 @@
+[
+ {
+  "name": "apple-notes",
+  "id": "65f48988-1450-4c2f-89ef-13cfb4b780bf",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "apple-reminders",
+  "id": "8c61473e-4d95-4888-bafc-85df6492bc8c",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "architecture-diagram",
+  "id": "29fe7a01-923d-42e2-ac90-62fcb57d1349",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "cocoon-ai/architecture-diagram-generator",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-05-13T23:04:17Z",
+     "stargazers_count": 7743
+    }
+   ],
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "cocoon-ai/architecture-diagram-generator",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-05-13T23:04:17Z",
+     "stargazers_count": 7743
+    }
+   ]
+  ]
+ },
+ {
+  "name": "arxiv",
+  "id": "bdfa4a23-f767-45f9-91f9-82b2f6df6356",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "ascii-art",
+  "id": "633ed496-4dd6-4180-844e-ce3361b6470a",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "ascii-video",
+  "id": "2c8b0eef-816c-405f-9819-8858c4545d04",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "audiocraft-audio-generation",
+  "id": "17e0d186-f7f9-4bcf-a3ad-64e12a014542",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "facebookresearch/audiocraft",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-03-03T21:50:32Z",
+     "stargazers_count": 24026
+    }
+   ],
+   [
+    "facebookresearch/audiocraft.git",
+    {
+     "error": "gh: Not Found (HTTP 404)"
+    }
+   ]
+  ]
+ },
+ {
+  "name": "axolotl",
+  "id": "0f24bea5-e6f1-454f-bb0a-b279d96cdef6",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "axolotl-ai-cloud/diff-transformer",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2025-02-03T19:41:11Z",
+     "stargazers_count": 7
+    }
+   ]
+  ]
+ },
+ {
+  "name": "baoyu-infographic",
+  "id": "d4c5c5a5-42ba-4848-8335-aed4c7aa74f2",
+  "type": "git",
+  "ref": "https://github.com/JimLiu/baoyu-skills.git",
+  "repos": [
+   [
+    "jimliu/baoyu-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-11-20T05:47:41Z",
+     "stargazers_count": 28416
+    }
+   ],
+   [
+    "jimliu/baoyu-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-11-20T05:47:41Z",
+     "stargazers_count": 28416
+    }
+   ]
+  ]
+ },
+ {
+  "name": "blocked-page-recovery",
+  "id": "2792e0fa-c1a8-45f4-bdd5-a79455e77d77",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "blogwatcher",
+  "id": "57ae3ae6-ce35-48de-af6b-89ff8633f2ac",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "julientant/blogwatcher-cli",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-05-19T18:22:54Z",
+     "stargazers_count": 36
+    }
+   ]
+  ]
+ },
+ {
+  "name": "box",
+  "id": "0919aa76-6966-4754-862e-4b146f5221ac",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "claude-code",
+  "id": "21f1ba62-1eef-43c0-878e-9730b9550801",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "claude-design",
+  "id": "1d67dc76-7d26-4c7a-b366-ef283eaf507c",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "clip",
+  "id": "642afde8-a8f8-414f-9b49-0e2a23c3c9fa",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "openai/clip",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-03-25T18:46:40Z",
+     "stargazers_count": 34728
+    }
+   ],
+   [
+    "openai/clip.git",
+    {
+     "error": "gh: Not Found (HTTP 404)"
+    }
+   ]
+  ]
+ },
+ {
+  "name": "codebase-inspection",
+  "id": "1fc17d58-1a46-4971-b626-1dbe5e275403",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "codex",
+  "id": "7e70d4b3-6d91-42f6-990c-94fd8bf5e578",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "openai/codex",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:09:50Z",
+     "stargazers_count": 138427
+    }
+   ],
+   [
+    "user/repo.git",
+    {
+     "error": "gh: Not Found (HTTP 404)"
+    }
+   ]
+  ]
+ },
+ {
+  "name": "comfyui",
+  "id": "ad4ea874-0dd2-4cb9-93e1-bea6e3a1ac62",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "comfyanonymous/comfyui",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T12:48:34Z",
+     "stargazers_count": 151282
+    }
+   ],
+   [
+    "comfyanonymous/comfyui.git",
+    {
+     "error": "gh: Not Found (HTTP 404)"
+    }
+   ]
+  ]
+ },
+ {
+  "name": "communication-preferences",
+  "id": "da3db68a-1a78-4b09-9fe6-45e4888bd7ec",
+  "type": "import",
+  "ref": "/Users/yheng/.hermes/skills/.archive/communication-preferences",
+  "repos": []
+ },
+ {
+  "name": "competitor-news-monitor",
+  "id": "a7203f53-c18e-4278-999a-899949666b9f",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "computer-use",
+  "id": "7b5f0c93-0fde-4470-aee8-738e5c59b848",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "trycua/cua",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:51:08Z",
+     "stargazers_count": 35719
+    }
+   ]
+  ]
+ },
+ {
+  "name": "data-department-work",
+  "id": "60adf9fe-c57c-4ce7-b726-803276d7a2fc",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/data-department-work-guidelines/tree/v11.0.0/.agents/skills/data-department-work",
+  "repos": [
+   [
+    "hengyangds/data-department-work-guidelines",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T04:47:54Z",
+     "stargazers_count": 0
+    }
+   ]
+  ]
+ },
+ {
+  "name": "design-md",
+  "id": "c55393c1-e3ee-4a84-bb07-13d620db94d5",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "google-labs-code/design.md",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-10T15:10:39Z",
+     "stargazers_count": 29989
+    }
+   ]
+  ]
+ },
+ {
+  "name": "document-to-action-items",
+  "id": "dd2d40ea-6f93-418e-b7a6-d604146958bb",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "dogfood",
+  "id": "01dab3bb-282a-4c90-b2eb-c8e887787e92",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "dspy",
+  "id": "565f5764-7d05-44aa-9230-81fb83f7a46c",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "stanfordnlp/dspy",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-13T14:12:36Z",
+     "stargazers_count": 39518
+    }
+   ],
+   [
+    "stanfordnlp/dspy.git",
+    {
+     "error": "gh: Not Found (HTTP 404)"
+    }
+   ]
+  ]
+ },
+ {
+  "name": "email-inbox-triage",
+  "id": "23bf7721-8537-4c74-b78f-bc6b6098eb18",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "evaluating-llms-harness",
+  "id": "8fb1fc76-dcc0-4315-ba95-c9f8d658ade8",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "eleutherai/lm-evaluation-harness",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:43:36Z",
+     "stargazers_count": 14668
+    }
+   ]
+  ]
+ },
+ {
+  "name": "excalidraw",
+  "id": "3dc89633-6093-4477-aecd-ee1f8b3a316f",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "findmy",
+  "id": "9980e8d5-5cae-4197-bc22-9eb7acde3085",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "fine-tuning-with-trl",
+  "id": "972bf5cc-9f1c-4959-af0d-5d1b60e272b1",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "huggingface/trl",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:45:53Z",
+     "stargazers_count": 20010
+    }
+   ]
+  ]
+ },
+ {
+  "name": "gguf-quantization",
+  "id": "84d7248a-86b7-450e-bcb3-5a06cd5a931f",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "abetlen/llama-cpp-python",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-06T23:14:49Z",
+     "stargazers_count": 10715
+    }
+   ],
+   [
+    "ggml-org/llama.cpp",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:50:26Z",
+     "stargazers_count": 139227
+    }
+   ]
+  ]
+ },
+ {
+  "name": "gif-search",
+  "id": "bbc7ed0b-b51b-4fc8-9d1b-eed94722e0e0",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "github",
+  "id": "ea8a7b31-8e54-4f9d-be1a-a2407f4a4ee2",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "skills/software-development",
+    {
+     "error": "gh: Not Found (HTTP 404)"
+    }
+   ]
+  ]
+ },
+ {
+  "name": "godmode",
+  "id": "4a5a01f9-458c-45a3-9388-a9b5f7c06e3c",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "elder-plinius/g0dm0d3",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-07-15T14:48:02Z",
+     "stargazers_count": 13561
+    }
+   ],
+   [
+    "elder-plinius/l1b3rt4s",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-28T17:13:05Z",
+     "stargazers_count": 23816
+    }
+   ]
+  ]
+ },
+ {
+  "name": "google-workspace",
+  "id": "eaebde9e-c987-47c5-ba99-059e415534d4",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "grounded-citations",
+  "id": "74ebdae0-dea5-414a-9baa-440bc0951439",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "grpo-rl-training",
+  "id": "32fadf02-ce5a-4099-97b9-0c6e0332ed3c",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "huggingface/open-r1",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-26T12:18:39Z",
+     "stargazers_count": 26501
+    }
+   ],
+   [
+    "huggingface/trl",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:45:53Z",
+     "stargazers_count": 20010
+    }
+   ]
+  ]
+ },
+ {
+  "name": "guidance",
+  "id": "2e530eba-ee18-4884-a9d4-0652128fb0d2",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "guidance-ai/guidance",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-05-21T17:08:04Z",
+     "stargazers_count": 21837
+    }
+   ]
+  ]
+ },
+ {
+  "name": "heartmula",
+  "id": "92fee560-39ed-4eea-9d65-113d5a65fa27",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "heartmula/heartlib",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-08T02:55:49Z",
+     "stargazers_count": 3879
+    }
+   ],
+   [
+    "heartmula/heartlib.git",
+    {
+     "error": "gh: Not Found (HTTP 404)"
+    }
+   ]
+  ]
+ },
+ {
+  "name": "hermes-agent",
+  "id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "hermes-agent-skill-authoring",
+  "id": "1dccc437-fe4a-4344-8315-65c1e240852b",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "hf-cli",
+  "id": "2f4ecde5-45ff-4927-b8dc-2a2e3cbdfbad",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "huggingface/hf-mount",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T11:44:18Z",
+     "stargazers_count": 837
+    }
+   ]
+  ]
+ },
+ {
+  "name": "himalaya",
+  "id": "306eed69-f96c-4f20-95a6-4d5683c091b7",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "pimalaya/himalaya",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:10:33Z",
+     "stargazers_count": 7850
+    }
+   ]
+  ]
+ },
+ {
+  "name": "imessage",
+  "id": "9f35d6f1-c918-42db-9a94-0dfe93980a82",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "inspecting-hermes-desktop-dom",
+  "id": "2c55649e-e8f5-469d-a0c9-0aff32dda846",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "llama-cpp",
+  "id": "b6a81934-5cec-41b1-a317-962feea5fd1b",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "ggml-org/llama.cpp",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:50:26Z",
+     "stargazers_count": 139227
+    }
+   ]
+  ]
+ },
+ {
+  "name": "llm-wiki",
+  "id": "026cfabb-fcfa-42c2-83d8-01556802243a",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "atomicmemory/llm-wiki-compiler",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T04:42:39Z",
+     "stargazers_count": 2327
+    }
+   ]
+  ]
+ },
+ {
+  "name": "manim-video",
+  "id": "d039759d-0458-4c3e-ba0c-300ff01c4dec",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "maps",
+  "id": "c1c316a3-5296-4427-a744-609babc5ad3d",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "mcporter",
+  "id": "ac38c245-474f-4672-b11d-8190e623ab8a",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "meeting-action-items",
+  "id": "df7457e8-9386-4c0f-9969-e86444ec592f",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "microsoft-office",
+  "id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
+  "type": "git",
+  "ref": "git@github.com:NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "minecraft-modpack-server",
+  "id": "7c6d6fce-8b0c-4e02-bf82-88646367bc38",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "modal-serverless-gpu",
+  "id": "78120178-0515-4d74-a8ec-095bbd070f61",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "modal-labs/modal-examples",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:39:17Z",
+     "stargazers_count": 1302
+    }
+   ]
+  ]
+ },
+ {
+  "name": "node-inspect-debugger",
+  "id": "5dd0c2ea-bbbc-461d-b60f-5371141a4422",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "notion-knowledge-capture",
+  "id": "7754d731-8853-4846-bed7-5be52fbba44c",
+  "type": "git",
+  "ref": "https://github.com/openai/skills/tree/main/skills/.curated/notion-knowledge-capture",
+  "repos": [
+   [
+    "openai/plugins",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T07:12:16Z",
+     "stargazers_count": 8760
+    }
+   ],
+   [
+    "openai/skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-28T17:31:41Z",
+     "stargazers_count": 29677
+    }
+   ]
+  ]
+ },
+ {
+  "name": "notion-meeting-intelligence",
+  "id": "eaae0cca-57ae-49a9-9a09-bf61396354ca",
+  "type": "git",
+  "ref": "https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence",
+  "repos": [
+   [
+    "openai/plugins",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T07:12:16Z",
+     "stargazers_count": 8760
+    }
+   ],
+   [
+    "openai/skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-28T17:31:41Z",
+     "stargazers_count": 29677
+    }
+   ]
+  ]
+ },
+ {
+  "name": "notion-research-documentation",
+  "id": "26b6aa3b-7a8b-4e21-ad65-bef317390aca",
+  "type": "git",
+  "ref": "https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation",
+  "repos": [
+   [
+    "openai/skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-28T17:31:41Z",
+     "stargazers_count": 29677
+    }
+   ]
+  ]
+ },
+ {
+  "name": "notion-spec-to-implementation",
+  "id": "2ac886a6-4438-45ba-bccc-b8029fb88c56",
+  "type": "git",
+  "ref": "https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation",
+  "repos": [
+   [
+    "openai/skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-28T17:31:41Z",
+     "stargazers_count": 29677
+    }
+   ]
+  ]
+ },
+ {
+  "name": "obliteratus",
+  "id": "b4289e2e-74cc-4ded-8726-5f1ef52c98ef",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "elder-plinius/obliteratus.git",
+    {
+     "error": "gh: Not Found (HTTP 404)"
+    }
+   ]
+  ]
+ },
+ {
+  "name": "obsidian",
+  "id": "9c53ce79-cd0e-4946-a1c0-ff7bf17640bb",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "obsidian-cli",
+  "id": "9471d015-835d-4d9f-92dc-40cd770c88dd",
+  "type": "skillssh",
+  "ref": "obsidianmd/obsidian-skills/obsidian-cli",
+  "repos": [
+   [
+    "obsidianmd/obsidian-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-11-26T17:50:16Z",
+     "stargazers_count": 58758
+    }
+   ]
+  ]
+ },
+ {
+  "name": "obsidian-markdown",
+  "id": "5858b9ad-03bd-4d16-9018-2bd009ca78e6",
+  "type": "skillssh",
+  "ref": "obsidianmd/obsidian-skills/obsidian-markdown",
+  "repos": [
+   [
+    "obsidianmd/obsidian-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-11-26T17:50:16Z",
+     "stargazers_count": 58758
+    }
+   ]
+  ]
+ },
+ {
+  "name": "omh-agent-ops-review",
+  "id": "2c5328cc-94b7-48bb-a751-c6073ff31627",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "oh-my-hermes/oh-my-hermes",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-05T00:26:40Z",
+     "stargazers_count": 0
+    }
+   ]
+  ]
+ },
+ {
+  "name": "omh-buzz",
+  "id": "d5a4ace9-7837-401b-93d3-600190777118",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "oh-my-hermes/oh-my-hermes",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-05T00:26:40Z",
+     "stargazers_count": 0
+    }
+   ]
+  ]
+ },
+ {
+  "name": "omh-cancel",
+  "id": "497e6616-62c5-415e-a0d6-84ad2c0d0c2a",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "oh-my-hermes/oh-my-hermes",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-05T00:26:40Z",
+     "stargazers_count": 0
+    }
+   ]
+  ]
+ },
+ {
+  "name": "omh-doctor",
+  "id": "b5992d53-d5a6-43ef-9bfc-c6a2185204ee",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "oh-my-hermes/oh-my-hermes",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-05T00:26:40Z",
+     "stargazers_count": 0
+    }
+   ]
+  ]
+ },
+ {
+  "name": "omh-executor-runtime-readiness",
+  "id": "a12564b1-4770-41c7-967d-d020e9bd8062",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "oh-my-hermes/oh-my-hermes",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-05T00:26:40Z",
+     "stargazers_count": 0
+    }
+   ]
+  ]
+ },
+ {
+  "name": "omh-gateway-intent-card",
+  "id": "4685378d-6e22-4faf-8de0-62302cddcfc2",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "oh-my-hermes/oh-my-hermes",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-05T00:26:40Z",
+     "stargazers_count": 0
+    }
+   ]
+  ]
+ },
+ {
+  "name": "omh-ops-observability-card",
+  "id": "7b5fef48-edb0-42b0-b558-0cb9d30140bb",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "oh-my-hermes/oh-my-hermes",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-05T00:26:40Z",
+     "stargazers_count": 0
+    }
+   ]
+  ]
+ },
+ {
+  "name": "omh-plan",
+  "id": "dbd12118-1baf-4e2e-afbe-7b9b0d2b006e",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "oh-my-hermes/oh-my-hermes",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-05T00:26:40Z",
+     "stargazers_count": 0
+    }
+   ]
+  ]
+ },
+ {
+  "name": "omh-routing",
+  "id": "6c942654-0396-4bf5-8e84-126f9fb4c033",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "oh-my-hermes/oh-my-hermes",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-05T00:26:40Z",
+     "stargazers_count": 0
+    }
+   ]
+  ]
+ },
+ {
+  "name": "omh-skill",
+  "id": "cf207d53-88e4-468c-b082-2311df3dee50",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "oh-my-hermes/oh-my-hermes",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-05T00:26:40Z",
+     "stargazers_count": 0
+    }
+   ]
+  ]
+ },
+ {
+  "name": "opencode",
+  "id": "433943f6-7e58-4bee-8a84-ea4ba82f51f0",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "user/repo.git",
+    {
+     "error": "gh: Not Found (HTTP 404)"
+    }
+   ]
+  ]
+ },
+ {
+  "name": "openhue",
+  "id": "57ed9a83-e8fd-4234-91cb-c0ff09ff9197",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "openhue/openhue-cli",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-11T04:31:56Z",
+     "stargazers_count": 165
+    }
+   ]
+  ]
+ },
+ {
+  "name": "outlines",
+  "id": "d4dd1013-80b4-4405-a8d3-fda87d034526",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "outlines-dev/outlines",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-01T20:01:07Z",
+     "stargazers_count": 16053
+    }
+   ]
+  ]
+ },
+ {
+  "name": "p5js",
+  "id": "374f8cfc-2e5c-4083-8397-3b6316a34a48",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "peft-fine-tuning",
+  "id": "96120396-6d44-4a7b-9201-3e966f1e2e5a",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "huggingface/peft",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T11:51:11Z",
+     "stargazers_count": 22016
+    }
+   ]
+  ]
+ },
+ {
+  "name": "pokemon-player",
+  "id": "068f86c8-b0e7-444c-9543-54c75ed00cf7",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "polymarket",
+  "id": "6feef9aa-690a-4cd1-b24d-8ea61a043c6b",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "popular-web-designs",
+  "id": "894118be-6403-4485-ab11-b51e3b8c7a66",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "pretext",
+  "id": "dd7b0007-d527-4d12-8689-e368df5da5a5",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "chenglou/pretext",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-11-25T07:02:18Z",
+     "stargazers_count": 51194
+    }
+   ]
+  ]
+ },
+ {
+  "name": "product-price-monitor",
+  "id": "f58e9bda-7ca8-455b-8739-d68021bc7906",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "python-debugpy",
+  "id": "c63cab5a-f7ed-4d67-8f13-0debad48e524",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "pytorch-fsdp",
+  "id": "ebb5bd6c-9a67-4072-8086-9f9ea7c89714",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ]
+  ]
+ },
+ {
+  "name": "reddit-reading",
+  "id": "c07e62d3-eeb5-4d68-ad7c-f603eb5283c1",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "panniantong/agent-reach",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-12T07:17:28Z",
+     "stargazers_count": 120230
+    }
+   ]
+  ]
+ },
+ {
+  "name": "requesting-code-review",
+  "id": "8957dd4d-86ec-4ea3-b605-8276a19578f4",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "obra/superpowers",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-12T00:33:23Z",
+     "stargazers_count": 337639
+    }
+   ]
+  ]
+ },
+ {
+  "name": "research-paper-writing",
+  "id": "de90ea8c-d274-4c09-86b2-8ea3198c437b",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "acl-org/acl-style-files",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-06-29T15:47:54Z",
+     "stargazers_count": 2184
+    }
+   ]
+  ]
+ },
+ {
+  "name": "rss-feeds",
+  "id": "e88d374d-5361-4be1-ad7a-0dcafc6d3137",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "owner/repo",
+    {
+     "error": "gh: Not Found (HTTP 404)"
+    }
+   ]
+  ]
+ },
+ {
+  "name": "sdlc-review",
+  "id": "05339d7c-7f7e-4e70-b243-ccf3b5149df7",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "segment-anything-model",
+  "id": "f06ea639-2b56-4464-be63-35be517d4615",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "facebookresearch/segment-anything",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2024-09-18T17:46:55Z",
+     "stargazers_count": 55252
+    }
+   ],
+   [
+    "facebookresearch/segment-anything-2",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-05-30T02:29:40Z",
+     "stargazers_count": 20348
+    }
+   ]
+  ]
+ },
+ {
+  "name": "serving-llms-vllm",
+  "id": "9df0a8c8-88da-434b-b976-f2237ae0846d",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "vllm-project/vllm",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:47:07Z",
+     "stargazers_count": 98867
+    }
+   ]
+  ]
+ },
+ {
+  "name": "simplify-code",
+  "id": "1e92f9ab-e4e1-4694-8a27-1a3fec43d1b8",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "sketch",
+  "id": "48072788-5380-4422-af1e-2c07644c7d28",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "gsd-build/get-shit-done",
+    {
+     "archived": true,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-05-31T17:46:54Z",
+     "stargazers_count": 64042
+    }
+   ],
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "gsd-build/get-shit-done",
+    {
+     "archived": true,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-05-31T17:46:54Z",
+     "stargazers_count": 64042
+    }
+   ]
+  ]
+ },
+ {
+  "name": "songsee",
+  "id": "01eef586-c98c-4f5d-b8fe-bc66d2e0e908",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "steipete/songsee",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-12T01:39:32Z",
+     "stargazers_count": 89
+    }
+   ]
+  ]
+ },
+ {
+  "name": "songwriting-and-ai-music",
+  "id": "e0b84866-5633-4c19-8793-4e4b01497878",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "spike",
+  "id": "a54f5ffb-1f01-47b4-b626-0fb173d7a698",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "gsd-build/get-shit-done",
+    {
+     "archived": true,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-05-31T17:46:54Z",
+     "stargazers_count": 64042
+    }
+   ],
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "gsd-build/get-shit-done",
+    {
+     "archived": true,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-05-31T17:46:54Z",
+     "stargazers_count": 64042
+    }
+   ]
+  ]
+ },
+ {
+  "name": "stable-diffusion-image-generation",
+  "id": "c2437025-5275-4a55-9bbb-123a5267519f",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "huggingface/diffusers",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:45:46Z",
+     "stargazers_count": 35106
+    }
+   ]
+  ]
+ },
+ {
+  "name": "subagent-driven-development",
+  "id": "1ee6cdf0-cf06-4989-803b-50dfa2c28bf5",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "gsd-build/get-shit-done",
+    {
+     "archived": true,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-05-31T17:46:54Z",
+     "stargazers_count": 64042
+    }
+   ],
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "obra/superpowers",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-12T00:33:23Z",
+     "stargazers_count": 337639
+    }
+   ]
+  ]
+ },
+ {
+  "name": "systematic-debugging",
+  "id": "884c5c55-9627-42f5-9f50-ff5a9262f780",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "obra/superpowers",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-12T00:33:23Z",
+     "stargazers_count": 337639
+    }
+   ]
+  ]
+ },
+ {
+  "name": "teams-meeting-pipeline",
+  "id": "5063a2e1-db24-4fba-ba84-ac6d95646542",
+  "type": "git",
+  "ref": "https://github.com/NousResearch/hermes-agent.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "unsloth",
+  "id": "3cf8b722-fed8-492c-a6d5-021f32232aeb",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ]
+  ]
+ },
+ {
+  "name": "weekly-review-planning",
+  "id": "ca9ae56f-af60-49c2-85f1-0a1b97292803",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "whisper",
+  "id": "aaeae76e-695a-43fa-8d6b-eecebd09f0ca",
+  "type": "git",
+  "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "repos": [
+   [
+    "orchestra-research/ai-research-skills",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-10-11T02:56:34Z",
+     "stargazers_count": 15227
+    }
+   ],
+   [
+    "openai/whisper",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-08-31T17:19:19Z",
+     "stargazers_count": 114709
+    }
+   ]
+  ]
+ },
+ {
+  "name": "writing-plans",
+  "id": "286d5460-6f29-4341-bd6a-c3bf864f89f7",
+  "type": "git",
+  "ref": "https://github.com/obra/superpowers.git",
+  "repos": [
+   [
+    "obra/superpowers",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-12T00:33:23Z",
+     "stargazers_count": 337639
+    }
+   ]
+  ]
+ },
+ {
+  "name": "xurl",
+  "id": "8376f338-57d3-4bec-b890-407bc25d65a1",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ],
+   [
+    "openclaw/openclaw",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:52:03Z",
+     "stargazers_count": 396148
+    }
+   ],
+   [
+    "openclaw/openclaw",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:52:03Z",
+     "stargazers_count": 396148
+    }
+   ]
+  ]
+ },
+ {
+  "name": "youtube-content",
+  "id": "ccd08202-b1dc-455c-9b65-363da00a29a0",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ },
+ {
+  "name": "yuanbao",
+  "id": "74e50161-697c-4853-aa8f-988164bf9b94",
+  "type": "git",
+  "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "repos": [
+   [
+    "nousresearch/hermes-agent",
+    {
+     "archived": false,
+     "disabled": false,
+     "fork": false,
+     "pushed_at": "2026-12-14T13:48:00Z",
+     "stargazers_count": 272038
+    }
+   ]
+  ]
+ }
+]

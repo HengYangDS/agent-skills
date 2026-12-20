@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:25:01+08:00",
+ "ended": "2026-12-19T23:26:43+08:00",
+ "seconds": 101.9,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/dependency-guard/SKILL.md; /bin/ls -la; rtk git --no-optional-locks status --short --branch; rg -",
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/dependency-guard/SKILL.md; /bin/ls -la; rtk git --no-optional-locks status --short --branch; rg -",
+  " \"/bin/zsh -lc 'cat /Users/yheng/.codex/skills/dependency-guard/examples/use-existing.md; if test -f \\\"$HOME/.skills-hub/lessons/dependency-guar"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (495 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "dependency-guard",
+ "harness": "codex"
+}

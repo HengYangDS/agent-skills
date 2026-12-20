@@ -1,0 +1,9 @@
+三个文件都已在工作目录生成，并且都检查过：
+
+- `report.pdf`：1 页 A4 的发票，标题是 Invoice 1042，发票方是 Acme Ltd，包含 Design 1200、Hosting 300 两项，合计 1500。元数据 Title 为 “Invoice 1042”。（事实：pdf_read --meta 读到 page_count 为 1，Title 为 “Invoice 1042”）
+- `extracted.txt`：从 PDF 抽出的文本，包含 Invoice 1042、Acme Ltd、Design 1200、Hosting 300、Total 1500 和页码。
+- `out.md`：记录了建 PDF、校验和抽取的步骤。
+
+另有一个 `spec.json` 是生成 PDF 用的输入文件，一并留在目录里。
+
+我没有对页面做视觉渲染检查，版式是否美观没有用眼睛确认过；文本和元数据已用工具核对。

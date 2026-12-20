@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:58:29+08:00",
+ "ended": "2026-12-20T00:13:29+08:00",
+ "seconds": 900.0,
+ "exit": "timeout",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "ry-curator/SKILL.md ./{.agents,.codex,}/skills/codex-memory-curator/SKILL.md /Users/yheng/{.codex,.agents}/skills/codex-memory-curator/SKILL.md /Use",
+  "ry-curator/SKILL.md ./{.agents,.codex,}/skills/codex-memory-curator/SKILL.md /Users/yheng/{.codex,.agents}/skills/codex-memory-curator/SKILL.md /Use",
+  " \"/bin/zsh -lc 'toolroot=\\\"$HOME/.codex/skills/codex-memory-curator/scripts\\\"; rtk read \\\"$toolroot/generated/shared/common/read-only-files.mjs\\\" \\\""
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: missing"
+ ],
+ "verdict": "failed",
+ "package": "codex-memory-curator",
+ "harness": "codex-explicit"
+}

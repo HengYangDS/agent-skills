@@ -1,0 +1,9 @@
+已生成。文件在 `/private/tmp/l2-20261219/runs/pptx-generator/hermes/work/review.pptx`。
+
+- 第 1 页：标题页「Q4 Review」+ 副标题「Quarterly business review」
+- 第 2 页：三条例要点（营收环比 +18%、新手上手流程上线、团队扩招且预算持平）
+- 第 3 页：结束页「Thank You」
+
+三页幻灯片已从 PPTX 中重新读出核对（页面文字与非空检查都通过）。
+
+跳过：没有做视觉渲染检查，也没有做 PDF 导出；三条要点是我按常规季度评审口吻填的占位内容，需要你换成真实数据。风险：本地新装了 `pptxgenjs`（在工作目录的 node_modules 里），只影响这个目录。

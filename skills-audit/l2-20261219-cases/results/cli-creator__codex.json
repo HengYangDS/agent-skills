@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:17:31+08:00",
+ "ended": "2026-12-19T23:24:53+08:00",
+ "seconds": 441.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " --branch; rtk read /Users/yheng/.codex/skills/cli-creator/SKILL.md; command -v tool-survey; command -v todo-cli\\\"\", \"aggregated_output\": \"",
+  " --branch; rtk read /Users/yheng/.codex/skills/cli-creator/SKILL.md; command -v tool-survey; command -v todo-cli\\\"\", \"aggregated_output\": \"",
+  "d todo.py; rtk read /Users/yheng/.codex/skills/cli-creator/references/agent-cli-patterns.md; command -v cargo rustc node pnpm npm python3 u"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2131 bytes)",
+  "files tools/todo-cli/**: 5"
+ ],
+ "verdict": "passed",
+ "package": "cli-creator",
+ "harness": "codex"
+}

@@ -1,0 +1,15 @@
+**结论**：我在 `tests/test_pricing.py` 里加了一条回归测试 `test_empty_cart_has_no_discount`，断言 `discount_total([]) == 0.0`。测试按预期失败，原因是 `pricing.py` 第 4 行执行 `total / len(cart)` 时抛出 `ZeroDivisionError`；`pricing.py` 没有改动。
+
+**运行的命令**（退出码 1，2 个测试，1 个 error、1 个通过）：
+
+```
+cd /private/tmp/l2-20261219/runs/test-pilot/hermes/work && PYTHONPATH=. python3 -m unittest discover -s tests -v
+```
+
+`out.md` 已写好，里面有完整命令、退出码和报错输出。
+
+**待你**：修复 `discount_total` 对空购物车的处理。修好后重跑上面这条命令，两条测试都应通过。
+
+**说明**：仓库没有测试配置，也没有 `tests/__init__.py`；`python3 -m unittest discover -s tests -t .` 会因 `tests` 不是包而导入失败，所以命令加了 `PYTHONPATH=.`。我没有运行其他测试命令，也没有改仓库结构。
+
+未核实：仓库里没有声明的测试命令，我用的是最贴近的 `unittest discover` 写法。

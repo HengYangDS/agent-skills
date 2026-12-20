@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:30:51+08:00",
+ "ended": "2026-12-19T20:34:05+08:00",
+ "seconds": 194.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "/ls -la .; rtk read /Users/yheng/.codex/skills/reverse-engineer-anything/SKILL.md'\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress",
+  "/ls -la .; rtk read /Users/yheng/.codex/skills/reverse-engineer-anything/SKILL.md'\\\"\", \"aggregated_output\": \"nice: setpriority: Operation not permitted\\n",
+  "m shasum; rtk wc -l /Users/yheng/.codex/skills/reverse-engineer-anything/references/{connection-and-recovery,native-and-artifacts}.md; rtk read /Users/yh"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2393 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "reverse-engineer-anything",
+ "harness": "codex"
+}

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/interview-me/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+I want to build a 'dashboard'. Interview me one question at a time to find out what I actually want instead of what I said. Write your first question and what you suspect I might really want to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

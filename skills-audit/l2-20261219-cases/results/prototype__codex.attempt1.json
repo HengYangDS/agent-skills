@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:22:55+08:00",
+ "ended": "2026-12-19T20:37:55+08:00",
+ "seconds": 900.0,
+ "exit": "timeout",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "ply_patch; rtk read /Users/yheng/.codex/skills/prototype/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "ply_patch; rtk read /Users/yheng/.codex/skills/prototype/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/prototype/codex",
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/prototype/PICKER.md; type -a apply_patch; /bin/ls -la /private/tmp/l2-20261219/runs/protot"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: missing",
+  "glob *.html: 0/0 good (need 1) FAIL"
+ ],
+ "verdict": "failed",
+ "package": "prototype",
+ "harness": "codex"
+}

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:32:43+08:00",
+ "ended": "2026-12-19T23:33:35+08:00",
+ "seconds": 51.8,
+ "exit": 0,
+ "session_id": "local-8279fd58b6d411f39b03ccf18ebd67812f8d4a27e9003423d9a5252bc77bb799",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/pptx-generator\", \"linked_files\": {\"references\": [\"references/pitfalls.md\", \"references/pptxgenj"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "zip review.pptx: ok (47 entries)"
+ ],
+ "verdict": "passed",
+ "package": "pptx-generator",
+ "harness": "hermes"
+}

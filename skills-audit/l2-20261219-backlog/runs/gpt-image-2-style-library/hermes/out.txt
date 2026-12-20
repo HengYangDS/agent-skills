@@ -1,0 +1,7 @@
+Wrote out.md at /private/tmp/l2-20261219/runs/gpt-image-2-style-library/hermes/work/out.md with the final prompt and the selection.
+
+Chosen: **Illustration & Art Style** (`illustration-art-style`), style tag Illustration, scene tag Travel, example cases 346 and 6. It's the library's ink/watercolor template, and its rule against style-only prompts is met by specifying the street layout, palette, brush handling and negative constraints. The ink-double-exposure poster and history templates didn't fit a present-day street scene.
+
+I set the size to 3:2 landscape (no size was given) and left all text out to avoid garbled characters.
+
+Skipped: I did not generate an image to test the prompt, and I only read the library index, not the case 346/6 write-ups. Risk: a 3:2 ratio may need changing if you had another format in mind.

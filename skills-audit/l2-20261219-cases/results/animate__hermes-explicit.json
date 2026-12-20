@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T23:27:38+08:00",
+ "ended": "2026-12-19T23:30:01+08:00",
+ "seconds": 142.7,
+ "exit": 0,
+ "session_id": "local-f6c076c2be742f06edb98f39e50a7e01b2bccd03c4c153cfbc366f814a16106b",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/animate\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "assistant/None: ts\": \"{\\\"path\\\": \\\"/Users/yheng/.hermes/skills/animate/RECIPES.md\\\"}\"}}]"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "toast.html: ok (2221 bytes)",
+  "out.md: ok (1300 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "animate",
+ "harness": "hermes-explicit"
+}

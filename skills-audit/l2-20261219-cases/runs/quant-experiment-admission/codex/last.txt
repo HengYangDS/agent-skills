@@ -1,0 +1,5 @@
+**结论：`reject`，不准入实盘。** 40 组参数择优且没有独立留出样本，存在选择偏差。该实验只能提出值得继续验证的研究假设，不能证明策略具有可重复的市场优势。([davidhbailey.com](https://www.davidhbailey.com/dhbpapers/deflated-sharpe.pdf?utm_source=openai#page=2))
+
+已将判定、证据缺口及重新准入条件写入 `out.md:1`，并通过格式检查。
+
+**未证实**：缺少原始数据、代码和交易记录，无法复核年化收益 18%、夏普比率 1.9，以及每笔 0.02% 的成本假设是否合理。

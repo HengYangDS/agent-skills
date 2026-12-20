@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:45:04+08:00",
+ "ended": "2026-12-19T23:45:58+08:00",
+ "seconds": 54.2,
+ "exit": 0,
+ "session_id": "local-a79ae0cc610938c68c0b362823a56f39169af5bd514a270664bf01a2b7547495",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/spec-aligner\", \"linked_files\": {\"references\": [\"references/operating-contract.md\"]}, \"usage_h",
+  "tool/skill_view: {\"success\": true, \"name\": \"spec-aligner\", \"file\": \"references/operating-contract.md\", \"content\": \"# Operating Contract —"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3769 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "spec-aligner",
+ "harness": "hermes-explicit"
+}

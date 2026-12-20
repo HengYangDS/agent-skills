@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:15:59+08:00",
+ "ended": "2026-12-19T12:16:25+08:00",
+ "seconds": 25.9,
+ "exit": 0,
+ "session_id": "local-dabe82d6f5422e16095de060178327c6ff0e5a9839b39f9b7df13e076d5e5124",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/gh\", \"linked_files\": {\"references\": [\"references/search.md\", \"references/attachment"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (149 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "gh",
+ "harness": "hermes"
+}

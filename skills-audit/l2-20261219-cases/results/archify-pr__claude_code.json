@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:23:48+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(archify-pr)",
+  "Bash: {\"command\": \"ls -la /Users/yheng/.claude/skills/archify-pr /Users/yheng/.claude/skills/archify-pr/bin /Users/yheng/.claude/skills/archify-pr/references /Users/y",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/archify-pr/references/pr-workflow.md\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2286 bytes)",
+  "glob **/*.html: 2/2 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a974a417f2e7df9f6.output",
+ "package": "archify-pr",
+ "harness": "claude_code"
+}

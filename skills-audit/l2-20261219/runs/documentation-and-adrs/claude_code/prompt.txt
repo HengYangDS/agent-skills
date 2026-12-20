@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/documentation-and-adrs/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Record an architecture decision record for choosing PostgreSQL over SQLite for our multi-tenant billing service (reasons: concurrent writers, row-level security, backups). Write ADR-001 in docs/adr/ and add a short note in out.md on how to detect the docs drifting from the code.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

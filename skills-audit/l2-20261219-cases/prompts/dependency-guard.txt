@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/dependency-guard/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+We're adding a customer search box that should wait until typing stops before calling the API. Someone suggested npm install lodash for its debounce. Should we add it? The repo already has src/lib/timing.js with a throttle helper. Give the decision and why in out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

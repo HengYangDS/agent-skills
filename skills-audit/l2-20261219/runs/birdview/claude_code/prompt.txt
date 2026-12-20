@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/birdview/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Map the architecture of the code in this directory and highlight which modules I would touch to move discount calculation out of order_total into its own module. Write the map and change scope to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

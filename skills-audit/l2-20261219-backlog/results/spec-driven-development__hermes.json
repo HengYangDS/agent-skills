@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-19T20:09:06+08:00",
+ "ended": "2026-12-19T20:12:33+08:00",
+ "seconds": 207.1,
+ "exit": 0,
+ "session_id": "local-8f42fe4d5747ba31e47caca48d0b7af24d5217975f69ed80a2fe0606f29f7c31",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "SPEC.md: ok (16387 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "spec-driven-development",
+ "harness": "hermes",
+ "rejudged": "2026-12-19T20:25:10+08:00"
+}

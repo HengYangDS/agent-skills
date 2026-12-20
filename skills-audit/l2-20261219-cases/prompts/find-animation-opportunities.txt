@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/find-animation-opportunities/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Look at this interface (index.html) and tell me where animation would genuinely help and where it should not be added; give a precise recipe for each accepted place and say which candidates you rejected. Write the report to out.md; do not change the code.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

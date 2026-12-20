@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/migration-buddy/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Plan migrating our service from Python 3.9 + Celery to Python 3.12 with a different task queue, including compatibility checks, data reconciliation, exact cutover and rollback. Write the migration plan to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:30:19+08:00",
+ "ended": "2026-12-19T23:30:55+08:00",
+ "seconds": 35.8,
+ "exit": 0,
+ "session_id": "local-4707285ab1b116735e00b586f238dc07327bb6bb3ba8a5fab93a32dbb3332d73",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/obsidian-markdown\", \"linked_files\": {\"references\": [\"references/CALLOUTS.md\", \"references/EMBEDS.m"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "meeting-notes.md: ok (488 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "obsidian-markdown",
+ "harness": "hermes"
+}

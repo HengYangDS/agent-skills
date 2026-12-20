@@ -1,0 +1,8 @@
+CSV 导出已按两片完成，每片都跑了测试：
+
+- 第 1 片：新增 `shop/export.py` 的 `export_csv(orders, path)`（标准库 `csv`，支持 dict 行和现有的 `(quantity, price)` 元组行），加 `tests/test_export.py`；`PYTHONPATH=. pytest -q` 4 passed。
+- 第 2 片：`shop/cli.py` 用 `argparse` 加了 `--export PATH`，默认行为不变，加 `tests/test_cli.py`；6 passed，并做了 `python3 -m shop.cli --export` 冒烟验证。
+
+切片日志在 `out.md`。
+
+跳过/未证实：目录不是 git 仓库，所以只记日志没提交；`orders` 的真实结构没有规格说明，我按元组和 dict 两种都兼容处理了。

@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T16:33:28+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(hermes-local-maintenance)",
+  "Bash: {\"command\": \"cat /Users/yheng/.claude/skills/hermes-local-maintenance/references/local-maintenance.md\", \"description\": \"Read local maintenance reference\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (18549 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/ad277bfc555c2454c.output",
+ "package": "hermes-local-maintenance",
+ "harness": "claude_code"
+}

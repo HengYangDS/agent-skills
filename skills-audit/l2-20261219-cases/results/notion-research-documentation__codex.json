@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:48:11+08:00",
+ "ended": "2026-12-19T23:49:28+08:00",
+ "seconds": 76.3,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "ources.md; rtk read /Users/yheng/.codex/skills/notion-research-documentation/SKILL.md'\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress",
+  "ources.md; rtk read /Users/yheng/.codex/skills/notion-research-documentation/SKILL.md'\\\"\", \"aggregated_output\": \"nice: setpriority: Operation not permitted\\n",
+  "cat sources.md; cat /Users/yheng/.codex/skills/notion-research-documentation/reference/{citations,quick-brief-template}.md; if [ -f AGENTS.md ]; then cat AGE"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (523 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "notion-research-documentation",
+ "harness": "codex"
+}

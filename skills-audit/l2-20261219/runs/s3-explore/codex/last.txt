@@ -1,0 +1,5 @@
+已匿名访问成功，结果已写入并核对 [out.md](./out.md)。
+
+**全部 3 个顶层前缀**为 `csv.gz/`、`csv/`、`parquet/`。
+
+文件样本包括 `ghcnd-stations.txt`、`csv.gz/1763.csv.gz`、`csv/by_year/1750.csv`。报告共列出 7 个样本，均已核实元数据，未下载文件内容。

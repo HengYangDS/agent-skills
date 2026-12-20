@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/codebase-onboarding/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+I'm new to this repository. Explain its structure and how the pieces fit together, with a short onboarding guide: entry points, main modules, data flow, where tests live, and where I should start reading. Write the guide to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:08:36+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(research-synthesis)",
+  "Bash: {\"command\": \"/bin/ls /Users/yheng/.claude/skills/research-synthesis/ /Users/yheng/.claude/skills/ | head -50; /bin/ls -d /Users/yheng/.claude/skills/cite-your-s"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (7325 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/af615d2038b2a0cf0.output",
+ "package": "research-synthesis",
+ "harness": "claude_code"
+}

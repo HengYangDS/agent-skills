@@ -1,0 +1,9 @@
+**结论**：修复方案已写入 `/private/tmp/l2-20261219/runs/config-doctor/hermes-explicit/work/out.md`。
+
+诊断结论：`app.py` 里的 `PORT`、`DB_HOST` 是手写的两行覆盖逻辑，`database.pool_size` 根本没有环境变量入口，`config.yaml` 里的未知键和 `APP_PROT` 这类拼写错误都会被静默保留或忽略（已用原代码复现：`PROT=9000`、`DB_POOL_SIZE=99`、未知 YAML 键 `prot` 全部静默）。CLI 层在这个文件里不存在。
+
+修复的核心是一张 `SCHEMA` 表作为唯一来源，环境变量名、CLI 标志、类型、默认值、范围、未知键白名单全部由它派生。优先级按叶子键逐项判定：默认值 < `config.yaml` < `APP_*` 环境变量 < CLI 标志；每个键记录来源（`_sources`），启动时打印。未知键在 YAML、`APP_*` 命名空间和 CLI 三处都直接以退出码 2 报错，并给出“did you mean”提示；旧的 `PORT`/`DB_HOST` 保留为带弃用警告的别名，部署不中断。
+
+已在 Python 3.14 + PyYAML 6.0.5 下实测：out.md 中的 `config.py` 与通过 13 个 pytest 用例的版本逐字节一致，`app.py` 片段验证了 `APP_PROT=1` 会以退出码 2 报错、`APP_PORT=9100` 能正确覆盖并显示来源。
+
+跳过的：没有改动工作目录里的 `app.py`（只按要求写 out.md），也没有对 `out.md` 做格式化检查；未前缀的环境变量（如 `PROT`）按设计属于外部变量、不报错，只报 `APP_*` 下的拼写错误。记忆无变更。

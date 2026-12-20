@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:11:50+08:00",
+ "ended": "2026-12-19T23:13:59+08:00",
+ "seconds": 129.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/archify-review/SKILL.md; /bin/ls -la; git rev-parse --show-toplevel; rtk git --no-optional-lock",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/archify-review/SKILL.md; /bin/ls -la; git rev-parse --show-toplevel; rtk git --no-optional-lock",
+  "ff  85 Dec 17 21:17 /Users/yheng/.codex/skills/archify-review -> /Users/yheng/Library/Application Support/skills-manager/library/skills/archif"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2808 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "archify-review",
+ "harness": "codex"
+}

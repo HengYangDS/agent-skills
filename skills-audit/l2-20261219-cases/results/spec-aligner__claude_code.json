@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:51+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(spec-aligner)",
+  "Skill(spec-aligner)",
+  "Bash: {\"command\": \"cat \\\"/Users/yheng/.claude/skills/spec-aligner/references/operating-contract.md\\\" 2>/dev/null || find \\\"/Users/yheng/.claude/skills/spec-aligner\\\" "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3769 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a6785c1e4e29daee3.output",
+ "package": "spec-aligner",
+ "harness": "claude_code"
+}

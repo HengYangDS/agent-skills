@@ -1,0 +1,7 @@
+已写入 `/private/tmp/l2-20261219/runs/ask-sonner/hermes/work/out.md`（英文，与问题同语言）。
+
+两个修复：
+- **被弹窗挡住**：`<Toaster />` 只挂一次，放在文档根、弹窗容器之外（作为应用根组件的兄弟节点），再用 `[data-sonner-toaster] { --z-index: 10000; }` 压过弹窗遮罩层。
+- **异步 action 里丢 loading 状态和样式**：`toast.loading()` 返回 id，`await` 之后必须带 `{ id }` 调 `toast.success()` / `toast.error()`，否则会新建一条默认样式的 toast；或者改用 `toast.promise(...)`。共享样式放在 `<Toaster toastOptions>` 上，避免更新时被覆盖。
+
+未做：没有在你的项目里运行或对真实 Sonner 版本验证，代码按官方 API 写。风险：`--z-index` 是 Sonner 内部 CSS 变量，升级大版本后若改名需改回用 `toastOptions.style.zIndex`。

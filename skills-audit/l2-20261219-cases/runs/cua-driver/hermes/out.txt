@@ -1,0 +1,7 @@
+查询结果已写入 `/private/tmp/l2-20261219/runs/cua-driver/hermes/work/out.md`。
+
+- cua-driver 共返回 40 条窗口记录，覆盖 18 个应用名：Claude、Hermes Agent、Ollama、系统设置、Google Chrome、WindowManager、ChatGPT、ChatGPT Computer Use、Bitwarden、贝锐向日葵、Synology Drive Client、备忘录、邮件、Raycast、Otty、闪连 VPN、nsattributedstringagent、textunderstandin。
+- 最前面的应用窗口属于 **Claude**，标题为 **Claude**。`z_index` 最大的一项是 Claude 的窗口共享指示 `Window`，已按 cua-driver 说明跳过，取下一个真实窗口。
+- 全程只读，没有点击或更改任何窗口；为查询临时启动了 cua-driver 守护进程，查完已停止。
+
+未检查：窗口标题为空或属于辅助进程的条目，仅按 cua-driver 返回原样记录，未推断其用途。

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:03:33+08:00",
+ "ended": "2026-12-19T12:04:44+08:00",
+ "seconds": 71.1,
+ "exit": 0,
+ "session_id": "local-63dd33893e5b4b7a9643f13e3a206bdc0a48ff1dd9c2d055574df0d01cbabb53",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/duckdb-docs\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2231 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "duckdb-docs",
+ "harness": "hermes"
+}

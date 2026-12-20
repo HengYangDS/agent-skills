@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:12:23+08:00",
+ "ended": "2026-12-19T23:13:12+08:00",
+ "seconds": 49.6,
+ "exit": 0,
+ "session_id": "local-d85ff06a6d504fecd83e6cf3c1a654c1cf9e11c24d827738b26f7b3bbe55655f",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/code-review-and-quality\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2723 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "code-review-and-quality",
+ "harness": "hermes"
+}

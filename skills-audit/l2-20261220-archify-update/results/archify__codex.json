@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T13:39:33+08:00",
+ "ended": "2026-12-20T13:44:55+08:00",
+ "seconds": 322.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/archify/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/archify/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261220c/runs/archify/codex/",
+  "ame -s; /bin/ls -ld /Users/yheng/.codex/skills/archify /Users/yheng/.codex/skills/archify/{bin/archify.mjs,references/*.md,examples/web"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/2 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "archify",
+ "harness": "codex"
+}

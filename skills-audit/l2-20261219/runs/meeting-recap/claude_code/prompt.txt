@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/meeting-recap/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Recap the meeting notes in notes.md into decisions, actions with owners, and open questions. Write the recap to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

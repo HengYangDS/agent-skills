@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T23:11:56+08:00",
+ "ended": "2026-12-19T23:12:11+08:00",
+ "seconds": 15.5,
+ "exit": 0,
+ "session_id": "local-27bee2948e548e448de9bb1cca4e9498161ce7b17b31d8543de2bafb778bfa89",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "handoff.md: ok (861 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "ce-handoff",
+ "harness": "hermes"
+}

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:01:02+08:00",
+ "ended": "2026-12-19T12:06:26+08:00",
+ "seconds": 323.9,
+ "exit": 0,
+ "session_id": "local-5ce108aecd67f8397e5bce4e0a3e2a4acfdbb1cc1c04aad1795c914a14ea28e0",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/data-department-work\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (8888 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "data-department-work",
+ "harness": "hermes"
+}

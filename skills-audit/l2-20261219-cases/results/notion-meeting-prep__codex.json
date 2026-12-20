@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:47:53+08:00",
+ "ended": "2026-12-19T23:49:04+08:00",
+ "seconds": 71.2,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/notion-meeting-intelligence/SKILL.md; if [ -f AGENTS.md ]; then cat AGENTS.md; fi; if [ -f out.md ] && [ \\\"'",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/notion-meeting-intelligence/SKILL.md; if [ -f AGENTS.md ]; then cat AGENTS.md; fi; if [ -f out.md ] && [ \\\"'",
+  "\"/bin/zsh -lc \\\"cat /Users/yheng/.codex/skills/notion-meeting-intelligence/reference/decision-meeting-template.md; date -v+1d '+%A, %B %e, %Y'; command -v "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3016 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "notion-meeting-prep",
+ "harness": "codex"
+}

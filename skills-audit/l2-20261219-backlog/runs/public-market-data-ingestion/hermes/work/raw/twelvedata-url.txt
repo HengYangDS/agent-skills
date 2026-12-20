@@ -1,0 +1,1 @@
+https://api.twelvedata.com/time_series?symbol=AAPL&interval=1day&start_date=2026-12-01&end_date=2026-12-08&apikey=demo&format=JSON

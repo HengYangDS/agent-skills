@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:04:40+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(mobile-native)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "style.css: ok (371 bytes)",
+  "out.md: ok (1550 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a9b068d67f6f1982d.output",
+ "package": "mobile-native",
+ "harness": "claude_code"
+}

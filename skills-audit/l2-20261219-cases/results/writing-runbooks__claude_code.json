@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:23:03+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(writing-runbooks)",
+  "Skill(writing-runbooks)",
+  "Bash: {\"command\": \"/bin/ls -la /Users/yheng/.claude/skills/writing-runbooks /Users/yheng/.claude/skills/technical-writing /Users/yheng/.claude/skills/technical-writin"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "RUNBOOK.md: ok (4622 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a536f48ee242c226e.output",
+ "package": "writing-runbooks",
+ "harness": "claude_code",
+ "rejudged": "2026-12-19T23:25:22+08:00"
+}

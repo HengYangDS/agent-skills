@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/notion-meeting-prep/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Draft the agenda and pre-read for tomorrow's quarterly planning meeting: attendees are product, engineering and finance; goal is to agree the Q1 roadmap; known status: checkout v2 is delayed by 2 weeks and there is a hiring freeze. Save the materials to out.md only; do not create any Notion page.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

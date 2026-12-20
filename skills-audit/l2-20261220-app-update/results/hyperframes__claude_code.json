@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-20T12:25:00+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(hyperframes)",
+  "Skill(hyperframes)",
+  "Bash: {\"command\": \"cat /Users/yheng/.claude/skills/hyperframes/references/plugin-installation.md; echo ----; cat /Users/yheng/.claude/skills/hyperframes-cli/reference"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2858 bytes)",
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a0defed0fe41bdf8d.output",
+ "package": "hyperframes",
+ "harness": "claude_code"
+}

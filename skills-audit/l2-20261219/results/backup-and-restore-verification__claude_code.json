@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:01:40+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(backup-and-restore-verification)",
+  "Skill(backup-and-restore-verification)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (8327 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/aee7cc10a73f0b473.output",
+ "package": "backup-and-restore-verification",
+ "harness": "claude_code"
+}

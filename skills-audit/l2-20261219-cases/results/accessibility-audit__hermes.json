@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:05:52+08:00",
+ "ended": "2026-12-19T23:12:25+08:00",
+ "seconds": 392.7,
+ "exit": 0,
+ "session_id": "local-014890e10f5f62a1dfb212fd21ef12e0357f215953423a339aed2e37d7114163",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/accessibility-audit\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (11040 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "accessibility-audit",
+ "harness": "hermes"
+}

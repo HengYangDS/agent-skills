@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "kind": "pr-pack",
+  "title": "Describe the pull request changes",
+  "summary": "Replace this summary and add views describing the changes before building.",
+  "baseRef": "main",
+  "headRef": "feature/async-billing",
+  "baseSha": "1ad2347b6440007700b245e817b6c8685a6ec3d3",
+  "headSha": "e42290f2b14e09e99c0221ee7b626b2d9c84fba4",
+  "stats": {
+    "filesChanged": 2,
+    "additions": 6,
+    "deletions": 1
+  },
+  "views": []
+}

@@ -1,0 +1,9 @@
+I wrote the answer to `/private/tmp/l2-20261219/runs/ai-sdk/hermes/work/out.md`.
+
+Use the AI SDK (`ai`) by Vercel. In version 7, the response methods on the `streamText` result are deprecated; the current way is to call top-level helpers: build the stream with `toUIMessageStream`, then return `createUIMessageStreamResponse({ stream })` from the handler. For plain-text clients, use `toTextStream` and `createTextStreamResponse` instead; for Node.js `res`, use the matching `pipe*ToResponse` helper. The doc has the minimal snippet, the plain-text variant, and notes.
+
+I checked against the bundled docs of `ai` 7.1.14 (latest on npm is 7.1.15): the snippet passes `tsc --strict`, and a probe using a mock model returned the expected SSE UI-message stream and the plain-text response.
+
+I did not call a real model, so gateway auth and a real model ID are unverified.
+
+Memory: nothing durable from this session needed saving.

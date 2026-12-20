@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Payment Web App",
+    "output": "payment-architecture.html",
+    "quality_profile": "showcase"
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    {
+      "id": "web",
+      "type": "frontend",
+      "label": "Web App",
+      "sublabel": "Browser UI",
+      "explanation": "The user-facing web application. Sends requests to the API service over HTTPS and shows the results back to the user."
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "API Service",
+      "sublabel": "HTTP API",
+      "explanation": "The application's HTTP API. Reads and writes records in PostgreSQL and publishes payment jobs for asynchronous processing."
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "label": "PostgreSQL",
+      "sublabel": "primary database",
+      "explanation": "The system of record for application data. The API both reads from and writes to it."
+    },
+    {
+      "id": "queue",
+      "type": "messagebus",
+      "label": "Payment Queue",
+      "sublabel": "job queue",
+      "tag": "payment jobs",
+      "explanation": "Durable queue holding payment jobs published by the API until a worker picks them up."
+    },
+    {
+      "id": "worker",
+      "type": "backend",
+      "label": "Payment Worker",
+      "sublabel": "queue consumer",
+      "explanation": "Background worker that consumes payment jobs from the queue and processes them outside the request path."
+    }
+  ],
+  "connections": [
+    { "id": "web-api", "from": "web", "to": "api", "label": "HTTPS / JSON", "variant": "emphasis" },
+    { "id": "api-db", "from": "api", "to": "db", "label": "reads & writes" },
+    { "id": "api-queue", "from": "api", "to": "queue", "label": "publish jobs", "variant": "dashed" },
+    { "id": "queue-worker", "from": "queue", "to": "worker", "label": "consume jobs", "variant": "dashed" }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Request path",
+      "items": [
+        "Web App calls the API Service over HTTPS",
+        "API Service reads and writes PostgreSQL"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Async path",
+      "items": [
+        "API Service publishes payment jobs to the Payment Queue",
+        "Payment Worker consumes jobs from the Payment Queue"
+      ]
+    }
+  ]
+}

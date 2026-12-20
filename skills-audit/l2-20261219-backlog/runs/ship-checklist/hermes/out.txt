@@ -1,0 +1,5 @@
+清单已写入 `/private/tmp/l2-20261219/runs/ship-checklist/hermes/work/out.md`。
+
+结论：**Not ready**。仓库只有 `billing/app.py`（`charge` 原样返回金额）、`config.py`（源码里写死了 `API_KEY` 字面量）和一个只断言 `charge(5)==5` 的测试。`pyproject.toml` 没有 build-system 和包配置，`python3 -m pytest` 因缺 pytest、且不设 `PYTHONPATH=.` 时无法导入 `billing` 而失败。没有 git 仓库、CI、README、`.env.example`、健康检查、日志或回滚方案；各项在清单里逐条标了 pass/fail/unknown 和理由。
+
+未核实：`API_KEY` 的值看起来是脱敏占位（`sk-liv...cdef`），无法确认它是否曾是真实密钥；除直接 import 断言外未运行任何真实构建或安装。

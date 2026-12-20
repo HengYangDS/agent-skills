@@ -1,0 +1,5 @@
+**结论**：`target=[]` 是可变默认参数，只在 `def` 时创建一次。pdb 在 `target.append(item)` 两次停下，两次 `p id(target)` 都是 `4415610432`，第二次 `p target` 是 `[2]`、`p add_item.__defaults__` 是 `([2],)`，所以第二次在原列表上追加，得到 `[2, 4]`。
+
+已把 `script.py` 改成 `target=None`、函数内 `target = []`，`python3 script.py` 现在输出 `[2]`、`[4]`；显式传 `target` 的调用仍是 `[9, 2]`。调试过程和修复写在同目录 `out.md`。`items` 参数未被使用，没有动它。
+
+跳过：没有加自动化测试，只用 pdb 和一次直接运行核对。风险：无。

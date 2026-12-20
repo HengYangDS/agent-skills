@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:50:29+08:00",
+ "ended": "2026-12-19T23:53:06+08:00",
+ "seconds": 157.2,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/planning-and-task-breakdown/SKILL.md'\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress",
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/planning-and-task-breakdown/SKILL.md'\\\"\", \"aggregated_output\": \"nice: setpriority: Operation not permitted\\n",
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/planning-and-task-breakdown/references/shared/definition-of-done.md; date '+%Y-%m-%d %T %Z'; command -v appl"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "tasks/plan.md: ok (11744 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "planning-and-task-breakdown",
+ "harness": "codex"
+}

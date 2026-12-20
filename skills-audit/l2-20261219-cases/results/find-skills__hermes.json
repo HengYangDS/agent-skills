@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:19:17+08:00",
+ "ended": "2026-12-19T23:20:52+08:00",
+ "seconds": 94.3,
+ "exit": 0,
+ "session_id": "local-f18871c28dd2f8461adbd61e55e0d7765b44d5b0a6549b6f3477d3900dcaa02a",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/find-skills\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1995 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "find-skills",
+ "harness": "hermes"
+}

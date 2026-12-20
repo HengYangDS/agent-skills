@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:06:26+08:00",
+ "ended": "2026-12-19T12:25:42+08:00",
+ "seconds": 1156.3,
+ "exit": 0,
+ "session_id": "local-acf6e687d582e7105931867d1016607ec9fdfcf72f96c7b9de38511466bcf40a",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/frontend-design\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "index.html: ok (17587 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "frontend-design",
+ "harness": "hermes"
+}

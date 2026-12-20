@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:24:59+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Bash: {\"command\": \"ls -la ~/.claude/skills/i-have-adhd/; cat ~/.claude/skills/i-have-adhd/SKILL.md\", \"description\": \"Read the i-have-adhd skill\"}",
+  "Bash: {\"command\": \"ls -R ~/.claude/skills/i-have-adhd/agents; cat ~/.claude/skills/i-have-adhd/agents/* 2>/dev/null | head -100\", \"description\": \"Inspect skill agents"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6265 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a92f2192b814810ba.output",
+ "package": "i-have-adhd",
+ "harness": "claude_code-explicit"
+}

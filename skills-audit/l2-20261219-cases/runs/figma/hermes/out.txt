@@ -1,0 +1,5 @@
+没有配置 Figma token，因此我没有改动项目，也没有开始导入。检查结果：shell 里 `FIGMA_TOKEN` 未设置，项目目录下没有 `.env` 文件（`.media/`、`.hyperframes/` 也都不存在）。完整说明已写入 `/private/tmp/l2-20261219/runs/figma/hermes/work/out.md`。
+
+需要你做的事：自己到 figma.com → Settings → Security → Personal access tokens 生成一个只读 token，勾选 **File content**、**File metadata**（非 Enterprise 计划若要导入 `tokens`，再加 **Library content**），然后以 `FIGMA_TOKEN` 写进 shell 环境或项目 `.env`。配置好后重新发起请求，并附上 Figma 文件链接（或 file key）以及要导入的品牌资产节点。
+
+未做/风险：没有创建 token，没有运行任何 `hyperframes` 命令，也没有验证导入流程；项目目前只有 `package.json`，还没有 HyperFrames 结构。

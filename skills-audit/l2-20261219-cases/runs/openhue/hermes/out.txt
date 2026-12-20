@@ -1,0 +1,3 @@
+我没能列出 Hue 灯：openhue 已装在 /opt/homebrew/bin/openhue，但还没有配置 bridge，`openhue get lights --json` 和 `openhue list lights` 都只打印了同一句报错「openhue-cli not configured yet, please run the 'setup' command」，而且退出码仍是 0。这条报错和说明已写进 out.md（当前目录下）。没有改动任何灯，也没有向 bridge 写入任何东西。要列出灯，得先运行 `openhue setup` 并按住 bridge 的配对键，这步需要你在场。
+
+跳过/未查：没有尝试 setup，也没有检查网络上有没有 bridge。

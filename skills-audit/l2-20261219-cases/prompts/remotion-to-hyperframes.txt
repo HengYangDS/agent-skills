@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/remotion-to-hyperframes/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Bring the Remotion composition in src/Title.tsx into HyperFrames in this directory, keeping it editable, and write which import level you used and the files created to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

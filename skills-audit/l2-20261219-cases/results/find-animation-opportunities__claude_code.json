@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:49+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(find-animation-opportunities)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5590 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a6f821aa68ba2ba03.output",
+ "package": "find-animation-opportunities",
+ "harness": "claude_code"
+}

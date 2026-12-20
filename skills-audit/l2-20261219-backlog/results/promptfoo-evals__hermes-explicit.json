@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:51:18+08:00",
+ "ended": "2026-12-19T20:52:16+08:00",
+ "seconds": 57.1,
+ "exit": 0,
+ "session_id": "local-0ad761f931d9254457037b86f26ff993351836bdfa8d549fdf1c293ba59a2871",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/promptfoo-evals\", \"linked_files\": {\"references\": [\"references/eval-patterns.md\"]}, \"usage_hint\":",
+  "tool/skill_view: {\"success\": true, \"name\": \"promptfoo-evals\", \"file\": \"references/eval-patterns.md\", \"content\": \"# Eval Patterns\\n\\n## Confi"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "eval.yaml: ok (295 bytes)",
+  "out.md: ok (502 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "promptfoo-evals",
+ "harness": "hermes-explicit"
+}

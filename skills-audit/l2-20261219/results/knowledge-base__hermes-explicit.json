@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:12:59+08:00",
+ "ended": "2026-12-19T12:17:02+08:00",
+ "seconds": 243.5,
+ "exit": 0,
+ "session_id": "local-26fe4cc6d171ca300ff8e3fff1736ff20de9f0edbadd0b6c769d9ad4aa629971",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/knowledge-base\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (7311 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "knowledge-base",
+ "harness": "hermes-explicit"
+}

@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:45:20+08:00",
+ "ended": "2026-12-19T20:00:20+08:00",
+ "seconds": 900.0,
+ "exit": "timeout",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/data-lineage/SKILL.md; command -v tool-survey; command -v apply_patch\\\"\", \"aggregated_output\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/data-lineage/SKILL.md; command -v tool-survey; command -v apply_patch\\\"\", \"aggregated_output\"",
+  "/zsh -lc 'rtk wc -l /Users/yheng/.codex/skills/data-lineage/references/*.md; command -v apply_patch; which -a jq psql sqlite3 python3 curl n"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (10378 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "data-lineage",
+ "harness": "codex"
+}

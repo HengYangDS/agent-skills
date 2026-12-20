@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T23:13:12+08:00",
+ "ended": "2026-12-19T23:13:36+08:00",
+ "seconds": 23.2,
+ "exit": 0,
+ "session_id": "local-2379d0f019aa748e5d2d021bbb67384838fd9718e08f4a8fe30d9299f727bc47",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "data.parquet: ok (563 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "convert-file",
+ "harness": "hermes"
+}

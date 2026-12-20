@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "feature/async-billing — call sites",
+    "output": "pr-pack/out/views/focus.html",
+    "visual_preset": "signal-flow",
+    "quality_profile": "showcase"
+  },
+  "components": [
+    {
+      "id": "client",
+      "type": "external",
+      "label": "Caller",
+      "sublabel": "handle(request)",
+      "pos": [30, 150],
+      "size": [120, 58]
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "api.handle",
+      "sublabel": "publish + accepted",
+      "pos": [220, 150],
+      "size": [130, 58],
+      "change": "modified"
+    },
+    {
+      "id": "queue",
+      "type": "messagebus",
+      "label": "queue",
+      "sublabel": "topic: charge",
+      "pos": [470, 150],
+      "size": [130, 58],
+      "change": "added"
+    },
+    {
+      "id": "worker",
+      "type": "backend",
+      "label": "worker.consume",
+      "sublabel": "src/worker.py:1-2",
+      "pos": [720, 150],
+      "size": [130, 58],
+      "change": "added"
+    },
+    {
+      "id": "gateway",
+      "type": "cloud",
+      "label": "gateway.charge",
+      "sublabel": "payment gateway",
+      "pos": [720, 320],
+      "size": [140, 58]
+    },
+    {
+      "id": "billing",
+      "type": "backend",
+      "label": "billing.charge",
+      "sublabel": "src/billing.py (unused)",
+      "pos": [220, 320],
+      "size": [130, 58]
+    }
+  ],
+  "connections": [
+    { "id": "client-api", "from": "client", "to": "api", "label": "request" },
+    {
+      "id": "api-queue",
+      "from": "api",
+      "to": "queue",
+      "label": "publish charge",
+      "variant": "emphasis",
+      "change": "added"
+    },
+    { "id": "queue-worker", "from": "queue", "to": "worker", "label": "deliver message", "change": "added" },
+    {
+      "id": "worker-gateway",
+      "from": "worker",
+      "to": "gateway",
+      "label": "gateway.charge",
+      "variant": "emphasis",
+      "change": "added"
+    },
+    {
+      "id": "api-billing",
+      "from": "api",
+      "to": "billing",
+      "label": "billing.charge",
+      "change": "removed"
+    },
+    { "id": "billing-gateway", "from": "billing", "to": "gateway", "label": "gateway.charge" }
+  ]
+}

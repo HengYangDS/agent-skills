@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T12:31:57+08:00",
+ "ended": "2026-12-19T12:33:46+08:00",
+ "seconds": 109.2,
+ "exit": 0,
+ "session_id": "local-bb4993959f239ed6d9e1e9dfddbeadda3cf49a9b18f78a4b0f7857f0baa475a0",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/review-animations\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "assistant/None: d\\\": \\\"/bin/ls -la /Users/yheng/.hermes/skills/review-animations/; find /Users/yheng/.hermes/skills/review-animations -maxdepth 3 -type f\\\"}\"}}]",
+  "tool/terminal: .md\\nSTANDARDS.md\\n/Users/yheng/.hermes/skills/review-animations\", \"exit_code\": 0, \"error\": null} "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6332 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "review-animations",
+ "harness": "hermes"
+}

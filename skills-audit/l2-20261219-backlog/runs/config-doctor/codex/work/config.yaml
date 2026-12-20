@@ -1,0 +1,4 @@
+port: 8080
+database:
+  host: localhost
+  pool_size: 5

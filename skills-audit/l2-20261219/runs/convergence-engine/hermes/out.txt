@@ -1,0 +1,20 @@
+收敛计划写好了，在 /private/tmp/l2-20261219/runs/convergence-engine/hermes/work/out.md。关键发现：这个测试并不是"时好时坏"，它在收集阶段就报错，结果只取决于用哪个命令启动 pytest。
+
+事实（12:01 在该目录读取和运行）：
+- 代码没问题。shipping_cost(100) 返回 0，边界值 99.99、100、100.0、99.995 都对。代码里没有随机、时间或共享状态。
+- 失败是 ModuleNotFoundError: No module named 'shop'，test_standard 也一起报错，所以"只剩一个失败"这个说法本身就不对。
+- 用 /opt/homebrew/bin/pytest 跑，20 次全部报错；用同一解释器的 python -m pytest 跑，20 次全部通过。机器上另外三个 python 都没装 pytest。
+- rtk 会把 agent 输入的 python3 -m pytest 改写成 rtk pytest，实际走的是会失败的那条路径。三个 agent 一会儿成功一会儿失败，原因就在这里。
+- 我判断原因几乎肯定是：根目录没有 pytest 配置，tests/ 下也没有 __init__.py，pytest 默认只把 tests/ 加进 sys.path，没加根目录；只有 python -m 会顺带加上当前目录。
+
+计划的三部分：
+- 先确认的状态：这个目录确实就是那三个 agent 在用的仓库（这里没有 .git）；指定一个写入者，另外两个停手。
+- 最小的下一步：新建 pytest.ini，内容是 [pytest] 和 pythonpath = .，只改这一个文件。我在临时副本里试过，两种启动方式各跑 20 次都通过，副本已经删掉。
+- 结束的验证：console script、python -m、rtk pytest 三条路径都显示 2 passed，目录里没有缓存残留。之后只认一条标准命令，再由一个没看过改动的新会话审一遍。
+
+未证实：
+- 这个目录是不是那个真实仓库。
+- 三个 agent 具体跑过哪些命令。这里没有历史记录，两个文件今天 11:58 才生成。
+- pytest.ini 我没有在原目录建，只在副本里验证过，原目录里只多了 out.md。
+
+我没跑 Prettier 给 out.md 排版，表格里有一行没对齐。记忆不需要更新。

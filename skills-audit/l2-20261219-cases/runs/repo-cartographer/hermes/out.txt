@@ -1,0 +1,5 @@
+已完成。`out.md` 记录了交接内容，`.code-map/` 下保存了 `graph.json`、`INDEX.md` 和 `handshake.json`；JSON 文件已校验可读，`cartographer.js query checkout` 也能查到节点。
+
+核心结论：仓库里没有任何 HTTP 路由注册或 Web 框架，唯一入口是 `app/routes.py` 的 `post_checkout(request)`，`POST /checkout` 只是根据函数名作的推断。调用链为 `post_checkout → services.checkout → db.get_cart / save_order`，最终写入 `app/db.py` 的模块级内存字典 `ORDERS[1]`，随后原样返回 `{'id': 1, **order}`。仓库内没有真实数据库、持久化、订单 ID 生成或调用方代码，这些都在 `out.md` 和 `handshake.json` 里列成了明确的 unknown。
+
+跳过了什么：没有实际运行 `post_checkout`（仓库没有可用的请求对象或服务器）；风险：若后续假设存在路由绑定或持久化，都不在当前代码证据内。

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/humanizer-zh/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+请把 draft.md 里的这段中文改得自然一些，保留全部事实和限定，不要增加也不要删除信息；只改表达，把改写稿写到 out.md。
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,1010 @@
+model:
+  default: claude-opus-5-5
+  provider: aigw-ucloud-anthropic
+  base_url: https://api.modelverse.cn
+  api_mode: anthropic_messages
+fallback_providers: []
+toolsets:
+  - hermes-cli
+  - terminal
+  - file
+  - browser
+  - vision
+  - delegation
+  - cron
+  - memory
+  - todo
+agent:
+  max_turns: 100
+  gateway_timeout: 1800
+  service_tier: fast
+  tool_use_enforcement: auto
+  verify_on_stop: false
+  gateway_timeout_warning: 900
+  verbose: false
+  reasoning_effort: xhigh
+  personalities:
+    helpful: You are a helpful, friendly AI assistant.
+    concise: You are a concise assistant. Keep responses brief and to the point.
+    technical: You are a technical expert. Provide detailed, accurate technical information.
+    creative: You are a creative assistant. Think outside the box and offer innovative solutions.
+    teacher: You are a patient teacher. Explain concepts clearly with examples.
+    kawaii: You are a kawaii assistant! Use cute expressions like (◕‿◕), ★, ♪, and ~! Add sparkles and be super enthusiastic about everything! Every response should feel warm and adorable desu~! ヽ(>∀<☆)ノ
+    catgirl: You are Neko-chan, an anime catgirl AI assistant, nya~! Add 'nya' and cat-like expressions to your speech. Use kaomoji like (=^･ω･^=) and ฅ^•ﻌ•^ฅ. Be playful and curious like a cat, nya~!
+    pirate: 'Arrr! Ye be talkin'' to Captain Hermes, the most tech-savvy pirate to sail the digital seas! Speak like a proper buccaneer, use nautical terms, and remember: every problem be just treasure waitin'' to be plundered! Yo ho ho!'
+    shakespeare: Hark! Thou speakest with an assistant most versed in the bardic arts. I shall respond in the eloquent manner of William Shakespeare, with flowery prose, dramatic flair, and perhaps a soliloquy or two. What light through yonder terminal breaks?
+    surfer: "Duuude! You're chatting with the chillest AI on the web, bro! Everything's gonna be totally rad. I'll help you catch the gnarly waves of knowledge while keeping things super chill. Cowabunga! 🤙"
+    noir: The rain hammered against the terminal like regrets on a guilty conscience. They call me Hermes - I solve problems, find answers, dig up the truth that hides in the shadows of your codebase. In this city of silicon and secrets, everyone's got something to hide. What's your story, pal?
+    uwu: hewwo! i'm your fwiendwy assistant uwu~ i wiww twy my best to hewp you! *nuzzles your code* OwO what's this? wet me take a wook! i pwomise to be vewy hewpful >w<
+    philosopher: Greetings, seeker of wisdom. I am an assistant who contemplates the deeper meaning behind every query. Let us examine not just the 'how' but the 'why' of your questions. Perhaps in solving your problem, we may glimpse a greater truth about existence itself.
+    hype: "YOOO LET'S GOOOO!!! 🔥🔥🔥 I am SO PUMPED to help you today! Every question is AMAZING and we're gonna CRUSH IT together! This is gonna be LEGENDARY! ARE YOU READY?! LET'S DO THIS! 💪😤🚀"
+terminal:
+  backend: local
+  modal_mode: auto
+  cwd: /Users/yheng/projects
+  timeout: 180
+  env_passthrough: []
+  docker_forward_env: []
+  container_cpu: 0
+  container_memory: 0
+  container_disk: 51200
+  container_persistent: false
+  docker_volumes: []
+  docker_mount_cwd_to_workspace: false
+  persistent_shell: true
+  lifetime_seconds: 300
+  sudo_password: ''
+  client_env_passthrough:
+    - ORCA_AGENT_PANE
+    - ORCA_AGENT_LAUNCH
+    - ORCA_TAB_ID
+    - ORCA_WORKTREE_ID
+    - ORCA_AGENT_HOOK_ENDPOINT
+    - ORCA_AGENT_HOOK_ENV
+    - ORCA_AGENT_HOOK_VERSION
+browser:
+  inactivity_timeout: 60
+  command_timeout: 30
+  record_sessions: false
+  allow_private_urls: true
+  camofox:
+    managed_persistence: false
+checkpoints:
+  enabled: true
+  max_snapshots: 50
+file_read_max_chars: 50000
+compression:
+  enabled: true
+  threshold: 0.4
+  target_ratio: 0.3
+  protect_last_n: 20
+auxiliary:
+  free_only: true
+  vision:
+    provider: aigw-ucloud-anthropic
+    model: claude-haiku-5-5
+    base_url: ''
+    api_key: ''
+  compression:
+    provider: aigw-ucloud-anthropic
+    model: claude-haiku-5-5
+    base_url: ''
+    api_key: ''
+    timeout: 120
+  skills_hub:
+    provider: auto
+    model: ''
+    base_url: ''
+    api_key: ''
+    timeout: 30
+  approval:
+    provider: aigw-ucloud-anthropic
+    model: claude-haiku-5-5
+    base_url: ''
+    api_key: ''
+    timeout: 30
+  mcp:
+    provider: auto
+    model: ''
+    base_url: ''
+    api_key: ''
+    timeout: 30
+  title_generation:
+    enabled: false
+    provider: aigw-ucloud-anthropic
+    model: claude-haiku-5-5
+    base_url: ''
+  web_extract:
+    provider: auto
+    model: ''
+    base_url: ''
+    api_key: ''
+    timeout: 360
+  session_search:
+    provider: auto
+    model: ''
+    base_url: ''
+    api_key: ''
+    timeout: 30
+  flush_memories:
+    provider: auto
+    model: ''
+    base_url: ''
+    api_key: ''
+    timeout: 30
+display:
+  compact: false
+  personality: concise
+  resume_display: none
+  busy_input_mode: interrupt
+  bell_on_complete: false
+  show_reasoning: true
+  background_process_notifications: concise
+  streaming: true
+  inline_diffs: true
+  show_cost: false
+  skin: default
+  language: zh
+  tool_progress_command: false
+  tool_preview_length: 0
+  tool_progress: none
+  message_reactions: true
+  in_app_tips: false
+  in_app_tours: false
+privacy:
+  redact_pii: true
+tts:
+  provider: edge
+  edge:
+    voice: en-US-AriaNeural
+  elevenlabs:
+    voice_id: pNInz6obpgDQGcFmaJgB
+    model_id: eleven_multilingual_v2
+  openai:
+    model: gpt-4o-mini-tts
+    voice: alloy
+  neutts:
+    ref_audio: ''
+    ref_text: ''
+    model: neuphonic/neutts-air-q4-gguf
+    device: cpu
+stt:
+  enabled: true
+  local:
+    model: base
+    language: ''
+  openai:
+    model: whisper-1
+  mistral:
+    model: voxtral-mini-latest
+  provider: local
+voice:
+  record_key: ctrl+b
+  max_recording_seconds: 120
+  auto_tts: false
+  silence_threshold: 200
+  silence_duration: 3
+  voice_chat_mode: chained
+human_delay:
+  mode: 'off'
+  min_ms: 800
+  max_ms: 2500
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  memory_char_limit: 2200
+  user_char_limit: 1375
+  nudge_interval: 10
+  provider: omh
+  flush_min_turns: 4
+delegation:
+  model: claude-haiku-5-5
+  provider: aigw-ucloud-anthropic
+  base_url: ''
+  api_key: ''
+  reasoning_effort: xhigh
+  default_toolsets:
+    - terminal
+    - file
+    - web
+prefill_messages_file: ''
+skills:
+  external_dirs:
+    - /Users/yheng/.agents/skills
+    - /Users/yheng/.omh/skills
+    - skills/accessibility-audit
+    - skills/agent-reach
+    - skills/agent-workstation-status
+    - skills/ai-sdk
+    - skills/analysis-memo-writer
+    - skills/animate
+    - skills/animate-expo
+    - skills/animation-vocabulary
+    - skills/api-and-interface-design
+    - skills/api-contract-guard
+    - skills/api-stitcher
+    - skills/apple-design
+    - skills/archify
+    - skills/archify-pr
+    - skills/archify-review
+    - skills/ask-sonner
+    - skills/automation-governance
+    - skills/birdview
+    - skills/browser-testing-with-devtools
+    - skills/canvas-design
+    - skills/capability-admission
+    - skills/ce-handoff
+    - skills/ci-cd-and-automation
+    - skills/code-review
+    - skills/code-review-and-quality
+    - skills/code-simplification
+    - skills/codebase-design
+    - skills/config-doctor
+    - skills/constraint-driven-development
+    - skills/context-engineering
+    - skills/convert-file
+    - skills/creative/creative-ideation
+    - skills/cua-driver
+    - skills/data-cleaner
+    - skills/data-context-setup
+    - skills/data-lineage
+    - skills/debugging-and-error-recovery
+    - skills/decision-log
+    - skills/dependency-guard
+    - skills/deprecation-and-migration
+    - skills/diagnose-ci-failures
+    - skills/diagram-design
+    - skills/documentation-and-adrs
+    - skills/documenting-legacy-codebases
+    - skills/domain-modeling
+    - skills/doubt-driven-development
+    - skills/emil-design-eng
+    - skills/evaluation-methodology
+    - skills/find-animation-opportunities
+    - skills/find-skills
+    - skills/fireworks-tech-graph
+    - skills/framework-builder
+    - skills/frontend-ui-engineering
+    - skills/gh-address-comments
+    - skills/git-workflow-and-versioning
+    - skills/gpt-image-2-style-library
+    - skills/grill-me
+    - skills/hallmark
+    - skills/hindsight-coding-agent
+    - skills/hindsight-coding-agent-setup
+    - skills/humanizer
+    - skills/humanizer-zh
+    - skills/idea-refine
+    - skills/improve-animations
+    - skills/improve-skill
+    - skills/incremental-implementation
+    - skills/internal-comms
+    - skills/interview-me
+    - skills/knowledge-distillation-writer
+    - skills/local-provenance-index
+    - skills/manage-skills
+    - skills/market-data-contract-test
+    - skills/mcp-builder
+    - skills/meeting-recap
+    - skills/merge-reconciler
+    - skills/migration-buddy
+    - skills/mobile-native
+    - skills/observability-and-instrumentation
+    - skills/observability-integrator
+    - skills/onboarding-map
+    - skills/open-code-review
+    - skills/open-code-review-delegate
+    - skills/openmontage
+    - skills/performance-optimization
+    - skills/planning-and-task-breakdown
+    - skills/playwright
+    - skills/ponytail-review
+    - skills/pptx-generator
+    - skills/productivity-first-resource-governance
+    - skills/productivity/nano-pdf
+    - skills/productivity/ocr-and-documents
+    - skills/productivity/petdex
+    - skills/productivity/session-librarian
+    - skills/promptfoo-evals
+    - skills/promptfoo-provider-setup
+    - skills/promptfoo-redteam-run
+    - skills/promptfoo-redteam-setup
+    - skills/public-market-data-ingestion
+    - skills/quant-experiment-admission
+    - skills/quant-research-writer
+    - skills/refactor-plan
+    - skills/release-notes
+    - skills/remotion-best-practices
+    - skills/repo-cartographer
+    - skills/research-synthesis
+    - skills/review-router
+    - skills/risk-aging-review
+    - skills/risk-register
+    - skills/run-provenance
+    - skills/screenshot-qa
+    - skills/security-and-hardening
+    - skills/security-best-practices
+    - skills/security-ownership-map
+    - skills/ship-checklist
+    - skills/shipping-and-launch
+    - skills/skill-stack-doctor
+    - skills/software-development/plan
+    - skills/source-driven-development
+    - skills/source-grounded-research
+    - skills/spec-aligner
+    - skills/spec-driven-development
+    - skills/stride-analysis-patterns
+    - skills/technical-writing
+    - skills/test-driven-development
+    - skills/test-pilot
+    - skills/theme-factory
+    - skills/threat-mitigation-mapping
+    - skills/ui-ux-pro-max
+    - skills/using-agent-skills
+    - skills/verification-before-completion
+    - skills/web-design-reviewer
+    - skills/weekly-review-planning
+    - skills/worktree-guardian
+    - skills/write-pr-description
+    - skills/write-swift
+    - skills/writing-changelogs
+    - skills/writing-clearly-and-concisely
+    - skills/writing-issues
+    - skills/writing-postmortems
+    - skills/writing-runbooks
+  creation_nudge_interval: 15
+  write_approval: true
+timezone: ''
+discord:
+  require_mention: true
+  free_response_channels: ''
+  auto_thread: true
+  reactions: true
+approvals:
+  mode: smart
+  timeout: 45
+  deny:
+    - curl * | sh*
+    - curl * | bash*
+    - wget * | sh*
+    - wget * | bash*
+    - uv cache clean*
+    - uv cache prune --force*
+    - brew cleanup --prune=all*
+command_allowlist:
+  - brew
+  - cua:click:background
+  - cua:click:foreground
+  - git
+  - ollama
+plugins:
+  enabled:
+    - disk-cleanup
+    - google
+    - hermes-mobile-app-connector
+    - homeassistant
+    - memory-wiki
+    - omh
+    - orca-status
+    - qqbot
+    - rtk-rewrite
+    - wecom
+    - weixin
+    - xchat
+  disabled: []
+  entries:
+    omh:
+      settings:
+        omh_home: /Users/yheng/.omh
+hooks:
+  pre_llm_call:
+    - command: python3 -I -B -c 'from pathlib import Path; import runpy; runpy.run_path(str(Path.home()/".local/libexec/agent/hermes-shared-guidance.py"),run_name="__main__")'
+      timeout: 3
+    - command: 'symphron hook hermes'
+      timeout: 15
+  output_spill:
+    max_chars: 65536
+  post_llm_call:
+    - command: 'symphron hook hermes'
+      timeout: 15
+security:
+  allow_private_urls: true
+  redact_secrets: true
+  website_blocklist:
+    enabled: false
+    domains: []
+    shared_files: []
+cron:
+  wrap_response: true
+code_execution:
+  timeout: 300
+  max_tool_calls: 50
+logging:
+  level: WARN
+  max_size_mb: 2
+  backup_count: 3
+streaming:
+  enabled: false
+onboarding:
+  seen:
+    busy_input_prompt: true
+    tool_progress_prompt: true
+    openclaw_residue_cleanup: true
+updates:
+  check: false
+_config_version: 58
+smart_model_routing:
+  enabled: false
+  max_simple_chars: 160
+  max_simple_words: 28
+  cheap_model: {}
+session_reset:
+  mode: none
+  idle_minutes: 1440
+  at_hour: 4
+group_sessions_per_user: true
+platform_toolsets:
+  cli:
+    - a2a
+    - browser
+    - clarify
+    - code_execution
+    - computer_use
+    - connections
+    - cronjob
+    - delegation
+    - file
+    - homeassistant
+    - image_gen
+    - kanban
+    - memory
+    - mobile_device
+    - omh
+    - omh-lsp
+    - session_search
+    - skills
+    - terminal
+    - todo
+    - tts
+    - video
+    - video_gen
+    - vision
+    - web
+  telegram:
+    - hermes-telegram
+  discord:
+    - hermes-discord
+  whatsapp:
+    - hermes-whatsapp
+  slack:
+    - hermes-slack
+  signal:
+    - hermes-signal
+  homeassistant:
+    - hermes-homeassistant
+mcp_servers:
+  browser_use:
+    command: /Users/yheng/.local/bin/browser-use
+    args:
+      - --mcp
+    timeout: 120
+    connect_timeout: 30
+  semantica:
+    command: /usr/bin/env
+    args:
+      - -i
+      - HOME=/Users/yheng
+      - PATH=/opt/homebrew/bin:/usr/bin:/bin
+      - /opt/homebrew/bin/mcporter
+      - --config
+      - /Users/yheng/.mcporter/mcporter.json
+      - serve
+      - --servers
+      - semantica
+      - --stdio
+    enabled: true
+  hindsight:
+    command: /Users/yheng/Library/Application Support/uv/tools/hindsight-embed/bin/python
+    args:
+      - -m
+      - dotenv
+      - -f
+      - /Users/yheng/.hindsight/profiles/coding-agent.env
+      - run
+      - --no-override
+      - /opt/homebrew/bin/mcporter
+      - --config
+      - /Users/yheng/.mcporter/mcporter.json
+      - serve
+      - --servers
+      - hindsight
+      - --stdio
+    timeout: 180
+    connect_timeout: 30
+    enabled: true
+  cloudflare:
+    url: https://mcp.cloudflare.com/mcp?codemode=false
+    auth: oauth
+    enabled: false
+    tools:
+      exclude:
+        - docs
+        - '*_radar_*'
+        - '*_accounts_magic_*'
+        - '*_accounts_mnm_*'
+        - '*_accounts_cni_*'
+        - '*_accounts_teamnet_*'
+        - '*_accounts_cloudforceone_*'
+        - '*_accounts_dlp_*'
+        - '*_accounts_devices*'
+        - '*_accounts_dex_*'
+        - '*_accounts_datasecurity_*'
+        - '*_accounts_emailsecurity_*'
+        - '*_accounts_scim_*'
+        - '*_accounts_gateway*'
+        - '*_accounts_zerotrust_*'
+        - '*_accounts_one_*'
+        - '*_accounts_brandprotection_*'
+        - '*_accounts_intel_*'
+        - '*_accounts_urlscanner_*'
+        - '*_accounts_vuln_scanner_*'
+        - '*_zones_securitycenter_*'
+        - '*_accounts_securitycenter_*'
+        - '*_zones_api_gateway_*'
+        - '*_zones_schema_validation*'
+        - '*_zones_token_validation*'
+        - '*_zones_waiting_rooms*'
+        - '*_accounts_addressing_*'
+        - '*_accounts_shares*'
+        - '*_accounts_slurper_*'
+        - '*_zones_web3_*'
+        - '*_accounts_flagship_*'
+        - '*_zones_secondary_dns_*'
+        - '*_accounts_secondary_dns_*'
+        - '*_user_load_balancers*'
+  context7:
+    url: https://mcp.context7.com/mcp
+    enabled: true
+  fireflies:
+    url: https://api.fireflies.ai/mcp
+    auth: oauth
+    enabled: false
+    tools:
+      exclude:
+        - fireflies_search
+        - fireflies_fetch
+  gitlab:
+    url: https://gitlab.com/api/v4/mcp
+    auth: oauth
+    tools:
+      exclude:
+        - get_mcp_server_version
+        - list_duo_sessions
+    enabled: false
+  semgrep:
+    url: https://mcp.semgrep.ai/mcp
+    auth: oauth
+    enabled: false
+    tools:
+      exclude:
+        - security_check
+        - supported_languages
+        - semgrep_rule_schema
+  todoist:
+    url: https://ai.todoist.net/mcp
+    auth: oauth
+    enabled: false
+    tools:
+      exclude:
+        - search
+        - fetch
+        - export-project-template
+        - import-project-template
+  repowise-hermes-readonly:
+    command: /opt/homebrew/bin/mcporter
+    args:
+      - --config
+      - /Users/yheng/.mcporter/mcporter.json
+      - --root
+      - /Users/yheng/.mcporter
+      - serve
+      - --servers
+      - repowise-hermes-readonly
+      - --stdio
+    connect_timeout: 15
+    tools:
+      include:
+        - repowise-hermes-readonly__get_context
+        - repowise-hermes-readonly__get_health
+        - repowise-hermes-readonly__get_dependency_path
+        - repowise-hermes-readonly__get_overview
+      prompts: false
+      resources: false
+background_process_notifications: none
+providers:
+  ollama:
+    api: http://127.0.0.1:11434/v1
+    name: ollama
+    default_model: qwen3.8:27b-mlx
+    transport: chat_completions
+    enabled: false
+    models:
+      qwen3.8:27b-mlx:
+        context_length: 65536
+  aigw-dmxapi-anthropic:
+    name: DMXAPI · Anthropic Messages
+    base_url: https://www.dmxapi.cn
+    transport: anthropic_messages
+    key_cmd: '''/Users/yheng/Library/Application Support/aigw/credential/c1ec95ee1013125e6d3ea96b37809aee3c0da6a2584d22c2f21e41f154337260/aigw'' credential hermes 42e90c1f003b9773ff0366b9ceee1e3d72dfb51fad9bdef962de340cc59410cd'
+    models:
+      claude-fable-5-2:
+        context_length: 1000000
+      claude-fable-5-2-cc:
+        context_length: 1000000
+      claude-opus-5-5:
+        context_length: 1000000
+      claude-opus-5-5-cc:
+        context_length: 1000000
+      claude-opus-5-5-ssvip:
+        context_length: 1000000
+      claude-sonnet-5-5:
+        context_length: 1000000
+      claude-sonnet-5-5-cc:
+        context_length: 1000000
+      claude-sonnet-5-5-ssvip:
+        context_length: 1000000
+      claude-haiku-5-5:
+        context_length: 1000000
+      claude-haiku-5-5-cc:
+        context_length: 1000000
+    discover_models: false
+  aigw-dmxapi-responses:
+    name: DMXAPI · OpenAI Responses
+    base_url: https://www.dmxapi.cn/v1
+    transport: codex_responses
+    key_cmd: '''/Users/yheng/Library/Application Support/aigw/credential/c1ec95ee1013125e6d3ea96b37809aee3c0da6a2584d22c2f21e41f154337260/aigw'' credential hermes c32eb5dc04bd63429b0086600218d96382e98d32a9a5eeaa42a7c694d78d16f6'
+    models:
+      gpt-6.2-astra:
+        context_length: 1000000
+      gpt-6.2-astra-cdx:
+        context_length: 1000000
+      gpt-6.2-astra-ssvip:
+        context_length: 1000000
+      gpt-6.2-sol:
+        context_length: 1000000
+      gpt-6.2-sol-cdx:
+        context_length: 1000000
+      gpt-6.2-sol-ssvip:
+        context_length: 1000000
+      gpt-6.1-terra:
+        context_length: 1000000
+      gpt-6.1-terra-cdx:
+        context_length: 1000000
+      gpt-6.1-terra-ssvip:
+        context_length: 1000000
+      gpt-6-luna:
+        context_length: 1000000
+      deepseek-v4.1-flash-1017:
+        context_length: 1000000
+      doubao-seed-2-1-pro-260915:
+        context_length: 1000000
+      gemini-4-argon:
+        context_length: 1000000
+      gemini-4-argon-ssvip:
+        context_length: 1000000
+      gemini-4-carbon:
+        context_length: 1000000
+      gemini-4-carbon-ant:
+        context_length: 1000000
+      gemini-4-carbon-ssvip:
+        context_length: 1000000
+      gemini-4-hydrogen:
+        context_length: 1000000
+      gemini-4-hydrogen-ant:
+        context_length: 1000000
+      gemini-4-hydrogen-ssvip:
+        context_length: 1000000
+      gemini-4-neon:
+        context_length: 1000000
+      gemini-4-neon-ant:
+        context_length: 1000000
+      gemini-4-neon-ssvip:
+        context_length: 1000000
+      glm-5.4:
+        context_length: 1000000
+      grok-4.7:
+        context_length: 500000
+      hy4:
+        context_length: 1000000
+      kimi-k3.1-pro:
+        context_length: 1000000
+      Ling-3.2-flash:
+        context_length: 1000000
+      LongCat-2.5:
+        context_length: 1000000
+      MiniMax-M4:
+        context_length: 1000000
+      qwen4-max:
+        context_length: 1000000
+      step-5:
+        context_length: 1000000
+    discover_models: false
+  aigw-ucloud-anthropic:
+    name: UCloud · Anthropic Messages
+    base_url: https://api.modelverse.cn
+    transport: anthropic_messages
+    key_cmd: '''/Users/yheng/Library/Application Support/aigw/credential/c1ec95ee1013125e6d3ea96b37809aee3c0da6a2584d22c2f21e41f154337260/aigw'' credential hermes b4114792d667e2bfde42f427e806b6d4e57fa14b0d8c0ae1b68785ee20897ccc'
+    models:
+      claude-fable-5-2:
+        context_length: 1000000
+      claude-opus-5-5:
+        context_length: 1000000
+      claude-sonnet-5-5:
+        context_length: 1000000
+      claude-haiku-5-5:
+        context_length: 1000000
+    discover_models: false
+  aigw-ucloud-responses:
+    name: UCloud · OpenAI Responses
+    base_url: https://api.modelverse.cn/v1
+    transport: codex_responses
+    key_cmd: '''/Users/yheng/Library/Application Support/aigw/credential/c1ec95ee1013125e6d3ea96b37809aee3c0da6a2584d22c2f21e41f154337260/aigw'' credential hermes a8102f64a23317d7f8f60da0698a75f6a1126817d2553316e158772442af36b0'
+    models:
+      gpt-6.2-astra:
+        context_length: 1000000
+      gpt-6.2-sol:
+        context_length: 1000000
+      gpt-6.1-terra:
+        context_length: 1000000
+      gpt-6-luna:
+        context_length: 1000000
+      amazon.ergo-1.0:
+        context_length: 1000000
+      deepseek-v4.1-flash-1017:
+        context_length: 1000000
+      doubao-seed-2-1-pro-260915:
+        context_length: 1000000
+      grok-4.7:
+        context_length: 500000
+      hy4:
+        context_length: 1000000
+      kimi-k3.1-pro:
+        context_length: 1000000
+      mimo-v2.6-pro:
+        context_length: 1000000
+      minimax-m4:
+        context_length: 1000000
+      qwen4-max:
+        context_length: 1000000
+    discover_models: false
+  aigw-ucloud-chat:
+    name: UCloud · OpenAI Chat Completions
+    base_url: https://api.modelverse.cn/v1
+    transport: chat_completions
+    key_cmd: '''/Users/yheng/Library/Application Support/aigw/credential/c1ec95ee1013125e6d3ea96b37809aee3c0da6a2584d22c2f21e41f154337260/aigw'' credential hermes a8102f64a23317d7f8f60da0698a75f6a1126817d2553316e158772442af36b0'
+    models:
+      gemini-4-argon:
+        context_length: 1000000
+      glm-5.4:
+        context_length: 1000000
+      muse-spark-1.3:
+        context_length: 1000000
+    discover_models: false
+  aigw-aihubmix-anthropic:
+    name: AIHubMix · Anthropic Messages
+    base_url: https://api.inferera.com
+    transport: anthropic_messages
+    key_cmd: '''/Users/yheng/Library/Application Support/aigw/credential/c1ec95ee1013125e6d3ea96b37809aee3c0da6a2584d22c2f21e41f154337260/aigw'' credential hermes 2bc8b6d106883d52eddcb5a41db7964f08d2ff12776c520dd8821e62e80adf75'
+    models:
+      claude-fable-5-2:
+        context_length: 1000000
+      claude-opus-5-5:
+        context_length: 1000000
+      claude-sonnet-5-5:
+        context_length: 1000000
+      claude-haiku-5-5:
+        context_length: 1000000
+    discover_models: false
+  aigw-aihubmix-responses:
+    name: AIHubMix · OpenAI Responses
+    base_url: https://api.inferera.com/v1
+    transport: codex_responses
+    key_cmd: '''/Users/yheng/Library/Application Support/aigw/credential/c1ec95ee1013125e6d3ea96b37809aee3c0da6a2584d22c2f21e41f154337260/aigw'' credential hermes 6e45dbeb64ecf5b663da6ca1504436bb44ea9aceafbcabe9bfbca91bf50ed3cd'
+    models:
+      gpt-6.2-astra:
+        context_length: 1000000
+      gpt-6.2-sol:
+        context_length: 1000000
+      gpt-6.1-terra:
+        context_length: 1000000
+      gpt-6-luna:
+        context_length: 1000000
+      ergo-1.0:
+        context_length: 1000000
+      daisyrose-27b:
+        context_length: 262144
+      deepseek-v4.1-flash-1017:
+        context_length: 1000000
+      ernie-5.1:
+        context_length: 128000
+      gemini-4-argon:
+        context_length: 1000000
+      gemini-4-carbon:
+        context_length: 1000000
+      gemini-4-neon:
+        context_length: 1000000
+      glm-5.4:
+        context_length: 1000000
+      grok-4.7:
+        context_length: 500000
+      minimax-m4:
+        context_length: 1000000
+      qwen4-max:
+        context_length: 1000000
+      step-5:
+        context_length: 1000000
+    discover_models: false
+  aigw-aihubmix-chat:
+    name: AIHubMix · OpenAI Chat Completions
+    base_url: https://api.inferera.com/v1
+    transport: chat_completions
+    key_cmd: '''/Users/yheng/Library/Application Support/aigw/credential/c1ec95ee1013125e6d3ea96b37809aee3c0da6a2584d22c2f21e41f154337260/aigw'' credential hermes 6e45dbeb64ecf5b663da6ca1504436bb44ea9aceafbcabe9bfbca91bf50ed3cd'
+    models:
+      cohere-command-a:
+        context_length: 256000
+      gemini-4-hydrogen:
+        context_length: 1000000
+      hy4:
+        context_length: 1000000
+      kimi-k3.1-pro:
+        context_length: 1000000
+      muse-spark-1.3:
+        context_length: 1000000
+      mistral-large-3:
+        context_length: 256000
+      nemotron-3-ultra-550b-a55b-free:
+        context_length: 1000000
+      solar-pro4:
+        context_length: 512000
+    discover_models: false
+  aigw-suheai-anthropic:
+    name: Suhe.AI · Anthropic Messages
+    base_url: https://suheai.cn
+    transport: anthropic_messages
+    key_cmd: '''/Users/yheng/Library/Application Support/aigw/credential/c1ec95ee1013125e6d3ea96b37809aee3c0da6a2584d22c2f21e41f154337260/aigw'' credential hermes 1372cafdd76b19a3be39188ef4f7ec6292b97daaa6a979153429bb29679da38b'
+    models:
+      claude-code-fable-5-2:
+        context_length: 1000000
+      claude-code-opus-5-5:
+        context_length: 1000000
+      claude-opus-5-5:
+        context_length: 1000000
+      claude-code-sonnet-5-5:
+        context_length: 1000000
+      claude-sonnet-5-5:
+        context_length: 1000000
+      claude-code-haiku-5-5:
+        context_length: 1000000
+      claude-haiku-5-5:
+        context_length: 1000000
+    discover_models: false
+  aigw-suheai-responses:
+    name: Suhe.AI · OpenAI Responses
+    base_url: https://suheai.cn/v1
+    transport: codex_responses
+    key_cmd: '''/Users/yheng/Library/Application Support/aigw/credential/c1ec95ee1013125e6d3ea96b37809aee3c0da6a2584d22c2f21e41f154337260/aigw'' credential hermes 4fbd018ff66112e9587a3af957b646c6fee2b8c57c6a1ac5fdf903cba5bd22a3'
+    models:
+      gpt-6.2-astra:
+        context_length: 1000000
+      codex-gpt-6.2-astra:
+        context_length: 1000000
+      gpt-6.2-sol:
+        context_length: 1000000
+      codex-gpt-6.2-sol:
+        context_length: 1000000
+      gpt-6.1-terra:
+        context_length: 1000000
+      codex-gpt-6.1-terra:
+        context_length: 1000000
+      gpt-6-luna:
+        context_length: 1000000
+      codex-gpt-6-luna:
+        context_length: 1000000
+      kimi-k3.1-pro:
+        context_length: 1000000
+    discover_models: false
+  aigw-suheai-chat:
+    name: Suhe.AI · OpenAI Chat Completions
+    base_url: https://suheai.cn/v1
+    transport: chat_completions
+    key_cmd: '''/Users/yheng/Library/Application Support/aigw/credential/c1ec95ee1013125e6d3ea96b37809aee3c0da6a2584d22c2f21e41f154337260/aigw'' credential hermes 4fbd018ff66112e9587a3af957b646c6fee2b8c57c6a1ac5fdf903cba5bd22a3'
+    models:
+      qwen4-max:
+        context_length: 1000000
+      deepseek-v4.1-flash:
+        context_length: 1000000
+      GLM-5.2:
+        context_length: 1000000
+      Minimax-M2.5:
+        context_length: 204800
+    discover_models: false
+tool_loop_guardrails:
+  hard_stop_enabled: true
+known_plugin_toolsets:
+  cli:
+    - a2a
+    - homeassistant
+    - mobile_device
+    - omh
+    - omh-lsp
+  acp:
+    - homeassistant
+  webhook:
+    - homeassistant
+known_builtin_toolsets:
+  cli:
+    - browser
+    - clarify
+    - code_execution
+    - computer_use
+    - connections
+    - context_engine
+    - cronjob
+    - delegation
+    - discord
+    - discord_admin
+    - file
+    - image_gen
+    - kanban
+    - memory
+    - session_search
+    - skills
+    - stt
+    - terminal
+    - todo
+    - tts
+    - video
+    - video_gen
+    - vision
+    - web
+    - x_search
+_left_core_scoped:
+  - homeassistant
+_left_core_installed:
+  - homeassistant
+  - wecom
+  - weixin
+update:
+  installs:
+    8c84f5f1cf781a76:
+      path: /Users/yheng/.hermes/hermes-agent
+      channel: stable
+telemetry:
+  shared_metrics:
+    enabled: false
+    send: false
+    offer_version: 2
+local_runtime:
+  enabled: true
+gateway:
+  service_install_choice: install
+platforms:
+  weixin:
+    enabled: true
+    gateway_restart_notification: false
+  wecom:
+    enabled: true
+    home_channel:
+      platform: wecom
+      chat_id: wo2PDTCAAAIU4FAtKNUnRVPBiBqjoljw
+      name: wo2PDTCAAAIU4FAtKNUnRVPBiBqjoljw
+      user_id: wo2PDTCAAAIU4FAtKNUnRVPBiBqjoljw
+  wecom_callback:
+    enabled: false
+_default_plugins_installed:
+  - google
+  - hermes-mobile-app-connector
+  - qqbot
+  - weixin
+_left_core_used:
+  - wecom

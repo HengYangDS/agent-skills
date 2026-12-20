@@ -1,0 +1,17 @@
+{
+ "ended": "2026-12-19T20:06:49+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Bash: {\"command\": \"rtk bypass ls -la /Users/yheng/.claude/skills/prototype 2>&1; echo \\\"===\\\"; rtk bypass cat /Users/yheng/.claude/skills/prototype/SKILL.md 2>&1\", \"d",
+  "Bash: {\"command\": \"rtk bypass ls -la /Users/yheng/.claude/skills/prototype/; echo \\\"===\\\"; rtk bypass cat /Users/yheng/.claude/skills/prototype/PICKER.md\", \"descripti"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (925 bytes)",
+  "glob *.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a37b74ae74aa315ba.output",
+ "package": "prototype",
+ "harness": "claude_code-explicit"
+}

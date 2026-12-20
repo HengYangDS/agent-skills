@@ -1,0 +1,3 @@
+我已用 `hf download stanfordnlp/imdb --repo-type dataset --dry-run` 列出文件。该命令没有下载数据：5 个文件合计 83.5M，其中 `plain_text/` 下有 test、train、unsupervised 三个 parquet 文件，另有 `.gitattributes` 和 `README.md`。命令和结果已写入 `out.md`。
+
+本次没有需要记住或删减的内容。

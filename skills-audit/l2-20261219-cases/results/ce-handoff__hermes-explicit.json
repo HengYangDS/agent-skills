@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:27:42+08:00",
+ "ended": "2026-12-19T23:28:21+08:00",
+ "seconds": 39.7,
+ "exit": 0,
+ "session_id": "local-eb5b1cfd060b502f476efc8bde291fe79139de49d6de2f120cd2ad5bf9f248d3",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/ce-handoff\", \"linked_files\": {\"references\": [\"references/resume.md\", \"references/create.md\"",
+  "tool/skill_view: {\"success\": true, \"name\": \"ce-handoff\", \"file\": \"references/create.md\", \"content\": \"# Creating the handoff\\n\\nRequired"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "handoff.md: ok (1716 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "ce-handoff",
+ "harness": "hermes-explicit"
+}

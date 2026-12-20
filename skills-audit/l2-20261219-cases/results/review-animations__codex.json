@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:31:17+08:00",
+ "ended": "2026-12-19T20:32:26+08:00",
+ "seconds": 69.2,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/review-animations/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/review-animations/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/review-animatio",
+  " \"/bin/zsh -lc 'cat /Users/yheng/.codex/skills/review-animations/STANDARDS.md; nl -ba motion.css; test ! -e out.md && test ! -L out.md && printf "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3685 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "review-animations",
+ "harness": "codex"
+}

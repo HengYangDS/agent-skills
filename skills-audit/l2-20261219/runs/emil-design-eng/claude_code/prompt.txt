@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/emil-design-eng/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Review this React button component for interaction craft: it feels sluggish and the hover state flickers. Improve it to high design-engineering standards (press feedback, transition duration and easing, focus-visible ring, pointer cursor, reduced motion) and write the revised component and the reasons to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T19:18:33+08:00",
+ "ended": "2026-12-19T19:19:59+08:00",
+ "seconds": 85.7,
+ "exit": 0,
+ "session_id": "local-a22e927bcc9903f562901bfd2d443cea5359e21000381a1b42131dc6e05da740",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/merge-reconciler\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "RESOLUTION.md: ok (884 bytes)",
+  "config.py: ok (29 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "agent-merge-conflict-arbiter",
+ "harness": "hermes"
+}

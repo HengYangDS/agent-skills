@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/api-integration-specialist/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write a production-ready Python client for a third-party REST API at https://api.example.com/v1 with API-key auth, retries with backoff, rate-limit handling (429 and Retry-After), timeouts and typed errors. Put the client in client.py and a short usage note in out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

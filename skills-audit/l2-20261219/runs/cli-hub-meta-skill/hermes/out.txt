@@ -1,0 +1,3 @@
+已写入 `out.md`。目录里没有专门的 PDF CLI，我选了 calibre：`cli-anything-calibre` 能接收 PDF 并转换成 TXT，也就是提取文本，同时支持 JSON 输出，适合 agent 调用。
+
+未证实：没有实际安装运行过转换命令；目录里另外两个 PDF 相关项（libreoffice、zotero）只涉及导出 PDF 或文献管理。

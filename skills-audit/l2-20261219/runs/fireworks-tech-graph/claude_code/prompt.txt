@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/fireworks-tech-graph/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Create a geometry-checked SVG technical diagram of a three-tier web app (browser -> API server -> Postgres, with a Redis cache beside the API server), using the technical-graph generator available in this environment. Save the SVG in the current directory and the steps you ran to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

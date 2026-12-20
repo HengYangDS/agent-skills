@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:30:12+08:00",
+ "ended": "2026-12-19T23:32:58+08:00",
+ "seconds": 165.9,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/find-skills/SKILL.md; command -v skills npx tool-survey\\\"\", \"aggregated_output\": \"\", \"exit_c",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/find-skills/SKILL.md; command -v skills npx tool-survey\\\"\", \"aggregated_output\": \"/private/t"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1322 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "find-skills",
+ "harness": "codex"
+}

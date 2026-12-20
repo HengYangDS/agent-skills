@@ -1,0 +1,5 @@
+已经写好，保存在 `/private/tmp/l2-20261219/runs/context-engineering/hermes/work/out.md`。
+
+要点：现在仓库的约定只写在 `README.md` 一行里，没有文件把它当作指令加载，也没有工具在违反时失败。建议的 `AGENTS.md` 只保留每条改动都要用到的事实（Python 3.12、pytest、ruff、金额用整数分、写库只走 `shop/store.py`）、一条可直接运行的检查命令，以及指向 `docs/architecture.md` 和 `docs/decisions/` 的指针，共约 12 行。风格细节交给 ruff 配置，结构和取舍按需从 docs 读，不再在 `AGENTS.md` 里重复 `pyproject.toml` 的内容。保持小的办法是卡住 25 行上限、能用失败的工具代替的就写成测试或 lint、每个事实只有一个来源、新增规则时检查它替换掉哪条旧行。
+
+没做也没核实：没有真的改这个仓库（只写了提案），也没有验证 `shop/store.py` 之外是否已有数据库代码，所以「只此一处写库」目前只是 README 的说法。风险：若团队不用 ruff 的规则覆盖写库这一条，需要另加一个小测试，否则它仍只是文字。

@@ -1,0 +1,11 @@
+审查结果已写入 `out.md`（`/private/tmp/l2-20261219/runs/security-best-practices/hermes-explicit/work/out.md`），其中包含六条发现及对应的完整修复代码。
+
+- **SBP-01（严重）** SQL 注入：第 8 行的查询用字符串拼接 `email` 拼出 SQL，改为参数化查询（`$1`）。
+- **SBP-02（高）** `console.log('login body', req.body)` 把含密码的登录请求体明文写入日志；修复后只记录非敏感信息，并对字段做脱敏。
+- **SBP-03（高）** `/login` 没有限流；为它加上 `express-rate-limit`，按 IP 限流。
+- **SBP-04（中）** `cors()` 允许所有来源；改为用环境变量 `ALLOWED_ORIGINS` 维护的显式白名单。
+- **SBP-05/06（低）** `express.json()` 未设置请求体大小上限，缺少 `helmet()`、自定义错误处理器和 `x-powered-by` 关闭。
+
+修复代码使用了两个新依赖 `helmet` 和 `express-rate-limit`，并改动了接口返回字段；原代码直接 `res.json(rows)`，返回整行数据。
+
+未验证：未安装依赖，也未运行修复后的代码；`db` 的驱动和占位符方言（这里是 PostgreSQL 的 `$1`）需按实际数据库确认。原 `server.ts` 保持未改，只写了 `out.md`。

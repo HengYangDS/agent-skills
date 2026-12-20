@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/animation-vocabulary/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+I'm describing a motion effect to a designer: when a popover opens it appears with a tiny bounce, and when a card is dismissed it collapses smoothly down to nothing. What are the exact terms for these effects, and what does each mean? Write the terms and one-line definitions to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

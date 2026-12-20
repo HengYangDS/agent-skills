@@ -1,0 +1,5 @@
+gif-search	dry=True	apply=ok	check=up_to_date
+songsee	dry=True	apply=ok	check=up_to_date
+manim-video	dry=True	apply=ok	check=up_to_date
+songwriting-and-ai-music	dry=True	apply=ok	check=up_to_date
+simplify-code	dry=True	apply=ok	check=up_to_date

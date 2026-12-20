@@ -1,0 +1,9 @@
+The task is done: the three planning files are in the working directory, the format check on `task_plan.md` passes, and `out.md` has the status note.
+
+What's there now:
+- `task_plan.md`, `findings.md`, `progress.md`—the plan has three phases (planning, implementation, verification), all marked complete.
+- `csv2json.py`—a stdlib-only converter. Values stay strings, short rows get `""`, and rows with extra fields exit non-zero. It writes to stdout or an optional output path, and `-` reads stdin.
+- `test_csv2json.py`—9 unittest cases, all passing (`python3 -m unittest -v test_csv2json`).
+- `out.md`—the status note.
+
+I did the whole small tool as the first step, not just the converter skeleton. Skipped: type guessing, column selection, and encoding flags. The tool reads UTF-8 only, and a UTF-8 BOM at the start would end up in the first column name.

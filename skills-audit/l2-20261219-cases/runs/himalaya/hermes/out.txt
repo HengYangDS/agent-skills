@@ -1,0 +1,3 @@
+我没能列出账户和文件夹：himalaya v3.0.0 在 `~/Library/Application Support/himalaya/config.toml` 找不到配置文件，退出码 1（`~/.config/himalaya` 也不存在，无 HIMALAYA_* 环境变量）。这个确切错误已写入 `/private/tmp/l2-20261219/runs/himalaya/hermes/work/out.md`，没有发信、移动或修改任何邮件。
+
+跳过了：没有尝试别的配置文件路径或别的邮件客户端。风险：如果配置其实放在自定义位置，需要你指出路径后重跑。

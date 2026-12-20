@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:09:57+08:00",
+ "ended": "2026-12-19T23:10:48+08:00",
+ "seconds": 51.3,
+ "exit": 0,
+ "session_id": "local-f6e10ca2f92aa7b0e6f38a7b5fda050938c0033f8a25ac2f2440a13fc5d628cd",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/architecture-decision-records\", \"linked_files\": {\"references\": [\"references/decision-templates.md\", \"reference",
+  "tool/skill_view: {\"success\": true, \"name\": \"architecture-decision-records\", \"file\": \"references/decision-templates.md\", \"content\": \"## Templates\\n\\n### Te"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "docs/adr/0001-webhooks-for-payment-status.md: ok (2518 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "architecture-decision-records",
+ "harness": "hermes"
+}

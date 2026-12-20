@@ -1,0 +1,118 @@
+{
+  "version": "2.7.0",
+  "createdAt": "2026-12-19T15:36:02.808Z",
+  "updatedAt": "2026-12-19T15:40:00.000Z",
+  "entrypoint": "app/routes.py#post_checkout",
+  "metadata": {
+    "generator": "repo-cartographer",
+    "description": "Checkout flow context IR cache",
+    "nodesCount": 5,
+    "edgesCount": 5,
+    "cyclesFound": 0
+  },
+  "nodes": [
+    {
+      "id": "api:POST /checkout (inferred)",
+      "path": "POST /checkout",
+      "type": "api",
+      "layer": 3,
+      "hash": "virtual",
+      "mtime": 1797694520000,
+      "lastIndexed": "2026-12-19T15:40:00.000Z",
+      "status": "inferred",
+      "metadata": {
+        "reason": "No HTTP framework or route registration exists in the repository; path and method inferred from handler name post_checkout."
+      }
+    },
+    {
+      "id": "app/routes.py",
+      "path": "app/routes.py",
+      "type": "backend",
+      "layer": 4,
+      "hash": "c4a01378f1992f57",
+      "mtime": 1797694520000,
+      "lastIndexed": "2026-12-19T15:40:00.000Z",
+      "status": "confirmed",
+      "metadata": {
+        "functions": ["post_checkout(request)"],
+        "entrypoint": true,
+        "deps": ["app/services.py"]
+      }
+    },
+    {
+      "id": "app/services.py",
+      "path": "app/services.py",
+      "type": "backend",
+      "layer": 4,
+      "hash": "21160b8450f75f77",
+      "mtime": 1797694520000,
+      "lastIndexed": "2026-12-19T15:40:00.000Z",
+      "status": "confirmed",
+      "metadata": {
+        "functions": ["checkout(cart_id, user_id)"],
+        "deps": ["app/db.py"]
+      }
+    },
+    {
+      "id": "app/db.py",
+      "path": "app/db.py",
+      "type": "database",
+      "layer": 5,
+      "hash": "fe927477cfa6db7b",
+      "mtime": 1797694520000,
+      "lastIndexed": "2026-12-19T15:40:00.000Z",
+      "status": "confirmed",
+      "metadata": {
+        "functions": ["get_cart(cart_id)", "save_order(order)"],
+        "deps": [],
+        "note": "No ORM or SQL; module-level dict ORDERS is the only storage."
+      }
+    },
+    {
+      "id": "store:ORDERS (in-memory dict)",
+      "path": "app/db.py#ORDERS",
+      "type": "database",
+      "layer": 5,
+      "hash": "virtual",
+      "mtime": 1797694520000,
+      "lastIndexed": "2026-12-19T15:40:00.000Z",
+      "status": "confirmed",
+      "metadata": {
+        "definedIn": "app/db.py:1",
+        "note": "Process-local dict, not persisted; save_order always writes key 1."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "api:POST /checkout (inferred)",
+      "target": "app/routes.py",
+      "relation": "routed_to",
+      "status": "inferred"
+    },
+    {
+      "source": "app/routes.py",
+      "target": "app/services.py",
+      "relation": "imports_and_calls_checkout",
+      "status": "confirmed"
+    },
+    {
+      "source": "app/services.py",
+      "target": "app/db.py",
+      "relation": "imports_and_calls_get_cart",
+      "status": "confirmed"
+    },
+    {
+      "source": "app/services.py",
+      "target": "app/db.py",
+      "relation": "imports_and_calls_save_order",
+      "status": "confirmed"
+    },
+    {
+      "source": "app/db.py",
+      "target": "store:ORDERS (in-memory dict)",
+      "relation": "reads_writes_key_1",
+      "status": "confirmed"
+    }
+  ]
+}

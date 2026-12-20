@@ -1,0 +1,42 @@
+name	deployed	repo	sub	verdict	rev	only_local	only_up	changed_files	never_upstream	detail
+agent-swarm	1			no-subpath						
+answer-me-with-html	2	QingYunA/answer-me-with-html	skills/answer-me-with-html	older-upstream	a827df4b7e6f	LICENSE		SKILL.md;references/settings.md;scripts/am.mjs		
+architecture-diagram	0	NousResearch/hermes-agent	skills/creative/architecture-diagram	notice-only	301954928a2a	LICENSE;LICENSE.Cocoon				
+birdview	3	Qiuner/birdview		no-subpath						
+comfyui	0	NousResearch/hermes-agent	optional-skills/creative/comfyui	older-upstream	301954928a2a	LICENSE.Hermes		scripts/run_workflow.py		
+convergence-engine	1			no-subpath						
+cua-driver	3	trycua/cua	libs/cua-driver/rust/Skills/cua-driver	older-upstream	9dd99e0fd88f	LICENSE.md		VISUAL.md;BROWSER.md;WORKFLOW.md;WINDOWS.md;LINUX.md;MACOS.md;EMBEDDING.md;SKILL.md		
+data-cleaner	3			no-subpath						
+diagram-design	3	cathrynlavery/diagram-design	skills/diagram-design	older-upstream	649625125295	LICENSE;THIRD_PARTY_LICENSES.md	assets/example-packet-structure-dark.html;assets/example-packet-structure-full.html;assets/example-packet-structure.html	SKILL.md;references/type-git-graph.md;references/semantic-patterns.md;references/import-mermaid.md;references/type-swiml		
+evaluating-llms-harness	0	NousResearch/hermes-agent	optional-skills/mlops/evaluation/evaluating-llms-harness	notice-only	301954928a2a	LICENSE;LICENSE.Orchestra				
+frontend-ui-engineering	3	addyosmani/agent-skills	skills/frontend-ui-engineering	local-edits	57d90c8b288b	LICENSE		SKILL.md	SKILL.md	
+hindsight-coding-agent	2	vectorize-io/hindsight	hindsight-integrations/coding-agents/skill	dry-run-fail						"{""code"":""COMMAND_FAILED"",""error"":""Subpath 'hindsight-integrations/coding-agents/skill' is not a skill directory (no SKILL.md)"",""message"":""Subpath 'hindsight-int"
+hindsight-coding-agent-setup	2	vectorize-io/hindsight	hindsight-integrations/coding-agents/skill/hindsight-coding-agent-setup	local-edits	640f9cfb5063	LICENSE.Hindsight		SKILL.md	SKILL.md	
+huggingface-hub	0	huggingface/skills	skills/hf-cli	older-upstream	b6c2970abe68	LICENSE		SKILL.md		
+ideation	0	NousResearch/hermes-agent		no-subpath						
+llama-cpp	0	NousResearch/hermes-agent	optional-skills/mlops/inference/llama-cpp	notice-only	31bf7bb12d3e	LICENSE;LICENSE.Orchestra				
+llm-wiki	0	NousResearch/hermes-agent	skills/research/llm-wiki	dry-run-fail						"{""code"":""COMMAND_FAILED"",""error"":""Subpath 'skills/research/llm-wiki' does not exist in the repository"",""message"":""Subpath 'skills/research/llm-wiki' does not ex"
+meeting-action-items	0	NousResearch/hermes-agent	skills/productivity/meeting-action-items	older-upstream	2e63d5f96372	LICENSE		SKILL.md		
+merge-reconciler	0	NousResearch/hermes-agent		no-subpath						
+ocr-and-documents	0	NousResearch/hermes-agent	skills/productivity/ocr-and-documents	dry-run-fail						"{""code"":""COMMAND_FAILED"",""error"":""Subpath 'skills/productivity/ocr-and-documents' does not exist in the repository"",""message"":""Subpath 'skills/productivity/ocr-"
+omh-agent-ops-review	0	rlaope/oh-my-hermes	skills/omh-agent-ops-review	older-upstream	637dd6e83bd3	LICENSE		SKILL.md		
+omh-buzz	0	rlaope/oh-my-hermes	skills/omh-buzz	older-upstream	637dd6e83bd3	LICENSE		SKILL.md		
+omh-cancel	0	rlaope/oh-my-hermes	skills/omh-cancel	older-upstream	637dd6e83bd3	LICENSE		SKILL.md		
+omh-doctor	0	rlaope/oh-my-hermes	skills/omh-doctor	older-upstream	637dd6e83bd3	LICENSE		SKILL.md		
+omh-executor-runtime-readiness	0	rlaope/oh-my-hermes	skills/omh-executor-runtime-readiness	older-upstream	637dd6e83bd3	LICENSE		SKILL.md		
+omh-gateway-intent-card	0	rlaope/oh-my-hermes	skills/omh-gateway-intent-card	older-upstream	637dd6e83bd3	LICENSE		SKILL.md		
+omh-ops-observability-card	0	rlaope/oh-my-hermes	skills/omh-ops-observability-card	older-upstream	637dd6e83bd3	LICENSE		SKILL.md		
+omh-plan	0	rlaope/oh-my-hermes	skills/omh-plan	older-upstream	637dd6e83bd3	LICENSE		SKILL.md		
+omh-routing	0	rlaope/oh-my-hermes	skills/omh-routing	older-upstream	637dd6e83bd3	LICENSE	references/skill-rail-operator-surface.md	references/workflow-registry.md;references/catalog-index.md		
+omh-skill	0	rlaope/oh-my-hermes	skills/omh-skill	older-upstream	637dd6e83bd3	LICENSE		SKILL.md		
+open-code-review	3	alibaba/open-code-review	plugins/open-code-review/skills/open-code-review	older-upstream	868682e1f1e2			SKILL.md		
+popular-web-designs	0	NousResearch/hermes-agent	skills/creative/popular-web-designs	notice-only	2e63d5f96372	LICENSE.VoltAgent;LICENSE.Hermes				
+pytorch-fsdp	0	NousResearch/hermes-agent	optional-skills/mlops/pytorch-fsdp	notice-only	2e63d5f96372	LICENSE;LICENSE.Orchestra				
+research-paper-writing	0	NousResearch/hermes-agent	optional-skills/research/research-paper-writing	notice-only	2e63d5f96372	LICENSE.Hermes;LICENSE.Orchestra;LICENSE.LPPL-1.3c				
+serving-llms-vllm	0	NousResearch/hermes-agent	optional-skills/mlops/inference/serving-llms-vllm	notice-only	2e63d5f96372	LICENSE;LICENSE.Orchestra				
+ship-checklist	2	alfred-lau/skills	skills/build/ship-checklist	local-edits	b366e1d39d38	LICENSE;references/ship-checklist.md;agents/openai.yaml	checklist.md	SKILL.md	SKILL.md;references/ship-checklist.md;agents/openai.yaml	
+sketch	0	NousResearch/hermes-agent	optional-skills/creative/sketch	notice-only	2e63d5f96372	LICENSE;LICENSE.GSD				
+spike	0	NousResearch/hermes-agent	skills/software-development/spike	notice-only	2e63d5f96372	LICENSE;LICENSE.GSD				
+weekly-review-planning	0	NousResearch/hermes-agent	skills/productivity/weekly-review-planning	older-upstream	2e63d5f96372	LICENSE		SKILL.md		
+xurl	0	NousResearch/hermes-agent	skills/social-media/xurl	notice-only	2e63d5f96372	LICENSE.OpenClaw;LICENSE.Hermes;LICENSE.OpenClaw.Original				
+yuanbao	0	NousResearch/hermes-agent	optional-skills/yuanbao	dry-run-fail						"{""code"":""COMMAND_FAILED"",""error"":""Subpath 'optional-skills/yuanbao' does not exist in the repository"",""message"":""Subpath 'optional-skills/yuanbao' does not exis"

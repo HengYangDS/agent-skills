@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-20T13:39:34+08:00",
+ "ended": "2026-12-20T13:40:43+08:00",
+ "seconds": 68.2,
+ "exit": 0,
+ "session_id": "local-ad7dbed5df23c809b6ae21501294bb2d4d3d130702ff54018d8c80d57fdd4563",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/archify\", \"linked_files\": {\"references\": [\"references/authoring-contract.md\", \"reference",
+  "assistant/None: {\\\"command\\\": \\\"cd /Users/yheng/.hermes/skills/archify && ls; node bin/archify.mjs guide --draft architecture 2>&1 | head -200\\\"}\"}}, {",
+  "tool/terminal: lication Support/skills-manager/library/skills/archify\"} "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "archify",
+ "harness": "hermes"
+}

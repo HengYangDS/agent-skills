@@ -1,0 +1,7 @@
+已查证 Node.js 现行 LTS 的官方文档，并写好 `out.md`（路径：`/private/tmp/l2-20261219/runs/source-driven-development/hermes/work/out.md`）。
+
+- 依据：Node.js 26.x（Lithium，现行 LTS），文档页标题为 v26.15.0，查证时 v26 最新版本为 v26.15.1（2026-12-17）。
+- 文档链接：https://nodejs.org/docs/latest-v26.x/api/fs.html#fspromisesreadfilepath-options
+- 写法：`readFile(path, { encoding: 'utf8' })`；文档写明不传 encoding 时返回 Buffer，传了才返回字符串。
+
+跳过：没有本机跑这段代码。风险：无，仅示例片段。

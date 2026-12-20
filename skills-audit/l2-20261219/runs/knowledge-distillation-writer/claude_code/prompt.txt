@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/knowledge-distillation-writer/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Distill the discussion notes in notes.md into durable, source-linked knowledge notes: keep confirmed decisions, proposed ideas, observations and open questions distinct, and give each a retrieval cue. Write the notes to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,5 @@
+I wrote the compatibility plan to `/private/tmp/l2-20261219/runs/api-contract-guard/hermes/work/out.md`.
+
+The short answer: adding `amount` alongside `total_cents`, keeping `legacy_id`, and deprecating both old fields in the docs are safe to ship now and can be rolled back. Removing either old field is the part you can't take back easily. An old build of the mobile app already on phones can't be recalled, so removal waits until both the mobile app and the partner integration confirm they no longer read the fields. For versioning, I recommend staying on `/v1` with additive changes and `Deprecation` and `Sunset` headers, and reserving `/v2` for a future change that really must break the contract.
+
+I did not check any actual repo, schema, or client code, since the working directory was empty. So the assumptions the plan states, such as `amount` keeping the same integer-cents unit and `legacy_id` having a replacement field like `id`, need confirming before anyone sets a sunset date.

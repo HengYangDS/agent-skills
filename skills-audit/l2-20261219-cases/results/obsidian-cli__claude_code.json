@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:12:50+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(obsidian-cli)",
+  "Skill(obsidian-cli)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1296 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/aefcf35c0e0d4c533.output",
+ "package": "obsidian-cli",
+ "harness": "claude_code"
+}

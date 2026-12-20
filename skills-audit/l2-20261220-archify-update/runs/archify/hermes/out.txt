@@ -1,0 +1,3 @@
+I created the architecture diagram at [payment-architecture.html](/private/tmp/l2-20261220c/runs/archify/hermes/work/payment-architecture.html). It is a standalone HTML file with a dark/light theme: a web app calls the API service, which reads and writes PostgreSQL and publishes jobs to the payment queue, which in turn feeds the payment worker.
+
+Automated checks passed; I did not visually inspect the rendered page. I did not add a return path from the worker to the database or queue because you did not specify one.

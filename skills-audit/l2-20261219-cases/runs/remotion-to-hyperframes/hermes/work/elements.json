@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "frames": [
+    {
+      "path": "/private/tmp/l2-20261219/runs/remotion-to-hyperframes/hermes/work/.hyperframes/artifacts/snapshots/f3a812e0-c7cd-4cbe-b453-6a6d58e5c9e5/frame-00-at-0.25s.png",
+      "time": 0.25,
+      "width": 1920,
+      "height": 1080,
+      "elements": [
+        {
+          "kind": "text",
+          "tag": "div",
+          "selector": "#title-fill",
+          "label": "Q4 Review",
+          "box": [
+            0.4057,
+            0.4588,
+            0.5943,
+            0.5403
+          ]
+        },
+        {
+          "kind": "block",
+          "tag": "div",
+          "selector": "#title-fill",
+          "label": "Q4 Review",
+          "box": [
+            0.4057,
+            0.4588,
+            0.5943,
+            0.5403
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/private/tmp/l2-20261219/runs/remotion-to-hyperframes/hermes/work/.hyperframes/artifacts/snapshots/f3a812e0-c7cd-4cbe-b453-6a6d58e5c9e5/frame-01-at-1s.png",
+      "time": 1,
+      "width": 1920,
+      "height": 1080,
+      "elements": [
+        {
+          "kind": "text",
+          "tag": "div",
+          "selector": "#title-fill",
+          "label": "Q4 Review",
+          "box": [
+            0.4057,
+            0.4588,
+            0.5943,
+            0.5403
+          ]
+        },
+        {
+          "kind": "block",
+          "tag": "div",
+          "selector": "#title-fill",
+          "label": "Q4 Review",
+          "box": [
+            0.4057,
+            0.4588,
+            0.5943,
+            0.5403
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/private/tmp/l2-20261219/runs/remotion-to-hyperframes/hermes/work/.hyperframes/artifacts/snapshots/f3a812e0-c7cd-4cbe-b453-6a6d58e5c9e5/frame-02-at-4.85s.png",
+      "time": 4.85,
+      "width": 1920,
+      "height": 1080,
+      "elements": [
+        {
+          "kind": "text",
+          "tag": "div",
+          "selector": "#title-fill",
+          "label": "Q4 Review",
+          "box": [
+            0.4057,
+            0.4588,
+            0.5943,
+            0.5403
+          ]
+        },
+        {
+          "kind": "block",
+          "tag": "div",
+          "selector": "#title-fill",
+          "label": "Q4 Review",
+          "box": [
+            0.4057,
+            0.4588,
+            0.5943,
+            0.5403
+          ]
+        }
+      ]
+    }
+  ]
+}

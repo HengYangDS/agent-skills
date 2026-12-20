@@ -1,0 +1,327 @@
+[
+ {
+  "name": "accessibility-audit",
+  "repo": "mohitagw15856/pm-claude-skills",
+  "sub": "skills/accessibility-audit/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ]
+ },
+ {
+  "name": "agent-reach",
+  "err": "no-publisher"
+ },
+ {
+  "name": "arxiv",
+  "err": "no-publisher"
+ },
+ {
+  "name": "ci-fixer",
+  "err": "no-publisher"
+ },
+ {
+  "name": "comfyui",
+  "repo": "NousResearch/hermes-agent",
+  "sub": "optional-skills/creative/comfyui/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "scripts/run_workflow.py"
+  ]
+ },
+ {
+  "name": "cua-driver",
+  "err": "no-publisher"
+ },
+ {
+  "name": "data-lineage",
+  "err": "no-publisher"
+ },
+ {
+  "name": "diagram-design",
+  "repo": "cathrynlavery/diagram-design",
+  "sub": "skills/diagram-design/",
+  "only_local": [
+   "THIRD_PARTY_LICENSES.md"
+  ],
+  "only_up": [
+   "assets/example-packet-structure-dark.html",
+   "assets/example-packet-structure-full.html",
+   "assets/example-packet-structure.html",
+   "assets/example-problem-investigation.html",
+   "assets/example-procedure-chart-dark.html",
+   "assets/example-procedure-chart-full.html",
+   "assets/example-procedure-chart.html",
+   "assets/template-explore.html",
+   "references/presets/blueprint.md",
+   "references/presets/graphite.md",
+   "references/presets/mono-print.md",
+   "references/type-packet-structure.md",
+   "references/type-procedure-chart.md",
+   "scripts/mcp_server.py",
+   "scripts/report_issue.py",
+   "scripts/verify_problem_investigation.py"
+  ],
+  "body_diff": [
+   "SKILL.md",
+   "assets/example-import-excalidraw.html",
+   "assets/example-import-mermaid.html",
+   "assets/index.html",
+   "references/doctor.md",
+   "references/export-registry.md",
+   "references/export.md",
+   "references/import-mermaid.md",
+   "references/layout-budget.md",
+   "references/onboarding.md",
+   "references/profiles.md",
+   "references/semantic-patterns.md",
+   "references/style-guide.md",
+   "references/type-dependency.md",
+   "references/type-flowchart.md",
+   "references/type-git-graph.md",
+   "references/type-swimlane.md",
+   "scripts/drawio_extract.py",
+   "scripts/excalidraw_extract.py",
+   "scripts/export_pdf.py",
+   "scripts/export_svg.py",
+   "scripts/mermaid_extract.py",
+   "scripts/plantuml_extract.py",
+   "scripts/self_check.py",
+   "scripts/verify_geometry.py"
+  ]
+ },
+ {
+  "name": "email-inbox-triage",
+  "err": "no-publisher"
+ },
+ {
+  "name": "godmode",
+  "err": "no-publisher"
+ },
+ {
+  "name": "grill-me",
+  "err": "no-publisher"
+ },
+ {
+  "name": "hermes-agent",
+  "err": "no-publisher"
+ },
+ {
+  "name": "hermes-agent-skill-authoring",
+  "err": "no-publisher"
+ },
+ {
+  "name": "hindsight-coding-agent",
+  "err": "no-publisher"
+ },
+ {
+  "name": "hindsight-coding-agent-setup",
+  "err": "no-publisher"
+ },
+ {
+  "name": "improve-skill",
+  "err": "no-publisher"
+ },
+ {
+  "name": "llm-wiki",
+  "err": "no-publisher"
+ },
+ {
+  "name": "meeting-action-items",
+  "err": "no-publisher"
+ },
+ {
+  "name": "memory-curator",
+  "err": "no-publisher"
+ },
+ {
+  "name": "migrate-to-codex",
+  "err": "no-publisher"
+ },
+ {
+  "name": "nightly-runner",
+  "err": "no-publisher"
+ },
+ {
+  "name": "onboarding-map",
+  "err": "no-publisher"
+ },
+ {
+  "name": "open-code-review",
+  "err": "no-publisher"
+ },
+ {
+  "name": "open-code-review-delegate",
+  "err": "no-publisher"
+ },
+ {
+  "name": "p5js",
+  "err": "no-publisher"
+ },
+ {
+  "name": "planning-with-files",
+  "repo": "OthmanAdi/planning-with-files",
+  "sub": "skills/planning-with-files/",
+  "only_local": [
+   "references/examples.md",
+   "references/plan-inventory.md",
+   "references/reference.md"
+  ],
+  "only_up": [
+   "evals/planning-with-files.eval.yaml",
+   "examples.md",
+   "plan-inventory.md",
+   "reference.md",
+   "scripts/ledger-append.ps1",
+   "scripts/ledger-append.sh",
+   "scripts/ledger-summary.ps1",
+   "scripts/phase-status.ps1",
+   "scripts/phase-status.sh",
+   "templates/task_plan_autonomous.md"
+  ],
+  "body_diff": [
+   "SKILL.md",
+   "scripts/attest-plan.sh",
+   "scripts/check-complete.ps1",
+   "scripts/check-complete.sh",
+   "scripts/init-session.sh",
+   "scripts/inject-plan.py",
+   "scripts/inject-plan.sh",
+   "scripts/ledger-summary.sh",
+   "scripts/plan-doctor.sh",
+   "scripts/session-catchup.py",
+   "scripts/set-active-plan.ps1",
+   "scripts/set-active-plan.sh",
+   "scripts/skill-hook.sh",
+   "templates/analytics_task_plan.md",
+   "templates/loop.md",
+   "templates/task_plan.md"
+  ]
+ },
+ {
+  "name": "ponytail-review",
+  "repo": "DietrichGebert/ponytail",
+  "sub": "skills/ponytail-review/",
+  "only_local": [
+   "references/operating-contract.md"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ]
+ },
+ {
+  "name": "pr-narrator",
+  "err": "no-publisher"
+ },
+ {
+  "name": "pretext",
+  "err": "no-publisher"
+ },
+ {
+  "name": "prompt-harness",
+  "err": "no-subpath",
+  "repo": "daymade/claude-code-skills"
+ },
+ {
+  "name": "prompt-red-team",
+  "err": "no-publisher"
+ },
+ {
+  "name": "python-debugpy",
+  "err": "no-publisher"
+ },
+ {
+  "name": "quant-data-lineage",
+  "err": "no-publisher"
+ },
+ {
+  "name": "reddit-reading",
+  "repo": "NousResearch/hermes-agent",
+  "sub": "optional-skills/social-media/reddit-reading/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "scripts/reddit.py"
+  ]
+ },
+ {
+  "name": "release-notes",
+  "err": "no-publisher"
+ },
+ {
+  "name": "remotion-best-practices",
+  "err": "no-publisher"
+ },
+ {
+  "name": "repo-cartographer",
+  "repo": "Henrique-All/skills",
+  "sub": "repo-cartographer/",
+  "only_local": [
+   "agents/openai.yaml"
+  ],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md",
+   "install.js",
+   "package.json",
+   "scripts/cartographer.js"
+  ]
+ },
+ {
+  "name": "review-animations",
+  "err": "no-publisher"
+ },
+ {
+  "name": "risk-register",
+  "repo": "mohitagw15856/pm-claude-skills",
+  "sub": "skills/risk-register/",
+  "only_local": [],
+  "only_up": [],
+  "body_diff": [
+   "SKILL.md"
+  ]
+ },
+ {
+  "name": "router-benchmark-curator",
+  "err": "no-publisher"
+ },
+ {
+  "name": "rss-feeds",
+  "err": "no-publisher"
+ },
+ {
+  "name": "screenshot-qa",
+  "err": "no-publisher"
+ },
+ {
+  "name": "security-threat-model",
+  "err": "no-publisher"
+ },
+ {
+  "name": "spec-aligner",
+  "err": "no-publisher"
+ },
+ {
+  "name": "teams-meeting-pipeline",
+  "err": "no-publisher"
+ },
+ {
+  "name": "test-pilot",
+  "err": "no-publisher"
+ },
+ {
+  "name": "ui-ux-pro-max",
+  "err": "no-publisher"
+ },
+ {
+  "name": "weekly-review-planning",
+  "err": "no-publisher"
+ },
+ {
+  "name": "youtube-content",
+  "err": "no-publisher"
+ }
+]

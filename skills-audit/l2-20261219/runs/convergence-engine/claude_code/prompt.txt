@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/convergence-engine/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Our repository has been stuck for hours: three agents keep re-reading the same files, guessing commands, and re-running the full suite. I need a recovery plan to converge on the one remaining failure: tests/test_shipping.py::test_free_shipping fails intermittently. Write a convergence plan to out.md: current state to establish, the smallest closed next step, and the verification that ends it.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

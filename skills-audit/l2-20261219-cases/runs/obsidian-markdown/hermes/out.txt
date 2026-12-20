@@ -1,0 +1,5 @@
+我已在 vault 根目录建好 `meeting-notes.md`。写入后我读回文件，确认内容完整：frontmatter 带 `meeting`、`design-review`、`project-alpha` 三个标签；决策写在 `> [!success] Decision` callout 里；正文用 `[[Project Alpha]]` 链接到已有笔记，并嵌入了 `![[diagram.png]]`。
+
+要注意：vault 里目前没有 `diagram.png`，Obsidian 里这个嵌入会显示为未解析，把图片放进 vault 根目录即可。记忆无需增删。
+
+跳过：没有生成 `diagram.png`，也没装 Obsidian 实机验证渲染。

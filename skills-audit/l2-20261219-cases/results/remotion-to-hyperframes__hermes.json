@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-19T23:34:38+08:00",
+ "ended": "2026-12-19T23:39:09+08:00",
+ "seconds": 271.4,
+ "exit": 0,
+ "session_id": "local-44db974fd837c13fe3ed36383a90c6a1de851ea79c96f1c72295d53cfa55ca52",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/remotion-to-hyperframes\", \"linked_files\": {\"references\": [\"references/parameters.md\", \"references/transi",
+  "assistant/None: echo ----; python3 /Users/yheng/.hermes/skills/remotion-to-hyperframes/scripts/lint_source.py src; echo \\\\\\\"exit $?\\\\\\\"\\\"}\"}}, {\"id\": \"toolu_01T9MBKxkM",
+  "tool/skill_view: {\"success\": true, \"name\": \"remotion-to-hyperframes\", \"file\": \"references/api-map.md\", \"content\": \"# Remotion → HyperFrames API Map\\"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1490 bytes)",
+  "out.md: ok (1490 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "remotion-to-hyperframes",
+ "harness": "hermes"
+}

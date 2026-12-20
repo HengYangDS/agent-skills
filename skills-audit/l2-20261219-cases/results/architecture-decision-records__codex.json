@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:13:59+08:00",
+ "ended": "2026-12-19T23:15:32+08:00",
+ "seconds": 92.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/architecture-decision-records/SKILL.md; nice -n 10 rtk git status --short --branch; /bin/ls -la; nice -n 10 rg",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/architecture-decision-records/SKILL.md; nice -n 10 rtk git status --short --branch; /bin/ls -la; nice -n 10 rg",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/architecture-decision-records/references/decision-templates.md; /bin/ls -ld docs docs/adr docs/adr/0001-webhoo"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "docs/adr/0001-webhooks-for-payment-status.md: ok (1469 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "architecture-decision-records",
+ "harness": "codex"
+}

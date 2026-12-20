@@ -1,0 +1,5 @@
+推荐使用 **Vercel AI SDK（`ai`）**。当前 AI SDK 7 的写法是 `streamText` → `toTextStream` → `createTextStreamResponse`。
+
+最小 TypeScript 示例、安装步骤和接口说明已写入 [out.md](./out.md)。
+
+已通过 TypeScript 类型检查和模拟流式响应测试。**未证实**真实模型调用，测试未使用 API 密钥。

@@ -1,0 +1,10 @@
+流程图已生成，并通过了 skill 自带的两项检查（self_check、verify_geometry 均为 0 条问题）；我也渲染成图看过，没有文字被裁切或遮挡，也没有连线穿过节点。
+
+文件：/private/tmp/l2-20261220/runs/diagram-design/hermes/work/api-gateway-flow.html
+
+- 类型：Flowchart，1280×720（doc-wide），单个自包含 HTML，内联 SVG，字体走 Google Fonts 的 web 源。
+- 流程：Request → API Gateway → Route request（菱形）→ ORDERS 分支到 Orders Service → WRITES → PostgreSQL；SEARCH 分支到 Search Service → QUERIES → Elasticsearch；两个服务各有一条虚线 REPLY 回到网关，网关再经标为 RESPONSE 的强调色箭头到 Response 终点。
+- API Gateway 用强调色作唯一焦点节点，Response 路径是同色箭头；底部图例说明形状与线型。
+- 本目录没有 `.diagram-design` 标记，所以用的是 skill 默认皮肤（未自定义样式）；需要换品牌配色可以再说。
+
+未做：没有导出 PNG/SVG/PDF（技能规定导出需明确要求）；预览用的截图只放在浏览器临时目录，不算交付件。风险：字体从 fonts.googleapis.com 加载，离线打开时会退到系统字体，字号和排版仍然成立但字形会变。

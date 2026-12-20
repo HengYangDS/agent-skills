@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/writing-issues/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Turn the notes in notes.md into a tracker issue in ISSUE.md: state the outcome, include an acceptance check that decides Done, link the evidence, and name the owner of every open part. Do not invent facts that are not in the notes.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

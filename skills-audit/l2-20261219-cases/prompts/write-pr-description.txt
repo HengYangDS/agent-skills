@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/write-pr-description/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Draft the pull request description for branch feature/retry-backoff against main. Follow the repository template in .github/pull_request_template.md and include a recommended reading order for the reviewer. Write the PR body to PR_BODY.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

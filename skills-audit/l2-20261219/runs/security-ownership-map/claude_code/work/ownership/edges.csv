@@ -1,0 +1,5 @@
+person_id,file_id,touches,recency_weight,first_seen,last_seen,sensitive_weight
+bob@example.com,src/auth/tokens.py,1,0.999969,2026-12-19T11:55:36+08:00,2026-12-19T11:55:36+08:00,1.00
+alice@example.com,src/auth/login.py,2,1.999937,2026-12-19T11:55:36+08:00,2026-12-19T11:55:36+08:00,2.00
+alice@example.com,README.md,1,0.999969,2026-12-19T11:55:36+08:00,2026-12-19T11:55:36+08:00,0.00
+alice@example.com,src/auth/tokens.py,1,0.999969,2026-12-19T11:55:36+08:00,2026-12-19T11:55:36+08:00,1.00

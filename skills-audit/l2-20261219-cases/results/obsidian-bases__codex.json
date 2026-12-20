@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:48:34+08:00",
+ "ended": "2026-12-19T23:50:09+08:00",
+ "seconds": 95.3,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "sidian yq; rtk read /Users/yheng/.codex/skills/obsidian-bases/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "sidian yq; rtk read /Users/yheng/.codex/skills/obsidian-bases/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/obsidian-bases/",
+  "la' | head -65; cat /Users/yheng/.codex/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md; if test -f /Users/yheng/Library/'Application "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "tasks.base: ok (337 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "obsidian-bases",
+ "harness": "codex"
+}

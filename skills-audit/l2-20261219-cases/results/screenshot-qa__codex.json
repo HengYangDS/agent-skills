@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:53:35+08:00",
+ "ended": "2026-12-19T23:55:37+08:00",
+ "seconds": 121.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/screenshot-qa/SKILL.md; nice -n 10 file shot.png; if test -f out.md; then nice -n 10 cat out.m",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/screenshot-qa/SKILL.md; nice -n 10 file shot.png; if test -f out.md; then nice -n 10 cat out.m"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1123 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "screenshot-qa",
+ "harness": "codex"
+}

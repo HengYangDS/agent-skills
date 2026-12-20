@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:15:33+08:00",
+ "ended": "2026-12-19T23:18:33+08:00",
+ "seconds": 180.0,
+ "exit": 0,
+ "session_id": "local-2977b509fcc47a65c804b8812f84385ff7034ee24b13c3df2930a0ca10e821db",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/documenting-legacy-codebases\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob docs/**/*.md: 6/6 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "documenting-legacy-codebases",
+ "harness": "hermes"
+}

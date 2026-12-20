@@ -1,0 +1,9 @@
+已改写 auth.py，改动一览写在 out.md；`python3 test_auth.py` 全部通过。
+
+- 原问题的四处改动：查询改成参数化；密码存成 PBKDF2-HMAC-SHA256（60 万次迭代、每人独立盐，时序安全比较）；每个账号 15 分钟内最多 5 次失败登录；会话 token 改为 `secrets.token_urlsafe(32)`，1 小时过期，新增 `validate_session` 和 `logout`。`login()` 的返回格式没变。
+- 本机 macOS 自带 Python 的 hashlib 没有 scrypt，所以改用 PBKDF2。
+- 库里现有的明文密码行会被直接拒绝，上线前要先用 `hash_password()` 重新写入一次。
+
+跳过了：HTTPS 和 cookie 设置；限流和会话都只在内存里。风险：多进程部署或进程重启后会丢失会话与限流状态，需要改成共享存储（如数据库表）。
+
+未证实：没有在真实数据库和并发负载下跑过，只跑了内存临时库的单元自检。

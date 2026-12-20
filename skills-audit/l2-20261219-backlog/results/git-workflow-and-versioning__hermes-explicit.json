@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:33:58+08:00",
+ "ended": "2026-12-19T20:35:03+08:00",
+ "seconds": 64.7,
+ "exit": 0,
+ "session_id": "local-b749b0111a5ddd6d18b2305ab30cac3ddf14c00029270a607746188c3a63de74",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/git-workflow-and-versioning\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (944 bytes)",
+  "git commits=3 ok"
+ ],
+ "verdict": "passed",
+ "package": "git-workflow-and-versioning",
+ "harness": "hermes-explicit"
+}

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:08:03+08:00",
+ "ended": "2026-12-19T12:12:07+08:00",
+ "seconds": 244.4,
+ "exit": 0,
+ "session_id": "local-a766f3af16b6315de3bd416959ec2215a58aefb1fa48bdd6476636f4fb13be6c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/agent-swarm\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6831 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "agent-swarm",
+ "harness": "hermes-explicit"
+}

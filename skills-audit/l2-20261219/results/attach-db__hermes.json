@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T11:57:16+08:00",
+ "ended": "2026-12-19T11:58:04+08:00",
+ "seconds": 47.4,
+ "exit": 0,
+ "session_id": "local-3f694211d4f6a3557ad590835557b667a1711950e49b7e673004fc8908d0de03",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/attach-db\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (940 bytes)",
+  ".duckdb-skills/state.sql: ok (109 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "attach-db",
+ "harness": "hermes"
+}

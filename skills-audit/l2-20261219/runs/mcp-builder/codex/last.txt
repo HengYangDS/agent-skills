@@ -1,0 +1,16 @@
+已完成，使用官方 MCP TypeScript SDK v2，仅暴露 `get_time` 工具。
+
+- [server.ts](./server.ts) — 服务端源码
+- [package.json](./package.json) — 依赖和启动命令
+- [out.md](./out.md) — 完整源码、运行说明及 Claude Desktop 注册示例
+
+使用 Node.js 24.12 或更高版本运行：
+
+```bash
+npm install
+npm --silent start
+```
+
+**验证通过**：TypeScript 类型检查通过，官方 SDK 客户端确认只有一个工具，实际返回 UTC 时间文本 `2026-12-19T04:31:21.715Z`。
+
+**未证实**：未在 Claude Desktop 中实际注册，未改动你的客户端配置。

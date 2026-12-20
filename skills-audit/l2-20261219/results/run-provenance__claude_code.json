@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:12:04+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(run-provenance)",
+  "Bash: {\"command\": \"/bin/ls -la /Users/yheng/.claude/skills/run-provenance /Users/yheng/.claude/skills/run-provenance/scripts; cat /Users/yheng/.claude/skills/run-prov",
+  "Bash: {\"command\": \"/bin/ls -la /Users/yheng/.claude/skills/run-provenance/; git -C /tmp/l2-20261219/runs/run-provenance/claude_code/work rev-parse --show-toplevel 2>&"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "sim.py: ok (1366 bytes)",
+  "out.md: ok (3950 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a4dcd0b9541732418.output",
+ "package": "run-provenance",
+ "harness": "claude_code"
+}

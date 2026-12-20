@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:13:02+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(xurl)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (251 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/adebaa011f3b5b8a8.output",
+ "package": "xurl",
+ "harness": "claude_code"
+}

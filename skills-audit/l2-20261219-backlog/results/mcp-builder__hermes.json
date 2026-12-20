@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-19T19:53:00+08:00",
+ "ended": "2026-12-19T19:55:33+08:00",
+ "seconds": 153.0,
+ "exit": 0,
+ "session_id": "local-fa7eabbac036afcb8c91d538fb0c6045dea96af8464c262bbc7f8e342036fca2",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/mcp-builder\", \"linked_files\": {\"scripts\": [\"scripts/evaluation.py\", \"scripts/connections.py\"",
+  "tool/skill_view: {\"success\": true, \"name\": \"mcp-builder\", \"file\": \"reference/node_mcp_server_v2.md\", \"content\": \"# Node/TypeScript MCP S"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "server.ts: ok (670 bytes)",
+  "package.json: ok (347 bytes)",
+  "out.md: ok (1952 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "mcp-builder",
+ "harness": "hermes"
+}

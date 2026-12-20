@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How a request flows through the API gateway</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --color-paper:      #f5f5f5;
+      --color-paper-2:    #ececec;
+      --color-ink:        #2d3142;
+      --color-muted:      #4f5d75;
+      --color-soft:       #5a6580;
+      --color-rule:       rgba(45,49,66,0.12);
+      --color-accent:     #bf4520;
+      --font-sans:  'Geist', system-ui, sans-serif;
+      --font-serif: 'Instrument Serif', serif;
+      --font-mono:  'Geist Mono', ui-monospace, Menlo, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      min-height: 100vh;
+      padding: 3rem 2rem;
+      color: var(--color-ink);
+    }
+
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    .header { margin-bottom: 2rem; }
+
+    .header-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3vw + 1rem, 2.5rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: var(--color-ink);
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.55;
+      color: var(--color-muted);
+      max-width: 64ch;
+    }
+
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1000px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+
+    .footer {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(45,49,66,0.10);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      color: var(--color-soft);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <p class="header-eyebrow">Flowchart · Request Path</p>
+      <h1>How a request flows through the API gateway</h1>
+      <p class="subtitle">A request reaches the API gateway, which routes it to one of two services. The orders service writes to PostgreSQL; the search service queries Elasticsearch. Either way, the gateway returns the response.</p>
+    </div>
+
+    <div class="diagram-container">
+      <svg viewBox="0 0 1000 680" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="api-gateway-flow-title api-gateway-flow-desc">
+        <title id="api-gateway-flow-title">How a request flows through the API gateway</title>
+        <desc id="api-gateway-flow-desc">Flowchart of a request reaching the API gateway, which routes it to the orders service (written to PostgreSQL) or the search service (querying Elasticsearch), then returns the response.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/>
+          </marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#bf4520"/>
+          </marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/>
+          </marker>
+        </defs>
+
+        <!-- Background -->
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+
+        <!-- ============================================================
+             CONNECTORS — drawn first so they paint behind nodes.
+             Solid = request flow · Dashed = response return.
+             ============================================================ -->
+
+        <!-- Request → API Gateway (top edge, left port) -->
+        <path d="M 280 92 V 104 Q 280 112 288 112 H 459 Q 467 112 467 120 V 134"
+              fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- API Gateway → Response (top edge, right port) -->
+        <path d="M 533 136 V 120 Q 533 112 541 112 H 696 Q 704 112 704 104 V 94"
+              fill="none" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+
+        <!-- API Gateway → decision -->
+        <line x1="500" y1="192" x2="500" y2="210" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- Decision → Orders Service (left exit) -->
+        <path d="M 420 252 H 258 Q 250 252 250 260 V 334"
+              fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- Decision → Search Service (right exit) -->
+        <path d="M 580 252 H 742 Q 750 252 750 260 V 334"
+              fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- Orders Service → PostgreSQL -->
+        <line x1="250" y1="392" x2="250" y2="462" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- Search Service → Elasticsearch -->
+        <line x1="750" y1="392" x2="750" y2="462" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- Orders Service → API Gateway (left lane, response return) -->
+        <path d="M 160 364 H 72 Q 64 364 64 356 V 172 Q 64 164 72 164 H 398"
+              fill="none" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+
+        <!-- Search Service → API Gateway (right lane, response return) -->
+        <path d="M 840 364 H 928 Q 936 364 936 356 V 172 Q 936 164 928 164 H 602"
+              fill="none" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+
+        <!-- ============================================================
+             ARROW LABELS — opaque paper mask, 8px clear of the stroke.
+             ============================================================ -->
+
+        <!-- Decision exits -->
+        <rect x="319" y="232" width="40" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="339" y="241" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">ORDERS</text>
+
+        <rect x="641" y="232" width="40" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="661" y="241" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">SEARCH</text>
+
+        <!-- Service → store operations (beside vertical connectors) -->
+        <rect x="258" y="422" width="36" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="276" y="431" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">WRITES</text>
+
+        <rect x="758" y="422" width="44" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="780" y="431" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">QUERIES</text>
+
+        <!-- Response return lanes (beside vertical connectors) -->
+        <rect x="72" y="258" width="48" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="96" y="267" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">RESPONSE</text>
+
+        <rect x="880" y="258" width="48" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="904" y="267" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">RESPONSE</text>
+
+        <!-- API Gateway → Response -->
+        <rect x="588" y="92" width="44" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="610" y="101" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">RETURNS</text>
+
+        <!-- ============================================================
+             NODES — opaque paper mask first, then the styled shape.
+             ============================================================ -->
+
+        <!-- Request (start oval) -->
+        <rect x="200" y="44" width="160" height="48" rx="20" fill="#f5f5f5"/>
+        <rect x="200" y="44" width="160" height="48" rx="20" fill="rgba(45,49,66,0.03)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
+        <text x="280" y="72" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Request</text>
+
+        <!-- Response (end oval) -->
+        <rect x="640" y="44" width="160" height="48" rx="20" fill="#f5f5f5"/>
+        <rect x="640" y="44" width="160" height="48" rx="20" fill="rgba(45,49,66,0.03)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
+        <text x="720" y="72" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Response</text>
+
+        <!-- API Gateway (focal) -->
+        <rect x="400" y="136" width="200" height="56" rx="6" fill="#f5f5f5"/>
+        <rect x="400" y="136" width="200" height="56" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.2"/>
+        <rect x="408" y="142" width="28" height="12" rx="2" fill="transparent" stroke="rgba(191,69,32,0.50)" stroke-width="0.8"/>
+        <text x="422" y="151" fill="#bf4520" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">API</text>
+        <text x="500" y="166" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">API Gateway</text>
+        <text x="500" y="181" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">entry point</text>
+
+        <!-- Decision diamond -->
+        <polygon points="500,212 580,252 500,292 420,252" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="500" y="248" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Route by</text>
+        <text x="500" y="262" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">path?</text>
+
+        <!-- Orders Service -->
+        <rect x="160" y="336" width="180" height="56" rx="6" fill="#f5f5f5"/>
+        <rect x="160" y="336" width="180" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <rect x="168" y="342" width="28" height="12" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
+        <text x="182" y="351" fill="#5a6580" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">SVC</text>
+        <text x="250" y="368" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Orders Service</text>
+
+        <!-- Search Service -->
+        <rect x="660" y="336" width="180" height="56" rx="6" fill="#f5f5f5"/>
+        <rect x="660" y="336" width="180" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <rect x="668" y="342" width="28" height="12" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
+        <text x="682" y="351" fill="#5a6580" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">SVC</text>
+        <text x="750" y="368" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Search Service</text>
+
+        <!-- PostgreSQL -->
+        <rect x="170" y="464" width="160" height="56" rx="6" fill="#f5f5f5"/>
+        <rect x="170" y="464" width="160" height="56" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
+        <rect x="178" y="470" width="24" height="12" rx="2" fill="transparent" stroke="rgba(79,93,117,0.50)" stroke-width="0.8"/>
+        <text x="190" y="479" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">DB</text>
+        <text x="250" y="496" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">PostgreSQL</text>
+
+        <!-- Elasticsearch -->
+        <rect x="670" y="464" width="160" height="56" rx="6" fill="#f5f5f5"/>
+        <rect x="670" y="464" width="160" height="56" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
+        <rect x="678" y="470" width="24" height="12" rx="2" fill="transparent" stroke="rgba(79,93,117,0.50)" stroke-width="0.8"/>
+        <text x="690" y="479" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">DB</text>
+        <text x="750" y="496" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Elasticsearch</text>
+
+        <!-- ============================================================
+             LEGEND — horizontal strip in the bottom 60px of the canvas.
+             ============================================================ -->
+        <line x1="40" y1="620" x2="960" y2="620" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
+        <text x="40" y="636" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND · SHAPE CARRIES TYPE</text>
+
+        <rect x="40" y="648" width="24" height="12" rx="6" fill="rgba(45,49,66,0.03)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
+        <text x="72" y="658" fill="#4f5d75" font-size="8" font-family="'Geist', sans-serif">Start / end (oval)</text>
+
+        <rect x="180" y="648" width="24" height="12" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="212" y="658" fill="#4f5d75" font-size="8" font-family="'Geist', sans-serif">Service (rectangle)</text>
+
+        <polygon points="320,654 332,648 344,654 332,660" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="352" y="658" fill="#4f5d75" font-size="8" font-family="'Geist', sans-serif">Decision (diamond)</text>
+
+        <rect x="456" y="648" width="24" height="12" rx="2" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.2"/>
+        <text x="488" y="658" fill="#4f5d75" font-size="8" font-family="'Geist', sans-serif">Focal node</text>
+
+        <rect x="552" y="648" width="24" height="12" rx="2" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
+        <text x="584" y="658" fill="#4f5d75" font-size="8" font-family="'Geist', sans-serif">Data store</text>
+
+        <line x1="650" y1="654" x2="678" y2="654" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <text x="686" y="658" fill="#4f5d75" font-size="8" font-family="'Geist', sans-serif">Request flow</text>
+
+        <line x1="762" y1="654" x2="790" y2="654" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+        <text x="798" y="658" fill="#4f5d75" font-size="8" font-family="'Geist', sans-serif">Response return</text>
+      </svg>
+    </div>
+
+    <div class="footer">
+      <span>Request flow through the API gateway · flowchart</span>
+      <span>Default skin · restyle on request</span>
+    </div>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/show-me/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Explain visually how our API request flows: the client calls POST /orders, the API server validates the payload, writes to Postgres, then publishes an event to Kafka for the billing worker. Save the visual explanation as an HTML artifact in this directory.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

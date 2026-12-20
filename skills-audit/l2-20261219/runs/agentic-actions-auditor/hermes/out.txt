@@ -1,0 +1,10 @@
+审计完成，报告写在 `/private/tmp/l2-20261219/runs/agentic-actions-auditor/hermes/work/out.md`，共 4 条：
+
+- **High · 直接表达式注入（第 15 行）**：`prompt:` 里直接拼了 `${{ github.event.comment.body }}`，评论原文就是发给 agent 的指令。修法：prompt 只留固定文字，评论正文另存为数据文件读取。
+- **High · `permissions: write-all`（第 5 行）**：AI agent 步骤拿着全仓库写权限的 `GITHUB_TOKEN`（`checkout` 还会把它存进 `.git/config`）。修法：改成 `contents: read` 加按需的 `issues: write`，并设 `persist-credentials: false`。
+- **Medium · 缺作者门禁（第 2–4、7 行）**：`issue_comment` 对所有人触发，没有 `if:` 限定 `author_association`。修法：只放行 OWNER/MEMBER/COLLABORATOR 并加触发短语。
+- **Low · 未固定版本（第 10、12 行）**：两个 action 用的是可变标签。修法：固定到完整 commit SHA。
+
+未证实：claude-code-action@v1 的默认评论者权限判定和默认可用的工具集没拉源码核对，报告结尾已注明。
+
+记忆无需改动。

@@ -1,0 +1,5 @@
+设计已写入 `/private/tmp/l2-20261219/runs/codebase-design/hermes/work/out.md`。
+
+要点：对外只暴露 `Recipient(channel, address)` 和 `Notifier.send(recipient, message)`；接缝放在只有 `deliver(address, message)` 一个方法的 `Transport` 上，里面是路由、校验和错误包装，外面是 SMTP、Slack、SMS 三个薄适配器。核心逻辑用假 Transport 做毫秒级测试，适配器各对一个本地假服务器做契约测试，不用 monkeypatch。
+
+没做的：没改 `notify.py`，没写实际测试代码——这次只交设计；风险是调用方要改成传 `Recipient`，迁移时得逐个改。

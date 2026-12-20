@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Q4 Review</title>
+    <script src="assets/hyperframe.runtime.iife.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        background: #0b1220;
+        font-family: Inter, system-ui, sans-serif;
+        color: #f4f6fb;
+        overflow: hidden;
+      }
+      .slide {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        padding: 120px 140px;
+        background: #0b1220;
+        overflow: hidden;
+      }
+      .slide::after {
+        content: "";
+        position: absolute;
+        right: -260px;
+        top: -260px;
+        width: 760px;
+        height: 760px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(90, 140, 255, 0.28), rgba(90, 140, 255, 0) 70%);
+      }
+      .eyebrow {
+        font-size: 30px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: #7fa2ff;
+        font-weight: 700;
+      }
+      h1 {
+        font-size: 132px;
+        font-weight: 900;
+        line-height: 1.04;
+        letter-spacing: -0.02em;
+        margin-top: 28px;
+      }
+      h1.section {
+        font-size: 104px;
+      }
+      .rule {
+        width: 140px;
+        height: 8px;
+        border-radius: 4px;
+        background: #5a8cff;
+        margin-top: 44px;
+      }
+      .sub {
+        font-size: 42px;
+        line-height: 1.35;
+        color: #b8c3da;
+        margin-top: 44px;
+        max-width: 1300px;
+      }
+      .items {
+        margin-top: 72px;
+        display: flex;
+        flex-direction: column;
+        gap: 44px;
+      }
+      .item {
+        display: flex;
+        align-items: baseline;
+        gap: 36px;
+        font-size: 54px;
+        line-height: 1.2;
+        font-weight: 700;
+      }
+      .num {
+        font-size: 38px;
+        font-weight: 900;
+        color: #5a8cff;
+        min-width: 70px;
+      }
+      .item span.body {
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "q4-results", "notes": "Open on the headline: Q4 closed ahead of plan." },
+          { "sceneId": "what-went-well", "notes": "Walk through the three wins, one per item." },
+          { "sceneId": "next-quarter", "notes": "Close with the three priorities for Q1." }
+        ]
+      }
+    </script>
+
+    <div
+      id="deck"
+      data-root="true"
+      data-composition-id="deck"
+      data-start="0"
+      data-duration="18"
+      data-width="1920"
+      data-height="1080"
+      style="position:absolute;left:0;top:0;width:0;height:0;overflow:hidden"
+    ></div>
+
+    <div
+      id="q4-results"
+      class="slide clip"
+      data-composition-id="q4-results"
+      data-start="0"
+      data-duration="6"
+      data-label="Q4 Results"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div class="eyebrow">Quarterly Review</div>
+      <h1 id="q4-title">Q4 Results</h1>
+      <div class="rule" id="q4-rule"></div>
+      <p class="sub" id="q4-sub">A quarter of steady delivery, and a clear plan for what comes next.</p>
+    </div>
+
+    <div
+      id="what-went-well"
+      class="slide clip"
+      data-composition-id="what-went-well"
+      data-start="6"
+      data-duration="6"
+      data-label="What Went Well"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div class="eyebrow">Q4 Results</div>
+      <h1 class="section" id="well-title">What Went Well</h1>
+      <div class="rule" id="well-rule"></div>
+      <div class="items">
+        <div class="item" id="well-1"><span class="num">01</span><span class="body">Shipped the roadmap on schedule.</span></div>
+        <div class="item" id="well-2"><span class="num">02</span><span class="body">Cut response times nearly in half.</span></div>
+        <div class="item" id="well-3"><span class="num">03</span><span class="body">Kept customers and grew the pipeline.</span></div>
+      </div>
+    </div>
+
+    <div
+      id="next-quarter"
+      class="slide clip"
+      data-composition-id="next-quarter"
+      data-start="12"
+      data-duration="6"
+      data-label="Next Quarter"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div class="eyebrow">Q4 Results</div>
+      <h1 class="section" id="next-title">Next Quarter</h1>
+      <div class="rule" id="next-rule"></div>
+      <div class="items">
+        <div class="item" id="next-1"><span class="num">01</span><span class="body">Scale the platform to three new regions.</span></div>
+        <div class="item" id="next-2"><span class="num">02</span><span class="body">Launch self-serve onboarding.</span></div>
+        <div class="item" id="next-3"><span class="num">03</span><span class="body">Hire two engineers and a designer.</span></div>
+      </div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+
+      (function () {
+        var tl = gsap.timeline({ paused: true });
+        tl.to({}, { duration: 18 }, 0);
+        window.__timelines["deck"] = tl;
+      })();
+
+      (function () {
+        var tl = gsap.timeline({ paused: true });
+        tl.fromTo("#q4-rule", { scaleX: 0.3 }, { scaleX: 1, duration: 5.5, ease: "power2.out" }, 0);
+        tl.fromTo("#q4-sub", { y: 0 }, { y: -8, duration: 5.5, ease: "sine.inOut" }, 0);
+        window.__timelines["q4-results"] = tl;
+      })();
+
+      (function () {
+        var tl = gsap.timeline({ paused: true });
+        tl.fromTo("#well-rule", { scaleX: 0.3 }, { scaleX: 1, duration: 5.5, ease: "power2.out" }, 0);
+        tl.fromTo("#well-1, #well-2, #well-3", { x: 0 }, { x: 14, duration: 5.5, ease: "sine.inOut" }, 0);
+        window.__timelines["what-went-well"] = tl;
+      })();
+
+      (function () {
+        var tl = gsap.timeline({ paused: true });
+        tl.fromTo("#next-rule", { scaleX: 0.3 }, { scaleX: 1, duration: 5.5, ease: "power2.out" }, 0);
+        tl.fromTo("#next-1, #next-2, #next-3", { x: 0 }, { x: 14, duration: 5.5, ease: "sine.inOut" }, 0);
+        window.__timelines["next-quarter"] = tl;
+      })();
+    </script>
+  </body>
+</html>

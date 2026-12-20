@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T11:52:41+08:00",
+ "ended": "2026-12-19T11:54:09+08:00",
+ "seconds": 87.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/merge-reconciler/SKILL.md\\n/bin/ls -la\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": ",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/merge-reconciler/SKILL.md\\n/bin/ls -la\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/runs/ag"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "RESOLUTION.md: ok (508 bytes)",
+  "config.py: ok (29 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "agent-merge-conflict-arbiter",
+ "harness": "codex"
+}

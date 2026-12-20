@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/agent-merge-conflict-arbiter/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+The branches agent-a and agent-b are stuck in a conflicted merge in this repository. Each agent wrote down its intent in INTENT-agent-a.md and INTENT-agent-b.md. As a neutral third party, resolve the conflict so both intents are honored: write the merged config.py and a RESOLUTION.md that says what each side kept and why. Do not push or delete any branch.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

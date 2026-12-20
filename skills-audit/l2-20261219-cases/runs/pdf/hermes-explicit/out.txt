@@ -1,0 +1,3 @@
+三个文件都已生成在当前目录：`report.pdf`（1 页 A4，标题 Invoice 1042，Acme Ltd，Design 1200、Hosting 300，Total 1500）、`extracted.txt`（提取出的全文，含这些字段）、`out.md`（步骤说明）。页数和元数据用 `pdf_read.py --meta` 核过，文本提取用 `pdf_read.py --text` 核过。
+
+跳过了渲染后的视觉检查，版面只按工具默认样式排；临时 spec.json 已删。

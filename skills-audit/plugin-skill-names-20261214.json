@@ -1,0 +1,841 @@
+{
+ "access": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/external_plugins/discord/skills/access/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/external_plugins/telegram/skills/access/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/external_plugins/imessage/skills/access/SKILL.md"
+ ],
+ "agent-development": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/plugin-dev/0.1.2/skills/agent-development/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/agent-development/SKILL.md"
+ ],
+ "agent-email-inbox": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/resend/1.0.5/skills/agent-email-inbox/SKILL.md"
+ ],
+ "agent-onboarding": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/agent-onboarding/SKILL.md"
+ ],
+ "agentforce-architecture-analyze": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/agentforce-adlc/0.13.0/skills/agentforce-architecture-analyze/SKILL.md"
+ ],
+ "agentforce-bot-upgrade": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/agentforce-adlc/0.13.0/skills/agentforce-bot-upgrade/SKILL.md"
+ ],
+ "agentforce-d360-analyze": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/agentforce-adlc/0.13.0/skills/agentforce-d360-analyze/SKILL.md"
+ ],
+ "agentforce-generate": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/agentforce-adlc/0.12.0/skills/agentforce-generate/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/agentforce-adlc/0.13.0/skills/agentforce-generate/SKILL.md"
+ ],
+ "agentforce-observe": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/agentforce-adlc/0.12.0/skills/agentforce-observe/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/agentforce-adlc/0.13.0/skills/agentforce-observe/SKILL.md"
+ ],
+ "agentforce-persona-generate": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/agentforce-adlc/0.13.0/skills/agentforce-persona-generate/SKILL.md"
+ ],
+ "agentforce-test": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/agentforce-adlc/0.12.0/skills/agentforce-test/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/agentforce-adlc/0.13.0/skills/agentforce-test/SKILL.md"
+ ],
+ "ai-tools-setup": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/desktop-commander/0.2.0/skills/ai-tools-setup/SKILL.md"
+ ],
+ "airflow": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/airflow/SKILL.md"
+ ],
+ "airflow-hitl": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/airflow-hitl/SKILL.md"
+ ],
+ "airflow-plugins": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/airflow-plugins/SKILL.md"
+ ],
+ "airflow-state-store": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/airflow-state-store/SKILL.md"
+ ],
+ "analyzing-data": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/analyzing-data/SKILL.md"
+ ],
+ "annotating-task-lineage": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/annotating-task-lineage/SKILL.md"
+ ],
+ "ask-matt": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/ask-matt/SKILL.md"
+ ],
+ "attach-db": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/duckdb-skills/0.2.4/skills/attach-db/SKILL.md"
+ ],
+ "attack-surface-analysis": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-security/skills/attack-surface-analysis/SKILL.md"
+ ],
+ "auth0": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/auth0/2.6.0/skills/auth0/SKILL.md"
+ ],
+ "authoring-dags": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/authoring-dags/SKILL.md"
+ ],
+ "authoring-go-sdk-tasks": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/authoring-go-sdk-tasks/SKILL.md"
+ ],
+ "authoring-java-sdk-tasks": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/authoring-java-sdk-tasks/SKILL.md"
+ ],
+ "authoring-language-sdk-tasks": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/authoring-language-sdk-tasks/SKILL.md"
+ ],
+ "blueprint": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/blueprint/SKILL.md"
+ ],
+ "brainstorming": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/brainstorming/SKILL.md"
+ ],
+ "brand-listening": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/brand-listening/SKILL.md"
+ ],
+ "brd-browser-debug": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/brd-browser-debug/SKILL.md"
+ ],
+ "breakdown-diagnosis": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/breakdown-diagnosis/SKILL.md"
+ ],
+ "breakdown-to-next-report": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/breakdown-to-next-report/SKILL.md"
+ ],
+ "bright-data-best-practices": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/bright-data-best-practices/SKILL.md"
+ ],
+ "bright-data-mcp": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/bright-data-mcp/SKILL.md"
+ ],
+ "brightdata-cli": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/brightdata-cli/SKILL.md"
+ ],
+ "brightdata-proxy": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/proxy/SKILL.md"
+ ],
+ "brightdata-sdk": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/python-sdk-best-practices/SKILL.md"
+ ],
+ "brightdata-sdk-js": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/js-sdk-best-practices/SKILL.md"
+ ],
+ "browsing": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers-chrome/3.3.0/skills/browsing/SKILL.md"
+ ],
+ "build-mcp-app": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/d9e78ca5fbf5/skills/build-mcp-app/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/97d48671a0c2/skills/build-mcp-app/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/4e594c24ccc4/skills/build-mcp-app/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/c976f697a0dd/skills/build-mcp-app/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/c089d18a459b/skills/build-mcp-app/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/1331242ea877/skills/build-mcp-app/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/0fbfda5a91f4/skills/build-mcp-app/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/6a2c7ba960b7/skills/build-mcp-app/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/mcp-server-dev/skills/build-mcp-app/SKILL.md"
+ ],
+ "build-mcp-server": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/d9e78ca5fbf5/skills/build-mcp-server/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/97d48671a0c2/skills/build-mcp-server/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/4e594c24ccc4/skills/build-mcp-server/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/c976f697a0dd/skills/build-mcp-server/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/c089d18a459b/skills/build-mcp-server/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/1331242ea877/skills/build-mcp-server/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/0fbfda5a91f4/skills/build-mcp-server/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/6a2c7ba960b7/skills/build-mcp-server/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/mcp-server-dev/skills/build-mcp-server/SKILL.md"
+ ],
+ "build-mcpb": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/d9e78ca5fbf5/skills/build-mcpb/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/97d48671a0c2/skills/build-mcpb/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/4e594c24ccc4/skills/build-mcpb/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/c976f697a0dd/skills/build-mcpb/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/c089d18a459b/skills/build-mcpb/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/1331242ea877/skills/build-mcpb/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/0fbfda5a91f4/skills/build-mcpb/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mcp-server-dev/6a2c7ba960b7/skills/build-mcpb/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/mcp-server-dev/skills/build-mcpb/SKILL.md"
+ ],
+ "cardputer-buddy": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/cwc-makers/skills/cardputer-buddy/SKILL.md"
+ ],
+ "checking-freshness": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/checking-freshness/SKILL.md"
+ ],
+ "chief-of-staff": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/in-progress/chief-of-staff/SKILL.md"
+ ],
+ "ci-review": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-security/skills/ci-review/SKILL.md"
+ ],
+ "claude-automation-recommender": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-code-setup/skills/claude-automation-recommender/SKILL.md"
+ ],
+ "claude-handoff": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/in-progress/claude-handoff/SKILL.md"
+ ],
+ "claude-md-improver": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-md-management/skills/claude-md-improver/SKILL.md"
+ ],
+ "claude-security": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-security/skills/claude-security/SKILL.md"
+ ],
+ "climb": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/climb/SKILL.md"
+ ],
+ "code-review": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/code-review/SKILL.md"
+ ],
+ "codebase-design": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/codebase-design/SKILL.md"
+ ],
+ "command-development": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/plugin-dev/0.1.2/skills/command-development/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/command-development/SKILL.md"
+ ],
+ "competitive-intel": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/competitive-intel/SKILL.md"
+ ],
+ "computer-health-check": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/desktop-commander/0.2.0/skills/computer-health-check/SKILL.md"
+ ],
+ "configure": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/external_plugins/discord/skills/configure/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/external_plugins/telegram/skills/configure/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/external_plugins/imessage/skills/configure/SKILL.md"
+ ],
+ "configuring-airflow-language-sdks": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/configuring-airflow-language-sdks/SKILL.md"
+ ],
+ "convert-file": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/duckdb-skills/0.2.4/skills/convert-file/SKILL.md"
+ ],
+ "cosmos-dbt-core": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/cosmos-dbt-core/SKILL.md"
+ ],
+ "cosmos-dbt-fusion": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/cosmos-dbt-fusion/SKILL.md"
+ ],
+ "creating-openlineage-extractors": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/creating-openlineage-extractors/SKILL.md"
+ ],
+ "custom-connector": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/custom-connector/SKILL.md"
+ ],
+ "customer-inquiry-intake": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/customer-inquiry-intake/SKILL.md"
+ ],
+ "dag-factory": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/dag-factory/SKILL.md"
+ ],
+ "daily-production-report": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/daily-production-report/SKILL.md"
+ ],
+ "data-consolidate": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/data-consolidate/SKILL.md"
+ ],
+ "data-feeds": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/data-feeds/SKILL.md"
+ ],
+ "debugging-dags": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/debugging-dags/SKILL.md"
+ ],
+ "delegating-to-otto": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/delegating-to-otto/SKILL.md"
+ ],
+ "deploying-airflow": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/deploying-airflow/SKILL.md"
+ ],
+ "deploying-go-sdk-bundles": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/deploying-go-sdk-bundles/SKILL.md"
+ ],
+ "deploying-java-sdk-bundles": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/deploying-java-sdk-bundles/SKILL.md"
+ ],
+ "design-mirror": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/design-mirror/SKILL.md"
+ ],
+ "design-space-explore": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/design-space-explore/SKILL.md"
+ ],
+ "desktop-commander-overview": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/desktop-commander/0.2.0/skills/desktop-commander-overview/SKILL.md"
+ ],
+ "developing-claude-code-plugins": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers-developing-for-claude-code/0.3.1/skills/developing-claude-code-plugins/SKILL.md"
+ ],
+ "diagnosing-bugs": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/diagnosing-bugs/SKILL.md"
+ ],
+ "diagnosing-superpowers": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/diagnosing-superpowers/SKILL.md"
+ ],
+ "discover-api": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/discover-api/SKILL.md"
+ ],
+ "dispatching-parallel-agents": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/dispatching-parallel-agents/SKILL.md"
+ ],
+ "domain-modeling": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/domain-modeling/SKILL.md"
+ ],
+ "driving-claude-code-sessions": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/claude-session-driver/4.0.1/skills/driving-claude-code-sessions/SKILL.md"
+ ],
+ "duckdb-docs": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/duckdb-skills/0.2.4/skills/duckdb-docs/SKILL.md"
+ ],
+ "email-best-practices": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/resend/1.0.5/skills/email-best-practices/SKILL.md"
+ ],
+ "exa-agent": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/exa/3.4.1/skills/exa-agent/SKILL.md"
+ ],
+ "example-command": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/example-plugin/skills/example-command/SKILL.md"
+ ],
+ "example-skill": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/example-plugin/skills/example-skill/SKILL.md"
+ ],
+ "example-workflow": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers-developing-for-claude-code/0.3.1/examples/full-featured-plugin/skills/workflow/SKILL.md"
+ ],
+ "executing-plans": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/executing-plans/SKILL.md"
+ ],
+ "faq": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/faq/SKILL.md"
+ ],
+ "finishing-a-development-branch": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/finishing-a-development-branch/SKILL.md"
+ ],
+ "firecrawl": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/firecrawl/2.0.0/skills/firecrawl/SKILL.md"
+ ],
+ "firecrawl-developer-index": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/firecrawl/2.0.0/skills/firecrawl-developer-index/SKILL.md"
+ ],
+ "firecrawl-research-index": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/firecrawl/2.0.0/skills/firecrawl-research-index/SKILL.md"
+ ],
+ "frontend-design": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/frontend-design/skills/frontend-design/SKILL.md"
+ ],
+ "git-guardrails-claude-code": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/misc/git-guardrails-claude-code/SKILL.md"
+ ],
+ "grill-me": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/productivity/grill-me/SKILL.md"
+ ],
+ "grill-with-docs": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/grill-with-docs/SKILL.md"
+ ],
+ "grilling": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/productivity/grilling/SKILL.md"
+ ],
+ "hackathon": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/hackathon/SKILL.md"
+ ],
+ "handoff": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/productivity/handoff/SKILL.md"
+ ],
+ "hook-development": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/plugin-dev/0.1.2/skills/hook-development/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/hook-development/SKILL.md"
+ ],
+ "hosted": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-security/skills/hosted/SKILL.md"
+ ],
+ "implement": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/implement/SKILL.md"
+ ],
+ "implement-spec": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/implement-spec/SKILL.md"
+ ],
+ "improve-codebase-architecture": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/improve-codebase-architecture/SKILL.md"
+ ],
+ "inspection-to-capa": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/inspection-to-capa/SKILL.md"
+ ],
+ "install-cli": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-security/skills/install-cli/SKILL.md"
+ ],
+ "install-duckdb": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/duckdb-skills/0.2.4/skills/install-duckdb/SKILL.md"
+ ],
+ "knowledge-base": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/desktop-commander/0.2.0/skills/knowledge-base/SKILL.md"
+ ],
+ "live-research": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/live-research/SKILL.md"
+ ],
+ "loop-me": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/in-progress/loop-me/SKILL.md"
+ ],
+ "m5-onboard": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/cwc-makers/skills/m5-onboard/SKILL.md"
+ ],
+ "managing-astro-deployments": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/managing-astro-deployments/SKILL.md"
+ ],
+ "managing-astro-local-env": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/managing-astro-local-env/SKILL.md"
+ ],
+ "math-olympiad": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/math-olympiad/skills/math-olympiad/SKILL.md"
+ ],
+ "maturity": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/maturity/SKILL.md"
+ ],
+ "mcp-integration": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/plugin-dev/0.1.2/skills/mcp-integration/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/mcp-integration/SKILL.md"
+ ],
+ "migrate-to-shoehorn": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/misc/migrate-to-shoehorn/SKILL.md"
+ ],
+ "migrating-ai-sdk-to-common-ai": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/migrating-ai-sdk-to-common-ai/SKILL.md"
+ ],
+ "migrating-airflow-2-to-3": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/migrating-airflow-2-to-3/SKILL.md"
+ ],
+ "migrating-dagster-to-airflow": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/migrating-dagster-to-airflow/SKILL.md"
+ ],
+ "morning-plant-pulse": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/morning-plant-pulse/SKILL.md"
+ ],
+ "ncr-writeup": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/ncr-writeup/SKILL.md"
+ ],
+ "obsidian-vault": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/desktop-commander/0.2.0/skills/obsidian-vault/SKILL.md"
+ ],
+ "office-hours": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/office-hours/SKILL.md"
+ ],
+ "onboarding": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/onboarding/SKILL.md"
+ ],
+ "patterns": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/patterns/SKILL.md"
+ ],
+ "playground": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/playground/skills/playground/SKILL.md"
+ ],
+ "plugin-settings": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/plugin-dev/0.1.2/skills/plugin-settings/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/plugin-settings/SKILL.md"
+ ],
+ "plugin-structure": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/plugin-dev/0.1.2/skills/plugin-structure/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/plugin-structure/SKILL.md"
+ ],
+ "pr": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/pr/SKILL.md"
+ ],
+ "price-comparison": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/price-comparison/SKILL.md"
+ ],
+ "profiling-tables": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/profiling-tables/SKILL.md"
+ ],
+ "project-artifact": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/project-artifact/skills/project-artifact/SKILL.md"
+ ],
+ "prototype": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/prototype/SKILL.md"
+ ],
+ "query": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/duckdb-skills/0.2.4/skills/query/SKILL.md"
+ ],
+ "quote-build": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/quote-build/SKILL.md"
+ ],
+ "rag-pipeline": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/rag-pipeline/SKILL.md"
+ ],
+ "react-email": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/resend/1.0.5/skills/react-email/SKILL.md"
+ ],
+ "read-file": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/duckdb-skills/0.2.4/skills/read-file/SKILL.md"
+ ],
+ "read-memories": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/duckdb-skills/0.2.4/skills/read-memories/SKILL.md"
+ ],
+ "receipts": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/receipts/skills/receipts/SKILL.md"
+ ],
+ "receiving-code-review": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/receiving-code-review/SKILL.md"
+ ],
+ "requesting-code-review": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/requesting-code-review/SKILL.md"
+ ],
+ "research": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/research/SKILL.md"
+ ],
+ "resend": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/resend/1.0.5/skills/resend/SKILL.md"
+ ],
+ "resend-cli": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/resend/1.0.5/skills/resend-cli/SKILL.md"
+ ],
+ "retro": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/retro/SKILL.md"
+ ],
+ "rfq-to-quote": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/rfq-to-quote/SKILL.md"
+ ],
+ "root-cause-capa": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/root-cause-capa/SKILL.md"
+ ],
+ "routines": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/champion-kit/skills/routines/SKILL.md"
+ ],
+ "s3-explore": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/duckdb-skills/0.2.4/skills/s3-explore/SKILL.md"
+ ],
+ "scaffold-exercises": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/misc/scaffold-exercises/SKILL.md"
+ ],
+ "scrape": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/scrape/SKILL.md"
+ ],
+ "scraper-builder": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/scraper-builder/SKILL.md"
+ ],
+ "scraper-studio": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/scraper-studio/SKILL.md"
+ ],
+ "search": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/exa/3.4.1/skills/search/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/search/SKILL.md"
+ ],
+ "seo-audit": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/brightdata-plugin/1.9.0/skills/seo-audit/SKILL.md"
+ ],
+ "session-report": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/session-report/skills/session-report/SKILL.md"
+ ],
+ "setting-up-astro-project": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/setting-up-astro-project/SKILL.md"
+ ],
+ "setup-matt-pocock-skills": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/setup-matt-pocock-skills/SKILL.md"
+ ],
+ "setup-pre-commit": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/misc/setup-pre-commit/SKILL.md"
+ ],
+ "setup-ts-deep-modules": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/in-progress/setup-ts-deep-modules/SKILL.md"
+ ],
+ "siege": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/math-proof/skills/siege/SKILL.md"
+ ],
+ "skill-creator": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/skill-creator/d9e78ca5fbf5/skills/skill-creator/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/skill-creator/97d48671a0c2/skills/skill-creator/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/skill-creator/4e594c24ccc4/skills/skill-creator/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/skill-creator/c976f697a0dd/skills/skill-creator/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/skill-creator/c089d18a459b/skills/skill-creator/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/skill-creator/1331242ea877/skills/skill-creator/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/skill-creator/0fbfda5a91f4/skills/skill-creator/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/skill-creator/6a2c7ba960b7/skills/skill-creator/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/skill-creator/skills/skill-creator/SKILL.md"
+ ],
+ "skill-development": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/plugin-dev/0.1.2/skills/skill-development/SKILL.md",
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/skill-development/SKILL.md"
+ ],
+ "solo": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/math-proof/skills/solo/SKILL.md"
+ ],
+ "spatial": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/duckdb-skills/0.2.4/skills/spatial/SKILL.md"
+ ],
+ "subagent-driven-development": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/subagent-driven-development/SKILL.md"
+ ],
+ "supplier-escape-to-alternate-source": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/supplier-escape-to-alternate-source/SKILL.md"
+ ],
+ "supplier-quote-request": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/supplier-quote-request/SKILL.md"
+ ],
+ "systematic-debugging": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/systematic-debugging/SKILL.md"
+ ],
+ "tdd": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/tdd/SKILL.md"
+ ],
+ "teach": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/productivity/teach/SKILL.md"
+ ],
+ "terminal": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/desktop-commander/0.2.0/skills/terminal/SKILL.md"
+ ],
+ "test-driven-development": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/test-driven-development/SKILL.md"
+ ],
+ "testing-dags": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/testing-dags/SKILL.md"
+ ],
+ "threat-model": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-security/skills/threat-model/SKILL.md"
+ ],
+ "to-questionnaire": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/productivity/to-questionnaire/SKILL.md"
+ ],
+ "to-spec": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/to-spec/SKILL.md"
+ ],
+ "to-tickets": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/to-tickets/SKILL.md"
+ ],
+ "tracing-downstream-lineage": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/tracing-downstream-lineage/SKILL.md"
+ ],
+ "tracing-upstream-lineage": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/tracing-upstream-lineage/SKILL.md"
+ ],
+ "trade-study-report": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/claude-for-manufacturing/skills/trade-study-report/SKILL.md"
+ ],
+ "triage": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/triage/SKILL.md"
+ ],
+ "troubleshooting-astro-deployments": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/troubleshooting-astro-deployments/SKILL.md"
+ ],
+ "understand": [
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/skills/understand/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/skills/understand/SKILL.md"
+ ],
+ "understand-chat": [
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/skills/understand-chat/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/skills/understand-chat/SKILL.md"
+ ],
+ "understand-dashboard": [
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/skills/understand-dashboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/skills/understand-dashboard/SKILL.md"
+ ],
+ "understand-diff": [
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/skills/understand-diff/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/skills/understand-diff/SKILL.md"
+ ],
+ "understand-domain": [
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/skills/understand-domain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/skills/understand-domain/SKILL.md"
+ ],
+ "understand-explain": [
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/skills/understand-explain/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/skills/understand-explain/SKILL.md"
+ ],
+ "understand-figma": [
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/skills/understand-figma/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/skills/understand-figma/SKILL.md"
+ ],
+ "understand-knowledge": [
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/skills/understand-knowledge/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/skills/understand-knowledge/SKILL.md"
+ ],
+ "understand-onboard": [
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/packages/mcp/node_modules/@understand-anything/skill/skills/understand-onboard/SKILL.md",
+  "/Users/yheng/.claude/plugins/cache/understand-anything/understand-anything/2.9.8/skills/understand-onboard/SKILL.md"
+ ],
+ "using-git-worktrees": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/using-git-worktrees/SKILL.md"
+ ],
+ "using-superpowers": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+ ],
+ "verification-before-completion": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/verification-before-completion/SKILL.md"
+ ],
+ "wait-what": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/productivity/wait-what/SKILL.md"
+ ],
+ "warehouse-init": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/data-engineering/0.1.0/skills/warehouse-init/SKILL.md"
+ ],
+ "wayfinder": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/wayfinder/SKILL.md"
+ ],
+ "wizard": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/engineering/wizard/SKILL.md"
+ ],
+ "working-with-claude-code": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers-developing-for-claude-code/0.3.1/skills/working-with-claude-code/SKILL.md"
+ ],
+ "writing-beats": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/in-progress/writing-beats/SKILL.md"
+ ],
+ "writing-clearly-and-concisely": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/elements-of-style/1.0.0/skills/writing-clearly-and-concisely/SKILL.md"
+ ],
+ "writing-for-agents": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/productivity/writing-for-agents/SKILL.md"
+ ],
+ "writing-fragments": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/in-progress/writing-fragments/SKILL.md"
+ ],
+ "writing-hookify-rules": [
+  "/Users/yheng/.claude/plugins/marketplaces/claude-plugins-official/plugins/hookify/skills/writing-rules/SKILL.md"
+ ],
+ "writing-plans": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/writing-plans/SKILL.md"
+ ],
+ "writing-shape": [
+  "/Users/yheng/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.3.1/skills/in-progress/writing-shape/SKILL.md"
+ ],
+ "writing-skills": [
+  "/Users/yheng/.claude/plugins/cache/superpowers-marketplace/superpowers/7.0.2/skills/writing-skills/SKILL.md"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:19:54+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(read-memories)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (11543 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a427562f8e8250e17.output",
+ "package": "read-memories",
+ "harness": "claude_code"
+}

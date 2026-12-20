@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T19:22:20+08:00",
+ "ended": "2026-12-19T19:24:23+08:00",
+ "seconds": 122.3,
+ "exit": 0,
+ "session_id": "local-35d05716308d87079df61114986656b23ce73eea5bfa6722475e0d0f8a2d909e",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/browser-testing-with-devtools\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "site/index.html: ok (388 bytes)",
+  "out.md: ok (1997 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "browser-testing-with-devtools",
+ "harness": "hermes",
+ "rejudged": "2026-12-19T20:25:10+08:00"
+}

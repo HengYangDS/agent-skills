@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:03:11+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(interview-me)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1814 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/ab03fb70afe430569.output",
+ "package": "interview-me",
+ "harness": "claude_code"
+}

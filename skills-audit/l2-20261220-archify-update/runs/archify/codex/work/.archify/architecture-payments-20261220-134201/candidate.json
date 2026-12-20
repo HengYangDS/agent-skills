@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Web app architecture: API requests and payment jobs",
+    "locale": "en",
+    "output": "architecture.html",
+    "quality_profile": "showcase",
+    "feedback_links": false
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    {
+      "id": "web",
+      "type": "frontend",
+      "label": "Web app",
+      "sublabel": "Browser client",
+      "detail": "The web app sends requests to the API and displays its responses. The API handles database access and job publishing."
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "API service",
+      "sublabel": "Request handler",
+      "detail": "The API reads and writes records in PostgreSQL. When a request calls for payment processing, the API publishes a job to the payment queue."
+    },
+    {
+      "id": "postgres",
+      "type": "database",
+      "label": "PostgreSQL",
+      "sublabel": "Persistent data",
+      "detail": "PostgreSQL stores changes from the API and returns the rows the API requests."
+    },
+    {
+      "id": "payment-queue",
+      "type": "messagebus",
+      "label": "Payment queue",
+      "sublabel": "Pending jobs",
+      "icon": "queue",
+      "detail": "The queue holds payment jobs for the worker. A queued job is a request to process a payment, not a payment result."
+    },
+    {
+      "id": "worker",
+      "type": "backend",
+      "label": "Payment worker",
+      "sublabel": "Background processing",
+      "icon": "tool",
+      "detail": "The worker takes jobs from the payment queue and processes them asynchronously, separate from the web request."
+    }
+  ],
+  "connections": [
+    { "id": "request", "from": "web", "to": "api", "label": "Request", "variant": "emphasis" },
+    { "id": "response", "from": "api", "to": "web", "label": "Response", "detail": "The API replies to the web app. The diagram does not specify when the response arrives relative to job processing." },
+    { "id": "database-access", "from": "api", "to": "postgres", "label": "Read / write", "variant": "emphasis", "detail": "The API sends queries to retrieve records and writes to change stored data." },
+    { "id": "query-results", "from": "postgres", "to": "api", "label": "Results", "detail": "PostgreSQL returns query results to the API service." },
+    { "id": "publish", "from": "api", "to": "payment-queue", "label": "Publish job", "variant": "dashed", "detail": "The API publishes a payment job to the queue for asynchronous processing." },
+    { "id": "consume", "from": "payment-queue", "to": "worker", "label": "Consume job", "variant": "dashed", "detail": "The arrow follows the job from the queue to the worker that consumes it." }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Request and response", "items": ["The web app talks to the API. The API owns both reads and writes to PostgreSQL."] },
+    { "dot": "amber", "title": "Asynchronous payments", "items": ["Follow the dashed arrows from publisher to worker. Queuing a job does not confirm that the payment succeeded."] }
+  ]
+}

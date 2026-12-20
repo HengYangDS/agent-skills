@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-19T19:24:23+08:00",
+ "ended": "2026-12-19T19:28:35+08:00",
+ "seconds": 252.4,
+ "exit": 0,
+ "session_id": "local-31e0b82b9db40254c9a6e3dc8afbe8e640c5a647d5a0fc8877db2aee61f79e5a",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (10044 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "config-doctor",
+ "harness": "hermes"
+}

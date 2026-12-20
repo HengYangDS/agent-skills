@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:16:14+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(quant-experiment-admission)",
+  "Skill(quant-experiment-admission)",
+  "Bash: {\"command\": \"find /Users/yheng/.claude/skills/quant-experiment-admission -maxdepth 4 -type f | head -100; wc -l /Users/yheng/.claude/skills/quant-experiment-adm"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (15586 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/ac8ee099745f9fae0.output",
+ "package": "quant-experiment-admission",
+ "harness": "claude_code"
+}

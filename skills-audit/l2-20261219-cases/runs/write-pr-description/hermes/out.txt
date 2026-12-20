@@ -1,0 +1,5 @@
+PR 正文已写入 /private/tmp/l2-20261219/runs/write-pr-description/hermes/work/PR_BODY.md，按模板的 Summary / Motivation / Testing / Review notes 四节填写，推荐阅读顺序放在 Review notes 里（先 client.py，再 tests/test_retry.py）。
+
+有两处我实际跑过并写进了 Testing：`PYTHONPATH=. python3 -m pytest tests/test_retry.py` 通过，但直接从仓库根跑 `python3 -m pytest` 会在收集阶段报 `ModuleNotFoundError: No module named 'client'`；而且这个测试只断言 `fetch is not None`，没有覆盖重试逻辑。
+
+跳过的：没有替你修测试或改 client.py，只写描述；分支本身还留着一个问题——最后一次失败后仍会 sleep 再抛出，已在 Review notes 里点出。

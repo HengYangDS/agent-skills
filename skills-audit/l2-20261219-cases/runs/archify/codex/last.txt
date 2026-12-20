@@ -1,0 +1,9 @@
+已生成 [交互式架构图 architecture.html](/private/tmp/l2-20261219/runs/archify/codex/work/architecture.html)，可直接在浏览器打开，单文件离线使用。
+
+- 点击组件查看职责和上下游关系。
+- 点击 **Route** 追踪数据库读写和异步支付任务。
+- 按 `T` 切换深浅主题，支持缩放和动态演示。
+
+已在 Chrome 离线实测上述节点详情、两条路径及主题切换，未发出外部网络请求。
+
+**版本提示**：Archify 23:09 的缓存检查显示可从 3.3.5 升至 [3.4.0](https://github.com/tt-a1i/archify/releases/tag/v3.4.0)，新增离线编辑和 PowerPoint 导出等功能。尚未升级，需要我帮你更新吗？

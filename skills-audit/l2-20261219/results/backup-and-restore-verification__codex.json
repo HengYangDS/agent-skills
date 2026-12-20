@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:00:26+08:00",
+ "ended": "2026-12-19T12:02:50+08:00",
+ "seconds": 144.5,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/backup-and-restore-verification/SKILL.md\\nnice -n 10 rtk rg -n -i 'pg_dump|backup.and.restore.verification|postg",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/backup-and-restore-verification/SKILL.md\\nnice -n 10 rtk rg -n -i 'pg_dump|backup.and.restore.verification|postg"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (9141 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "backup-and-restore-verification",
+ "harness": "codex"
+}

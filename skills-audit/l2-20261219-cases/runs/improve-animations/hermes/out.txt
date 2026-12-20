@@ -1,0 +1,14 @@
+我把审计和修复计划写进 `/private/tmp/l2-20261219/runs/improve-animations/hermes/work/out.md`，没有改动任何代码。
+
+结论是 **Block**，共 6 条，按优先级排列：
+
+- P0 `toast.css:1`—`scale(0)` 入场；改为 `scale(0.97)` + `opacity: 0`。
+- P0 `toast.css:1-2`—`@keyframes toast-in` 加 `ease-in`，keyframes 不可中断；改用 transition + `@starting-style`，`transform 400ms ease`、`opacity 400ms ease`，入场位移用 `translateY(100%)`。
+- P0 `dropdown.css:1` — 出入场都是 `ease-in`；改为 200ms 的 `cubic-bezier(0.23, 1, 0.32, 1)`（`--ease-out`），仍在 dropdown 的 150–250ms 范围内。
+- P1 两个文件都没有 `prefers-reduced-motion` — 各补一条：保留透明度变化，去掉位移和缩放。
+- P2 `dropdown.css` 关闭态的菜单 `opacity: 0` 仍可点击 — 加 `pointer-events` 切换。
+
+out.md 里附了可直接替换的目标 CSS。
+
+未验证：只读了这两个文件，没有在浏览器里跑或实际看效果。
+风险：`@starting-style` 需要较新的浏览器；out.md 里写了不支持时的 `data-mounted` 回退方案。

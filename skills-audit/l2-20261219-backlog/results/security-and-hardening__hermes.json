@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-19T20:06:26+08:00",
+ "ended": "2026-12-19T20:07:40+08:00",
+ "seconds": 74.4,
+ "exit": 0,
+ "session_id": "local-7b74f60fa7d40b3fa9d8a1c7c18b36bf04051f101597c10f805b7e2fd142de3d",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "auth.py: ok (2776 bytes)",
+  "out.md: ok (1323 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "security-and-hardening",
+ "harness": "hermes"
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "historyId": "60851f3b-caa0-46c9-9309-43d490ab8a3e",
+  "currentRevision": "5ce692f6-126d-44d2-b204-77edecb61210",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/7a/7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/90/90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "hyperframes.json": {
+      "hash": "549836c64d5c8516a13ae764f1f19c6be9f016a3a24149d76a21ddd99a728f69",
+      "content": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/54/549836c64d5c8516a13ae764f1f19c6be9f016a3a24149d76a21ddd99a728f69"
+    },
+    "index.html": {
+      "hash": "bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15",
+      "content": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/bb/bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15"
+    },
+    "meta.json": {
+      "hash": "c82c663547f8bbd567579b71243df927f46391a92f353deeed95510667fe4479",
+      "content": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/c8/c82c663547f8bbd567579b71243df927f46391a92f353deeed95510667fe4479"
+    },
+    "package.json": {
+      "hash": "bff8b764a21be7ba2fcc82e86494b600e733043c4134d58508c1754fc5a74d44",
+      "content": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/bf/bff8b764a21be7ba2fcc82e86494b600e733043c4134d58508c1754fc5a74d44"
+    },
+    "compositions/components/count-up.html": {
+      "hash": "6b34b9873a243fedb060d23f4eb5cef1b61a5b169ec1ae064030b70b48beea66",
+      "content": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/6b/6b34b9873a243fedb060d23f4eb5cef1b61a5b169ec1ae064030b70b48beea66"
+    },
+    "hyperframes.lock.json": {
+      "hash": "9bc870d865f9a9f35fc3d8d089747aece088a06d56768dba6795462cdeb2755c",
+      "content": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/9b/9bc870d865f9a9f35fc3d8d089747aece088a06d56768dba6795462cdeb2755c"
+    }
+  },
+  "revisions": {
+    "5ce692f6-126d-44d2-b204-77edecb61210": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "label": "hyperframes add count-up",
+      "startedAt": 1797693822746,
+      "endedAt": 1797693823057,
+      "files": {
+        "compositions/components/count-up.html": {
+          "before": null,
+          "after": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/6b/6b34b9873a243fedb060d23f4eb5cef1b61a5b169ec1ae064030b70b48beea66"
+        },
+        "hyperframes.json": {
+          "before": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+          "after": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/54/549836c64d5c8516a13ae764f1f19c6be9f016a3a24149d76a21ddd99a728f69"
+        },
+        "hyperframes.lock.json": {
+          "before": null,
+          "after": "/Users/yheng/.cache/hyperframes/history/60851f3b-caa0-46c9-9309-43d490ab8a3e/blobs/9b/9bc870d865f9a9f35fc3d8d089747aece088a06d56768dba6795462cdeb2755c"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  }
+}

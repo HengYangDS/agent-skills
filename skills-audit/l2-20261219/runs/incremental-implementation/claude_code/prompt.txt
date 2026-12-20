@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/incremental-implementation/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+We need to add CSV export to this project: a new function export_csv(orders, path) in shop/export.py and a --export flag in shop/cli.py. Implement it in thin, verified slices rather than one big change, running the tests after each slice. Write the slice log to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

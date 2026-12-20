@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:17:30+08:00",
+ "ended": "2026-12-19T23:18:55+08:00",
+ "seconds": 84.3,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/ce-handoff/SKILL.md; date '+%F %T %Z'\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"stat",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/ce-handoff/SKILL.md; date '+%F %T %Z'\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261219/ru",
+  "/zsh -lc \\\"rtk read /Users/yheng/.codex/skills/ce-handoff/references/create.md; git rev-parse --show-toplevel; command -v apply_patch; dat"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "handoff.md: ok (887 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "ce-handoff",
+ "harness": "codex"
+}

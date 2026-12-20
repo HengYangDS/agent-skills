@@ -1,0 +1,3 @@
+I applied the **Ocean Depths** theme (Deep Navy `#1a2332` background, Teal `#2d8b8b` CTA, Seafoam `#a8dadc` text and hover, Cream `#f1faee` headings; DejaVu Sans Bold / DejaVu Sans) to the one-pager in `page.html` and named it in `out.md`.
+
+Skipped: loading the fonts via a web font source—the CSS declares the "DejaVu Sans" stack with Verdana fallback, and DejaVu Sans is likely not installed on macOS so the fallback renders. I also didn't render the page in a browser to check it visually.

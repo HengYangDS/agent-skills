@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:20:35+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(find-skills)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6746 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a4fff0a474ca80ca3.output",
+ "package": "find-skills",
+ "harness": "claude_code"
+}

@@ -1,0 +1,3 @@
+I scaffolded the project in this directory with `hyperframes init . --skip-skills --non-interactive`, then edited `index.html` into a 6 s, 1920×1080 title card showing "Q4 Review" with a short slide-in and gentle scale animation. I wrote the details and the check result to `out.md`: `hyperframes check --json` exits 0 with `ok: true` (lint, runtime, layout, contrast, and craft all pass; the only note is the info-level `audio_none`).
+
+Skipped: no snapshots or render, so I haven't looked at the actual frames. Risk: the low-risk one is that the page loads GSAP from a CDN, so an offline render would need that script vendored locally.

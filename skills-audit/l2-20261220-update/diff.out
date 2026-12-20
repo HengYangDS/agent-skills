@@ -1,0 +1,13 @@
+archify: files lib 671 old 671 new 789 | lib vs old: +0 -0 ~0 | old->new: +119 -1 ~230
+   add: ['bin/cli/dispatch.mjs', 'bin/cli/draft-guide.mjs', 'bin/cli/investigation-command.mjs', 'bin/cli/text-budgets.mjs', 'bin/investigation/anchors.mjs', 'bin/investigation/answers.mjs', 'bin/investigation/architecture-query.mjs', 'bin/investigation/assembly.mjs'] ...
+   rm: ['examples/locales/ja.json']
+   mod: ['SKILL.md', 'THIRD_PARTY_NOTICES.md', 'assets/template.html', 'bin/archify.mjs', 'bin/cli/artifact-commands.mjs', 'bin/cli/browser-evidence.mjs', 'bin/cli/compare-command.mjs', 'bin/cli/delivery-command.mjs'] ...
+archify-pr: files lib 4 old 4 new 4 | lib vs old: +0 -0 ~2 | old->new: +0 -0 ~2
+   lib_diff: ['SKILL.md', 'references/pr-workflow.md']
+   mod: ['SKILL.md', 'references/pr-workflow.md']
+diagram-design: files lib 342 old 342 new 342 | lib vs old: +0 -0 ~5 | old->new: +0 -0 ~5
+   lib_diff: ['SKILL.md', 'references/onboarding.md', 'references/output-spec.md', 'references/profiles.md', 'references/style-guide.md']
+   mod: ['SKILL.md', 'references/onboarding.md', 'references/output-spec.md', 'references/profiles.md', 'references/style-guide.md']
+pdf: files lib 21 old 21 new 21 | lib vs old: +0 -0 ~1 | old->new: +0 -0 ~1
+   lib_diff: ['SKILL.md']
+   mod: ['SKILL.md']

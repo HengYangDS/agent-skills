@@ -1,0 +1,9 @@
+The review is in out.md. For this commit (c4f8d71), OCR's delegation preview selected one file, app.py, and the review covers all of it.
+
+Two findings:
+- High, app.py:2: `add` now returns `a - b`, which breaks it for every caller.
+- Medium, app.py:6: `divide` has no zero check, so `b == 0` raises `ZeroDivisionError`.
+
+The output marks `add`'s change from sum to subtraction as a behavior change.
+
+Not checked: no other callers or tests exist in the repository, so I couldn't assess impact beyond app.py itself.

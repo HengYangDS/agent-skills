@@ -1,0 +1,5 @@
+I wrote the report to `/private/tmp/l2-20261219/runs/find-animation-opportunities/hermes/work/out.md`; `index.html` was not changed.
+
+Three places are worth animating: the toast enters and exits from the bottom edge with a short fade, the menu opens from the Menu button's corner, and both buttons get a 0.97 press scale. I rejected animating the task list, the heading, toast pulses or bounces, the menu link hover, and an accordion-style menu open.
+
+Skipped: I did not render the page in a browser; the recipes are based on reading the HTML. Risk: the menu has no `position: relative` ancestor, so its `transform-origin: top left` may not line up with the button until that is fixed.

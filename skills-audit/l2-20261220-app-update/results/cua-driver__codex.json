@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T12:19:21+08:00",
+ "ended": "2026-12-20T12:21:03+08:00",
+ "seconds": 101.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/cua-driver/SKILL.md; command -v cua-driver; command -v apply_patch\\\"\", \"aggregated_output\":",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/cua-driver/SKILL.md; command -v cua-driver; command -v apply_patch\\\"\", \"aggregated_output\":",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/cua-driver/{RUNTIME,MACOS}.md; cua-driver --version; type -a apply_patch; /bin/ls -l /opt/h"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (400 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cua-driver",
+ "harness": "codex"
+}

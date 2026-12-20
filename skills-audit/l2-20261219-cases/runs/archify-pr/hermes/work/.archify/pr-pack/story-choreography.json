@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "story-choreography",
+  "title": "Async billing walkthrough",
+  "caption": "The feature branch replaces the synchronous billing.charge call in API handle() with a queue publish and a new worker consumer.",
+  "views": [
+    { "id": "arch", "type": "architecture", "title": "Charge path", "input": "architecture.json" },
+    { "id": "flow", "type": "sequence", "title": "Request sequence", "input": "sequence.json" }
+  ],
+  "steps": [
+    {
+      "view": "arch",
+      "title": "Before: charge is synchronous",
+      "body": "main: handle(request) calls billing.charge(order), which calls gateway.charge(order.total) and returns the result to the caller.",
+      "focus": ["caller", "api", "billing", "gateway"]
+    },
+    {
+      "view": "arch",
+      "title": "API now enqueues the charge",
+      "body": "feature: handle(request) publishes \"charge\" with request.order to queue and returns {\"status\": \"accepted\"} without waiting for the charge.",
+      "focus": ["api", "queue"],
+      "trace": { "edges": ["api-queue"], "action": "trace" }
+    },
+    {
+      "view": "arch",
+      "title": "Worker performs the charge",
+      "body": "worker.consume(message) calls gateway.charge(message.order.total) directly. billing.charge() is still in the codebase but has no caller.",
+      "focus": ["queue", "worker", "gateway", "billing"],
+      "trace": { "edges": ["queue-worker", "worker-gateway"], "action": "trace" }
+    },
+    {
+      "view": "flow",
+      "transition": { "from": "arch", "shared": [{ "id": "api" }, { "id": "queue" }, { "id": "worker" }, { "id": "gateway" }, { "id": "caller" }] },
+      "title": "The request path in order",
+      "body": "The removed synchronous hops (api → billing → gateway) are replaced by api → queue → worker → gateway; the caller only receives the accepted status.",
+      "trace": { "edges": ["m-pub", "m-deliver", "m-gw-after"], "action": "trace" }
+    }
+  ]
+}

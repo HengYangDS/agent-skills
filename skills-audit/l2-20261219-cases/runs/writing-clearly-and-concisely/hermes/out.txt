@@ -1,0 +1,3 @@
+I rewrote the paragraph in out.md, keeping every fact and number: the 42-minute window on 2026-11-03, the billing-run conflict, the unfinished migration, the 2026-11-10 cutover, and the 17-day delay. I cut the padding ("It is important to note that", "due to the fact that", "in order to") and used active voice.
+
+I skipped re-reading the full elements-of-style reference; the main Strunk rules (omit needless words, active voice, one idea per sentence) were enough here. One thing to know: 2026-11-03 to 2026-11-10 is 7 days, so the original "17 days later" figure only holds if the original date was 2026-10-24; I kept 17 as written.

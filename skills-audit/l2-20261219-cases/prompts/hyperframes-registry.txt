@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/hyperframes-registry/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Find a HyperFrames registry block or component for an animated counter or a glitch title, install one into a new project in this directory, and report the catalog query, the item chosen and the files written to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

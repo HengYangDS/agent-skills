@@ -1,0 +1,4 @@
+[12:21:54] hyperframes hermes-explicit start
+hyperframes hermes-explicit passed skill True ['out.md: ok (3086 bytes)', 'glob **/*.html: 1/2 good (need 1) ok']
+[12:29:23] hyperframes hermes-explicit done
+ALLDONE-EXPLICIT

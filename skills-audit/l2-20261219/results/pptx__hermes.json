@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T12:10:13+08:00",
+ "ended": "2026-12-19T12:17:12+08:00",
+ "seconds": 419.0,
+ "exit": 0,
+ "session_id": "local-8d23184b5d0fb4b5855745781a8d401d50043fed38bbc79fa6c6af7d2652b5a1",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/pptx\", \"linked_files\": {\"scripts\": [\"scripts/clean.py\", \"scripts/add_slide.py\", \"scri",
+  "assistant/None: | tail -2; /bin/ls /Users/yheng/.hermes/skills/pptx/scripts /Users/yheng/.hermes/skills/pptx/scripts/office 2>&1; which soffice pdft",
+  "tool/terminal: \"Node.js v26.15.1\\n/Users/yheng/.hermes/skills/pptx/scripts:\\n__init__.py\\nadd_slide.py\\napply_theme.js\\nclean.py\\noffice\\nslide_tex"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "zip deck.pptx: ok (32 entries)"
+ ],
+ "verdict": "passed",
+ "package": "pptx",
+ "harness": "hermes"
+}

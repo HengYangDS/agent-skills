@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/promptfoo-provider-setup/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write a Promptfoo provider config that calls a local HTTP JSON API at http://127.0.0.1:8099/generate (POST {'prompt': ...} -> {'text': ...}) and a smoke test command. Save provider.yaml and write out.md explaining how to run the smoke test.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/performance-optimization/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Profile and optimize src/report.py in this directory: it is slow on large inputs. Measure first, fix the bottleneck, and write the before and after timings and what you changed to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

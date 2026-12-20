@@ -1,0 +1,15 @@
+{
+ "started": "2026-12-19T23:38:16+08:00",
+ "ended": "2026-12-19T23:44:11+08:00",
+ "seconds": 355.7,
+ "exit": 0,
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4067 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "i-have-adhd",
+ "harness": "codex"
+}

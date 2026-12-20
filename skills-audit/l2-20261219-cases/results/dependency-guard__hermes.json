@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:14:09+08:00",
+ "ended": "2026-12-19T23:16:01+08:00",
+ "seconds": 112.0,
+ "exit": 0,
+ "session_id": "local-b5be73f96e48d65fd0b5218588ae730cc28635baebee40a75cc97a859a54bb03",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/dependency-guard\", \"linked_files\": {\"references\": [\"references/identity-checks.md\", \"references/e"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1620 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "dependency-guard",
+ "harness": "hermes"
+}

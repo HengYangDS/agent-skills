@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Charge path — synchronous call replaced by queue and worker",
+    "output": "pr-pack/views/topology.html",
+    "quality_profile": "showcase",
+    "visual_preset": "classic"
+  },
+  "components": [
+    {
+      "id": "caller",
+      "type": "external",
+      "label": "Caller",
+      "sublabel": "sends request",
+      "pos": [
+        40,
+        50
+      ],
+      "size": [
+        130,
+        60
+      ]
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "API handler",
+      "sublabel": "handle(request) · src/api.py",
+      "pos": [
+        280,
+        50
+      ],
+      "size": [
+        170,
+        60
+      ],
+      "change": "modified"
+    },
+    {
+      "id": "queue",
+      "type": "messagebus",
+      "label": "Charge queue",
+      "sublabel": "publish('charge', request.order)",
+      "pos": [
+        620,
+        50
+      ],
+      "size": [
+        180,
+        60
+      ],
+      "change": "added"
+    },
+    {
+      "id": "worker",
+      "type": "backend",
+      "label": "Worker",
+      "sublabel": "consume(message) · src/worker.py",
+      "pos": [
+        620,
+        250
+      ],
+      "size": [
+        180,
+        60
+      ],
+      "change": "added"
+    },
+    {
+      "id": "gateway",
+      "type": "cloud",
+      "label": "Payment gateway",
+      "sublabel": "gateway.charge(total)",
+      "pos": [
+        620,
+        450
+      ],
+      "size": [
+        180,
+        60
+      ]
+    },
+    {
+      "id": "billing",
+      "type": "backend",
+      "label": "Billing module",
+      "sublabel": "charge(order) · src/billing.py",
+      "pos": [
+        280,
+        450
+      ],
+      "size": [
+        170,
+        60
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "caller-api",
+      "from": "caller",
+      "to": "api",
+      "label": "request"
+    },
+    {
+      "id": "api-queue",
+      "from": "api",
+      "to": "queue",
+      "label": "publish charge",
+      "change": "added"
+    },
+    {
+      "id": "queue-worker",
+      "from": "queue",
+      "to": "worker",
+      "label": "deliver message",
+      "change": "added"
+    },
+    {
+      "id": "worker-gateway",
+      "from": "worker",
+      "to": "gateway",
+      "label": "charge total",
+      "change": "added"
+    },
+    {
+      "id": "api-billing",
+      "from": "api",
+      "to": "billing",
+      "label": "billing.charge(order)",
+      "change": "removed"
+    },
+    {
+      "id": "billing-gateway",
+      "from": "billing",
+      "to": "gateway",
+      "label": "gateway.charge(order.total)"
+    }
+  ]
+}

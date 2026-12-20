@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T20:28:29+08:00",
+ "ended": "2026-12-19T20:31:17+08:00",
+ "seconds": 167.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/research-synthesis/SKILL.md; if test -e out.md || test -L out.md; then nice -n 10 /bin/ls -ld out.m",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/research-synthesis/SKILL.md; if test -e out.md || test -L out.md; then nice -n 10 /bin/ls -ld out.m",
+  "zsh -lc 'for ref in /Users/yheng/.codex/skills/research-synthesis/../cite-your-sources/SKILL.md /Users/yheng/.codex/skills/cite-your-sources/SKILL"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2579 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "research-synthesis",
+ "harness": "codex",
+ "rejudged": "2026-12-19T20:35:03+08:00"
+}

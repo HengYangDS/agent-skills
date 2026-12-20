@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:37:39+08:00",
+ "ended": "2026-12-19T20:38:37+08:00",
+ "seconds": 58.7,
+ "exit": 0,
+ "session_id": "local-4507734112eb0375715700ecece696f856d8a7068f622f78202a2ecadb98554d",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/security-best-practices\", \"linked_files\": {\"references\": [\"references/javascript-typescript-vue-web-fron",
+  "tool/skill_view: {\"success\": true, \"name\": \"security-best-practices\", \"file\": \"references/javascript-express-web-server-security.md\", \"content\": \"# "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6184 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "security-best-practices",
+ "harness": "hermes-explicit"
+}

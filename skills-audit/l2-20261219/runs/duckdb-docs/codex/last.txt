@@ -1,0 +1,3 @@
+已写入 [out.md](./out.md)，包含 DuckDB 官方文档链接、SQL 示例，以及 `hive_partitioning` 的作用和默认行为。
+
+两个示例均已在 DuckDB 2.0.1 上验证通过，使用的是临时测试数据。

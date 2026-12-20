@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T20:16:16+08:00",
+ "ended": "2026-12-19T20:17:55+08:00",
+ "seconds": 98.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/open-code-review-delegate/SKILL.md; nice -n 10 git rev-parse --show-toplevel HEAD; nice -n 10 rtk git --no",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/open-code-review-delegate/SKILL.md; nice -n 10 git rev-parse --show-toplevel HEAD; nice -n 10 rtk git --no"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1099 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "open-code-review-delegate",
+ "harness": "codex"
+}

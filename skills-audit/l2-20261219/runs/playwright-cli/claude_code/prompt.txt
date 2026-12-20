@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/playwright-cli/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Open site/index.html in a headless browser with playwright-cli, read the page title and the number of list items, click the button and verify the status text changes. Write the observations and the commands you used to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

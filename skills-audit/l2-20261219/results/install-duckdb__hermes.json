@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:16:25+08:00",
+ "ended": "2026-12-19T12:17:35+08:00",
+ "seconds": 70.1,
+ "exit": 0,
+ "session_id": "local-51c20bc7ae7783c301b581cfea666ecd8e379bc2ba8fd605e7660f1750d5202c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/install-duckdb\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2915 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "install-duckdb",
+ "harness": "hermes"
+}

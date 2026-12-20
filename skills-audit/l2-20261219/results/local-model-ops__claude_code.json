@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-19T12:15:22+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(local-model-ops)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (12428 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/a4b95a3f522c7c846.output",
+ "package": "local-model-ops",
+ "harness": "claude_code"
+}

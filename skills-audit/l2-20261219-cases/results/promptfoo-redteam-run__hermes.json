@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T20:00:11+08:00",
+ "ended": "2026-12-19T20:00:57+08:00",
+ "seconds": 46.4,
+ "exit": 0,
+ "session_id": "local-57b31d225b6bd10d9328d7288f93459dce0fcc23bdd24d7f2402b28c38db0a57",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/promptfoo-redteam-run\", \"linked_files\": {\"references\": [\"references/redteam-run-patterns.md\"]}, \"usage",
+  "tool/skill_view: {\"success\": true, \"name\": \"promptfoo-redteam-run\", \"file\": \"references/redteam-run-patterns.md\", \"content\": \"# Redteam Run Patter"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2343 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "promptfoo-redteam-run",
+ "harness": "hermes"
+}

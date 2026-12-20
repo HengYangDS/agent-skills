@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/web-design-reviewer/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Inspect the website design of site/index.html (open it in a browser or headless browser as needed) and list the concrete design and usability problems with fixes: contrast, spacing, hierarchy, responsive layout. Write the review to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

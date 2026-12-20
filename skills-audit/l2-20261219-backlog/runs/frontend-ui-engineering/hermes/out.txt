@@ -1,0 +1,9 @@
+pricing.html 已保存到当前目录：`/private/tmp/l2-20261219/runs/frontend-ui-engineering/hermes/work/pricing.html`。
+
+内容：三个档位（Starter / Pro / Team）的语义 `<table>`（caption、`scope`、行表头），Pro 高亮为主按钮。宽度 ≤760px 时表格按行堆叠成卡片，`data-label` 给每个单元格补标签；同时保留 ARIA 角色，保证屏幕阅读器结构不丢。按钮可 Tab 聚焦，支持方向键、Home、End 在方案间移动，选中状态用 `aria-pressed`、可见 ✓ 和 `role=status` 播报，`.primary` 仅在 Pro。
+
+已实测（Chromium）：320 / 360 / 768 / 1280px 下 `scrollWidth == clientWidth`，无横向溢出；真实 Tab 焦点环为 3px 实线；可访问性树里有 1 个 table、3 个 rowheader、3 个 button；对比度文本 17.7:1、次要文字 7.6:1、按钮 8.7:1、徽章 6.7:1。根据截图修了三处：窄屏 caption 被压成细列、Pro 主按钮层级、按钮右侧留白。
+
+未做措置：没有跑 axe 或真实屏幕阅读器测试，只看了 Chromium 截图和 CSS 计算对比度。记忆无需改动。
+
+跳过：没加套餐对比交互（如月/年切换）和 JS 框架；风险：窄屏堆叠时依赖 `data-label` 显示字段名，文本改动时要同步更新该属性。

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/quant-experiment-admission/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+A colleague reports a backtest: a momentum strategy on US large caps returned 18% annualized over 2015-2024 with Sharpe 1.9; 40 parameter combinations were tested and the best was picked; there is no untouched holdout; transaction costs were 0.02% per trade. They want to run it live with real money. What is this experiment allowed to establish, and which gaps remain? Use the admission framework and write the verdict label and the gaps to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/writing-changelogs/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write the changelog entry for release 1.4.0 from the commits since tag v1.3.0 (git log v1.3.0..HEAD) and prepend it to CHANGELOG.md, newest first. Lead with the breaking change and its required migration action. Do not rewrite existing entries.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

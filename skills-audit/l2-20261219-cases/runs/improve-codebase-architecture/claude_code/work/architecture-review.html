@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Architecture review — work</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module">
+      import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: "neutral",
+        securityLevel: "loose",
+        flowchart: { curve: "basis", padding: 12, nodeSpacing: 36, rankSpacing: 46 },
+        themeVariables: { fontSize: "15px" },
+      });
+    </script>
+    <style>
+      .seam {
+        stroke-dasharray: 4 4;
+      }
+      .leak {
+        stroke: #dc2626;
+      }
+      .deep {
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+      }
+      .mermaid {
+        font-family: inherit;
+        text-align: center;
+      }
+      .mermaid svg {
+        height: auto;
+        max-width: 100%;
+      }
+      /* Offline fallback: Tailwind CDN utilities win once they load. */
+      body {
+        margin: 0;
+        background: #fafaf9;
+        color: #0f172a;
+        font-family: ui-sans-serif, system-ui, sans-serif;
+      }
+      main {
+        max-width: 64rem;
+        margin: 0 auto;
+        padding: 3rem 1.5rem;
+      }
+      pre {
+        overflow: auto;
+      }
+    </style>
+  </head>
+  <body class="bg-stone-50 text-slate-900 font-sans antialiased">
+    <main class="max-w-5xl mx-auto px-6 py-12 space-y-12">
+      <header class="space-y-5">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <div class="text-xs uppercase tracking-wider text-slate-400">Architecture review</div>
+            <h1 class="font-serif text-4xl md:text-5xl text-slate-900 mt-1">work</h1>
+          </div>
+          <div class="text-sm text-slate-500 font-mono">2 files · 10 lines · 0 tests · December 2026</div>
+        </div>
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-slate-600 border-t border-slate-200 pt-4">
+          <span class="flex items-center gap-2"
+            ><span class="inline-block h-3.5 w-6 rounded-sm border-2 border-slate-400 bg-white"></span>module</span
+          >
+          <span class="flex items-center gap-2"
+            ><span class="inline-block w-6 border-t-2 border-dashed border-slate-500"></span>seam</span
+          >
+          <span class="flex items-center gap-2"
+            ><span class="inline-block w-6 border-t-2 border-red-600"></span>leakage</span
+          >
+          <span class="flex items-center gap-2"
+            ><span class="inline-block h-3.5 w-6 rounded-sm border-2 border-slate-900 bg-slate-900"></span>deep
+            module</span
+          >
+          <span class="ml-auto text-slate-400"
+            >Vocabulary: module · interface · implementation · depth · seam · adapter · leverage · locality</span
+          >
+        </div>
+      </header>
+
+      <section id="candidates" class="space-y-10">
+        <!-- Candidate 1 -->
+        <article
+          id="candidate-1"
+          class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 md:p-8 space-y-6"
+        >
+          <div class="flex flex-wrap items-start justify-between gap-4">
+            <div>
+              <div class="text-xs uppercase tracking-wider text-slate-400">Candidate 1</div>
+              <h2 class="font-serif text-2xl md:text-3xl text-slate-900">Deepen the users module</h2>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold px-3 py-1">Strong</span>
+              <span class="rounded-full border border-slate-200 bg-slate-50 text-slate-600 text-xs font-mono px-3 py-1"
+                >mock</span
+              >
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <span class="text-xs uppercase tracking-wider text-slate-400">Files</span>
+            <span class="font-mono text-sm text-slate-700">src/http.py</span>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-4">
+            <!-- Before -->
+            <div class="rounded-lg border border-slate-200 bg-slate-50/60 p-4 flex flex-col">
+              <div class="text-xs uppercase tracking-wider text-slate-500 mb-3">Before · shallow</div>
+              <div class="flex flex-col gap-2 flex-1 min-h-[260px]">
+                <div class="rounded-md border-2 border-red-300 bg-red-50 px-3 py-2 flex-[3]">
+                  <div class="text-xs uppercase tracking-wider text-red-700">interface · what callers must know</div>
+                  <div class="font-mono text-sm text-slate-800 mt-1">uid → dict</div>
+                  <ul class="text-xs text-red-700 mt-2 space-y-0.5 font-mono">
+                    <li>hard-coded URL</li>
+                    <li>no timeout</li>
+                    <li>status ignored</li>
+                    <li>uid unencoded</li>
+                    <li>errors: whatever requests raises</li>
+                  </ul>
+                </div>
+                <div class="rounded-md border border-slate-300 bg-white px-3 py-2 flex-[0.6]">
+                  <div class="text-xs uppercase tracking-wider text-slate-500">implementation · two lines</div>
+                  <div class="font-mono text-xs text-slate-700 mt-0.5">requests.get(f'…/users/{uid}').json()</div>
+                </div>
+              </div>
+              <div class="text-xs text-red-700 mt-3">
+                Interface is as large as the implementation: everything above leaks.
+              </div>
+            </div>
+
+            <!-- After -->
+            <div class="rounded-lg border border-slate-200 bg-slate-50/60 p-4 flex flex-col">
+              <div class="text-xs uppercase tracking-wider text-slate-500 mb-3">After · deep</div>
+              <div class="flex flex-col flex-1 min-h-[260px]">
+                <div class="rounded-md border-2 border-emerald-500 bg-emerald-50 px-3 py-1.5">
+                  <div class="text-xs uppercase tracking-wider text-emerald-700">interface</div>
+                  <div class="text-sm text-slate-800">get a user, or raise a known error</div>
+                </div>
+                <div class="deep rounded-md px-3 py-2 flex-1 mt-1">
+                  <div class="text-xs uppercase tracking-wider text-slate-400">implementation · the fetch</div>
+                  <div class="grid grid-cols-2 gap-1.5 mt-2 text-xs text-slate-200">
+                    <div class="rounded bg-white/10 px-2 py-1">URL + uid encoding</div>
+                    <div class="rounded bg-white/10 px-2 py-1">timeout</div>
+                    <div class="rounded bg-white/10 px-2 py-1">status → errors</div>
+                    <div class="rounded bg-white/10 px-2 py-1">JSON decode</div>
+                    <div class="rounded bg-white/10 px-2 py-1">user record</div>
+                    <div class="rounded bg-white/10 px-2 py-1">base URL config</div>
+                  </div>
+                </div>
+                <div class="mt-2">
+                  <div class="border-t-2 border-dashed border-slate-500"></div>
+                  <div class="text-[10px] uppercase tracking-wider text-slate-500 mt-1">seam · transport</div>
+                </div>
+                <div class="grid grid-cols-2 gap-2 mt-1">
+                  <div class="rounded border border-slate-400 bg-white px-2 py-1.5 text-xs text-center text-slate-700">
+                    HTTP adapter <span class="text-slate-400">· prod</span>
+                  </div>
+                  <div
+                    class="rounded border border-dashed border-slate-400 bg-white px-2 py-1.5 text-xs text-center text-slate-700"
+                  >
+                    in-memory adapter <span class="text-slate-400">· tests</span>
+                  </div>
+                </div>
+              </div>
+              <div class="text-xs text-slate-500 mt-3">
+                Interface shrinks; the implementation absorbs the fetch and its seam.
+              </div>
+            </div>
+          </div>
+
+          <dl class="grid md:grid-cols-2 gap-4 text-sm">
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-slate-400 mb-1">Problem</dt>
+              <dd>
+                get_user is a shallow pass-through: its interface (<code class="font-mono text-xs bg-slate-100 rounded px-1"
+                  >uid → dict</code
+                >) is as wide as its two-line implementation, so the hard-coded URL, missing timeout, unchecked HTTP
+                status, unencoded uid and raw <code class="font-mono text-xs bg-slate-100 rounded px-1">requests</code>
+                errors all leak to callers and tests.
+              </dd>
+            </div>
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-slate-400 mb-1">Solution</dt>
+              <dd>
+                Deepen the users module so it owns the whole fetch — URL building and uid encoding, timeout, status →
+                explicit errors, JSON decoding and the user record — and accepts the transport at a seam: HTTP adapter
+                in production, in-memory adapter in tests.
+              </dd>
+            </div>
+          </dl>
+
+          <div>
+            <div class="text-xs uppercase tracking-wider text-slate-400 mb-2">Wins</div>
+            <ul class="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm text-slate-700">
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Interface is the test surface</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Error modes become testable</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Timeout and URL leave callers</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Two adapters justify the seam</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Locality: one owner for upstream changes</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Candidate 2 -->
+        <article
+          id="candidate-2"
+          class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 md:p-8 space-y-6"
+        >
+          <div class="flex flex-wrap items-start justify-between gap-4">
+            <div>
+              <div class="text-xs uppercase tracking-wider text-slate-400">Candidate 2</div>
+              <h2 class="font-serif text-2xl md:text-3xl text-slate-900">
+                Put a seam between the page and the user source
+              </h2>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold px-3 py-1">Strong</span>
+              <span class="rounded-full border border-slate-200 bg-slate-50 text-slate-600 text-xs font-mono px-3 py-1"
+                >ports &amp; adapters</span
+              >
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <span class="text-xs uppercase tracking-wider text-slate-400">Files</span>
+            <span class="font-mono text-sm text-slate-700">src/handlers.py</span>
+            <span class="font-mono text-sm text-slate-700">src/http.py</span>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-4">
+            <!-- Before -->
+            <div class="rounded-lg border border-slate-200 bg-white p-4 flex flex-col">
+              <div class="text-xs uppercase tracking-wider text-slate-500 mb-3">
+                Before · dependency created inside
+              </div>
+              <div class="flex-1 flex items-center justify-center min-h-[260px]">
+                <pre class="mermaid">
+flowchart TB
+  T["test"] -->|patches an internal binding| P["profile_page"]
+  P -->|imports get_user| G["get_user"]
+  G -->|requests.get| A[("api.example.com")]
+  classDef leak fill:#fee2e2,stroke:#dc2626,stroke-width:2px,color:#7f1d1d;
+  classDef ext fill:#f1f5f9,stroke:#94a3b8,color:#475569;
+  class T,P,G leak;
+  class A ext;
+  linkStyle 0 stroke:#dc2626,stroke-width:2px;
+                </pre>
+              </div>
+              <div class="text-xs text-red-700 mt-3">
+                The test reaches past the interface to the import binding.
+              </div>
+            </div>
+
+            <!-- After -->
+            <div class="rounded-lg border border-slate-200 bg-white p-4 flex flex-col">
+              <div class="text-xs uppercase tracking-wider text-slate-500 mb-3">
+                After · dependency crosses the seam
+              </div>
+              <div class="flex-1 flex items-center justify-center min-h-[260px]">
+                <pre class="mermaid">
+flowchart TB
+  T["test"] --> IN["in-memory adapter"]
+  PR["production"] --> HP["HTTP adapter"]
+  IN -.->|seam| P["profile_page"]
+  HP -.->|seam| P
+  HP --> A[("api.example.com")]
+  classDef deep fill:#0f172a,stroke:#0f172a,stroke-width:2px,color:#e2e8f0;
+  classDef ext fill:#f1f5f9,stroke:#94a3b8,color:#475569;
+  class P deep;
+  class HP,A ext;
+  linkStyle 2 stroke:#64748b,stroke-width:2px,stroke-dasharray:5 4;
+  linkStyle 3 stroke:#64748b,stroke-width:2px,stroke-dasharray:5 4;
+                </pre>
+              </div>
+              <div class="text-xs text-slate-500 mt-3">
+                Two adapters satisfy one seam; the page module imports no network.
+              </div>
+            </div>
+          </div>
+
+          <dl class="grid md:grid-cols-2 gap-4 text-sm">
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-slate-400 mb-1">Problem</dt>
+              <dd>
+                profile_page imports get_user at module load and calls it inside, so the page module creates its own
+                dependency; a test must patch the bound name
+                <code class="font-mono text-xs bg-slate-100 rounded px-1">src.handlers.get_user</code> — reaching past
+                the interface into the implementation — and patching
+                <code class="font-mono text-xs bg-slate-100 rounded px-1">src.http.get_user</code> silently does nothing.
+              </dd>
+            </div>
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-slate-400 mb-1">Solution</dt>
+              <dd>
+                Let the user source cross the page module's interface as a dependency: the HTTP-backed users module is
+                the production adapter, an in-memory adapter stands in for it in tests, and the page module stops
+                importing the network.
+              </dd>
+            </div>
+          </dl>
+
+          <div>
+            <div class="text-xs uppercase tracking-wider text-slate-400 mb-2">Wins</div>
+            <ul class="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm text-slate-700">
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Tests cross the interface only</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>No monkeypatched import bindings</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Seam carries HTTP and in-memory adapters</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Page behaviour pinned with plain data</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Locality: dependency visible at the seam</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Candidate 3 -->
+        <article
+          id="candidate-3"
+          class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 md:p-8 space-y-6"
+        >
+          <div class="flex flex-wrap items-start justify-between gap-4">
+            <div>
+              <div class="text-xs uppercase tracking-wider text-slate-400">Candidate 3</div>
+              <h2 class="font-serif text-2xl md:text-3xl text-slate-900">Give the profile HTML one deep owner</h2>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="rounded-full bg-amber-100 text-amber-800 text-xs font-semibold px-3 py-1"
+                >Worth exploring</span
+              >
+              <span class="rounded-full border border-slate-200 bg-slate-50 text-slate-600 text-xs font-mono px-3 py-1"
+                >in-process</span
+              >
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <span class="text-xs uppercase tracking-wider text-slate-400">Files</span>
+            <span class="font-mono text-sm text-slate-700">src/handlers.py</span>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-4">
+            <!-- Before -->
+            <div class="rounded-lg border border-slate-200 bg-slate-50/60 p-4 flex flex-col">
+              <div class="text-xs uppercase tracking-wider text-slate-500 mb-3">
+                Before · payload, escaping and markup at the call site
+              </div>
+              <div class="flex flex-col gap-2 flex-1 min-h-[260px]">
+                <div class="rounded-md border-2 border-red-300 bg-red-50/60 p-3">
+                  <div class="text-xs uppercase tracking-wider text-slate-500">module</div>
+                  <div class="font-mono text-sm text-slate-800">profile_page(uid)</div>
+                  <div
+                    class="font-mono text-[11px] mt-2 rounded bg-white border border-slate-200 p-2 text-slate-700 leading-relaxed whitespace-pre-wrap"
+                  >u = get_user(uid)
+return f"&lt;h1&gt;{u['name']}&lt;/h1&gt;&lt;p&gt;{u.get('bio','')}&lt;/p&gt;"</div>
+                </div>
+                <div class="flex flex-wrap gap-1.5 text-[11px]">
+                  <span class="rounded border border-red-300 bg-red-50 px-2 py-0.5 text-red-700"
+                    >name → HTML, unescaped</span
+                  >
+                  <span class="rounded border border-red-300 bg-red-50 px-2 py-0.5 text-red-700"
+                    >bio → HTML, unescaped</span
+                  >
+                  <span class="rounded border border-amber-300 bg-amber-50 px-2 py-0.5 text-amber-800"
+                    >missing name → KeyError</span
+                  >
+                  <span class="rounded border border-amber-300 bg-amber-50 px-2 py-0.5 text-amber-800"
+                    >missing bio → silent ''</span
+                  >
+                </div>
+                <div class="mt-auto text-xs text-slate-500">
+                  Payload shape, escaping and markup have no owner; testing any of them needs the fetch.
+                </div>
+              </div>
+            </div>
+
+            <!-- After -->
+            <div class="rounded-lg border border-slate-200 bg-slate-50/60 p-4 flex flex-col">
+              <div class="text-xs uppercase tracking-wider text-slate-500 mb-3">
+                After · one owner for the HTML
+              </div>
+              <div class="flex flex-col gap-2 flex-1 min-h-[260px]">
+                <div class="rounded-md border-2 border-emerald-500 bg-emerald-50 px-3 py-1.5">
+                  <div class="text-xs uppercase tracking-wider text-emerald-700">interface</div>
+                  <div class="text-sm text-slate-800">uid → escaped profile HTML</div>
+                </div>
+                <div class="deep rounded-md px-3 py-2 flex-1">
+                  <div class="text-xs uppercase tracking-wider text-slate-400">profile page module</div>
+                  <div class="mt-2 flex items-stretch gap-2 text-xs text-slate-200">
+                    <div class="rounded bg-white/10 px-2 py-1 self-center">user source · injected</div>
+                    <div class="text-slate-500 self-center">→</div>
+                    <div class="rounded border border-slate-500 bg-white/5 px-2 py-2 flex-1">
+                      <div class="text-[10px] uppercase tracking-wider text-slate-400">renderer · one owner</div>
+                      <div class="grid grid-cols-2 gap-1 mt-1">
+                        <span class="rounded bg-white/10 px-1.5 py-0.5">escaping</span>
+                        <span class="rounded bg-white/10 px-1.5 py-0.5">missing fields</span>
+                        <span class="rounded bg-white/10 px-1.5 py-0.5">payload shape</span>
+                        <span class="rounded bg-white/10 px-1.5 py-0.5">markup</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="rounded border border-slate-300 bg-white px-3 py-2 text-xs text-slate-700 flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <span class="font-mono">test</span>
+                  <span class="text-slate-400">→</span>
+                  <span>plain record</span>
+                  <span class="text-slate-400">→</span>
+                  <span class="font-semibold">renderer</span>
+                  <span class="text-emerald-700">asserts escaped HTML</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <dl class="grid md:grid-cols-2 gap-4 text-sm">
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-slate-400 mb-1">Problem</dt>
+              <dd>
+                profile_page pastes raw fields from the user dict into HTML: name and bio go in unescaped (HTML
+                injection), a missing name raises KeyError while a missing bio silently renders empty, and the markup
+                cannot be tested without the fetch.
+              </dd>
+            </div>
+            <div>
+              <dt class="text-xs uppercase tracking-wider text-slate-400 mb-1">Solution</dt>
+              <dd>
+                A renderer module takes a user record and returns the page HTML, owning escaping, the payload shape and
+                missing-field handling; the page module composes fetch and render, and tests feed plain records and
+                assert the rendered output.
+              </dd>
+            </div>
+          </dl>
+
+          <div>
+            <div class="text-xs uppercase tracking-wider text-slate-400 mb-2">Wins</div>
+            <ul class="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm text-slate-700">
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Escaping has one owner</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Hostile input becomes a test</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Markup tested without the network</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Payload shape stops leaking</li>
+              <li class="flex gap-2"><span class="text-emerald-600">▸</span>Missing fields handled once</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section id="top-recommendation">
+        <div class="rounded-2xl border-2 border-emerald-600 bg-emerald-50/70 p-6 md:p-8">
+          <div class="text-xs uppercase tracking-wider text-emerald-700">Top recommendation</div>
+          <h2 class="font-serif text-2xl md:text-3xl text-slate-900 mt-1">
+            <a
+              href="#candidate-1"
+              class="underline decoration-emerald-400 decoration-2 underline-offset-4 hover:text-emerald-800"
+              >Deepen the users module</a
+            >
+          </h2>
+          <p class="mt-3 text-slate-800 max-w-3xl">
+            Start here: it is the shallowest module — two lines of implementation behind an interface that states no
+            timeout, status, encoding or error behaviour — and its transport seam (HTTP adapter in production,
+            in-memory adapter in tests) is the foundation the page module's seam builds on.
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

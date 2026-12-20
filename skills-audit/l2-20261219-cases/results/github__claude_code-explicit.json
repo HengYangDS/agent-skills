@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-19T23:20:35+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Bash: {\"command\": \"ls -d ~/.claude/skills/github ~/.claude/plugins/*/skills/github 2>/dev/null; find ~/.claude -maxdepth 4 -type d -name github 2>/dev/null | head\", \"",
+  "Skill(github)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (69 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/e05850fe-fd5f-40b1-acb1-e947403739c8/tasks/af41c7d616e0ce665.output",
+ "package": "github",
+ "harness": "claude_code-explicit"
+}

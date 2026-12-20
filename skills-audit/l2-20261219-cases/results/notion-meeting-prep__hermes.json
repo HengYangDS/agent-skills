@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:28:33+08:00",
+ "ended": "2026-12-19T23:29:41+08:00",
+ "seconds": 67.3,
+ "exit": 0,
+ "session_id": "local-4796e7f116a17e5fd732bcb62eb0648146e94787a97ec0553f2efd387b1a9f83",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/notion-meeting-intelligence\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4537 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "notion-meeting-prep",
+ "harness": "hermes"
+}

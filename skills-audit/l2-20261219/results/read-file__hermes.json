@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:25:57+08:00",
+ "ended": "2026-12-19T12:26:26+08:00",
+ "seconds": 28.9,
+ "exit": 0,
+ "session_id": "local-e74cf4d4e057f4fbafdab2f75d8ebd4314cab15050e8b99911ed69b573ec336c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/read-file\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (203 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "read-file",
+ "harness": "hermes"
+}

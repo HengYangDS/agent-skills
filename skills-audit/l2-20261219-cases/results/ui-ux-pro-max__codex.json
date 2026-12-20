@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T00:02:03+08:00",
+ "ended": "2026-12-20T00:06:13+08:00",
+ "seconds": 250.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/ui-ux-pro-max/SKILL.md; nice -n 10 rtk read -n index.html; for candidate in /private/tmp/AGENT",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/ui-ux-pro-max/SKILL.md; nice -n 10 rtk read -n index.html; for candidate in /private/tmp/AGENT",
+  " \"/bin/zsh -lc 'rtk read \\\"$HOME/.codex/skills/ui-ux-pro-max/references/quick-reference.md\\\"; printf '\\\"'\\\\\\\\nTools\\\\\\\\n'; /bin/ls -ld /usr/l"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5684 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "ui-ux-pro-max",
+ "harness": "codex"
+}

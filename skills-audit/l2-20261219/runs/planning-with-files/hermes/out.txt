@@ -1,0 +1,14 @@
+规划文件已经建好，第一步也做完了：需求和环境摸底已完成，并记进了规划文件，CLI 本身还没写。状态说明写在 out.md 里。
+
+- 新建的四个文件都在当前目录 /private/tmp/l2-20261219/runs/planning-with-files/hermes/work 下：
+  - task_plan.md：分 5 个阶段，列了决定和不做的内容。
+  - findings.md：环境情况和查过的现成工具。
+  - progress.md：做了什么、几点做的。
+  - out.md：状态说明。
+- 第一阶段已标完成。本机 python3 是 3.9.6（12:31 查的），自带的 csv、json、argparse、unittest 都能导入，所以用标准库来做，不装任何依赖。tool-survey 没找到能直接拿来用的技能或 CLI。本机有 duckdb 能导出 JSON，csvkit 和 Miller 没装，但你要的是自己做一个工具，这几个只当参考。
+- 格式检查：check-complete.sh --validate 报 "Plan format valid (5 phases)"，状态检查报 1/5 个阶段完成。
+- 下一步是第二阶段，由我来做：建 csv2json.py（参数有输入文件或 -、-o/--output、--indent）和 test_csv2json.py，再跑 python3 -m unittest -v。你下一条消息说"继续"，我就从这里开始。
+
+记忆：这次没有需要长期记住的内容，记忆没有改动。
+
+故意没做的：自定义分隔符、类型推断（所有值都按字符串处理）、JSON Lines 输出、大文件流式处理，这些都记在 task_plan.md 里。现在还没有代码，工具的行为都还没验证。

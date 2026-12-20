@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-20T09:42:19+08:00",
+ "ended": "2026-12-20T09:47:56+08:00",
+ "seconds": 337.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "ply_patch; rtk read /Users/yheng/.codex/skills/diagram-design/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "ply_patch; rtk read /Users/yheng/.codex/skills/diagram-design/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261220/runs/diagram-design/",
+  "ed -n '\\\"'178,201p' /Users/yheng/.codex/skills/diagram-design/SKILL.md; cd /Users/yheng/.codex/skills/diagram-design && rtk wc -l references/{"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "diagram-design",
+ "harness": "codex"
+}

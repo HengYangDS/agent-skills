@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/private/tmp/l2-20261220c/runs/archify/hermes/work/.archify/architecture-payments-20261220-134015/candidate.json",
+    "sha256": "df3a0b31c12fc5b0acca32555b902ddab5ee729ff5760f535c8cdea004fbbadf",
+    "bytes": 2976
+  },
+  "artifact": {
+    "path": "/private/tmp/l2-20261220c/runs/archify/hermes/work/payment-architecture.html",
+    "sha256": "41d5f1298280287936a707a0b9f809308e4bd47014cd81fb8f11980e25308db5",
+    "bytes": 1207465
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/private/tmp/l2-20261220c/runs/archify/hermes/work/payment-architecture.finalize.json",
+    "summaryReceipt": "/private/tmp/l2-20261220c/runs/archify/hermes/work/payment-architecture.finalize-summary.json",
+    "browserCheckReceipt": "/private/tmp/l2-20261220c/runs/archify/hermes/work/payment-architecture.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-20T05:40:25.990Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 3284,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

@@ -1,0 +1,7 @@
+I wrote the map and change scope to out.md in the working directory.
+
+The code is three modules in one chain: `api.quote` calls `orders.order_total`, which calls `pricing.apply_discount`. The discount arithmetic already sits in `pricing.py`; `order_total` only calls it, so the move is small: put `apply_discount` into a new `shop/discount.py`, change the import in `shop/orders.py`, and delete `shop/pricing.py` (it becomes empty). `shop/api.py` needs no change.
+
+out.md also covers the wider option, where `quote` applies the discount itself so `orders` no longer knows about discounts. I included that option because it changes `order_total`'s signature and is not needed for the requested move. I checked the current output with `quote([(2, 10.0)], 10)`: it returns `{'total': 18.0}`, which is the baseline to compare against after the move.
+
+Skipped: I did not actually apply the move or look for callers outside this directory.

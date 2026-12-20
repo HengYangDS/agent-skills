@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T11:58:52+08:00",
+ "ended": "2026-12-19T12:01:02+08:00",
+ "seconds": 129.7,
+ "exit": 0,
+ "session_id": "local-7863635ec66ac6616fd2dec1309077024e03860ecc241e887cd1ff5fe6e87159",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/backup-and-restore-verification\", \"linked_files\": {\"references\": [\"references/kopia-repository.md\"]}, \"usage_hin"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (11666 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "backup-and-restore-verification",
+ "harness": "hermes"
+}

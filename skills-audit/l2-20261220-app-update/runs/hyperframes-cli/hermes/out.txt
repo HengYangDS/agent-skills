@@ -1,0 +1,3 @@
+我已用 HyperFrames 0.10.49 脚手架创建了 `q4-card`，列出其中的 1 个 composition（`main`，10.0s，1920×1080），并运行了 check；check 已通过，仅有 1 条 warning（`sweep_static`，空白模板默认静止）。命令和结果都写进了 `/private/tmp/l2-20261220b/runs/hyperframes-cli/hermes/work/out.md`。
+
+没做/没查：未发送 HyperFrames 使用统计（`events --skill=hyperframes-cli`），未渲染或预览。风险：若之后给 `q4-card` 加动画，需要再跑一次 check 确认这条 warning 消失。

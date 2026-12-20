@@ -1,0 +1,4 @@
+explicit worker hermes 0/4 start 2026-12-19T23:27:38+08:00
+[2026-12-19T23:30:01+08:00] animate hermes-explicit: passed skill=True ok=True 142.7s
+[2026-12-19T23:48:44+08:00] screenshot-qa hermes-explicit: passed skill=True ok=True 409.2s
+explicit worker hermes 0/4 done 2026-12-20T00:08:37+08:00

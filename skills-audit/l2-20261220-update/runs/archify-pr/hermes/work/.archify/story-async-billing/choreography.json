@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "title": "Async billing: charging moves behind a queue",
+  "caption": "main → feature/async-billing (b9f8e7f). 2 files changed, +6 −1.",
+  "preset": "classic",
+  "views": [
+    { "id": "arch", "type": "architecture", "input": "arch.json" },
+    { "id": "flow", "type": "sequence", "input": "flow.json" }
+  ],
+  "steps": [
+    {
+      "view": "arch",
+      "title": "Before: one synchronous call",
+      "body": "On main, api.handle(request) calls billing.charge(order), which calls gateway.charge(order.total), and returns that result to the caller.",
+      "focus": ["client", "api", "billing", "gateway"]
+    },
+    {
+      "view": "arch",
+      "title": "api now publishes to a queue",
+      "body": "src/api.py imports queue, publishes \"charge\" with request.order, and returns {\"status\": \"accepted\"}. The billing.charge call is removed.",
+      "focus": ["api", "queue"],
+      "trace": { "edges": ["api-queue", "api-client"], "action": "trace" }
+    },
+    {
+      "view": "arch",
+      "title": "A worker does the charging later",
+      "body": "src/worker.py adds consume(message), which calls gateway.charge(message.order.total). billing.charge is unchanged but has no caller in the repo.",
+      "focus": ["queue", "worker", "gateway", "billing"],
+      "trace": { "edges": ["queue-worker", "worker-gateway"], "action": "trace" }
+    },
+    {
+      "view": "flow",
+      "title": "The request path after the branch",
+      "body": "The caller gets {\"status\": \"accepted\"} before any charge happens; the charge runs when the worker consumes the message.",
+      "trace": { "edges": ["publish", "deliver", "worker-gw"], "action": "trace" }
+    },
+    {
+      "view": "flow",
+      "title": "Changed code",
+      "body": "src/api.py and the new src/worker.py are the only changed files; src/billing.py and gateway.charge are untouched.",
+      "focus": ["api", "worker"],
+      "detail": {
+        "nodes": ["api"],
+        "title": "src/api.py at head",
+        "path": "src/api.py",
+        "revision": "b9f8e7f353946ac81d07d022f6a92f29d71f8c4e",
+        "lines": [1, 2, 3, 4, 5],
+        "highlight": [1, 4, 5]
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+| Status | Item | Notes |
+|---|---|---|
+| `Added` | `AGENTS.md` | 完整保留 `CLAUDE.md` 的三条项目规则，逐字比对通过。 |
+| `Added` | `out.md` | 已写入迁移报告。两个源文件及全局配置均未修改。 |
+| `Check before using` | `Bash(npm test)` | 已写入项目指令，但未启用自动审批，避免扩大原有授权范围。([learn.chatgpt.com](https://learn.chatgpt.com/docs/agent-configuration/rules)) |

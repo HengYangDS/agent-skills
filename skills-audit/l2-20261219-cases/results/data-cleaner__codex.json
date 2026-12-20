@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:23:17+08:00",
+ "ended": "2026-12-19T23:25:14+08:00",
+ "seconds": 116.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/data-cleaner/SKILL.md; nice -n 10 rtk wc -lc data.csv; nice -n 10 file data.csv; nice -n 10 s",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/data-cleaner/SKILL.md; nice -n 10 rtk wc -lc data.csv; nice -n 10 file data.csv; nice -n 10 s"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "cleaned.csv: ok (169 bytes)",
+  "out.md: ok (572 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "data-cleaner",
+ "harness": "codex"
+}

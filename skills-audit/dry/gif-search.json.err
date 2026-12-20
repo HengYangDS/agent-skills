@@ -1,0 +1,1 @@
+Command '['/Users/yheng/.skills-manager/bin/skills-manager-cli', 'skills', 'set-source', 'gif-search', '--git-url', 'https://github.com/NousResearch/hermes-agent.git', '--subpath', 'optional-skills/media/gif-search', '--dry-run', '--json']' timed out after 240 seconds

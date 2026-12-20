@@ -1,0 +1,3 @@
+已完成：`sim.py` 每次运行都会在 `runs/<UTC 时间>/` 下生成 manifest，包含 git commit 和脏树 diff、解析后的参数、RNG seed、Python 与依赖版本、硬件、cc 编译器版本、壁钟时间、退出码和输出文件 SHA-256；默认拒绝在脏树运行，`--allow-dirty` 可覆盖并记录 diff。已实测正常运行和脏树拒绝两种情况，`out.md` 写了说明。
+
+跳过或未检查：脚本本身没有输入文件，所以 `inputs` 为空；包版本只记录 manifest.py 内置的数值科学包清单，本机未安装时为空。

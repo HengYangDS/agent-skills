@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/internal-comms/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Write a 3P (progress, plans, problems) update for our platform team this week to send to the company. Facts: shipped billing retries; next: usage dashboard; problem: flaky CI on macOS runners. Write the update to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

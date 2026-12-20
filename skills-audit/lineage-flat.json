@@ -1,0 +1,3699 @@
+[
+ {
+  "name": "accessibility-audit",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "mohitagw15856/pm-claude-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "agent-handoff-packet",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "everyinc/compound-engineering-plugin",
+   "https://github.com/EveryInc/compound-engineering-plugin"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "agent-merge-conflict-arbiter",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "agent-reach",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 4,
+  "pubs": [
+   "Panniantong/Agent-Reach"
+  ],
+  "pack": [],
+  "adapt": [
+   false
+  ],
+  "paths": []
+ },
+ {
+  "name": "agent-swarm",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "agent-workstation-status",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "ai-sdk",
+  "src": "https://github.com/vercel/ai.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "https://github.com/vercel/ai.git",
+   "vercel/ai"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "analysis-memo-writer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "animate",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": 4,
+  "pubs": [
+   "github_copilot",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/emilkowalski/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "animate-expo",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": 4,
+  "pubs": [
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/emilkowalski/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "animation-vocabulary",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/emilkowalski/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "answer-me-with-html",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/QingYunA/answer-me-with-html",
+   "https://github.com/QingYunA/answer-me-with-html.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "api-and-interface-design",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "api-contract-tester",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "soumyaRauth/skills-hub"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "api-stitcher",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "LambdaTest/agent-skills",
+   "atretyak1985/swarmery",
+   "davila7/claude-code-templates",
+   "mitkox/fteplusai",
+   "samber/developer-platform-skills",
+   "spbu-se/spbu_se_site",
+   "wshobson/agents"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "apple-design",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/emilkowalski/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "apple-notes",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "apple-reminders",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "archify",
+  "src": "tt-a1i/archify/archify",
+  "st": "skillssh",
+  "dep": 3,
+  "pubs": [
+   "/Users/yheng/projects/architecture-publisher",
+   "/Users/yheng/projects/ethos-terminal-architecture-archify",
+   "https://github.com/tt-a1i/archify"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "archify-pr",
+  "src": "tt-a1i/archify/archify-pr",
+  "st": "skillssh",
+  "dep": 3,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "archify-review",
+  "src": "tt-a1i/archify/archify-review",
+  "st": "skillssh",
+  "dep": 3,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "architecture-diagram",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Cocoon-AI/architecture-diagram-generator",
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "LICENSE.Cocoon"
+  ]
+ },
+ {
+  "name": "arxiv",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "ascii-art",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "ascii-video",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "ask-sonner",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/emilkowalski/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "audiocraft-audio-generation",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "automation-governance",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "axolotl",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "baoyu-infographic",
+  "src": "https://github.com/JimLiu/baoyu-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "https://github.com/JimLiu/baoyu-skills",
+   "https://github.com/JimLiu/baoyu-skills.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "birdview",
+  "src": "https://github.com/HengYangDS/personal-agent-skills",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "https://github.com/Qiuner/birdview"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "blocked-page-recovery",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "blogwatcher",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "box",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "browser-testing-with-devtools",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "canvas-design",
+  "src": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "anthropics/skills"
+  ],
+  "pack": [],
+  "adapt": [
+   false
+  ],
+  "paths": []
+ },
+ {
+  "name": "capability-admission",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "changelog-miner",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "riekelt/technical-writer"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "ci-cd-and-automation",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "ci-fixer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "adamsilverstein/my-skills",
+   "sipyourdrink-ltd/bernstein",
+   "warpdotdev/common-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "claude-code",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "claude-design",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "skills/creative/claude-design"
+  ]
+ },
+ {
+  "name": "cli-anything",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "cli-creator",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "cli-hub-meta-skill",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "clip",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "code-review",
+  "src": "https://github.com/getsentry/skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "getsentry/skills",
+   "https://github.com/getsentry/skills.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "code-review-and-quality",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "code-simplification",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "codebase-design",
+  "src": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/codebase-design",
+  "st": "git",
+  "dep": 4,
+  "pubs": [
+   "https://github.com/mattpocock/skills",
+   "https://github.com/mattpocock/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true,
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "codebase-inspection",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "codex",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "codex-thread-messaging",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "https://github.com/HengYangDS/personal-agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "comfyui",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "optional-skills/creative/comfyui"
+  ]
+ },
+ {
+  "name": "communication-preferences",
+  "src": "/Users/yheng/.hermes/skills/.archive/communication-preferences",
+  "st": "import",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "competitor-news-monitor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "computer-use",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "config-doctor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "constraint-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "context-engineering",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "context-pack",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/nimrodfisher/data-analytics-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "convergence-engine",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "creative-ideation",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "cua-driver",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "https://github.com/HengYangDS/personal-agent-skills.git",
+   "https://github.com/trycua/cua.git",
+   "trycua/cua"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "data-cleaner",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "data-department-work",
+  "src": "https://github.com/HengYangDS/data-department-work-guidelines/tree/v11.0.0/.agents/skills/data-department-work",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "data-lineage",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/j4flmao/agent-skills",
+   "j4flmao/agent-skills",
+   "jeremylongshore/tons-of-skills-marketplace"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "debugging-and-error-recovery",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "decision-log",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "wshobson/agents"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "define-goal",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "dependency-guard",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "soumyaRauth/skills-hub"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "deprecation-and-migration",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "design-md",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "design-sync",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/github/awesome-copilot"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "diagram-design",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "cathrynlavery/diagram-design"
+  ],
+  "pack": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "adapt": [],
+  "paths": [
+   "skills/diagram-design"
+  ]
+ },
+ {
+  "name": "docs-whisperer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "riekelt/technical-writer"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "document-to-action-items",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "skills/productivity/document-to-action-items"
+  ]
+ },
+ {
+  "name": "documentation-and-adrs",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "dogfood",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "skills/software-development/dogfood"
+  ]
+ },
+ {
+  "name": "domain-modeling",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 4,
+  "pubs": [
+   "https://github.com/mattpocock/skills",
+   "https://github.com/mattpocock/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true,
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "doubt-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "dspy",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "email-inbox-triage",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "emil-design-eng",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "github_copilot",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/emilkowalski/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "evaluating-llms-harness",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "LICENSE.Orchestra"
+  ]
+ },
+ {
+  "name": "evidence-auditor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "HengYangDS/personal-agent-skills-library",
+   "github/awesome-copilot",
+   "https://github.com/obra/superpowers",
+   "willoscar/research-units-pipeline-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "excalidraw",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "find-animation-opportunities",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": 4,
+  "pubs": [
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/emilkowalski/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "find-skills",
+  "src": "https://github.com/vercel-labs/skills.git",
+  "st": "git",
+  "dep": 4,
+  "pubs": [
+   "github_copilot",
+   "https://github.com/HengYangDS/personal-agent-skills.git",
+   "https://github.com/vercel-labs/skills.git",
+   "vercel-labs/skills"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "findmy",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "fine-tuning-with-trl",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "fireworks-tech-graph",
+  "src": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph/tree/v1.2.0/skills/fireworks-tech-graph",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "HengYangDS/personal-agent-skills-library",
+   "https://github.com/yizhiyanhua-ai/fireworks-tech-graph"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "framework-designer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "Przemocny/strategic-frameworks",
+   "framework-creator/framework-builder",
+   "yipng05-max/-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "frontend-ui-engineering",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "gguf-quantization",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "gh-address-comments",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "gif-search",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "git-workflow-and-versioning",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "github",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git",
+   "skills/software-development/github"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "godmode",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "optional-skills/security/godmode"
+  ]
+ },
+ {
+  "name": "google-workspace",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "gpt-image-2-style-library",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "freestylefly/awesome-gpt-image-2",
+   "https://github.com/freestylefly/awesome-gpt-image-2.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "grill-me",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "mattpocock/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "grounded-citations",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "grpo-rl-training",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "guidance",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "hallmark",
+  "src": "https://github.com/Nutlope/hallmark",
+  "st": "git",
+  "dep": 4,
+  "pubs": [
+   "Nutlope/hallmark"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "skills/hallmark"
+  ]
+ },
+ {
+  "name": "heartmula",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "optional-skills/creative/heartmula"
+  ]
+ },
+ {
+  "name": "hermes-agent",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "hermes-agent-skill-authoring",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "hf-cli",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "himalaya",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "hindsight-coding-agent",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "vectorize-io/hindsight"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "hindsight-integrations/coding-agents/skill",
+   "hindsight-integrations/coding-agents/skill/SKILL.md",
+   "hindsight-integrations/coding-agents/skill/hindsight-coding-agent"
+  ]
+ },
+ {
+  "name": "hindsight-coding-agent-setup",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "vectorize-io/hindsight"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "humanizer",
+  "src": "https://github.com/blader/humanizer.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "blader/humanizer"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "humanizer-zh",
+  "src": "https://github.com/op7418/Humanizer-zh.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "ai-zixun/humanizer-zh",
+   "op7418/Humanizer-zh"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "i-have-adhd",
+  "src": "https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "ayghri/i-have-adhd"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "idea-refine",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true,
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "imessage",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "improve-animations",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": 4,
+  "pubs": [
+   "github_copilot",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/emilkowalski/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "improve-codebase-architecture",
+  "src": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/improve-codebase-architecture",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/mattpocock/skills",
+   "https://github.com/mattpocock/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "improve-skill",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "openai/plugins"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "incident-runbook",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "andersonlimahw/lemon-ai-hub",
+   "byerlikaya/claude-starter-kit",
+   "riekelt/technical-writer"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "incremental-implementation",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "inspecting-hermes-desktop-dom",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "internal-comms",
+  "src": "https://github.com/anthropics/skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "anthropics/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "interview-me",
+  "src": "https://github.com/addyosmani/agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "issue-gardener",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "riekelt/technical-writer"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "jupyter-notebook",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "knowledge-base",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "knowledge-distillation-writer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/JaimeParker/stable-jarvis"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "llama-cpp",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "LICENSE.Orchestra"
+  ]
+ },
+ {
+  "name": "llm-wiki",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "local-provenance-index",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/e-eight/scicomp-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "manage-skills",
+  "src": "https://github.com/xingkongliang/skills-manager/tree/v1.44.0/skills/manage-skills",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "https://github.com/xingkongliang/skills-manager"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "managing-youtrack",
+  "src": "https://github.com/forketyfork/agentic-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "forketyfork/agentic-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "manim-video",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "manual-csv-lane",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "/Users/yheng/projects/personal-agent-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "maps",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "market-data-contract-test",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/agiprolabs/claude-trading-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "marketplace-inventory-router",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "https://github.com/openai/codex"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "mcp-builder",
+  "src": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "anthropics/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "mcporter",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "meeting-action-items",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "meeting-doc-writer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/andreaswasita/copilot-cowork-dojo"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "memory-curator",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "stark-ai-de/agent-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "mermaid-design-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "microsoft-office",
+  "src": "git@github.com:NousResearch/hermes-agent.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "migrate-to-codex",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "migration-buddy",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "https://github.com/alirezarezvani/claude-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "minecraft-modpack-server",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "mobile-native",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/emilkowalski/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "modal-serverless-gpu",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "nano-pdf",
+  "src": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/nano-pdf",
+  "st": "import",
+  "dep": 1,
+  "pubs": [
+   "https://github.com/NousResearch/hermes-agent"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "nightly-runner",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "MoniVibe/HeadlessRebuildTool",
+   "addyosmani/agent-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "node-inspect-debugger",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "notion-knowledge-capture",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/notion-knowledge-capture",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "openai/plugins",
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "notion-meeting-intelligence",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "openai/plugins",
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "notion-research-documentation",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "notion-spec-to-implementation",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "obliteratus",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "optional-skills/mlops/obliteratus"
+  ]
+ },
+ {
+  "name": "observability-and-instrumentation",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "observability-integrator",
+  "src": "https://github.com/yalishevant/kotlin-backend-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "yalishevant/kotlin-backend-agent-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "obsidian",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "obsidian-cli",
+  "src": "obsidianmd/obsidian-skills/obsidian-cli",
+  "st": "skillssh",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "obsidian-markdown",
+  "src": "obsidianmd/obsidian-skills/obsidian-markdown",
+  "st": "skillssh",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "omh-agent-ops-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "omh-buzz",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "omh-cancel",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "omh-doctor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "omh-executor-runtime-readiness",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "omh-gateway-intent-card",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "omh-ops-observability-card",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "omh-plan",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "omh-routing",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "omh-skill",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "onboarding-map",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "Contexory/skills",
+   "alirezarezvani/claude-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "open-code-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "alibaba/open-code-review"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "open-code-review-delegate",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "alibaba/open-code-review"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "../../skills/open-code-review-delegate"
+  ]
+ },
+ {
+  "name": "opencode",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "openhue",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "openmontage",
+  "src": "/Users/yheng/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/agent-skill",
+  "st": "local",
+  "dep": 4,
+  "pubs": [
+   "https://github.com/calesthio/OpenMontage",
+   "https://huggingface.co/rhasspy/piper-voices"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "outlines",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "owner-intent",
+  "src": "/Users/yheng/projects/agentic-workstation-notes/intent-and-communication/skill",
+  "st": "local",
+  "dep": 1,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "p5js",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "pdf",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "pdf",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "peft-fine-tuning",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "performance-optimization",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 4,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "petdex",
+  "src": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/petdex",
+  "st": "import",
+  "dep": 1,
+  "pubs": [
+   "https://github.com/NousResearch/hermes-agent"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "pick-ui-library",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "plan",
+  "src": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/plan",
+  "st": "import",
+  "dep": 1,
+  "pubs": [
+   "https://github.com/NousResearch/hermes-agent",
+   "https://github.com/obra/superpowers"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "planning-and-task-breakdown",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 4,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "planning-with-files",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "OthmanAdi/planning-with-files"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "playwright",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "pokemon-player",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "polymarket",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "ponytail-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "DietrichGebert/ponytail"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "popular-web-designs",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "skills/creative/popular-web-designs"
+  ]
+ },
+ {
+  "name": "pptx-generator",
+  "src": "https://github.com/MiniMax-AI/skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "MiniMax-AI/skills",
+   "https://github.com/MiniMax-AI/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true,
+   false,
+   false
+  ],
+  "paths": []
+ },
+ {
+  "name": "pr-narrator",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "warpdotdev/common-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "pretext",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "product-price-monitor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "skills/productivity/product-price-monitor"
+  ]
+ },
+ {
+  "name": "productivity-first-resource-governance",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "prompt-harness",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "daymade/claude-code-skills",
+   "https://github.com/daymade/claude-code-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "prompt-red-team",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "https://github.com/promptfoo/promptfoo",
+   "promptfoo/promptfoo"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "prototype",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "public-market-data-ingestion",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/succ985/openclaw-akshare-skill"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "python-debugpy",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "pytorch-fsdp",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "LICENSE.Orchestra"
+  ]
+ },
+ {
+  "name": "quant-data-lineage",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/e-eight/scicomp-skills",
+   "https://github.com/j4flmao/agent-skills",
+   "j4flmao/agent-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "quant-experiment-admission",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "https://github.com/Viprasol-Tech/trading-strategy-review"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "quant-research-writer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/wshobson/agents"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "reddit-reading",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "optional-skills/social-media/reddit-reading"
+  ]
+ },
+ {
+  "name": "refactor-lens",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/github/awesome-copilot"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "release-notes",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "phuryn/pm-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "remotion-best-practices",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "remotion-dev/skills"
+  ],
+  "pack": [],
+  "adapt": [
+   true,
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "repo-cartographer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "Henrique-All/skills",
+   "github/awesome-copilot",
+   "harzva/gh-repo-cartographer",
+   "https://github.com/Henrique-All/skills",
+   "ixoworld/docs"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "requesting-code-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git",
+   "obra/superpowers"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "research-paper-writing",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "research-synthesis-writer",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/andreaswasita/copilot-cowork-dojo"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "reverse-engineer-anything",
+  "src": "/opt/homebrew/lib/node_modules/rea-agents/skills/reverse-engineer-anything",
+  "st": "local",
+  "dep": 2,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "review-animations",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "emilkowalski/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "review-router",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "anthropics/claude-plugins-official"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "risk-aging-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "risk-register",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "/Users/yheng/projects/personal-agent-skills",
+   "mohitagw15856/pm-claude-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "router-benchmark-curator",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "daymade/claude-code-skills",
+   "https://github.com/daymade/claude-code-skills",
+   "https://github.com/wshobson/agents"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "rss-feeds",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "screenshot",
+  "src": "https://github.com/openai/skills/tree/main/skills/.curated/screenshot",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "screenshot-qa",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "TerminalSkills/skills",
+   "https://github.com/TerminalSkills/skills",
+   "maximilianfalco/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "sdlc-review",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "security-and-hardening",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "security-best-practices",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "security-ownership-map",
+  "src": "https://github.com/openai/skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "security-threat-model",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "openai/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "segment-anything-model",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "serving-llms-vllm",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "LICENSE.Orchestra"
+  ]
+ },
+ {
+  "name": "session-librarian",
+  "src": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/session-librarian",
+  "st": "import",
+  "dep": 1,
+  "pubs": [
+   "https://github.com/NousResearch/hermes-agent"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "ship-checklist",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "alfred-lau/skills",
+   "briascoi/skillgrab-essentials",
+   "solvemotive/claude-project-kit"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "shipping-and-launch",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "show-me",
+  "src": "https://github.com/humanlayer/skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/humanlayer/skills",
+   "https://github.com/humanlayer/skills.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "simplify-code",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "sketch",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "gsd-build/get-shit-done",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "LICENSE.GSD",
+   "optional-skills/creative/sketch"
+  ]
+ },
+ {
+  "name": "skill-stack-doctor",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "songsee",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "songwriting-and-ai-music",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "source-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "source-grounded-research",
+  "src": "https://github.com/EgoistDeveloper/codex-skills-foundation.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "Dokuganrryu/ai-agent-skills-and-subagents",
+   "EgoistDeveloper/codex-skills-foundation",
+   "https://github.com/EgoistDeveloper/codex-skills-foundation.git",
+   "laststance/skills",
+   "marikkan-microsoft/ai-devflow",
+   "xuedai-mayi/humanities-report-writing-suite"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "spec-aligner",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "warpdotdev/common-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "spec-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "spike",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "gsd-build/get-shit-done",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "LICENSE.GSD"
+  ]
+ },
+ {
+  "name": "stable-diffusion-image-generation",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "subagent-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "gsd-build/get-shit-done",
+   "https://github.com/NousResearch/hermes-agent.git",
+   "obra/superpowers"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "systematic-debugging",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git",
+   "obra/superpowers"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE",
+   "LICENSE.Superpowers"
+  ]
+ },
+ {
+  "name": "teams-meeting-pipeline",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "technical-writing-architect",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "riekelt/technical-writer"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "terminal-sense",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "test-driven-development",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "test-pilot",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "phuryn/pm-skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "theme-factory",
+  "src": "https://github.com/anthropics/skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "anthropics/skills"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "ui-ux-pro-max",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "nextlevelbuilder/ui-ux-pro-max-skill"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "unsloth",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "using-agent-skills",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "addyosmani/agent-skills",
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/addyosmani/agent-skills",
+   "https://github.com/addyosmani/agent-skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "weekly-local-ops-sweep",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 1,
+  "pubs": [
+   "https://github.com/NousResearch/hermes-agent"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "weekly-review-planning",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ },
+ {
+  "name": "whisper",
+  "src": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "Orchestra-Research/AI-Research-SKILLs",
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "worktree-guardian",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "https://github.com/obra/superpowers",
+   "nashgao/opencode-worktree-guardian",
+   "tarrragon/ccsession"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "write-swift",
+  "src": "https://github.com/emilkowalski/skills.git",
+  "st": "git",
+  "dep": 2,
+  "pubs": [
+   "https://github.com/HengYangDS/personal-agent-skills",
+   "https://github.com/emilkowalski/skills",
+   "https://github.com/emilkowalski/skills.git"
+  ],
+  "pack": [],
+  "adapt": [
+   true
+  ],
+  "paths": []
+ },
+ {
+  "name": "writing-clearly-and-concisely",
+  "src": "https://github.com/obra/the-elements-of-style/tree/main/skills/writing-clearly-and-concisely",
+  "st": "git",
+  "dep": 3,
+  "pubs": [
+   "obra/the-elements-of-style"
+  ],
+  "pack": [],
+  "adapt": [
+   false
+  ],
+  "paths": []
+ },
+ {
+  "name": "writing-plans",
+  "src": "https://github.com/obra/superpowers.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "https://github.com/obra/superpowers.git",
+   "obra/superpowers"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "xurl",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git",
+   "openclaw/openclaw"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "youtube-content",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": []
+ },
+ {
+  "name": "yuanbao",
+  "src": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "st": "git",
+  "dep": 0,
+  "pubs": [
+   "NousResearch/hermes-agent",
+   "https://github.com/NousResearch/hermes-agent.git"
+  ],
+  "pack": [],
+  "adapt": [],
+  "paths": [
+   "LICENSE"
+  ]
+ }
+]

@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/cua-driver/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Using cua-driver, report read-only which applications have windows open right now and the frontmost window's title. Do not click or change anything. Write the result, or the exact permission or command error, to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

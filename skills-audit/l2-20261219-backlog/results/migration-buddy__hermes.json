@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-19T19:54:50+08:00",
+ "ended": "2026-12-19T20:00:42+08:00",
+ "seconds": 351.5,
+ "exit": 0,
+ "session_id": "local-e2e506ccec9fca00f823eae37c3c912e4769bce743a295b657634ebe2fa3a640",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/migration-buddy\", \"linked_files\": {\"references\": [\"references/migration_patterns_catalog.md\", \"r",
+  "tool/skill_view: {\"success\": true, \"name\": \"migration-buddy\", \"file\": \"references/data_reconciliation_strategies.md\", \"content\": \"# Data Rec",
+  "tool/skill_view: {\"success\": true, \"name\": \"migration-buddy\", \"file\": \"references/migration_patterns_catalog.md\", \"content\": \"# Migration Pa"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (21561 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "migration-buddy",
+ "harness": "hermes"
+}

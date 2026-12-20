@@ -1,0 +1,4 @@
+start 14:27:01
+slideshow hermes failed skill True ['out.md: missing', 'glob **/*.html: 2/2 good (need 1) ok']
+exit 0
+end 14:53:01

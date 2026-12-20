@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/duckdb-docs/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Look up in the DuckDB documentation how to read a Parquet file with hive partitioning and what the hive_partitioning setting does. Write the answer with the SQL example to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

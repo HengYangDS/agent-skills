@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/data-lineage/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+We need column-level lineage for our orders pipeline (raw.orders -> stg_orders -> fct_revenue) so we can answer what breaks if orders.amount_cents is renamed. Design the lineage capture with OpenLineage/Marquez: write the event schema, an example event for the stg model, and the impact query to out.md.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

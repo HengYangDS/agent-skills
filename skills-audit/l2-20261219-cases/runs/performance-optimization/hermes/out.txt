@@ -1,0 +1,10 @@
+已完成，报告在 `/private/tmp/l2-20261219/runs/performance-optimization/hermes/work/out.md`。
+
+- 瓶颈：`summarize` 每行都重建 `CUSTOMERS` 的名字列表并线性查找，2 万行 × 2 万客户。
+- 改动：在 `CUSTOMERS` 定义之后建一次 `_NAMES` 集合，改用集合成员判断。结果仍是 20000 行。
+- 计时（`python3 src/report.py`）：改前 9.46 秒，改后 0.02 / 0.00 / 0.00 秒。
+
+未核验：`_NAMES` 在导入时算好，之后再改 `CUSTOMERS` 不会反映到结果里；本目录没有代码这么做。
+
+⚠️ 文件修改校验器：本回合有 1 处文件编辑失败，无论上方措辞如何暗示。请运行 `git status` 或 `read_file` 确认实际落地的内容。
+  • `src/report.py`——[patch] Failed to read file: `/private/tmp/l2-20261219/runs/performance-optimization/hermes/work/src/src/report.py`

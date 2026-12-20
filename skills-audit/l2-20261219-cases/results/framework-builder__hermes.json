@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T19:45:23+08:00",
+ "ended": "2026-12-19T19:46:13+08:00",
+ "seconds": 50.8,
+ "exit": 0,
+ "session_id": "local-6afb79b59a2053faf3d52b7a2a109665849f42c3d4de0434badde7ecef0b986c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/framework-builder\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6418 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "framework-builder",
+ "harness": "hermes"
+}

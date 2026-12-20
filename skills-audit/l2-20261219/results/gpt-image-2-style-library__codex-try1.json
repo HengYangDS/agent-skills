@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T12:20:07+08:00",
+ "ended": "2026-12-19T12:35:07+08:00",
+ "seconds": 900.0,
+ "exit": "timeout",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/gpt-image-2-style-library/SKILL.md\\nnice -n 10 sh -c 'for file in \\\\\\\"\\\"'$PWD/AGENTS.md\\\" \\\"$PWD/out.md\\\";",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/gpt-image-2-style-library/SKILL.md\\nnice -n 10 sh -c 'for file in \\\\\\\"\\\"'$PWD/AGENTS.md\\\" \\\"$PWD/out.md\\\";"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: missing"
+ ],
+ "verdict": "failed",
+ "package": "gpt-image-2-style-library",
+ "harness": "codex"
+}

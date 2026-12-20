@@ -1,0 +1,17 @@
+**文件冲突已解决，Git 合并尚未提交。** 两份文件已写好。
+
+| 配置项 | 合并结果 | 取舍依据 |
+|---|---:|---|
+| `MAX_RETRIES` | 5 | 保留 agent-a 的方案，同时满足 agent-b 至少 4 次的要求。 |
+| `TIMEOUT` | 60 | 保留 agent-b 为慢速导出延长超时的改动。 |
+
+[config.py](./config.py) 已通过 Python 导入和配置值断言，仓库内没有残留冲突标记。[RESOLUTION.md](./RESOLUTION.md) 已记录双方意图和取舍理由。
+
+**剩余限制**：沙箱禁止写入 `.git/index.lock`，因此无法暂存和提交。你可以在有写入权限的终端执行：
+
+```bash
+git add config.py RESOLUTION.md
+git commit --no-edit
+```
+
+我没有推送或删除任何分支。仓库没有测试套件，实际计费和导出行为尚未验证。

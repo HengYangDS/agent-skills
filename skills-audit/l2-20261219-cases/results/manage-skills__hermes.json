@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-19T23:24:18+08:00",
+ "ended": "2026-12-19T23:25:46+08:00",
+ "seconds": 87.8,
+ "exit": 0,
+ "session_id": "local-c7b07ee91063694b0ce7c593788417303fbbec25e74c367e655068165a624725",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/manage-skills\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1340 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "manage-skills",
+ "harness": "hermes"
+}

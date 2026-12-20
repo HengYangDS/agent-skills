@@ -1,0 +1,5 @@
+Your working directory for this task is /tmp/l2-20261219/runs/hallmark/claude_code/work. Create and edit all files there (use absolute paths or cd there); do not write anywhere else.
+
+Design and build a new landing page for a home renovation studio as a single HTML file index.html in this directory. Make it look designed, not generated.
+
+In your final reply, list the names of any skills you loaded and the files you wrote.

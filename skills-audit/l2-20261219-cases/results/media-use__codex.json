@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-19T23:44:54+08:00",
+ "ended": "2026-12-19T23:46:54+08:00",
+ "seconds": 119.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/media-use/SKILL.md; if [[ -f out.md ]]; then nice -n 10 cat out.md; fi\\\"\", \"aggregated_out",
+  "nice -n 10 rtk read /Users/yheng/.codex/skills/media-use/SKILL.md; if [[ -f out.md ]]; then nice -n 10 cat out.md; fi\\\"\", \"aggregated_out",
+  "gin-installation.md /Users/yheng/.codex/skills/media-use/references/{resolve,audio,setup-providers}.md; command -v node; /bin/ls -l /User"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1182 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "media-use",
+ "harness": "codex"
+}
