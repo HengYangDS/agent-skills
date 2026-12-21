@@ -1,0 +1,11 @@
+{
+ "skill": "animate-expo",
+ "batch": "design-1",
+ "tag": "design",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the press-feedback recipe and gate to a synthetic 'Start trial' button in an Expo app; wrote PressableScale.jsx and output summary.",
+ "evidence": "/tmp/functest-1221/work/animate-expo/PressableScale.jsx (33 lines), output.md; check shows Reanimated CSS transition (transitionProperty transform, opacity; 120ms; cubic-bezier(0.23, 1, 0.32, 1)), hitSlop=12, pressRetentionOffset=16, useReducedMotion drops scale; no PanResponder/setState per frame/runOnJS/scale(0).",
+ "reason": "Deliverable matches the gate, recipe, thread rule and reduced-motion requirement.",
+ "duration_s": 40
+}

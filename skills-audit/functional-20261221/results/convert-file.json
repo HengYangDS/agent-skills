@@ -1,0 +1,11 @@
+{
+ "skill": "convert-file",
+ "batch": "data-1",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Convert synthetic data.csv to parquet, json, jsonl, and parquet back to csv with DuckDB",
+ "evidence": "work/convert-file/data.parquet starts with PAR1 magic; data.json is a valid 3-row array; data.jsonl 3 lines; roundtrip.csv has 3 rows; count() from parquet = 3",
+ "reason": "Documented COPY commands produced valid files of each format",
+ "duration_s": 20
+}

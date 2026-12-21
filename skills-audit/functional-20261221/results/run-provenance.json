@@ -1,0 +1,11 @@
+{
+ "skill": "run-provenance",
+ "batch": "data-2",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "scripts/manifest.py smoke run in a synthetic git repo with dirty change, plus require_clean refusal and exception (failed) path",
+ "evidence": "/tmp/functest-1221/work/run-provenance/repo/runs/run1/manifest.json: keys include run_id,timestamp_utc,git,params,seeds,env,inputs,outputs,status,wall_time_s,exit_code; status complete, git.dirty true with diff embedded, output sha256 recorded. runs/fail: status failed, exit_code 1, error.type ValueError, input hash recorded; require_clean raised RuntimeError",
+ "reason": "Manifest written and finalized with all documented fields for success, dirty-tree and failure cases",
+ "duration_s": 4
+}

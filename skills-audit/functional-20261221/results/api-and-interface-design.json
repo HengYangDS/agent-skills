@@ -1,0 +1,11 @@
+{
+ "skill": "api-and-interface-design",
+ "batch": "development-1",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the skill procedure to a synthetic Notes REST API: typed contract, single error envelope, boundary validation, pagination, additive-change policy, and idempotency-key handling.",
+ "evidence": "/tmp/functest-1221/work/api-and-interface-design/design.md; checker confirmed 12/12 skill Verification checklist items present (missing: []).",
+ "reason": "Deliverable covers every item of the skill's Verification checklist.",
+ "duration_s": 25
+}

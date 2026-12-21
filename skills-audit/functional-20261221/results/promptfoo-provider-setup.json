@@ -1,0 +1,11 @@
+{
+ "skill": "promptfoo-provider-setup",
+ "batch": "operations-2",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Ran bundled openapi-operation-to-config.mjs on a synthetic OpenAPI spec (operation-id chat), validated with `promptfoo validate config`, and smoke-ran `promptfoo eval` against a transient in-process local HTTP fixture (self-contained script, exits after test)",
+ "evidence": "/tmp/functest-1221/work/promptfoo-provider-setup/promptfooconfig.yaml (validate: Configuration is valid) and eval_output.json (stats successes=1 failures=0 errors=0; output=PONG; score=1)",
+ "reason": "Helper generated strict 2xx/type-guard config; validate and eval smoke test passed",
+ "duration_s": 3
+}

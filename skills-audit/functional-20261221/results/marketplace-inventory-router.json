@@ -1,0 +1,11 @@
+{
+  "skill": "marketplace-inventory-router",
+  "batch": "agent-ops-2",
+  "tag": "agent-ops",
+  "verdict": "pass",
+  "method": "read-only",
+  "what_tested": "Applied the skill's read-only Codex inventory procedure to the standalone Codex CLI: `codex plugin --help`, `codex plugin marketplace list --json`, `codex plugin list --available --json`, and a bounded `codex plugin list --marketplace openai-bundled --available --json`, all with closed stdin and caller deadlines; wrote the prescribed completion summary (installed/enabled/available states, exact pluginId join, source types, coverage gaps).",
+  "evidence": "/tmp/functest-1221/work/marketplace-inventory-router/plugin-help.out (exit 0, add/list/marketplace/remove), marketplace-list.out (exit 0, 3 marketplaces), list-available.out (exit 0, installed=19 with enabled flag, available=377), list-bundled.out (exit 0, installed=8 available=2), inventory-summary.md with completion fields.",
+  "reason": "All documented native read-only queries returned valid JSON matching the pinned plugin_cmd contract and the produced summary follows the skill's required completion sections.",
+  "duration_s": 30
+}

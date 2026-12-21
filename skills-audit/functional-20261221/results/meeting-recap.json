@@ -1,0 +1,11 @@
+{
+ "skill": "meeting-recap",
+ "batch": "writing-2",
+ "tag": "writing",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Recapped a synthetic 45-minute steerco transcript with 5 attendees, one decision, 3 owned actions, 1 unowned action, 2 open questions.",
+ "evidence": "/tmp/functest-1221/work/meeting-recap/recap.md (100 words); check passed: only Decisions/Actions/Open headings, no preamble, all owners in attendee list, every action has owner+verb+artifact+date, unowned action flagged, open items have answerer+by date.",
+ "reason": "Decision recap follows the three-section format, owner verification and vagueness rules.",
+ "duration_s": 40
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "api-contract-guard",
+ "batch": "development-1",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the skill to a synthetic v1 public API repo: identified surface/consumers, harvested house conventions with file locations, classified a field rename + new field + ordering change, and wrote the CONTRACT/FOLLOWS/DECIDES/CHANGE/HANDOFF decisions block with migration path.",
+ "evidence": "/tmp/functest-1221/work/api-contract-guard/decisions.md (7-line block); checker confirmed required labels, citations to src/api/errors.js:1 and src/api/payments.js:1, BREAKING and ADDITIVE classifications present.",
+ "reason": "Decisions block satisfies the skill's non-negotiable rules (cited conventions, explicit classification, migration path, handoff).",
+ "duration_s": 30
+}

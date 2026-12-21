@@ -1,0 +1,11 @@
+{
+ "skill": "style-sampling",
+ "batch": "media-2",
+ "tag": "media",
+ "verdict": "blocked",
+ "method": "read-only",
+ "what_tested": "Read SKILL.md and ran read-only `hyperframes auth status --json` and `hyperframes templates list --json`.",
+ "evidence": "auth status: configured true, type oauth, hyperframes.plan matches 'none' (not Pro); templates list --json returned 5 templates (collage-explainer, finance-explainer, animated-science-explainer, 3d-brand-explainer, 3d-true-crime); output kept at /tmp/functest-1221/work/slideshow/auth-real.json and /tmp/functest-1221/work/style-sampling/list.json.",
+ "reason": "Templates are a HyperFrames Pro feature; account is signed in but on no HyperFrames plan, so per the skill's Free branch nothing was pulled (needs `hyperframes billing subscribe --feature templates` / Pro plan).",
+ "duration_s": 40
+}

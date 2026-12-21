@@ -1,0 +1,11 @@
+{
+  "skill": "documentation-and-adrs",
+  "batch": "writing-1",
+  "tag": "writing",
+  "verdict": "pass",
+  "method": "cli",
+  "what_tested": "Ran the skill's documentation-drift git snippet on a synthetic repo (code committed after doc -> stale) and after a doc commit (current), and wrote docs/decisions/ADR-001 with the default template.",
+  "evidence": "/tmp/functest-1221/work/documentation-and-adrs/repo: drift check printed 'stale: code changed after the doc' then 'current: doc changed after the code'; docs/decisions/ADR-001-use-sqlite-for-ledger.md has Status, Date, Context, Decision, Alternatives Considered, Consequences.",
+  "reason": "Drift detection snippet and ADR template both work as documented.",
+  "duration_s": 40
+}

@@ -1,0 +1,11 @@
+{
+  "skill": "prototype",
+  "batch": "design-2",
+  "tag": "design",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Built a standalone picker harness for a 'toast' piece with 3 named divergent variants (Quiet, Editorial, Playful), copying PICKER.md markup/CSS/wiring verbatim and using data-position=top since toasts sit bottom-center.",
+  "evidence": "work/prototype/picker.html (~260 lines); checks: 3 picker items + replay, data-position=top, number/arrow keys, R replay, ?v= URL persistence, data-ready after paint, requestAnimationFrame remount, prefers-reduced-motion, realistic copy, extracted JS passes node --check.",
+  "reason": "Deliverable satisfies PICKER.md behavior contract and the skill's divergence/completion criteria (static verification; not opened in a browser).",
+  "duration_s": 40
+}

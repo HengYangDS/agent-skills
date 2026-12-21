@@ -1,0 +1,11 @@
+{
+ "skill": "apple-reminders",
+ "batch": "operations-1",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "read-only",
+ "what_tested": "Read-only status and list checks with the remindctl CLI (0.4.0) documented by the skill: `remindctl status` and `remindctl list --json`.",
+ "evidence": "/tmp/functest-1221/work/apple-reminders/lists.json: `remindctl status` returned 'Reminders access: Full access' (exit 0); `remindctl list --json` exit 0 and parsed to a JSON array of 2 list objects with keys ['id','overdueCount','reminderCount','title']. No writes were performed on real Reminders data.",
+ "reason": "Documented remindctl read path works with existing Reminders access; add/complete/delete were intentionally not exercised per no-real-user-data rule.",
+ "duration_s": 20
+}

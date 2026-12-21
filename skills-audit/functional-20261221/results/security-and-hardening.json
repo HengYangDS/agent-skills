@@ -1,0 +1,11 @@
+{
+ "skill": "security-and-hardening",
+ "batch": "development-3",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied threat-model-first procedure and hardening controls to a synthetic vulnerable Express handler (SQL string interpolation, reflected XSS, path traversal upload, SSRF fetch, plaintext password, insecure cookie, err.stack leak).",
+ "evidence": "/tmp/functest-1221/work/security-and-hardening/before.js -> threat-model.md (trust boundaries, assets, STRIDE table, 5 abuse cases, checklist) and after.js (parameterized query, argon2 verify, httpOnly+secure+sameSite cookie, helmet/CSP, escaping, upload MIME/magic/size and realpath checks, SSRF allowlist+DNS private-IP rejection, shared-store rate limiter, generic errors).",
+ "reason": "Deliverables cover the skill's required threat-model sections and each Always-Do control; the unrun lockfile audit is explicitly left open.",
+ "duration_s": 15
+}

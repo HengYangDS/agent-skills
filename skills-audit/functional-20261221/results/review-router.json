@@ -1,0 +1,11 @@
+{
+ "skill": "review-router",
+ "batch": "review-2",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Reviewed a synthetic 2-commit git diff (store.py: broad except Exception returning {}, unguarded avg([]), unvalidated parse_limit; tests unchanged) by routing to code-reviewer, silent-failure-hunter and pr-test-analyzer lens definitions read from references/pr-review-toolkit/agents/, then producing a prioritized routed review and the toolkit's PR Review Summary.",
+ "evidence": "/tmp/functest-1221/work/review-router/review.md (54 lines) and /tmp/functest-1221/work/review-router/repo diff (store.py +11 -2): lens selection table with evidence; 4 prioritized findings with blocking vs advisory, user impact, file:line (R1 broad except store.py:7-8 blocking Critical, R2 avg([]) 10-11, R3 missing tests, R4 parse_limit 13-14); unproved boundaries; next action; PR Review Summary with Critical/Important/Suggestions/Strengths/Recommended Action. Disclosed the pass was direct, not an independent reviewer, and no subagents were spawned; did not prescribe project-specific logging APIs absent from the fixture.",
+ "reason": "Followed the router workflow and the consumer rules: full lens definitions read, deduplicated evidence, blocking/advisory separated, unproved boundaries and non-independent status disclosed.",
+ "duration_s": 65
+}

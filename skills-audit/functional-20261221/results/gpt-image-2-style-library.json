@@ -1,0 +1,11 @@
+{
+ "skill": "gpt-image-2-style-library",
+ "batch": "design-1",
+ "tag": "design",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Ran bin/install.mjs install codex with HOME/CODEX_HOME pointed at a temp dir, verified invalid-target refusal, and applied the 6-step workflow to a synthetic English night-market poster request using references/style-library.md.",
+ "evidence": "/tmp/functest-1221/work/gpt-image-2-style-library/home/.codex/skills/gpt-image-2-style-library/ installed (exit 0; references diff identical to source; invalid target exit 1 with usage), prompt.md contains Poster Layout System (poster-layout-system), example case IDs case 345/5/10 and all six prompt blocks.",
+ "reason": "Installer CLI works in an isolated HOME and the prompt deliverable matches the skill's workflow and output defaults.",
+ "duration_s": 45
+}

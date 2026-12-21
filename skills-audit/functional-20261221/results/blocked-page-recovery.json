@@ -1,0 +1,11 @@
+{
+  "skill": "blocked-page-recovery",
+  "batch": "research-1",
+  "tag": "research",
+  "verdict": "fail",
+  "method": "script",
+  "what_tested": "Ran scripts/recover_page.py https://example.com --json --timeout 10 --out recovered.html.",
+  "evidence": "/tmp/functest-1221/work/blocked-page-recovery/result.json reports recovered:true, route archive_today:archive.ph, body_bytes 59170; recovered.html contains 0 occurrences of 'example.com'/'Example Domain' and its visible text is 'archive.li One more step Please complete the security check to access...' (a CAPTCHA interstitial with <title>archive.li</title>). Wayback /web/2/http... returned HTTP 429 at test time. validate() only checks <title> against interstitial markers, so the generic title 'archive.li' passed.",
+  "reason": "Documented script claimed recovery but the output body is an archive.li CAPTCHA page, not the target page; body validation misses it.",
+  "duration_s": 45
+}

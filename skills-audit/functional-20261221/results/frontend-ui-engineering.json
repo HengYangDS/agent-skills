@@ -1,0 +1,11 @@
+{
+ "skill": "frontend-ui-engineering",
+ "batch": "design-1",
+ "tag": "design",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Built a synthetic SearchResults.tsx component handling loading, empty, error and success states, then reviewed it against the skill's Verification checklist with verification.md.",
+ "evidence": "/tmp/functest-1221/work/frontend-ui-engineering/SearchResults.tsx (61 lines) and verification.md; checks found all four states, semantic color tokens only, no raw hex or inline styles, aria-busy, role=alert, native retry button, focus-visible, h2 hierarchy, under 200 lines.",
+ "reason": "Component satisfies the skill's architecture, accessibility and verification rules; unrun checks (no project toolchain/browser) are named in verification.md.",
+ "duration_s": 45
+}

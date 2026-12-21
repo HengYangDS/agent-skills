@@ -1,0 +1,11 @@
+{
+  "skill": "theme-factory",
+  "batch": "design-2",
+  "tag": "design",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Read themes/ocean-depths.md and applied its four hex colors and DejaVu Sans font pairing to a synthetic one-slide HTML artifact; checked contrast against the skill's readability requirement.",
+  "evidence": "work/theme-factory/slide.html; verified all 4 theme hexes + fonts appear, body contrast 14.77:1 (cream/navy), kicker 10.32:1 (seafoam/navy), teal bar text raised to 20px bold at 3.80:1 >= 3:1 large-text after first check flagged 3.80 < 4.5.",
+  "reason": "Theme specs applied consistently and contrast issue detected and resolved.",
+  "duration_s": 25
+}

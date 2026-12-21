@@ -1,0 +1,11 @@
+{
+  "skill": "observability-and-instrumentation",
+  "batch": "development-2",
+  "tag": "development",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Instrumented a synthetic payment-retry service: wrote on-call questions first, added allowlisted structured JSON logs with stable event names, requestId and entryPoint (scheduler/replay_endpoint/cli), bounded-label histograms with p95, symptom-based alert rules and a runbook; ran an induced-failure scenario and checked telemetry from the outside.",
+  "evidence": "/tmp/functest-1221/work/observability-and-instrumentation/app/telemetry.py, payments.py, run_scenario.py, verify_telemetry.py, logs/telemetry.jsonl, alerts/payment-alerts.yaml, docs/runbooks/payment-failure.md, /tmp/functest-1221/work/observability-and-instrumentation/scenario_output.json, VERIFICATION.md; check output: 'ok: 6 JSON lines, required fields on all, 3 entry points attributed, events=[payment_attempt_failed, payment_failed, payment_succeeded], no secret-like fields, unbounded label rejected'; p95_duration_2xx=0.05s; failure located via event errorCode provider_timeout.",
+  "reason": "Every applicable verification item holds with observed output; tracing UI and alert test-fire/staging are inapplicable or unrun and recorded as such in VERIFICATION.md.",
+  "duration_s": 85
+}

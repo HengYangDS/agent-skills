@@ -1,0 +1,11 @@
+{
+  "skill": "blogwatcher",
+  "batch": "research-1",
+  "tag": "research",
+  "verdict": "pass",
+  "method": "cli",
+  "what_tested": "In sandbox HOME: blogwatcher --help, add 'xkcd' with --feed-url https://xkcd.com/atom.xml, blogs, scan, articles.",
+  "evidence": "/tmp/functest-1221/work/blogwatcher/add.out ('Added blog xkcd'), blogs.out lists xkcd with URL and Feed, scan.out ('Source: RSS | Found: 4 | New: 4', 'Found 4 new article(s) total!'), articles lists [1] Monthly https://xkcd.com/3339/ 2026-12-18 etc. State written under /private/tmp/functest-1221/work/blogwatcher/.blogwatcher.",
+  "reason": "Added a feed, scanned it, and listed new articles with titles, URLs and dates; commands match the documented usage.",
+  "duration_s": 25
+}

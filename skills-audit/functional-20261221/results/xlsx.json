@@ -1,0 +1,11 @@
+{
+ "skill": "xlsx",
+ "batch": "office-1",
+ "tag": "office",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Built a small budget workbook with openpyxl (Arial fonts, currency/percent number formats, SUM and ratio formulas), ran scripts/recalc.py, and checked cached values plus the markitdown preview path.",
+ "evidence": "/tmp/functest-1221/work/xlsx/budget.xlsx; recalc.py returned status success, total_formulas 5, total_errors 0; load_workbook(data_only=True) gives B5=2000, C2=0.6, C5=1 while default load keeps =SUM(B2:B4) and =B2/$B$5; markitdown renders the table. recalc.py needed PYTHONPATH for defusedxml from the work dir.",
+ "reason": "Workbook creation, LibreOffice recalculation with zero errors and cached-value verification match the skill's required checks.",
+ "duration_s": 35
+}

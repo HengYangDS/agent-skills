@@ -1,0 +1,11 @@
+{
+ "skill": "sdlc-review",
+ "batch": "review-3",
+ "tag": "review",
+ "verdict": "blocked",
+ "method": "read-only",
+ "what_tested": "Checked for the required Kanban review-lane worker context and native kanban_* tools.",
+ "evidence": "hermes tools list shows kanban toolset enabled in Hermes, but no kanban CLI or kanban_show/kanban_comment/kanban_complete/kanban_request_changes/kanban_block tools exist in this session; skill deployed_to is [].",
+ "reason": "Blocked: needs a Hermes Kanban review-lane task context and the native kanban_* tools to record the verdict.",
+ "duration_s": 20
+}

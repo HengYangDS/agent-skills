@@ -1,0 +1,11 @@
+{
+  "skill": "spec-driven-development",
+  "batch": "planning-2",
+  "tag": "planning",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Turned a one-line request ('email notifications when a task is assigned') into a V1 spec with surfaced assumptions, six core areas, testable success criteria, deferred V2 items, and open questions; stopped after the spec.",
+  "evidence": "work/spec-driven-development/request.md -> work/spec-driven-development/spec/SPEC-email-notifications.md; checker confirmed Assumptions, Objective, Commands, Project Structure, Code Style, Testing Strategy, Boundaries, Success Criteria, Out of Scope (Deferred), Open Questions; zero code files written.",
+  "reason": "Spec template and gated stop-after-spec workflow followed.",
+  "duration_s": 6
+}

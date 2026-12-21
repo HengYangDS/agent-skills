@@ -1,0 +1,11 @@
+{
+ "skill": "reverse-engineer-anything",
+ "batch": "development-3",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Built a synthetic Python wheel (demo-pkg 0.1.0, py3-none-any, entry point, RECORD digests) and inspected it with the installed rea CLI (v7.2.0) using `rea inspect-python-wheel --json` with HOME pointed at the work dir.",
+ "evidence": "/tmp/functest-1221/work/reverse-engineer-anything/demo_pkg-0.1.0-py3-none-any.whl -> out.json (exit 0); output evidence_id ev_cded...e44b8, operation inspect_python_wheel, metadata name demo-pkg version 0.1.0, tags [py3-none-any], entry_points console_scripts demo-cli=demo_pkg:add, record_states verified 4 / hash_mismatch 0 / no_hash 1.",
+ "reason": "REA CLI analysed a shipped artifact and returned parsed metadata, entry points and per-member RECORD verification.",
+ "duration_s": 15
+}

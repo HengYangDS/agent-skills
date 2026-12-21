@@ -1,0 +1,11 @@
+{
+ "skill": "hermes-agent",
+ "batch": "agent-ops-1",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "read-only",
+ "what_tested": "Verified the skill's hub routing: fetched https://hermesagent.com/docs/llms.txt, routed a synthetic 'webhooks' question through the table to references/webhooks.md, and syntax-checked templates/clock.mjs and templates/plugin.js; also tried `hermes --help` with isolated HOME/HERMES_HOME.",
+ "evidence": "/tmp/functest-1221/work/hermes-agent/{llms.txt (301 lines, includes Webhooks doc link),help3.txt}; node --check passed for clock.mjs and plugin.js; skin.yaml read (valid palette structure). Isolated-HOME `hermes --help` returned exit 1 'no dependency environment is committed for this install; run hermes pm repair' because the install state lives under the real HERMES_HOME; real-home invocation was not run per protocol.",
+ "reason": "Docs verification path, reference routing and templates work as documented; the CLI-launch leg is unproven under isolated home only.",
+ "duration_s": 180
+}

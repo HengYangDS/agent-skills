@@ -1,0 +1,11 @@
+{
+  "skill": "constraint-driven-development",
+  "batch": "development-2",
+  "tag": "development",
+  "verdict": "pass",
+  "method": "script",
+  "what_tested": "Ran bundled scripts/quality-gate.mjs on 10 synthetic semgrep/axe reports plus 3 invalid invocations; extracted the reference floor-guard.mjs from references/floor-guard.md and ran it on a synthetic git repo across clean, suppression, skipped-test, loosened-threshold, tightened-threshold, new-exception, no-merge-base and non-repo cases; wrote CONSTRAINTS.md and AGENTS.md/CLAUDE.md pointers (floor-only, interview deferred per the skill's non-interactive rule).",
+  "evidence": "/tmp/functest-1221/work/constraint-driven-development/fixtures/*.json, project/CONSTRAINTS.md, project/floor-guard.mjs; quality-gate exits: clean=0, ERROR/HIGH/serious=1, incomplete/unknown-severity/empty/bad-url/missing/usage=2; floor-guard exits: clean=0 (also from subfolder), silenced-checker=1, test-made-easier=1, threshold-loosened=1, tightened=0, new-exception=1, no base=2, not git=2; project tests 2 passed.",
+  "reason": "Both documented scripts produced exactly the exit codes and messages their contracts specify on every fixture.",
+  "duration_s": 110
+}

@@ -1,0 +1,11 @@
+{
+  "skill": "hermes-agent-skill-authoring",
+  "batch": "agent-ops-2",
+  "tag": "agent-ops",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied the authoring standard to a synthetic in-repo Hermes skill: created a sibling for related_skills, wrote skills/documentation/changelog-summarizer/SKILL.md with the repo-standard frontmatter and section order (When to Use, Prerequisites, Procedure, Pitfalls, Verification), then ran the skill's validation snippet (frontmatter byte-0 delimiter, name/description, description <=60 chars ending with a period, platforms/version/author/license, <=100,000 chars, related_skills resolving in-repo) plus no machine-local paths and line-count target.",
+  "evidence": "/tmp/functest-1221/work/hermes-agent-skill-authoring/repo/skills/documentation/changelog-summarizer/SKILL.md (38 lines, 1138 chars; description 53 chars ending '.') and sibling requesting-code-review/SKILL.md. Validation script output: PASS: description len 53 | chars 1138 | lines 38. Note: ruamel.yaml and PyYAML are not installed on the host, so the snippet's YAML load was replaced by a minimal flat-mapping parser of the same fields.",
+  "reason": "The deliverable matches every hardline frontmatter rule and body section the skill requires, and the skill's own checklist validation passed.",
+  "duration_s": 35
+}

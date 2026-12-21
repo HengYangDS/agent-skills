@@ -1,0 +1,11 @@
+{
+ "skill": "pptx",
+ "batch": "office-1",
+ "tag": "office",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Built a 2-slide structured deck with pptxgenjs (theme, two layouts, sections, notes, placeholder-filled text) and scripts/apply_theme.js, then ran scripts/slide_text.py and scripts/office/validate.py on it.",
+ "evidence": "/tmp/functest-1221/work/pptx/deck.pptx (OOXML, 16981 B); slide_text.py printed both slides under '<!-- Slide number: N -->' with titles, body text and notes; validate.py: 'All validations PASSED!'. Needed NODE_PATH to work-dir node_modules because pptxgenjs was not preinstalled despite the SKILL.md claim, and defusedxml was supplied from the work dir.",
+ "reason": "Generation with theme/layouts plus text extraction and schema validation work; pptxgenjs and defusedxml are absent from the deployed environment.",
+ "duration_s": 120
+}

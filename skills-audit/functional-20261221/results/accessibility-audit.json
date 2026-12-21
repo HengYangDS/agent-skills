@@ -1,0 +1,11 @@
+{
+ "skill": "accessibility-audit",
+ "batch": "review-1",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Audited a synthetic login.html fixture (contrast #777777/#9a9a9a on white, 18px clickable div, missing alt, placeholder-only label) against WCAG 2.2 AA using the skill's output structure; contrasts computed with the skill's sRGB formula.",
+ "evidence": "/tmp/functest-1221/work/accessibility-audit/login.html -> /tmp/functest-1221/work/accessibility-audit/audit.md (136 lines); all required sections present (Audit Summary, Perceivable, Operable, Understandable, Robust, Prioritised Remediation, Quick Wins, Testing Recommendations, Quality Checks); computed 4.478:1 and 2.814:1 ratios matched findings.",
+ "reason": "Structured WCAG audit produced with measured contrast values, criteria mapping and untested items named.",
+ "duration_s": 95
+}

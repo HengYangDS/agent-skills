@@ -1,0 +1,11 @@
+{
+  "skill": "ui-ux-pro-max",
+  "batch": "design-2",
+  "tag": "design",
+  "verdict": "pass",
+  "method": "script",
+  "what_tested": "Ran scripts/search.py for a synthetic coffee-subscription product with --design-system --persist --output-dir in a temp project, retried with a narrower query per the skill's fit rule, ran a --domain ux query, and printed --tokens css.",
+  "evidence": "work/ui-ux-pro-max/project/design-system/vellum-coffee/MASTER.md (5.8K, sections Global Rules/Color Palette/Typography/Components/Pre-Delivery Checklist) and pages/ dir created; second run correctly skipped existing MASTER.md; --domain ux returned 3 relevant keyboard-focus/modal guidelines; --tokens css contained --color-primary and --font-heading.",
+  "reason": "Search tool, persistence/skip-if-exists, domain search and token export all behaved as documented.",
+  "duration_s": 25
+}

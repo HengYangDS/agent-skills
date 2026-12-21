@@ -1,0 +1,11 @@
+{
+ "skill": "differential-review",
+ "batch": "review-1",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Ran the review on a synthetic git repo where a second commit turned 'if not is_admin(user)' into 'if False' in delete_account; computed diff, blame, callers and test coverage.",
+ "evidence": "/tmp/functest-1221/work/differential-review/AUTH_DIFFERENTIAL_REVIEW_2026-12-21.md (74 lines); all 9 mandatory report sections present; CRITICAL finding with commit 6616810 and line refs; test gap named. Note: referenced subagent differential-review:adversarial-modeler is not registered (agents/ has only openai.yaml); audit-context-building skill not installed; skill is not deployed to any harness.",
+ "reason": "Workflow ran end-to-end and produced the complete report; the optional adversarial-modeler agent is unavailable locally.",
+ "duration_s": 85
+}

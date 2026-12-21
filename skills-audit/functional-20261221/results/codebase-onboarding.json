@@ -1,0 +1,11 @@
+{
+  "skill": "codebase-onboarding",
+  "batch": "writing-1",
+  "tag": "writing",
+  "verdict": "pass",
+  "method": "cli",
+  "what_tested": "Ran scripts/codebase_analyzer.py on a synthetic 5-file repo (Python+TypeScript, pyproject.toml) in text and --json modes; filled references/onboarding-template.md into onboarding.md.",
+  "evidence": "/tmp/functest-1221/work/codebase-onboarding/{out.json,onboarding.md}: analyzer exited 0, reported Total files: 5, Python: 2, TypeScript: 1, pyproject.toml, and valid JSON keys (root, file_count, languages, key_config_files, largest_files, directory_structure, top_extensions); onboarding.md has What is this, Quick Start, Architecture/Tech Stack, Key Files, Common Developer Tasks, Debugging Guide sections.",
+  "reason": "Analyzer script runs and produces correct facts; onboarding doc follows the template.",
+  "duration_s": 35
+}

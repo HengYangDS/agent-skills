@@ -1,0 +1,11 @@
+{
+  "skill": "analysis-memo-writer",
+  "batch": "writing-1",
+  "tag": "writing",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied the 7-section memo procedure to a synthetic before-and-after export metric with supplied figures, n's, and caveats.",
+  "evidence": "/tmp/functest-1221/work/analysis-memo-writer/memo.md: all 7 required sections present in order (Headline, What this number is, What this number is not, Method, Caveats and limitations (5 items), What would change this conclusion, Recommended next step) plus Figures used list; prose uses 'associated with' and never claims causation; all figures trace to input_findings.md (2026-07-02 query id and dates included).",
+  "reason": "Fixed-spine memo produced; required sections mandatory and causal language refused.",
+  "duration_s": 45
+}

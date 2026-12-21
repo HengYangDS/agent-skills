@@ -1,0 +1,11 @@
+{
+ "skill": "public-market-data-ingestion",
+ "batch": "data-1",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Fetch public no-login market data with documented curl shape, reject non-data responses, validate, write manifest",
+ "evidence": "work/public-market-data-ingestion: primary stooq.com returned HTTP 200 HTML JS page -> kept as failed evidence; fallback api.frankfurter.dev USD/EUR 2026-12-01..18 fetched (HTTP 200), validate.py checked coverage/dupes/finite/weekends ok, produced usd_eur_daily.csv (14 rows) and manifest.json with all required fields (fallback=true, errors, sha256s). Note: akshare not installed",
+ "reason": "Fetch-fail-fallback-validate-manifest procedure demonstrated end to end; AkShare path untested (runtime absent, skill says not to auto-install)",
+ "duration_s": 40
+}

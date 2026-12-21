@@ -1,0 +1,11 @@
+{
+  "skill": "hindsight-coding-agent",
+  "batch": "agent-ops-2",
+  "tag": "agent-ops",
+  "verdict": "pass",
+  "method": "read-only",
+  "what_tested": "Exercised the skill's everyday retrieval functions read-only through the hindsight MCP tools: hindsight_sync_status, hindsight_list_pages (returned 49 pages with id/name/description), and hindsight_read_page on page kp-afeccb3f00324b868459a81c8541c45d (returned id, name, description, tags, last_updated_at, body).",
+  "evidence": "Tool results: sync_status -> {bank: coding-agent::yheng, pagesCount: 49, chatDocs: 308, activeOps: 0, synced: false}; list_pages -> 49 items (e.g. kp-3f92125d851a480097e3e776ddc71823 'Component map'); read_page -> page with tags ['knowledge:convention'] and non-empty body. Write-side tools (ingest_document, capture_initiative, reflect) were not called because the protocol forbids acting on real Hindsight memory.",
+  "reason": "All read-only retrieval calls described by the skill returned the expected structured page data; write functions were out of scope for this protocol.",
+  "duration_s": 30
+}

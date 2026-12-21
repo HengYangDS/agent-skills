@@ -1,0 +1,11 @@
+{
+ "skill": "duckdb-docs",
+ "batch": "data-1",
+ "tag": "data",
+ "verdict": "fail",
+ "method": "cli",
+ "what_tested": "Search cached docs index (copied to work HOME) for 'arg_max' using the documented Step 5 query",
+ "evidence": "work/duckdb-docs/search.json: documented SQL fails on DuckDB v2.0.1 with Binder Error: Alias \"score\" referenced - but the expression has side effects. This is not yet supported. The documented default filter version='lts' matches 0 rows (docs_chunks versions are '2.0' and 'blog'). With a CTE and no version filter, 3 relevant chunks returned (top: .../sql/functions/aggregates#arg_maxarg-val-n score 4.52)",
+ "reason": "Documented search query errors on installed DuckDB 2.0.1 and its default lts filter returns nothing against the current index; search itself works after rewriting the query",
+ "duration_s": 50
+}

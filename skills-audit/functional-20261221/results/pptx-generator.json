@@ -1,0 +1,11 @@
+{
+ "skill": "pptx-generator",
+ "batch": "office-1",
+ "tag": "office",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Followed the from-scratch workflow: wrote slides/slide-01.js (cover) and slide-02.js (content with pill/oval page badge) exporting synchronous createSlide(pres, theme) with the mandated theme keys, wrote slides/compile.js, compiled with pptxgenjs, and verified the output and the markitdown read path.",
+ "evidence": "/tmp/functest-1221/work/pptx-generator/slides/output/presentation.pptx (54 KB, 2 slides, 10 x 5.625 in via python-pptx inspection; slide 2 has the oval badge and '2' text); markitdown CLI output lists both slides with their text. Compile needed NODE_PATH to work-dir node_modules (pptxgenjs not global).",
+ "reason": "Slide module contract, compile step, badge placement and reading extraction all verified as the skill prescribes.",
+ "duration_s": 75
+}

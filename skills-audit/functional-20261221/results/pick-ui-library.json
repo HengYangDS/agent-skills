@@ -1,0 +1,11 @@
+{
+ "skill": "pick-ui-library",
+ "batch": "development-3",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the lookup procedure to a synthetic package.json (React 19.1.0, react-window 2.0.0 installed) with three requests: drag and drop, a 5,000-row table, and a date picker not in the curated list.",
+ "evidence": "/tmp/functest-1221/work/pick-ui-library/request.md + package.json -> recommendation.md; checked: named dnd kit from the curated list for drag and drop, flagged installed competitor react-window instead of churning to Virtuoso, and stated the date picker is outside the curated list.",
+ "reason": "Curated-list picks applied, installed competitor detected from package.json, uncovered task flagged as outside the list.",
+ "duration_s": 10
+}

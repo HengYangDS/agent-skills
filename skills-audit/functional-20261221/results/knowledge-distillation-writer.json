@@ -1,0 +1,11 @@
+{
+ "skill": "knowledge-distillation-writer",
+ "batch": "knowledge-1",
+ "tag": "knowledge",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "4-stage distillation with the 'Outcomes & Decisions' lens on a synthetic 20-line discussion note, producing one evergreen note per the skill's template.",
+ "evidence": "/tmp/functest-1221/work/knowledge-distillation-writer/{source-discussion.md,note.md}; script check passed: frontmatter (tags/date/type: evergreen), declarative # title, **TL;DR:**, ### Context / Problem, ### Core Insight / Decision, ### Supporting Arguments / Caveats, Source: line; proposals and disagreements kept distinct from the confirmed decision.",
+ "reason": "Complete note produced in template form with decision/proposal/disagreement separation.",
+ "duration_s": 30
+}

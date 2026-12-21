@@ -1,0 +1,11 @@
+{
+ "skill": "ai-sdk",
+ "batch": "development-1",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Installed the ai package into a fresh work dir, read bundled docs (node_modules/ai/docs/03-ai-sdk-core/55-testing.mdx), ran a generateText call with MockLanguageModelV4, and fetched the current AI Gateway model list as the skill documents.",
+ "evidence": "/tmp/functest-1221/work/ai-sdk/main.mjs -> out.json: text 'Hello, world!', finishReason 'stop', totalTokens 30; ai version 7.1.16 equals npm latest 7.1.16; node_modules/ai/docs present (8 topic dirs); models.json HTTP 200 with 549 models.",
+ "reason": "Bundled version-matched docs path works and the documented generateText/mock usage ran cleanly on the installed version.",
+ "duration_s": 35
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "rust-anything",
+ "batch": "development-3",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Ran the documented port loop on a synthetic 10-line Python module (calc.py clamp with ValueError on lo>hi): analyze, bridge (PyO3, end-state replace), record, wrote src/port.rs, build, diff, gate (after cargo fmt), with HOME and CARGO_TARGET_DIR inside the work dir.",
+ "evidence": "/tmp/functest-1221/work/rust-anything/repo/rust/calc-rs: analyze.json schema rust-anything/analyze@1; 224 recorded cases; diff 224/224 cases match; gate.txt 'Gate passed' (exit 0) with clippy, cargo test 2 tests/4 assertions, behavior and held-out 45+50 inputs matching.",
+ "reason": "Full bridge-record-build-diff-gate loop passed on a real synthetic port; only formatting was needed before gate.",
+ "duration_s": 100
+}

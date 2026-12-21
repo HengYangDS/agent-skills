@@ -1,0 +1,11 @@
+{
+  "skill": "popular-web-designs",
+  "batch": "design-2",
+  "tag": "design",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Selected the Vercel template from the catalog, read templates/vercel.md, and generated a synthetic landing page using its palette, Geist/Geist Mono fonts, -2.4px display tracking, shadow-as-border and pill badge.",
+  "evidence": "work/popular-web-designs/index.html; checks for #171717, #0a72ef, Geist/Geist Mono, -2.4px tracking, 9999px pill, and shadow-border token all PASS (template file 323 lines with palette/typography/shadows sections).",
+  "reason": "Template contains complete actionable values and the produced HTML faithfully applies them.",
+  "duration_s": 15
+}

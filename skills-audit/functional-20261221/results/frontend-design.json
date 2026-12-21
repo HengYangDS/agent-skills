@@ -1,0 +1,11 @@
+{
+ "skill": "frontend-design",
+ "batch": "design-1",
+ "tag": "design",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Produced the skill's two-pass deliverable for a synthetic Repair Café booking page brief: design plan, review against brief, and a small HTML page.",
+ "evidence": "/tmp/functest-1221/work/frontend-design/plan.md (5 named hex colors, 2 typefaces, ASCII wireframe, Principles), review.md (4 revisions listed against the default-tell checklist), index.html (47 lines; viewport meta, :focus-visible, prefers-reduced-motion, 68ch line length, negative heading tracking, no all-caps transform, no arrow in copy).",
+ "reason": "Plan, self-review and page follow the skill's prescribed process and avoid its listed default tells.",
+ "duration_s": 60
+}

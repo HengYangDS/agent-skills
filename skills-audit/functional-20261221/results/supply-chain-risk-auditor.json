@@ -1,0 +1,11 @@
+{
+ "skill": "supply-chain-risk-auditor",
+ "batch": "review-3",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Ran collect.py and render.py on a synthetic npm project with lodash 4.17.15 pinned in package-lock.json.",
+ "evidence": "/tmp/functest-1221/work/supply-chain-risk-auditor/out/findings.json (keys coverage, dependencies, ecosystems, notes, scan, target, transitive) and report.md (106 lines: summary, findings, transitive advisories, coverage table) reporting 5 advisories for lodash 4.17.15.",
+ "reason": "Collector and renderer both exited 0 and produced a coverage-bounded report with the expected findings.",
+ "duration_s": 70
+}

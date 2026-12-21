@@ -1,0 +1,11 @@
+{
+ "skill": "ship-checklist",
+ "batch": "review-3",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Ran the checklist against a tiny synthetic Flask repo (debug on all interfaces, no authz, no tests, hardcoded DB URL, no rollback plan).",
+ "evidence": "/tmp/functest-1221/work/ship-checklist/ship-review.md; checked all required headings (Ship verdict, Blocking, Conditions to ship, Nice to have, Suggested next commands) and repo-evidenced blockers with file:line.",
+ "reason": "Deliverable followed the skill's output format and cited concrete repo evidence for each blocker.",
+ "duration_s": 30
+}

@@ -1,0 +1,11 @@
+{
+  "skill": "domain-modeling",
+  "batch": "development-2",
+  "tag": "development",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Resolved ambiguous synthetic terms (account -> Member/Guest, delete -> Archive/Purge) into a root GLOSSARY.md and one ADR for a hard-to-reverse decision, following GLOSSARY-FORMAT.md and ADR-FORMAT.md.",
+  "evidence": "/tmp/functest-1221/work/domain-modeling/notebook-app/GLOSSARY.md, docs/adr/0001-archive-before-purge.md; format check passed: 6 terms, every definition <=2 sentences, every term has _Avoid_, every bold cross-reference is a defined term, no implementation detail; ADR is sequentially numbered 0001 with title + one paragraph.",
+  "reason": "Deliverables match the skill's own format rules; initial bold-plural cross-reference errors were found and fixed by the check.",
+  "duration_s": 65
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "attach-db",
+ "batch": "data-1",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Attach a synthetic DuckDB db (sales.duckdb with orders/customers) following Steps 1-7",
+ "evidence": "work/attach-db/.duckdb-skills/state.sql written; `duckdb -init .duckdb-skills/state.sql -c 'SHOW TABLES;'` exit 0 listing customers, orders; schema/row counts read (orders 3 rows, customers 1)",
+ "reason": "All steps ran: PRAGMA version, table list, DESCRIBE/count, state.sql append, init verification",
+ "duration_s": 25
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "web-design-reviewer",
+ "batch": "review-4",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Synthetic static page (index.html + styles/site.css + logo.svg) with 5 seeded defects, served on 127.0.0.1:8765 and reviewed with Playwright browser automation per the skill's workflow: detect at 375px and 1280px via DOM measurements plus screenshots, write the prescribed 'Web Design Review Results' report, fix the source, re-verify.",
+ "evidence": "/tmp/functest-1221/work/web-design-reviewer/review-report.md (Summary table + 5 P1/P2 issues + Unfixed + Recommendations). Measured before -> after: scrollWidth 1464 vs 375 -> 375=375; tagline contrast 1.79:1 -> 6.77:1; cta outline 'none' -> 'solid 3px rgb(26,26,26)'; img alt null -> 'Acme Widgets logo'; cta 71x24 -> 111x44px. Desktop 1280: scrollWidth 1280, 3 grid cols. Screenshots before-mobile.png / after-mobile.png (375x812 PNG, verified with `file`). Source diff in site-before/ vs site/.",
+ "reason": "Full detect -> report -> fix -> re-verify loop ran and every measured defect changed to the expected value. Sidestep: file:// was blocked by Playwright, so a transient local http.server was used; Playwright MCP wrote its own snapshot files to ~/.playwright-mcp, which were deleted after the run.",
+ "duration_s": 210
+}

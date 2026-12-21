@@ -1,0 +1,11 @@
+{
+  "skill": "notion-research-documentation",
+  "batch": "research-1",
+  "tag": "research",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied the workflow to two supplied synthetic Notion page excerpts (conflicting Q4 GA dates) and wrote a quick brief per reference/quick-brief-template.md, since no Notion tool/workspace access exists in this session.",
+  "evidence": "/tmp/functest-1221/work/notion-research-documentation/{supplied-pages.md,brief.md}; check output: Date/Summary/Key Points/Action Items/Sources all present, 8 <mention-page url=...> citations using supplied page URLs, date conflict reported rather than resolved, and the coverage limit (no Notion access, supplied excerpts only) stated in Summary per skill's 'if access is missing, work from supplied content and state coverage limits'.",
+  "reason": "Deliverable matched the format template and the skill's citation and conflict-reporting rules; live Notion retrieval was not available so the skill's documented fallback was exercised.",
+  "duration_s": 80
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "skill-stack-doctor",
+ "batch": "agent-ops-3",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "read-only",
+ "what_tested": "Ran the skill's prescribed resolver read-only: skills-manager-cli --json repo status / agents list / skills list, then compared each of this batch's 6 skills' deployed_to with the actual symlink in each enabled agent root and its resolution into the library package.",
+ "evidence": "/tmp/functest-1221/work/skill-stack-doctor/{repo.json,skills.json,agents.json,check.txt}: repo status verified skills_dir and db_path under the app library; for all 6 skills every declared deployment (e.g. owner-intent claude_code/codex/hermes, read-memories claude_code, opencode none) matched an existing directory symlink resolving to library/skills/<name> with SKILL.md readable, and no undeclared links exist.",
+ "reason": "Native resolver invoked and consumer visibility verified per deployed target exactly as the workflow prescribes; no drift between declared and actual links.",
+ "duration_s": 55
+}

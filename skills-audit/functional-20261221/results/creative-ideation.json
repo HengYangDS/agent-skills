@@ -1,0 +1,11 @@
+{
+ "skill": "creative-ideation",
+ "batch": "planning-1",
+ "tag": "planning",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Routed a synthetic PRODUCT/GENERATING prompt to jobs-to-be-done, refused 3 baseline ideas, wrote 4 ideas with mechanism, failure mode, grounded mark; checked against SKILL.md output rules and anti-slop list",
+ "evidence": "/tmp/functest-1221/work/creative-ideation/ideas.md (method+inventor named, 3 refused ideas, grounded idea marked: OK)",
+ "reason": "method routing + output format demonstrated",
+ "duration_s": 110
+}

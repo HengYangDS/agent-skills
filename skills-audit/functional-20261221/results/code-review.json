@@ -1,0 +1,11 @@
+{
+ "skill": "code-review",
+ "batch": "review-1",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Reviewed a synthetic change.py with an f-string SQL query and an N+1 loop against the Sentry checklist, tone and approval rules.",
+ "evidence": "/tmp/functest-1221/work/code-review/change.py -> review.md; injection flagged Critical with parameterized fix, N+1 as Required, missing tests and senior-review flag reported, verdict Request changes.",
+ "reason": "Followed the checklist and feedback rules and produced the expected findings.",
+ "duration_s": 40
+}

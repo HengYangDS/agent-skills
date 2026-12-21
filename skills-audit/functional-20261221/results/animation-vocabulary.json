@@ -1,0 +1,11 @@
+{
+ "skill": "animation-vocabulary",
+ "batch": "knowledge-1",
+ "tag": "knowledge",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Reverse-lookup of a vague motion description ('cards appear one after another with a small delay') using the skill's glossary and output format.",
+ "evidence": "/tmp/functest-1221/work/animation-vocabulary/request.txt -> reply.md; exact line matches glossary (SKILL.md:77) verbatim: '**Stagger** — Animate several items one after another with a small delay between each, creating a cascade.'",
+ "reason": "Returned the exact glossary term verbatim in the prescribed format.",
+ "duration_s": 15
+}

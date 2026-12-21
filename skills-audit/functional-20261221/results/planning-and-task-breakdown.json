@@ -1,0 +1,11 @@
+{
+  "skill": "planning-and-task-breakdown",
+  "batch": "planning-2",
+  "tag": "planning",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Broke a synthetic SPEC.md into tasks/plan.md (phases, checkpoints, risks, open questions) and tasks/todo.md with 5 tasks in the Step 4 structure plus 3 checkpoints.",
+  "evidence": "work/planning-and-task-breakdown/tasks/plan.md and tasks/todo.md; checker found 5 task blocks, all 5 carrying Acceptance criteria/Verification/Dependencies/Files likely touched/Estimated scope; 3 checkpoints; all scope <= 5 files.",
+  "reason": "Plan and checklist generated per template and passed the skill's Verification checklist.",
+  "duration_s": 6
+}

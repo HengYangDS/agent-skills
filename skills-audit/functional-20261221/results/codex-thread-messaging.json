@@ -1,0 +1,11 @@
+{
+ "skill": "codex-thread-messaging",
+ "batch": "agent-ops-1",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Exercised read_codex_thread.py (invalid UUID, missing arg, fake UUID --meta against a temp CODEX_HOME/HOME) and claude-outbox.py (valid message, empty message) with AGENT_CHANNEL_STATE in the work dir.",
+ "evidence": "/tmp/functest-1221/work/codex-thread-messaging/state/codex-replies/demo-tag-from-codex-test-20261221T103902Z.md (mode 0600, header + body); reader exits: invalid id→4, missing arg→2, fake uuid→4 with app-server reply 'thread not loaded'; outbox valid→0, empty→2.",
+ "reason": "Reader exit-code contract and correlated-reply plumbing work; outbox publishes a private no-clobber message.",
+ "duration_s": 30
+}

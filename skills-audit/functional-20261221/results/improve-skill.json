@@ -1,0 +1,11 @@
+{
+  "skill": "improve-skill",
+  "batch": "agent-ops-2",
+  "tag": "agent-ops",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied the improve-skill procedure to a synthetic 2-file skill package with two defects (description 115 chars; link references/note.md missing while references/notes.md exists): hashed baseline + rollback copy, checked for plugin-eval (absent), made the smallest source-mapped edit in an isolated after/ candidate, verified frontmatter/links that no procedure step was dropped, and wrote the prescribed report (source identity, adaptation map, evidence, remaining risk, precise claim).",
+  "evidence": "/tmp/functest-1221/work/improve-skill/report.md, before-hashes.txt, after-hashes.txt: only SKILL.md hash changed (4a040076… -> 9e48ab9a…), references/notes.md retained byte-identical (dd9e77c9…), after checks output: description len 54, link resolves, procedure steps intact.",
+  "reason": "Demonstrated the full baseline/revise/admit sequence with hash, rollback and validation evidence and the deliverable contains every reporting element the skill requires.",
+  "duration_s": 40
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "writing-postmortems",
+ "batch": "writing-2",
+ "tag": "writing",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Wrote a postmortem from synthetic incident facts (checkout-api 500s, 33 min, 6,120 failed requests, retry connection leak, wrong fixes, unfiled action items).",
+ "evidence": "/tmp/functest-1221/work/writing-postmortems/postmortem.md; check passed: title 'system: symptom', metadata table with severity explicitly unassigned and Status Draft, 8 skeleton headings in order, quantified impact with estimate label and checked data-loss statement, 3 action items each with role owner + acceptance + [to file:], no personal names, wrong turns recorded.",
+ "reason": "Postmortem follows the skeleton, is structural/blameless, and marks unfiled action items.",
+ "duration_s": 55
+}

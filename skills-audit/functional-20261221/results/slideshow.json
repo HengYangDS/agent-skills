@@ -1,0 +1,11 @@
+{
+ "skill": "slideshow",
+ "batch": "media-2",
+ "tag": "media",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Scaffolded a deck with `hyperframes init`, wrote a 2-slide + 1 branch-slide composition with the hyperframes-slideshow+json island (notes, fragments, hotspot, slideSequences), ran lint and check --json; then broke a fragment in a copy to confirm the slideshow rule fires.",
+ "evidence": "/tmp/functest-1221/work/slideshow/deck/index.html; /tmp/functest-1221/work/slideshow/check.json: lint ok errorCount 0, runtime ok, layout ok, contrast 5/5; negative copy /tmp/functest-1221/work/slideshow/neg/deck: error slideshow_unresolved_ref 'fragment 25 is outside range [10, 20]'; `hyperframes present --help` shows the present command.",
+ "reason": "Slideshow island parsed, sceneId/hotspot/fragment/slide-sequence checks passed (0 errors) and rejected an invalid fragment as documented; note HyperFrames 0.10.49 warns that top-level scene tweens exceed the first slide's 10s duration (linter assumes a single root).",
+ "duration_s": 75
+}

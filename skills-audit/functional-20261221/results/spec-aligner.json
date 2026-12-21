@@ -1,0 +1,11 @@
+{
+ "skill": "spec-aligner",
+ "batch": "review-3",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Compared a synthetic approved spec (401, UUID id, audit log, 401+201 tests) against a synthetic diff (403, integer id, no audit log, 201-only test).",
+ "evidence": "/tmp/functest-1221/work/spec-aligner/alignment-report.md; checked 7-column drift matrix, all 4 material mismatches flagged, non-material naming differences not flagged, boundary states execution unverified.",
+ "reason": "Output matched the operating contract's drift-matrix format and materiality rules without inventing requirements.",
+ "duration_s": 35
+}

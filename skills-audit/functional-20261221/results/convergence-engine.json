@@ -1,0 +1,11 @@
+{
+  "skill": "convergence-engine",
+  "batch": "development-2",
+  "tag": "development",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied the reproduce -> falsifiable cause -> RED -> minimal repair -> focused GREEN loop to a synthetic git repo with a failing coupon calculation; recorded admitted-operation and failure records in CLOSURE.md.",
+  "evidence": "/tmp/functest-1221/work/convergence-engine/repo/pricing.py, repo/test_pricing.py, CLOSURE.md; RED: `FAILED (failures=2)` with -9000 != 900; repair one expression; GREEN: `Ran 3 tests ... OK`; commit 627cc93 on top of ddb9ec3; sibling grep found only test_pricing.py as caller.",
+  "reason": "The skill's closure sequence was followed end-to-end with observed RED-to-GREEN evidence, sibling-reference audit and a written operation/failure record.",
+  "duration_s": 40
+}

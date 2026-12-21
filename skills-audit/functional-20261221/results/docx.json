@@ -1,0 +1,11 @@
+{
+ "skill": "docx",
+ "batch": "office-1",
+ "tag": "office",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Created a US-Letter docx with docx-js (heading, mixed runs, dual-width shaded table), validated it, rendered it to PDF/JPEG via scripts/office/soffice.py, read it with pandoc, and ran scripts/comment.py and scripts/merge_runs.py on it.",
+ "evidence": "/tmp/functest-1221/work/docx/output.docx (9769 B, 'Microsoft Word 2007+'); validate.py: 'All validations PASSED!'; output.pdf + page-1.jpg rendered; pandoc text shows heading, runs, table; annotated.docx contains 4 comment parts; merged.docx written. Note: neither the document's preinstalled claim for npm docx nor defusedxml (for validate/comment/soffice) was present in the Hermes documents env; both were installed into the work dir only (node_modules, pylib).",
+ "reason": "Documented create, validate, render, comment and merge flow works; docx npm package and undeclared Python dependency defusedxml are missing from the deployed environment.",
+ "duration_s": 240
+}

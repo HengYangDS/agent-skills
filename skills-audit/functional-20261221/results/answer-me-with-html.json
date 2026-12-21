@@ -1,0 +1,11 @@
+{
+ "skill": "answer-me-with-html",
+ "batch": "visualization-1",
+ "tag": "visualization",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Rendered a 2-panel English draft (flow + comparison table) with the bundled am.mjs render - --no-open -o into work dir under a synthetic HOME/AM_HOME.",
+ "evidence": "/tmp/functest-1221/work/answer-me-with-html/out/page.html produced (181 KB), exit 0, CLI printed 'sheet · paper · 2 panels · flow×1' and 'STE ✓ 0 warnings'; file starts with '<!doctype html>' and contains the panel text.",
+ "reason": "Documented render path wrote a valid single-page HTML with no warnings.",
+ "duration_s": 15
+}

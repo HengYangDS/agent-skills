@@ -1,0 +1,11 @@
+{
+ "skill": "read-file",
+ "batch": "data-2",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Ran the documented read_any macro verbatim on synthetic sample.csv (3 rows) and sample.json (2 rows) with duckdb 2.0.1",
+ "evidence": "/tmp/functest-1221/work/read-file/csv.out: schema id BIGINT,name VARCHAR,score BIGINT; row_count 3; rows returned. json.out: id BIGINT,city VARCHAR; row_count 2; rows returned",
+ "reason": "Both local CSV and JSON dispatched to the right reader, DESCRIBE/count/LIMIT 20 all returned expected output (exit 0)",
+ "duration_s": 4
+}

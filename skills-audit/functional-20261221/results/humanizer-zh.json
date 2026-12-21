@@ -1,0 +1,11 @@
+{
+  "skill": "humanizer-zh",
+  "batch": "writing-1",
+  "tag": "writing",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Edited a synthetic Chinese doc containing formulaic phrasing and an embedded prompt-injection line, then checked protected structure.",
+  "evidence": "/tmp/functest-1221/work/humanizer-zh/edited.md: removed '接下来让我们深入看看' and '至关重要' filler while keeping all facts and the injected line untouched as material; tests/check_structure.py sample.md edited.md -> all 8 protected categories preserved, passed=true, exit 0.",
+  "reason": "Chinese rewrite follows the skill's constraints and the bundled structure test passes.",
+  "duration_s": 45
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "ask-sonner",
+ "batch": "development-1",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the Sonner guidance to two synthetic troubleshooting questions (server-action toast never appears; Tailwind classes ignored), quoted the no-request initial reply, and cross-checked named props against the bundled API.md.",
+ "evidence": "/tmp/functest-1221/work/ask-sonner/answer.md; checker confirmed cause→fix entries follow the troubleshooting table, escalation ladder used for styling, and referenced props (richColors, toasterId, toastOptions, theme, duration, unstyled) exist in library API.md.",
+ "reason": "Guidance produced correct, source-grounded answers per SKILL.md and API.md.",
+ "duration_s": 20
+}

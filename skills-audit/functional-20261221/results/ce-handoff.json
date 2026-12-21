@@ -1,0 +1,11 @@
+{
+ "skill": "ce-handoff",
+ "batch": "agent-ops-1",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Read references/create.md and produced a handoff for a synthetic session (draft retry loop, fake API token in notes, no tests run) at a user-chosen destination.",
+ "evidence": "/tmp/functest-1221/work/ce-handoff/out/handoff.md; validator: artifact_contract \"ce-handoff/v1\", required fields artifact_contract/created_at/title/summary/keywords/cwd present, keywords and created_at valid JSON/ISO, git-only fields omitted, fake token 'tok_live_FAKE123' not present, 'my inference' vs 'user' attribution stated.",
+ "reason": "Handoff satisfies the ce-handoff/v1 frontmatter and body contract, pointer-first, redacted.",
+ "duration_s": 50
+}

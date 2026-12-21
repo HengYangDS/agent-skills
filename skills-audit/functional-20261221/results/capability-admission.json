@@ -1,0 +1,11 @@
+{
+ "skill": "capability-admission",
+ "batch": "review-1",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the admission procedure to a synthetic proposal for a third-party docs-search MCP server overlapping installed semble/ripgrep.",
+ "evidence": "/tmp/functest-1221/work/capability-admission/request.md -> admission-record.md (contract, existing-owner inventory, verdict 'defer', evidence, next prerequisite). All 7 linked reference files exist and resolve.",
+ "reason": "Admission contract and explicit verdict produced using the allowed vocabulary; references intact.",
+ "duration_s": 55
+}

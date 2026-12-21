@@ -1,0 +1,11 @@
+{
+ "skill": "gh-address-comments",
+ "batch": "operations-1",
+ "tag": "operations",
+ "verdict": "fail",
+ "method": "script",
+ "what_tested": "Ran the skill's scripts/fetch_comments.py on a real public open PR (octocat/Hello-World PR #12027, head branch from fork bllnd-rgb/Hello-World, cloned into work dir with `gh repo set-default octocat/Hello-World`).",
+ "evidence": "/tmp/functest-1221/work/gh-address-comments/fetch_err.txt: `gh pr view` resolved PR 12027 (pr_view.json), then fetch_comments.py exited 1 with: `RuntimeError: Command failed: gh api graphql -F query=@- -F owner=bllnd-rgb -F repo=Hello-World -F number=12027` / `gh: Could not resolve to a PullRequest with the number of 12027.`; pr_comments.json is empty.",
+ "reason": "The documented procedure errored: the script queries GraphQL using headRepositoryOwner/headRepository, so fork-based PRs (the common case) fail to resolve the PR number.",
+ "duration_s": 70
+}

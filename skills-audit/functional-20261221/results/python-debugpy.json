@@ -1,0 +1,11 @@
+{
+  "skill": "python-debugpy",
+  "batch": "debugging-1",
+  "tag": "debugging",
+  "verdict": "pass",
+  "method": "cli",
+  "what_tested": "Ran python3 -m pdb -c continue post-mortem on a synthetic ZeroDivisionError script, breakpoint() in a second script, and verified debugpy availability and PYTHONBREAKPOINT=0.",
+  "evidence": "/tmp/functest-1221/work/python-debugpy/pdb.out.txt shows post-mortem at crash.py:8 with p total -> 140.0, p items -> [100, 50], p discounts -> [10, 0] and stack via w; bp.out.txt shows breakpoint() stopping at bp.py:3 with x=21, y=42 then returning 43; PYTHONBREAKPOINT=0 ran without stopping; debugpy 1.8.22 imports.",
+  "reason": "pdb post-mortem, breakpoint(), PYTHONBREAKPOINT=0 and debugpy availability all behaved as the SKILL.md documents.",
+  "duration_s": 25
+}

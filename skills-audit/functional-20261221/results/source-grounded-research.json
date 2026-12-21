@@ -1,0 +1,11 @@
+{
+ "skill": "source-grounded-research",
+ "batch": "research-2",
+ "tag": "research",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Ran the skill's method on a bounded version-sensitive question ('which Node.js major is the current Active LTS on 2026-12-21, safe to pin CI images to?') using public read-only GETs of official primary sources: nodejs.org/dist/index.json, nodejs.org/en/about/previous-releases, and nodejs/release schedule.json.",
+ "evidence": "/tmp/functest-1221/work/source-grounded-research/evidence-packet.md follows the skill's references/evidence-packet.md template: all 10 fields present (question/decision, date, version, 3 primary sources with sha256/HEAD revisions, sourced facts, inferences, unknowns, recommendation v26.15.1 Lithium Active LTS, license note, revalidation trigger). Raw responses kept (dist-index.json sha256 5f2fe1dc..., schedule.json sha256 50fe35a4..., HTTP 200 each). Two primary sources agree: schedule v26 lts 2026-10-28 / maintenance 2027-10-20; index latest LTS v26.15.1.",
+ "reason": "Produced a complete evidence packet separating sourced fact, inference, unknown and recommendation, with dated primary sources and provenance hashes.",
+ "duration_s": 120
+}

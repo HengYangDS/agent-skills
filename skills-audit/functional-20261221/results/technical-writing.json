@@ -1,0 +1,11 @@
+{
+ "skill": "technical-writing",
+ "batch": "writing-2",
+ "tag": "writing",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Declared checkpoint (Kind: runbook) and wrote a runbook for trimming a synthetic billing-api log dir using api/service.toml and api/trimlogs.py; ran the documented procedure (python3 trimlogs.py logs 3).",
+ "evidence": "/tmp/functest-1221/work/technical-writing/log-trimming.md, checkpoint.md; procedure output 'removed app-2.log', 'removed app-1.log', remaining app-3..5.log; check passed: no em/en dash or ' -- ', no 'last updated', sentence-case headings, citations api/service.toml:5-6 and api/trimlogs.py:6-13 verified against files (first draft had off-by-one lines and was corrected).",
+ "reason": "Runbook produced with declared checkpoint, grounded citations and a step actually run.",
+ "duration_s": 70
+}

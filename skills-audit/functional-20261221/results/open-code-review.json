@@ -1,0 +1,11 @@
+{
+ "skill": "open-code-review",
+ "batch": "review-2",
+ "tag": "review",
+ "verdict": "blocked",
+ "method": "cli",
+ "what_tested": "Ran the LLM-free documented CLI paths on a synthetic git repo (modified calc.py plus untracked notes.txt): `ocr review --preview`, `ocr rules check calc.py`, and the no-provider error path with HOME pointed at the work dir; the actual `ocr review --audience agent --analysis --format json` run requires a live LLM API call that sends the diff to an external provider.",
+ "evidence": "ocr 1.14.16 at /opt/homebrew/bin/ocr. Preview output: 'Preview: 2 file(s) changed | +4 -0'; 'Will review (1): [M] calc.py +3 -0'; 'Excluded from review (1): [A] notes.txt (unsupported_ext)', exit 0. `ocr rules check calc.py` printed the system Python rule group (Source: System built-in, Pattern: **/*.{py,pyi,ipynb}). With isolated HOME: 'Error: resolve LLM endpoint: no valid LLM endpoint configured; one of OCR_LLM_URL/OCR_LLM_TOKEN/OCR_LLM_MODEL, ~/.opencodereview/config.json, or ANTHROPIC_BASE_URL/ANTHROPIC_AUTH_TOKEN/ANTHROPIC_MODEL must be set'. scripts/review_pr.py --help exits 0.",
+ "reason": "Core native review needs a live configured LLM provider call (POST to external provider), which the test protocol forbids; preview, rules check and the documented error path all worked.",
+ "duration_s": 60
+}

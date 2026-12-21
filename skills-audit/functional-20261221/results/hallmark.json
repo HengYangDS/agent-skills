@@ -1,0 +1,11 @@
+{
+  "skill": "hallmark",
+  "batch": "design-2",
+  "tag": "design",
+  "verdict": "pass",
+  "method": "script",
+  "what_tested": "Ran theme.mjs list/deal/scaffold on a synthetic coffee-subscription prompt to generate tokens.css and base.css, then ran sloplint.mjs --genre editorial --stage hero on a compliant fixture and on a deliberately violating fixture.",
+  "evidence": "work/hallmark/tokens.css and base.css created by scaffold (Vellum tokens); work/hallmark/index.html + page.css -> sloplint 0 FAIL, 1 REFLEX, 1 WARN; work/hallmark/bad.html + bad.css -> sloplint reported 6 FAIL (7a, 10a, 26a, 34, 48) matching injected violations.",
+  "reason": "Theme deal, scaffold generation and sloplint floor/reflex detection all worked and produced/validated the expected CSS and findings.",
+  "duration_s": 35
+}

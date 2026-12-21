@@ -1,0 +1,11 @@
+{
+ "skill": "quant-research-writer",
+ "batch": "writing-2",
+ "tag": "writing",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Filled assets/templates/backtest-review.md from a synthetic backtest JSON (synthetic prices, 132 months, baseline, costs, unchecked leakage/sensitivity, missing contract and risk reports).",
+ "evidence": "/tmp/functest-1221/work/quant-research-writer/backtest-review.md; check passed: all 7 template headings in order, no placeholders, completion gate tokens present (source, universe, range, baseline, costs, sample, workflow_validation, quant-experiment-admission); investment claim blocked.",
+ "reason": "Template-complete review with lineage, unchecked biases and claim boundary stated.",
+ "duration_s": 55
+}

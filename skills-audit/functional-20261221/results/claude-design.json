@@ -1,0 +1,11 @@
+{
+ "skill": "claude-design",
+ "batch": "design-1",
+ "tag": "design",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Turned a synthetic parking-permit renewal brief (Configure surface) into a single self-contained HTML wizard artifact plus a slop diagnostic report.",
+ "evidence": "/tmp/functest-1221/work/claude-design/Parking Permit Renewal.html (4080 bytes) and slop-report.md; HTMLParser found no unclosed/mismatched tags; checks found CSS variables, :focus-visible, prefers-reduced-motion, 44px min hit targets, semantic form/main/ol with aria-current, text-wrap: pretty, no gradient/backdrop-filter/emoji; inline JS passed node --check.",
+ "reason": "Complete local HTML artifact with required standards and slop report; browser rendering was not run and that limit is stated in the report.",
+ "duration_s": 70
+}

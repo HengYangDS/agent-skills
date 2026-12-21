@@ -1,0 +1,11 @@
+{
+ "skill": "github",
+ "batch": "operations-2",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "gh auth status and read-only public queries: gh api repos/cli/cli --jq, gh pr list --repo cli/cli --json",
+ "evidence": "/tmp/functest-1221/work/github/github-check.txt: api returned full_name=cli/cli, stars=47678; pr list returned 2 JSON entries with number/title/url",
+ "reason": "Documented gh commands worked read-only with existing keyring auth",
+ "duration_s": 3
+}

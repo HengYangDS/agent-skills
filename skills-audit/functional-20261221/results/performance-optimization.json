@@ -1,0 +1,11 @@
+{
+  "skill": "performance-optimization",
+  "batch": "development-2",
+  "tag": "development",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Profiled a synthetic top-customers-by-spend fixture, identified the repeated linear scans, applied an indexed fix, re-measured with the same 7-run median method, checked a neutral change for noise, and wrote a PERF.md attempt ledger and proposed regression budget.",
+  "evidence": "/tmp/functest-1221/work/performance-optimization/app/baseline.py, optimized.py, neutral.py, bench.py, check_perf.py, PERF.md; bench medians: baseline 24.6ms, optimized 0.4ms, neutral 23.44ms; check: 'kept: 24.83ms -> 0.4ms (gain 24.4ms > spread 2.01ms); neutral inside noise -> reverted; outputs equal'.",
+  "reason": "Followed Measure->Identify->Fix->Verify->Guard with before/after numbers beyond variance, output equality verified, neutral change reverted and attempts logged.",
+  "duration_s": 55
+}

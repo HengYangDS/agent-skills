@@ -1,0 +1,11 @@
+{
+ "skill": "context-engineering",
+ "batch": "agent-ops-1",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Created a 4-file synthetic project (package.json, auth.ts, validation.ts, auth.test.ts) and produced a CLAUDE.md rules file plus a selective-include task brief with confusion-missing-requirement handling.",
+ "evidence": "/tmp/functest-1221/work/context-engineering/proj/CLAUDE.md and selective-include.md; check script: Tech Stack, Commands, Code Conventions, Boundaries all present; listed commands match package.json scripts; brief has TASK/RELEVANT FILES/PATTERN/CONSTRAINT and asks on missing duplicate-email requirement.",
+ "reason": "Deliverables meet the skill's own Verification checklist.",
+ "duration_s": 30
+}

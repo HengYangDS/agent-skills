@@ -1,0 +1,11 @@
+{
+ "skill": "openhue",
+ "batch": "operations-2",
+ "tag": "operations",
+ "verdict": "blocked",
+ "method": "read-only",
+ "what_tested": "Read-only: openhue get light, openhue bridge list",
+ "evidence": "/tmp/functest-1221/work/openhue/openhue-check.txt: 'openhue-cli not configured yet, please run the setup command'",
+ "reason": "Blocked: no Hue bridge pairing/configuration on this host (needs local network bridge and button-press pairing)",
+ "duration_s": 1
+}

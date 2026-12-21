@@ -1,0 +1,11 @@
+{
+  "skill": "documenting-legacy-codebases",
+  "batch": "writing-1",
+  "tag": "writing",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied the survey/ground/ledger procedure to a synthetic legacy module (unread config key, dead function, swallowed exception) and wrote a docs tree.",
+  "evidence": "/tmp/functest-1221/work/documenting-legacy-codebases/docs/: README.md index, overview.md, config-reference.md (TIMEOUT_SEC and LEGACY_FLAG marked dead knobs), findings.md (file:line entries for swallowed error, unused key, dead function), coverage.md (dated 2026-12-21 with counting commands and denominators), unknowns.md (required even when near-empty).",
+  "reason": "Docs tree grounded in code with anchors, ledger, findings and unknowns per the skill's skeleton.",
+  "duration_s": 55
+}

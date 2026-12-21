@@ -1,0 +1,11 @@
+{
+ "skill": "xurl",
+ "batch": "operations-3",
+ "tag": "operations",
+ "verdict": "blocked",
+ "method": "read-only",
+ "what_tested": "`xurl auth status` and `xurl auth apps list` with HOME redirected; checked for registered X API app",
+ "evidence": "exit 0, output: 'No apps registered. Use xurl auth apps add to register one.'",
+ "reason": "xurl binary is installed but no X API app credentials are registered; authenticated X API calls need the operator's ~/.xurl credentials (not created per protocol)",
+ "duration_s": 2
+}

@@ -1,0 +1,11 @@
+{
+  "skill": "i-have-adhd",
+  "batch": "writing-1",
+  "tag": "writing",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Produced a shaped reply for a synthetic 4-step release task per the skill's output rules.",
+  "evidence": "/tmp/functest-1221/work/i-have-adhd/reply.md: first line is an actionable edit, 4 bounded numbered steps (<=5), one concrete 'Next:' action under two minutes, concrete time estimate ('about 2 minutes'), no forbidden openers/closers/recaps.",
+  "reason": "Reply matches the ADHD output-shaping rules (action-first, numbered, single next step).",
+  "duration_s": 30
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "using-agent-skills",
+ "batch": "agent-ops-3",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the meta-skill's discovery tree and core behaviors to a synthetic 20-line bug-fix task and wrote the routing/assumptions/verification deliverable; checked the referenced definition-of-done.md exists in the package.",
+ "evidence": "/tmp/functest-1221/work/using-agent-skills/{task.txt,routed-plan.md,check.txt}: route debugging-and-error-recovery -> test-driven-development -> code-review-and-quality matches the discovery tree; ASSUMPTIONS I'M MAKING block and Definition of Done verification present; references/shared/definition-of-done.md exists (3.8 KB); check ALL_OK=True.",
+ "reason": "Routed the synthetic task to existing tree skills with explicit assumptions and a verification step per the skill's stated behaviors.",
+ "duration_s": 60
+}

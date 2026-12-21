@@ -1,0 +1,11 @@
+{
+ "skill": "security-ownership-map",
+ "batch": "review-3",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Ran run_ownership_map.py and query_ownership.py on a synthetic 3-commit git repo with two authors and auth/crypto files.",
+ "evidence": "/tmp/functest-1221/work/security-ownership-map/out/: summary.json, people.csv, files.csv, edges.csv, cochange_edges.csv, communities.json, commits.jsonl, ownership.graph.json; summary lists orphaned/auth files bus_factor=1, hidden_owners 67% auth; query files --tag auth and person returned JSON.",
+ "reason": "All documented artifacts were generated and the query helper returned expected bounded JSON slices.",
+ "duration_s": 70
+}

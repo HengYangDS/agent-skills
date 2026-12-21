@@ -1,0 +1,11 @@
+{
+ "skill": "jupyter-notebook",
+ "batch": "data-1",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Run new_notebook.py via documented `uv run --python 3.12 python` for both experiment and tutorial kinds",
+ "evidence": "work/jupyter-notebook/output/jupyter-notebook/compare-prompt-variants.ipynb (nbformat 4, 7 cells, python3 kernel, title cell 'Experiment: Compare prompt variants'); intro-to-embeddings.ipynb (7 cells, 'Tutorial: Intro to embeddings')",
+ "reason": "Scaffold script produced valid notebooks for both kinds",
+ "duration_s": 30
+}

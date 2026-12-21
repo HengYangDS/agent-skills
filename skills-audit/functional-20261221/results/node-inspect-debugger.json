@@ -1,0 +1,11 @@
+{
+  "skill": "node-inspect-debugger",
+  "batch": "debugging-1",
+  "tag": "debugging",
+  "verdict": "pass",
+  "method": "script",
+  "what_tested": "Launched the synthetic bug.js with node --inspect-brk=127.0.0.1:9341, discovered the target via /json/list, attached over CDP with a WebSocket driver, set a breakpoint, evaluated hidden locals on each pause, and resumed to completion.",
+  "evidence": "/tmp/functest-1221/work/node-inspect-debugger/cdp.out.txt shows paused iterations with locals {\"sum\":0,...{\"price\":2,\"qty\":3}} and {\"sum\":6,...,{\"price\":4,\"qty\":0}}; node.stderr.txt shows the script finished printing {\"count\":2,\"total\":6,\"avg\":3}.",
+  "reason": "Inspector attach, breakpoint hit, call-frame local evaluation and resume all worked as documented on the synthetic script.",
+  "duration_s": 25
+}

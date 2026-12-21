@@ -1,0 +1,11 @@
+{
+ "skill": "data-lineage",
+ "batch": "data-1",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Produce lineage artifacts for a tiny synthetic SQL (staging.orders+customers -> mart.daily_orders): OpenLineage config, COMPLETE event with columnLineage facet, recursive downstream impact SQL",
+ "evidence": "work/data-lineage/lineage_config.yml; lineage_event.json (valid JSON, 4 columnLineage fields); impact.sql run in duckdb on synthetic lineage_edges returned staging.orders L0, mart.daily_orders/mart.weekly_summary L1, dash:orders_dashboard L2",
+ "reason": "Deliverables match the skill's stated output and impact pattern (sqllineage-based parser not run; python sqllineage not installed)",
+ "duration_s": 35
+}

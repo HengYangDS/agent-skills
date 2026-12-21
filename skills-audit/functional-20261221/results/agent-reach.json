@@ -1,0 +1,11 @@
+{
+  "skill": "agent-reach",
+  "batch": "research-1",
+  "tag": "research",
+  "verdict": "pass",
+  "method": "cli",
+  "what_tested": "Ran agent-reach CLI in a sandbox HOME: channels listing, doctor --text status, and a public web read of https://example.com.",
+  "evidence": "/tmp/functest-1221/work/agent-reach/channels.out (ok:true, 14 channels incl. github/web/xiaohongshu); doctor.out (Agent Reach 1.6.1, per-channel status); web_read.out (ok:true, backend jina, item title 'Example Domain', url https://example.com). First run with HOME=/tmp/... was rejected as symlink; retried with /private/tmp/... and exit=0.",
+  "reason": "CLI listed channels, reported status and returned a titled public page item; core read-only function demonstrated.",
+  "duration_s": 35
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "knowledge-base",
+ "batch": "knowledge-1",
+ "tag": "knowledge",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied 'Choose the source' + 'Retrieve, then verify' to a question ('Where is retry behavior implemented and what is the retry limit?') against a synthetic repo fixture; cited file:line from current bytes and stated the scope limit.",
+ "evidence": "/tmp/functest-1221/work/knowledge-base/{question.txt,sample-repo/src/client.py,sample-repo/tests/test_client.py,answer.md}; answer cites client.py:3-15 (MAX_ATTEMPTS = 3 at line 3, fetch_with_retry lines 7-15) and test_client.py:3-11, verified against nl -ba output.",
+ "reason": "Procedure routed to the existing repository owner, cited verified lines and stated limits; no parallel index created.",
+ "duration_s": 40
+}

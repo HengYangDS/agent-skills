@@ -1,0 +1,11 @@
+{
+ "skill": "email-inbox-triage",
+ "batch": "operations-1",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Ran the 6-step triage procedure on a synthetic 6-thread inbox with 3 sent samples (read+draft only) and wrote the prescribed output.",
+ "evidence": "/tmp/functest-1221/work/email-inbox-triage/inbox.json and triage_output.md; check printed threads_covered=6 missing=[], all six dispositions present (urgent reply, reply, action without reply, waiting, noise), headings_present=true for all 6 Output Shape sections, and Voice calibration notes from sent samples present; no send/delete/archive claimed.",
+ "reason": "Every thread got a disposition with a reason traceable to thread content, drafts cite calibration, scope/coverage stated, and no mutation was performed.",
+ "duration_s": 30
+}

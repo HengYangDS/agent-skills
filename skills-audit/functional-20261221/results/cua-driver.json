@@ -1,0 +1,11 @@
+{
+ "skill": "cua-driver",
+ "batch": "operations-1",
+ "tag": "operations",
+ "verdict": "blocked",
+ "method": "read-only",
+ "what_tested": "Read-only CLI checks only: `cua-driver --version` and `cua-driver describe get_window_state`.",
+ "evidence": "/tmp/functest-1221/work/cua-driver/version.txt: 'cua-driver 0.82.1' exit 0; `describe get_window_state` returned the tool description and input_schema (exit 0). No desktop/window state was read or driven.",
+ "reason": "Core function requires GUI control of the real desktop or a running host daemon, both forbidden by the test protocol; CLI version/describe work, so prerequisite is a permitted GUI session and desktop.",
+ "duration_s": 10
+}

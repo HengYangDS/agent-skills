@@ -1,0 +1,11 @@
+{
+  "skill": "literature-search-arxiv",
+  "batch": "research-1",
+  "tag": "research",
+  "verdict": "fail",
+  "method": "script",
+  "what_tested": "Ran scripts/search_arxiv.py --query 'au:einstein AND ti:relativity' --max_results 2 via uv run with sandbox HOME/UV_CACHE_DIR, output to search.json.",
+  "evidence": "/tmp/functest-1221/work/literature-search-arxiv/search.json is 3821 bytes containing two concatenated JSON documents (results_count 1 then 2); json.load raises JSONDecodeError: Extra data: line 21 column 1. Cause in scripts/search_arxiv.py: print(...) at lines 149-158 sits inside the 'for entry' loop started at line 114, so it prints once per result. search.err: 'Installed 1 package in 107ms'.",
+  "reason": "With max_results 2 the documented JSON output is invalid (one JSON object printed per paper, concatenated), so it cannot be parsed as the clean JSON the skill promises.",
+  "duration_s": 40
+}

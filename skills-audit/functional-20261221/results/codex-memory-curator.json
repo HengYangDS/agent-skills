@@ -1,0 +1,11 @@
+{
+ "skill": "codex-memory-curator",
+ "batch": "agent-ops-1",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Built a synthetic Codex home (memories/MEMORY.md with stale npm claim + fake secret, memory_summary.md, config.toml) and a fixture repo with AGENTS.md; ran inventory, locate-memory-config, scan-memory-risks and backup-memories, then wrote a review-file curation record.",
+ "evidence": "/tmp/functest-1221/work/codex-memory-curator/scan.json (exit 1, finding R-001 repo-specific MEMORY.md:2) and backups/.../backup-manifest.json (exact mode, sha256 2e014527…0673 matches source); record at fixture-repo/.agent-reports/codex-memory-curation/20261221T104000Z-review-file.md with all contract sections. Note: backup requires /private/tmp resolved paths because /tmp is a symlink (script rejects symlink components by design).",
+ "reason": "All four scripts ran on the fixture with documented exit codes/outputs and hash-verified backup.",
+ "duration_s": 90
+}

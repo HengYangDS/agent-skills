@@ -1,0 +1,11 @@
+{
+ "skill": "internal-comms",
+ "batch": "writing-2",
+ "tag": "writing",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Wrote a 3P update for a synthetic Platform team weekly note using examples/3p-updates.md strict format.",
+ "evidence": "/tmp/functest-1221/work/internal-comms/3p-update.md; check passed: header 'emoji Team (dates)', labels Progress/Plans/Problems in order, 2 sentences per section (limit 1-3), metrics included.",
+ "reason": "3P deliverable matches the strict template and concision/data-driven rules.",
+ "duration_s": 35
+}

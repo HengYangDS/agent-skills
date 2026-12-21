@@ -1,0 +1,11 @@
+{
+ "skill": "diagram-design",
+ "batch": "visualization-1",
+ "tag": "visualization",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Authored a synthetic 6-node flowchart 'Is the cached entry fresh?' from the shipped minimal-light flowchart template (cache-lookup.html) and ran the two documented checkers from the skill directory: scripts/self_check.py and scripts/verify_geometry.py.",
+ "evidence": "/tmp/functest-1221/work/diagram-design/cache-lookup.html; self_check.py printed 'OK' exit 0; verify_geometry.py printed 'Summary: 1 file(s) checked, 0 finding(s).' exit 0.",
+ "reason": "Accessible-SVG contract and connector/overlap geometry checks both pass on a freshly authored single-file HTML diagram; PNG preview export not run.",
+ "duration_s": 40
+}

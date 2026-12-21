@@ -1,0 +1,11 @@
+{
+ "skill": "emil-design-eng",
+ "batch": "design-1",
+ "tag": "design",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Reviewed a synthetic intentionally flawed CSS fixture using the skill's Review Format and Animation Decision Framework.",
+ "evidence": "/tmp/functest-1221/work/emil-design-eng/fixture.css -> review.md; table header exactly | Before | After | Why | with 8 data rows covering transition: all, ease-in, scale(0), transform-origin: center, missing :active, keyframes on toast, width animation; After column contains no banned values.",
+ "reason": "Review table follows the mandated format and each row applies the skill's rules.",
+ "duration_s": 40
+}

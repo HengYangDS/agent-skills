@@ -1,0 +1,11 @@
+{
+ "skill": "himalaya",
+ "batch": "operations-2",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Temp maildir account via -c config.toml [accounts.local.maildir] root=...; account list, mailbox list, envelope list, envelope search from:alice/subject:invoice/invoice, message read 1700000001.eml",
+ "evidence": "/tmp/functest-1221/work/himalaya/himalaya-check.txt: listed 2 envelopes, search returned Invoice 42, read printed headers and body; host has no ~/.config/himalaya account",
+ "reason": "List/search/read demonstrated on a synthetic local maildir; note SKILL.md's `envelope list from ...` and `folder list` syntax is v2-era and rejected by installed v3.0.0 (v3 uses `envelope search QUERY` and `mailbox list`)",
+ "duration_s": 40
+}

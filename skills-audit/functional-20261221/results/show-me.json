@@ -1,0 +1,11 @@
+{
+ "skill": "show-me",
+ "batch": "visualization-2",
+ "tag": "visualization",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the visual-explanation procedure to a synthetic change (adding an in-memory cache to a 4-line loadProfile function, before.txt/after.txt): produced a diff-shaped call-flow sketch plus one focused HTML state-comparison page for the three request outcomes (hit, miss, write-back).",
+ "evidence": "/tmp/functest-1221/work/show-me/show-me-cache-change.md (13-line diff sketch) and /tmp/functest-1221/work/show-me/show-me-cache-states.html (2.1K); HTML parsed with balanced tags, viewport meta present, @media responsive grid present, real labels (cache.get/fetch/cache.set), 203 words of text. The final `open` step was not run because the protocol forbids GUI control of the desktop.",
+ "reason": "Skill's prescribed smallest-view outputs (diff sketch; focused single HTML page with desktop+mobile support and real labels) produced and structurally verified.",
+ "duration_s": 60
+}

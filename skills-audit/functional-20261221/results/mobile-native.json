@@ -1,0 +1,11 @@
+{
+  "skill": "mobile-native",
+  "batch": "design-2",
+  "tag": "design",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied the skill's Symptom Table and Baseline to a synthetic 15-line mobile web fixture with known tells (maximum-scale=1, 100vh, 14px input, ungated hover, body user-select:none, no safe areas).",
+  "evidence": "work/mobile-native/input.html and output.html; python check of 11 Baseline rules (viewport-fit=cover, no zoom-disable, two theme-color tags, tap-highlight, overscroll none, 16px input, touch-action, gated hover, no 100vh, user-select only on controls, reduced-motion) -> all PASS. Device-hardware verification not possible, as the skill states.",
+  "reason": "Fixed deliverable matches every rule in the skill's Baseline and Never Ship table (equipment/device verification aside).",
+  "duration_s": 20
+}

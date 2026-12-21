@@ -1,0 +1,11 @@
+{
+ "skill": "obsidian-cli",
+ "batch": "knowledge-1",
+ "tag": "knowledge",
+ "verdict": "blocked",
+ "method": "read-only",
+ "what_tested": "Ran the skill's availability check `obsidian help` and `obsidian --version` from the work dir.",
+ "evidence": "/tmp/functest-1221/work/obsidian-cli: /opt/homebrew/bin/obsidian exists; output 'The CLI is unable to find Obsidian. Please make sure Obsidian is running and try again.' (exit 0, as the skill warns).",
+ "reason": "Missing prerequisite: a running Obsidian desktop app instance (not started per protocol).",
+ "duration_s": 10
+}

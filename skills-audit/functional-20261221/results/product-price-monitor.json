@@ -1,0 +1,11 @@
+{
+  "skill": "product-price-monitor",
+  "batch": "research-1",
+  "tag": "research",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied setup+tick procedure to a synthetic watch contract (single laptop variant, all-in max 900 USD, in stock) and three synthetic tick observations: qualifying offer, replay, failed fetch.",
+  "evidence": "/tmp/functest-1221/work/product-price-monitor/{watch-contract.json,run_tick.py,state.json}: tick1 -> alert with all-in 900 (base 870 + fees 10 + tax 20), alert carries item, observed_all_in_price, source_currency, availability, threshold, retrieved_at, source_link, uncertainty; tick2 replay -> silent 'duplicate offer within cooldown'; tick3 failed fetch -> no_alert and last_good total stayed 900 (unchanged True).",
+  "reason": "Normalization, threshold decision, duplicate suppression and last-known-good preservation behaved deterministically as the skill specifies on synthetic data.",
+  "duration_s": 55
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "screenshot",
+ "batch": "operations-3",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "take_screenshot.py --region 0,0,32,32 --path shot.png (HOME/TMPDIR redirected into work dir)",
+ "evidence": "/tmp/functest-1221/work/screenshot/shot.png exists, 4.0K, `file` reports PNG image data 64 x 64 RGBA, magic 89 50 4e 47 0d 0a 1a 0a",
+ "reason": "Helper captured a valid PNG at the requested path and printed the path (exit 0)",
+ "duration_s": 3
+}

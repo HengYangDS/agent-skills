@@ -1,0 +1,11 @@
+{
+ "skill": "apple-design",
+ "batch": "design-1",
+ "tag": "design",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Built a synthetic drag-to-dismiss bottom sheet prototype in sheet.html following the skill's sections on direct manipulation, velocity handoff, momentum projection, rubber-banding, materials and reduced motion.",
+ "evidence": "/tmp/functest-1221/work/apple-design/sheet.html (74 non-empty lines); checks found setPointerCapture, grabOffset, Apple project() form with d=0.998, rubberband(), spring with velocity handoff, prefers-reduced-motion, prefers-reduced-transparency, backdrop-filter; extracted sheet.mjs passed node --check.",
+ "reason": "Prototype implements the skill's concrete interaction values and accessibility media queries and its JS parses cleanly.",
+ "duration_s": 60
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "cli-anything",
+ "batch": "development-1",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Built a minimal synthetic agent-harness (setup.py, cli_anything/demo_tool/demo_tool_cli.py with Click groups, README) and ran the skill's bundled skill_generator.py to produce the CLI-specific SKILL.md.",
+ "evidence": "/tmp/functest-1221/work/cli-anything/generated/SKILL.md (1903 bytes); script exit 0 printed 'Generated: ...'; checker confirmed YAML frontmatter name/description, Command Groups with Project>new and Session>list, Examples, Version 1.2.3.",
+ "reason": "Bundled generator script ran and produced a valid, complete SKILL.md.",
+ "duration_s": 30
+}

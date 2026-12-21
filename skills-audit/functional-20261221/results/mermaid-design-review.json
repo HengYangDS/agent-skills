@@ -1,0 +1,11 @@
+{
+ "skill": "mermaid-design-review",
+ "batch": "visualization-1",
+ "tag": "visualization",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Authored a 5-message sequence diagram (cache-read.mmd), rendered it to SVG and PNG with the installed mmdc 12.2.0 (a temporary -p puppeteer config pointing at the existing Playwright chrome-headless-shell, as the skill permits), then opened and inspected the PNG against the source message ledger.",
+ "evidence": "/tmp/functest-1221/work/mermaid-design-review/{cache-read.mmd,cache-read.svg,cache-read.png}: PNG 1300x874; visual inspection found all 5 messages (read key, value (hit), load row (miss), row, value (fresh)) in source order with correct solid/dashed arrows, legible labels, no clipping or label collisions; SVG contains the labels.",
+ "reason": "Render and perceptual review both succeeded; semantic fidelity (5/5 messages, order, directions) and visual legibility hold with no revision needed.",
+ "duration_s": 75
+}

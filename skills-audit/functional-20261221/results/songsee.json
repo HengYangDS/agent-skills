@@ -1,0 +1,11 @@
+{
+ "skill": "songsee",
+ "batch": "media-2",
+ "tag": "media",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Generated a synthetic 2 s 440 Hz WAV and ran the songsee CLI: multi-panel spectrogram,mel,chroma and a time-sliced PNG.",
+ "evidence": "/tmp/functest-1221/work/songsee/panel.png and slice.png, both PNG 1920x1080 8-bit RGB (file magic checked).",
+ "reason": "Multi-panel grid and time-slice both produced valid PNG images from the fixture.",
+ "duration_s": 8
+}

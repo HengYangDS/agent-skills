@@ -1,0 +1,11 @@
+{
+ "skill": "obsidian-markdown",
+ "batch": "knowledge-1",
+ "tag": "knowledge",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Wrote a synthetic Obsidian note per the skill workflow covering frontmatter properties, wikilinks/heading link/alias, table-escaped alias pipe, embed with width, callouts (custom title, foldable), highlight, math, inline footnote, block id, comments, nested tag, blank line before table; validated with a script.",
+ "evidence": "/tmp/functest-1221/work/obsidian-markdown/vault/Project Alpha.md; 14/14 syntax checks True; frontmatter parsed by Ruby YAML as {title,date,tags,status,aliases}.",
+ "reason": "All Obsidian-specific syntax used matches the skill's documented rules and frontmatter is valid YAML.",
+ "duration_s": 40
+}

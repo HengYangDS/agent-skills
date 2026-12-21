@@ -1,0 +1,11 @@
+{
+ "skill": "install-duckdb",
+ "batch": "operations-2",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Followed Steps 1-3: located /opt/homebrew/bin/duckdb v2.0.1, ran `duckdb :memory: -c \"INSTALL icu;\"` then LOAD with HOME=work dir",
+ "evidence": "/tmp/functest-1221/work/install-duckdb/verify.txt: extension installed to $HOME/.duckdb/extensions/v2.0.1/osx_arm64/icu.duckdb_extension and duckdb_extensions() shows icu loaded=true installed=true",
+ "reason": "Documented INSTALL statement installed and loaded the core extension in an isolated HOME",
+ "duration_s": 2
+}

@@ -1,0 +1,11 @@
+{
+  "skill": "diagnose-ci-failures",
+  "batch": "debugging-1",
+  "tag": "debugging",
+  "verdict": "pass",
+  "method": "cli",
+  "what_tested": "Ran the documented GH_PAGER=cat gh pr view --json statusCheckRollup and gh run view <id> --log-failed against public PR cli/cli#15111 (read-only), extracted the failing govulncheck job, categorized the error and wrote the four-section fix plan.",
+  "evidence": "/tmp/functest-1221/work/diagnose-ci-failures/rollup.json (11 checks, govulncheck FAILURE); failed.log (273 lines, GO-2026-6278 in gorilla/websocket@v1.5.3, fixed v1.5.4-0.20240701034025-d67f41855da4, 12 call paths); fix-plan.md has Problem Statement / Current State / Proposed Changes / Validation Steps and cites the vulnerability; section check passed.",
+  "reason": "All documented gh commands returned real data and the plan has every required section; note branch-name lookup needs the PR branch present upstream, so PR number was used in a synthetic repo with origin cli/cli.",
+  "duration_s": 80
+}

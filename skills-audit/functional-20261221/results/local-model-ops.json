@@ -1,0 +1,11 @@
+{
+ "skill": "local-model-ops",
+ "batch": "operations-2",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "read-only",
+ "what_tested": "Read-only: ollama list, ollama ps, ollama show qwen4:35b-a3b-q4_K_M, public registry manifest size probe for llama3.2:3b per skill's curl+python snippet",
+ "evidence": "/tmp/functest-1221/work/local-model-ops/status.txt: 5 models listed, qwen3.8:27b-q4_K_M resident (15 GB, ctx 32768, until 14m), show gave context 1048576 and tools/vision capabilities, manifest size 2.02 GB / 5 layers",
+ "reason": "Inventory, residency and download-size probes all returned expected values",
+ "duration_s": 2
+}

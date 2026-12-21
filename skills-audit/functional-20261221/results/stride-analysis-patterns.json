@@ -1,0 +1,11 @@
+{
+ "skill": "stride-analysis-patterns",
+ "batch": "review-3",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied STRIDE to a synthetic Orders API system description and produced a threat model using the reference template.",
+ "evidence": "/tmp/functest-1221/work/stride-analysis-patterns/threat-model.md; checked all six STRIDE sections present, each with a threat table and mitigations, plus DFD, trust boundaries and assets.",
+ "reason": "Threat model covered all six STRIDE categories with threats and mitigations in the template's structure.",
+ "duration_s": 35
+}

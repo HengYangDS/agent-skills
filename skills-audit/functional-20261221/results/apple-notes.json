@@ -1,0 +1,11 @@
+{
+ "skill": "apple-notes",
+ "batch": "knowledge-1",
+ "tag": "knowledge",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Read-only check of the memo CLI documented by the skill: `memo --version`, `memo notes --help`, `memo notes` (list) and a no-match search; write paths (add/edit/delete/move/export) not run because they act on real Notes data.",
+ "evidence": "memo 0.7.0 at /opt/homebrew/bin/memo; `memo notes` exited 0 and printed 'All your notes:' with numbered notes; `memo notes --help` listed -f/-a/-e/-d/-m/-fl/-s/-ex/-v flags as documented.",
+ "reason": "Documented CLI is installed and its read-only list works.",
+ "duration_s": 25
+}

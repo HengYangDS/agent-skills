@@ -1,0 +1,11 @@
+{
+  "skill": "hindsight-coding-agent-setup",
+  "batch": "agent-ops-2",
+  "tag": "agent-ops",
+  "verdict": "pass",
+  "method": "read-only",
+  "what_tested": "Applied the setup skill's read-only diagnostics to the live install without printing secrets: read ~/.hindsight/coding-agent.json key structure (token redacted), inventoried ~/.hindsight/coding-agents-logs/, parsed the last 200 diag.jsonl events for the skill's 'When memory seems to be missing' check (session_start/deepen_started), and read hindsight_sync_status for 'Is the memory ready yet?', then wrote the diagnostic report.",
+  "evidence": "/tmp/functest-1221/work/hindsight-coding-agent-setup/config-keys-redacted.json (29 top-level keys, serverMode=self-hosted, apiUrl/apiToken present), diagnostic-report.md (diag.jsonl 629 lines; recent events retain_ok 79, deepen_started 50, deepen_done 50, session_start 4, seed_started 1; sync status bank coding-agent::yheng pagesCount 49 chatDocs 308 synced false because cwd is not a git repo).",
+  "reason": "The documented diagnostic procedure ran cleanly against the real configuration/logs/sync status and produced the expected readiness findings; write operations (install/update/config changes) were intentionally not exercised per protocol.",
+  "duration_s": 35
+}

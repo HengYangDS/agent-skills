@@ -1,0 +1,11 @@
+{
+ "skill": "cli-creator",
+ "batch": "development-1",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the skill to a synthetic fixture-backed Ticket service: chose Python, built tickets-cli with --help, --json doctor, list, resolve, raw read-only request, --json envelope and README JSON policy, installed via Makefile into temp HOME, and smoke-tested from /tmp; the first run exposed a source-relative fixture path and it was fixed per the skill's fixture-location rule.",
+ "evidence": "/tmp/functest-1221/work/cli-creator/src/{tickets_cli.py,Makefile,README.md,fixtures/tickets.json}; installed at work/cli-creator/home/bin/tickets-cli; from /tmp: doctor.json fixture mode found=true, list.json count 2, resolve.json T-102, req.json T-101, POST refused exit 3; checker 'all CLI JSON checks passed'.",
+ "reason": "CLI built and smoke-tested outside the source folder, satisfying the skill's command contract and JSON policy.",
+ "duration_s": 60
+}

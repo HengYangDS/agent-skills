@@ -1,0 +1,11 @@
+{
+  "skill": "terminal-sense",
+  "batch": "debugging-1",
+  "tag": "debugging",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied the capability-first recovery and invocation state machine to a synthetic CLI whose export rejects --no-pager: recorded the rejected route, verified --help returns before any write, selected the supported route, resumed the deliverable, and checked the SSH_AUTH_SOCK step read-only.",
+  "evidence": "/tmp/functest-1221/work/terminal-sense/attempt1.txt shows 'error: unknown option: --no-pager' exit 2 with no out1.json created; help.txt shows usage exit 0 with still no out1.json; attempt2.txt shows 'wrote out.json' and out.json parses as {'exported': True}; launchctl getenv SSH_AUTH_SOCK returned a live path.",
+  "reason": "Procedure led from a rejected interface to a verified supported route and the expected deliverable without retrying the failing spelling.",
+  "duration_s": 30
+}

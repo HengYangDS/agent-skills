@@ -1,0 +1,11 @@
+{
+  "skill": "codebase-design",
+  "batch": "development-2",
+  "tag": "development",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied deep-module design to a synthetic shallow notification module (6 public functions) : wrote DEEPENING_DESIGN.md using the skill's exact vocabulary, a deepened Notifier module with one interface method and injected sender/audit adapters, and 5 tests crossing only that interface.",
+  "evidence": "/tmp/functest-1221/work/codebase-design/DEEPENING_DESIGN.md, app/notify_shallow.py, app/notifier.py, app/test_notifier.py; check: 5/5 unittest OK; 8/8 glossary terms present, no rejected substitute words; public surface 6 funcs/20 params -> 1 method/4 params (+constructor); old orchestration outcome == deep module outcome.",
+  "reason": "Deliverable uses the required Module/Interface/Implementation/Depth/Seam/Adapter/Leverage/Locality vocabulary, applies the deletion test, and the deep module matches the original behavior.",
+  "duration_s": 50
+}

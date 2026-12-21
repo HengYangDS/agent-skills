@@ -1,0 +1,11 @@
+{
+ "skill": "cli-hub-meta-skill",
+ "batch": "agent-ops-1",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Ran the installed cli-hub 0.4.1 read-only commands (list, search, search phrase, info gimp, matrix list, can, matrix preflight image-design --json) with HOME pointed at the work dir.",
+ "evidence": "/tmp/functest-1221/work/cli-hub-meta-skill/{preflight.json,matrix.txt,search3d.txt}; search 'image' returned comfyui/gimp/inkscape etc. with install lines; preflight JSON valid with keys matrix/capability_filter/summary/capabilities and exit 3 (gaps) as documented.",
+ "reason": "Catalog discovery and matrix preflight behave as documented; no install performed.",
+ "duration_s": 15
+}

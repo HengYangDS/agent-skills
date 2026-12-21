@@ -1,0 +1,11 @@
+{
+ "skill": "git-history-backup",
+ "batch": "operations-1",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Executed the full procedure on a synthetic repo with 3 local-only commits across branches and an annotated tag: promisor survey, rev-list count, temp bundle + bundle verify + mv, manifest.tsv, verify-bundles.sh, and a restore drill with set comparison.",
+ "evidence": "/tmp/functest-1221/work/git-history-backup/bundles/: count=3; bundle verify exited 0 ('is okay', 3 refs); manifest.tsv has repo/commits/bytes/sha256/abs path; skill script verify-bundles.sh printed 'tiny 3 3 OK' and 'failures: 0' (exit 0); drill: source=3 recovered=4 missing_by_set_diff=0 with recovered refs refs/rec/feature/local-only, refs/rec/other-local, refs/rectags/v0.1-local.",
+ "reason": "Bundle creation, verification, manifest and the skill's own verify script and restore set-difference check all succeeded as documented.",
+ "duration_s": 60
+}

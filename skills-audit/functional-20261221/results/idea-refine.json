@@ -1,0 +1,11 @@
+{
+ "skill": "idea-refine",
+ "batch": "planning-1",
+ "tag": "planning",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Ran scripts/idea-refine.sh in fresh work dir (exit 0, created docs/ideas, valid JSON stdout) and wrote a one-pager with all five required sections",
+ "evidence": "/tmp/functest-1221/work/idea-refine/{out.stdout,docs/ideas/return-cup-tracker.md}; JSON status=ready; 5/5 headings found",
+ "reason": "script and Phase 3 artifact format verified",
+ "duration_s": 80
+}

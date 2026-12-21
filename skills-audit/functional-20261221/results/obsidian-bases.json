@@ -1,0 +1,11 @@
+{
+ "skill": "obsidian-bases",
+ "batch": "knowledge-1",
+ "tag": "knowledge",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Created a synthetic vault with 3 task notes and Tasks.base per the skill's schema: global filters, formulas, properties with note. prefix, custom summary, a table view and a kanban view with groupBy/groupOrder; checked YAML validity and cross-references.",
+ "evidence": "/tmp/functest-1221/work/obsidian-bases/vault/Tasks.base + parsed.json; Ruby YAML parsed OK; checker errors []: both views valid types, kanban has groupBy, every formula.* in order/summaries/properties defined in formulas, sort directions ASC, properties keys prefixed.",
+ "reason": ".base file is valid YAML and all schema/reference rules from the skill hold.",
+ "duration_s": 45
+}

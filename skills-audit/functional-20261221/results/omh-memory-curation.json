@@ -1,0 +1,11 @@
+{
+ "skill": "omh-memory-curation",
+ "batch": "agent-ops-3",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "read-only",
+ "what_tested": "Ran the documented review step 'omh memory review' twice against the live queue (read-only) and checked the JSON shape against the skill's description (pending_count, cards[] with candidate_id, review_revision, safety.status, optional subject).",
+ "evidence": "/tmp/functest-1221/work/omh-memory-curation/rev.json and rev2.json: omh 5.0.8, exit 0, pending_count=10, cards=10, each card has candidate_id and review_revision, 1 card safety=blocked, 2 cards without subject; queue identical across two reads. Approve/reject writes were not run because they would mutate real user memory.",
+ "reason": "Review loop worked and output matched every documented field, including the missing-subject and unsafe-card cases the skill warns about; the decide step was left unexercised as the protocol forbids writing real memory.",
+ "duration_s": 40
+}

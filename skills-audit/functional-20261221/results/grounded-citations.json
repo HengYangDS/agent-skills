@@ -1,0 +1,11 @@
+{
+  "skill": "grounded-citations",
+  "batch": "research-1",
+  "tag": "research",
+  "verdict": "pass",
+  "method": "script",
+  "what_tested": "Ran scripts/sources.py reset, add (twice, duplicate), list, render, quote (verbatim and paraphrase), render --replace-in --style evidence, verify --evidence --min-coverage 0.5, and verify on a draft with a hallucinated [9].",
+  "evidence": "/tmp/functest-1221/work/grounded-citations/ and home/cache/citations/ledger.json: add printed [1],[2], duplicate returned [1]; paraphrase quote rejected exit=1; verbatim quote attached; render --replace-in wrote Sources block; verify --evidence exited 0 ('citations OK', 3/3 sentences with provenance); bad.md verify exited 1 with 'FAIL: citations not in the ledger ... [9]'.",
+  "reason": "Ledger ids were stable, verbatim evidence gate accepted real quotes and rejected paraphrase, and verify caught missing evidence and unknown ids.",
+  "duration_s": 50
+}

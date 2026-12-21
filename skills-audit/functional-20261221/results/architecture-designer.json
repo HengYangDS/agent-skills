@@ -1,0 +1,11 @@
+{
+ "skill": "architecture-designer",
+ "batch": "development-1",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the skill workflow to a synthetic URL shortener requirement (1k redirects/s, 99.9% uptime, 3-person team): requirements summary, Mermaid architecture diagram, ADRs matching the bundled template, technology recommendations with rationale, and risks with mitigations.",
+ "evidence": "/tmp/functest-1221/work/architecture-designer/architecture.md and adr/0001-modular-monolith.md, adr/0002-postgresql-links.md; checker confirmed all required output sections, mermaid graph, and all ADR template headings.",
+ "reason": "Deliverable matches the skill's Output Templates and ADR reference template.",
+ "duration_s": 30
+}

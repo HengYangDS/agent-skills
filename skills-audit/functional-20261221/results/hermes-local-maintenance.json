@@ -1,0 +1,11 @@
+{
+  "skill": "hermes-local-maintenance",
+  "batch": "agent-ops-2",
+  "tag": "agent-ops",
+  "verdict": "pass",
+  "method": "script",
+  "what_tested": "Read references/local-maintenance.md §7 and exercised the skill's scripts/apply-pending-skill.py against a synthetic scratch queue (--skills-root/--pending-root): good patch, zero-match anchor, create+write_file in one entry, create onto existing target, unknown skill, malformed JSON, unknown id, two proposals sharing an anchor, plus a hidden .archive copy; ran dry run first then --write.",
+  "evidence": "/tmp/functest-1221/work/hermes-local-maintenance/dryrun.txt (exit 1, refused 6, changed files: []) and write.txt (exit 1): APPLIED good patch and latest-of-anchor, SUPERSEDED older duplicate, created new-skill/SKILL.md and new-skill/scripts/run.sh, refused zero-match/unknown/overflow kept in pending (e2-zero.json, e4-collide.json, e5-unknown.json, e6-corrupt.json); cat/demo-skill/SKILL.md updated while .archive/demo-skill/SKILL.md untouched; ast.parse ok on script.",
+  "reason": "The skill's documented script demonstrated every branch it claims to enforce (single-match anchor, latest per anchor, create-before-write_file, archive exclusion, consume only fully applied entries) with on-disk assertions matching the reference.",
+  "duration_s": 45
+}

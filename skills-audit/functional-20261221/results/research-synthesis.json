@@ -1,0 +1,11 @@
+{
+  "skill": "research-synthesis",
+  "batch": "research-1",
+  "tag": "research",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Synthesized 3 synthetic sources (one reprinting another's panel) into a deliverable following the 5-step pipeline: source list, per-source claim/evidence/date/confidence, synthesis matrix, synthesis paragraph, so-what.",
+  "evidence": "/tmp/functest-1221/work/research-synthesis/{sources.md,synthesis.md}: checks all true — 3 named sources, per-source extraction table, matrix (theme x source), hook leads with finding+magnitude, disagreement named (S2 vs S1), every claim sentence carries [S#] citations, 'Synthesis:' labeled inference, and So-what names a concrete action (hold Q4 SMB expansion until replication).",
+  "reason": "Deliverable takes a position, names the disagreement and non-independence, cites every claim inline and includes the mandatory hook, matrix and so-what.",
+  "duration_s": 50
+}

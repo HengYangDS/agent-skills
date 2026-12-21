@@ -1,0 +1,11 @@
+{
+  "skill": "competitor-news-monitor",
+  "batch": "research-1",
+  "tag": "research",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied setup+tick procedure to a synthetic watch contract (2 companies) and 5 candidate articles including syndicated copies and a job-postings item.",
+  "evidence": "/tmp/functest-1221/work/competitor-news-monitor/{watch-contract.json,candidates.json,run_tick.py,digest.json,state.json}: 5 candidates collapsed to 3 distinct events; digest surfaced 2 material events (Acme WidgetPro 3 launch with corroboration URLs; BetaBox price increase) each with company, event, date, evidence links, what_changed, why_it_matters, confidence, follow_up_watch; job-postings item suppressed as signal-only; state.json updated with cutoff and source_failures list.",
+  "reason": "Deduplication, materiality scoring and digest fields matched the skill's procedure and verification checklist on synthetic data.",
+  "duration_s": 70
+}

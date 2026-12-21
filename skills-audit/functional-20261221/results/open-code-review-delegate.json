@@ -1,0 +1,11 @@
+{
+ "skill": "open-code-review-delegate",
+ "batch": "review-2",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Ran `ocr delegate preview --format json` and `ocr delegate rule --format json pricing.py` on a synthetic git repo with a modified pricing.py (new parse_pct returning float/100) and excluded report.md, pulled the plain git diff, then performed the host review pass and wrote the Step 5/6 structured output.",
+ "evidence": "/tmp/functest-1221/work/open-code-review-delegate/preview.json: schema_version 1, mode workspace, total_files 2, reviewable_files [{pricing.py, modified, +6 -0}], excluded_files [{report.md, unsupported_ext}]; rule.json: schema_version 1, groups[0] files [pricing.py] with system Python rule; pricing.diff read via git --no-pager diff --no-ext-diff --no-textconv --no-color; review.md has checklist (1 reviewed, excluded file noted), summary total_files 2 / reviewed_files 1 / skipped_files 0 / coverage_rate 1.00, findings with path/start_line/end_line/category/severity matching new-file lines 7-8 and 8 (unit mismatch in parse_pct, ValueError on malformed input), material behavior change section, and JSON comments matching the Step 5 schema.",
+ "reason": "Both delegate subcommands returned valid JSON and the host review deliverable accounts for every previewed file with the required fields and coverage summary.",
+ "duration_s": 70
+}

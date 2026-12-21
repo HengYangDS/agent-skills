@@ -1,0 +1,11 @@
+{
+ "skill": "archify",
+ "batch": "visualization-1",
+ "tag": "visualization",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Wrote a 5-node showcase workflow candidate (cache read with miss exception) and ran bin/archify.mjs doctor, then finalize workflow candidate.json cache-read.html --quality showcase --json with synthetic HOME.",
+ "evidence": "/tmp/functest-1221/work/archify/cache-read.html (1.2 MB, starts with <!doctype html>, contains node labels); finalize.out: ok=true, gates validate/deliver/check/browser-check all pass, exit 0, 6.6 s; doctor reported all [ok].",
+ "reason": "Render + full finalize gate chain passed on a freshly authored candidate.",
+ "duration_s": 45
+}

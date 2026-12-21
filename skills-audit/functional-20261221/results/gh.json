@@ -1,0 +1,11 @@
+{
+ "skill": "gh",
+ "batch": "operations-1",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Read-only gh CLI checks with the skill's documented commands: `gh api` on a public repo, `gh repo read-file` from a public repo, and `gh auth status` exit code.",
+ "evidence": "/tmp/functest-1221/work/gh/api_real.txt: 'octocat/Hello-World default_branch=master' (exit 0); /tmp/functest-1221/work/gh/readfile_real.txt: 'Hello World!' from README (exit 0); `gh auth status` exit_code=0.",
+ "reason": "Documented public read paths work with the installed gh 2.108.0 and authenticated CLI; reference files listed in SKILL.md exist under references/.",
+ "duration_s": 20
+}

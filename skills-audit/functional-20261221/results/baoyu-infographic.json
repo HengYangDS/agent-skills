@@ -1,0 +1,11 @@
+{
+ "skill": "baoyu-infographic",
+ "batch": "visualization-1",
+ "tag": "visualization",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the documented workflow (steps 1-5, keyword shortcut 'infographic') to a 3-line synthetic pour-over coffee recipe: wrote source.md, analysis.md, structured-content.md and assembled prompts/infographic.md from base-prompt + bento-grid layout + craft-handmade style.",
+ "evidence": "/tmp/functest-1221/work/baoyu-infographic/infographic/coffee-brew/{source.md,analysis.md,structured-content.md,prompts/infographic.md}: structured-content.md has Overview, Learning Objectives, 3 Sections with Key Concept/Content/Visual Element/Text Labels, and Verbatim Data Points; prompt (4908 bytes) has zero unfilled {{placeholders}} and carries layout/style guidelines, 16:9, en, content and labels.",
+ "reason": "All deterministic deliverables match the skill's own templates and output structure; step 6 raster generation (infographic.png) was not run because it requires a paid image backend call via codex CLI.",
+ "duration_s": 90
+}

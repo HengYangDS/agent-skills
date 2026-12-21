@@ -1,0 +1,11 @@
+{
+ "skill": "spike",
+ "batch": "development-3",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Ran a one-file Node spike in the skill's default workspace .tmp/openclaw-spikes/json-parse-speed asking whether built-in JSON.parse is >2x faster than a hand-rolled character scan on a ~1 MB numeric JSON document, plus an empty-array stress case.",
+ "evidence": "/tmp/functest-1221/work/spike/.tmp/openclaw-spikes/json-parse-speed/probe.mjs -> output.txt {bytes:938891, parse_ms:1.07, scan_ms:1.67} -> README.md with all required sections (Verdict: PARTIAL, Question, Evidence, What worked, What failed or surprised us, Recommendation).",
+ "reason": "Runnable minimal artifact, stress case executed, and README matches the skill's verdict format with measured evidence.",
+ "duration_s": 10
+}

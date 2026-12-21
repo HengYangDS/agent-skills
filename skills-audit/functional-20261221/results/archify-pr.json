@@ -1,0 +1,11 @@
+{
+ "skill": "archify-pr",
+ "batch": "visualization-1",
+ "tag": "visualization",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Created a tiny local git repo (main -> feature adding sub()), ran archify-pr.mjs pr preflight (fails without --base with a clear base-required diagnostic; passes with --base main and --init), then pr validate and pr build on a one-view architecture pack with a change-marked node.",
+ "evidence": "/tmp/functest-1221/work/archify-pr/preflight.out (policy mode ask, materiality small-change), pack/pr-pack.json generated, validate.out ok=true with mergeBase verified, build.out ok=true receipt kind pr-pack-receipt; outputs in /tmp/functest-1221/work/archify-pr/out: pr-pack.md, pr-pack.receipt.json, SVG(s).",
+ "reason": "Preflight, manifest init, validate and build all succeeded; attach not run (needs forge login and is a network write).",
+ "duration_s": 60
+}

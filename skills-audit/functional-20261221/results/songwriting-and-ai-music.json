@@ -1,0 +1,11 @@
+{
+ "skill": "songwriting-and-ai-music",
+ "batch": "media-2",
+ "tag": "media",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the skill's workflow to a synthetic request (original song about a lighthouse keeper's last watch) and wrote concept/hook, Suno style field and lyrics with structure/performance metatags.",
+ "evidence": "/tmp/functest-1221/work/songwriting-and-ai-music/deliverable.md; checks: style 657 chars <=1000 with BPM/key/dynamics/arc, lyrics 1137 chars / 51 lines <=3000, structural sections present (Intro, Verse 1/2, Pre-Chorus, Chorus, Bridge, Final Chorus, Outro), max 4 tags per section <=8, no artist names.",
+ "reason": "Deliverable followed the skill's Suno custom-mode format and limits and met every stated constraint.",
+ "duration_s": 30
+}

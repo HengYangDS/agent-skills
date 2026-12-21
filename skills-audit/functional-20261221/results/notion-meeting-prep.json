@@ -1,0 +1,11 @@
+{
+ "skill": "notion-meeting-prep",
+ "batch": "planning-1",
+ "tag": "planning",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Prepared a chat-draft agenda from supplied synthetic meeting context using the skill's fallback for missing Notion tools: timed topics sum to 30 min, unknowns shown, facts vs analysis separated, research gap stated",
+ "evidence": "/tmp/functest-1221/work/notion-meeting-prep/{supplied-context.md,agenda.md} — time blocks 3+7+8+7+3+2=30 min, unknowns marked",
+ "reason": "draft agenda part demonstrated; Notion connector/search/save not exercised (no Notion tools in session)",
+ "duration_s": 130
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "ci-cd-and-automation",
+ "batch": "operations-1",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the skill's quality-gate procedure to a tiny synthetic Node app (work/ci-cd-and-automation/app) and wrote .github/workflows/ci.yml from its basic CI template.",
+ "evidence": "/tmp/functest-1221/work/ci-cd-and-automation/.github/workflows/ci.yml parsed as valid YAML (Ruby YAML.load_file, exit 0); check.txt reports triggers [pull_request, push], steps [checkout@v6, setup-node@v6, npm ci, Lint, Type check, Test, Build, Security audit], gates_present=true.",
+ "reason": "Generated pipeline covers every gate the skill requires (lint, type check, test, build, security audit) on PR and main push and parses cleanly.",
+ "duration_s": 20
+}

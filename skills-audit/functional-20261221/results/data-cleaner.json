@@ -1,0 +1,11 @@
+{
+ "skill": "data-cleaner",
+ "batch": "data-1",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Apply the skill's cleaning steps to a 7-row dirty CSV (currency strings, mixed date formats, mixed-case country/region, duplicate row, missing and negative revenue)",
+ "evidence": "work/data-cleaner/clean_data.csv: 7 rows -> 6 (duplicate removed), revenue parsed to floats, countries normalized to 2 values, dates ISO, revenue_missing flag added; validation flagged the 1 unparseable date as the skill intends. Note: documented snippet arg infer_datetime_format=True raises TypeError on pandas 3.1.2; used format='mixed' instead",
+ "reason": "Cleaning procedure and validation worked; one documented argument is obsolete in pandas 3 (minor compat note)",
+ "duration_s": 90
+}

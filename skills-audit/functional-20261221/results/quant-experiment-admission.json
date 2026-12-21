@@ -1,0 +1,11 @@
+{
+ "skill": "quant-experiment-admission",
+ "batch": "review-2",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Ran the bundled reference validator on the retained trading-strategy-review package, then applied the skill's admission procedure and the full publisher review to a synthetic 60-bar SMA-crossover backtest (strategy.py with same-bar-close look-ahead, synthetic prices.csv, contract with missing fields) and produced an admission-labeled review.",
+ "evidence": "/Users/yheng/Library/Application Support/skills-manager/library/skills/quant-experiment-admission/references/trading-strategy-review/scripts/validate_skill.py -> exit 0: 'OK: skill.md valid, name = trading-strategy-review, description = 348 chars, examples/ = 2 markdown file(s)'. /tmp/functest-1221/work/quant-experiment-admission/admission-review.md: label `sample_only` (exactly one existing label) with scope, reasons, evidence paths (strategy.py:8-9, experiment.md, make_returns.py), permitted next action and unresolved requirements; findings summary F1-F5 with Critical look-ahead F1 verified by pure-Python recompute (+6.25% same-bar vs -1.84% lagged on 60 bars); missing contract fields listed as gaps; disclaimer present.",
+ "reason": "Validator ran clean and the admission deliverable uses the prescribed label, scope, evidence paths, next action and unresolved requirements without inventing metrics.",
+ "duration_s": 85
+}

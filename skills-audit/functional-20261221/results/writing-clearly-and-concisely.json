@@ -1,0 +1,11 @@
+{
+ "skill": "writing-clearly-and-concisely",
+ "batch": "writing-2",
+ "tag": "writing",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied Strunk rules 1-18 listed in SKILL.md (active voice, omit needless words, positive form, concrete language) to a 112-word wordy passive draft paragraph.",
+ "evidence": "/tmp/functest-1221/work/writing-clearly-and-concisely/revised.txt vs draft.txt; check passed: 112 -> 40 words, 0 listed filler/passive phrases, 0 passive constructions, same meaning kept.",
+ "reason": "Revision cut the prose by 64% and removed passive and filler while keeping the point.",
+ "duration_s": 30
+}

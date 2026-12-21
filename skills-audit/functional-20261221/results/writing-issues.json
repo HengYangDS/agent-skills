@@ -1,0 +1,11 @@
+{
+ "skill": "writing-issues",
+ "batch": "writing-2",
+ "tag": "writing",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Turned a synthetic support-inbox report (duplicate reminders on 2.4.1 macOS 15.2) into a bug issue using the skill's bug-report skeleton.",
+ "evidence": "/tmp/functest-1221/work/writing-issues/issue-142.md; check passed: Symptom/Reproduction/Expected/Actual/Environment/Open items/Suspected cause in order, 4 numbered one-action steps, title carries symptom, verbatim log line kept, open items marked unassigned, cause labeled 'Hypothesis only'.",
+ "reason": "Bug issue matches the skeleton with named ownership gaps and an unverified hypothesis label.",
+ "duration_s": 40
+}

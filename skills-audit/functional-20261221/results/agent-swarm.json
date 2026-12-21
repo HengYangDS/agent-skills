@@ -1,0 +1,11 @@
+{
+ "skill": "agent-swarm",
+ "batch": "agent-ops-1",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the admission rules to a 5-task synthetic list (config classification, rebase+push, bug repro, API key rotation, TODO census) and wrote delegation briefs plus failure-containment steps.",
+ "evidence": "/tmp/functest-1221/work/agent-swarm/tasks.txt -> /tmp/functest-1221/work/agent-swarm/delegation-plan.md; check script: 3 admitted briefs each contain Inputs/Limits/Outputs/Stop condition/Merge boundary; the 2 admission rows for rebase/push and key rotation are 'no' (stateful lifecycle kept in primary).",
+ "reason": "Admission table, five-field briefs and unsupported-operation containment all followed the skill's stated rules.",
+ "duration_s": 40
+}

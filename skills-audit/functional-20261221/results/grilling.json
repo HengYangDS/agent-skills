@@ -1,0 +1,11 @@
+{
+ "skill": "grilling",
+ "batch": "planning-1",
+ "tag": "planning",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Produced round-1 design-tree frontier (4 numbered Q1-Q4 in required format, each with recommended answer) for a synthetic migration plan, after read-only local fact lookup (duckdb 3.54.0 present)",
+ "evidence": "/tmp/functest-1221/work/grilling/{plan.md,round1.md} — format and recommendation present",
+ "reason": "one round only by design (needs user answers for later rounds); fact lookup done locally",
+ "duration_s": 100
+}

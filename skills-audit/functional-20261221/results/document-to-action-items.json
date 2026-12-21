@@ -1,0 +1,11 @@
+{
+ "skill": "document-to-action-items",
+ "batch": "planning-1",
+ "tag": "planning",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Extracted cited facts and proposed actions from a synthetic contract excerpt with modality, OCR-confidence, duplicate money cross-check, unresolved owner/date",
+ "evidence": "/tmp/functest-1221/work/document-to-action-items/{sample-document.md,action-items.md} — every fact cited, should/may/must kept distinct, low-confidence and missing appendix flagged",
+ "reason": "all three Verification checkboxes satisfied",
+ "duration_s": 120
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "dependency-guard",
+ "batch": "review-1",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Evaluated a synthetic request to add lodash for a debounce in a project that already has src/lib/timing.js throttle(); no network used because the ladder ended first.",
+ "evidence": "/tmp/functest-1221/work/dependency-guard/request.md -> decision.txt in the prescribed format (DEPENDENCY / DECISION USE EXISTING / WHY / UNVERIFIED). references/ecosystem-commands.md, identity-checks.md and 4 examples all exist; ~/.skills-hub/lessons/dependency-guard.md absent (optional).",
+ "reason": "Decision block matches the required format and the ladder was applied correctly.",
+ "duration_s": 35
+}

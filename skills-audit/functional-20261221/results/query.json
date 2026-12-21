@@ -1,0 +1,11 @@
+{
+ "skill": "query",
+ "batch": "data-1",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Ad-hoc sandboxed query on sales.csv (documented heredoc with allowed_paths) and session mode via .duckdb-skills/state.sql on shop.duckdb",
+ "evidence": "work/query: ad-hoc GROUP BY ALL returned East 250, West 150, North 75 and refused /etc/hosts (lock_configuration); session mode SHOW DATABASES listed shop, duckdb_tables listed orders, FROM-first query returned 2 rows",
+ "reason": "Both documented modes executed correctly and sandbox blocked unlisted files",
+ "duration_s": 30
+}

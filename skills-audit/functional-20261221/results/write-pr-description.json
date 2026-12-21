@@ -1,0 +1,11 @@
+{
+ "skill": "write-pr-description",
+ "batch": "writing-2",
+ "tag": "writing",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Built a synthetic git repo (main + fix/kv-values-with-equals branch) and wrote the PR body for the parse_kv fix with no repo template; ran the branch test command.",
+ "evidence": "/tmp/functest-1221/work/write-pr-description/pr-body.md (184 words); git diff main...HEAD confirmed split('=')->partition('=') claims; python3 test_parser.py printed '3 checks passed'; check passed: opening paragraph what+why, What changed, Validation with command+result and not-covered cases, no branch-history narration.",
+ "reason": "PR body follows the no-template shape and every claim was verified against the diff.",
+ "duration_s": 60
+}

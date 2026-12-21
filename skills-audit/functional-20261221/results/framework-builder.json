@@ -1,0 +1,11 @@
+{
+  "skill": "framework-builder",
+  "batch": "writing-1",
+  "tag": "writing",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Built a five-layer framework for a synthetic recurring domain (weekly on-call handoff for a 4-engineer team).",
+  "evidence": "/tmp/functest-1221/work/framework-builder/framework.md: 48 lines (<100), all five layers labeled (Principles foundation, Systematic approach, Force multipliers, Success metrics, Implementation guidance), 4 principles each with a Reason, positive and failure signals, 4 edge cases.",
+  "reason": "Output matches the five-layer DNA architecture and quality bars.",
+  "duration_s": 45
+}

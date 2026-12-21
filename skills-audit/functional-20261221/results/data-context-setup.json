@@ -1,0 +1,11 @@
+{
+ "skill": "data-context-setup",
+ "batch": "data-1",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Run context_scaffold.py --files on synthetic orders.csv+customers.csv, fill [REQUIRED] items, wire CLAUDE.md, run token_counter.py",
+ "evidence": "work/data-context-setup/DATA_CONTEXT.md (51 lines, 0 REQUIRED left, ~501 tokens, within budget; candidate key, join path orders->customers, gotchas, trusted number); CLAUDE.md contains 'See @DATA_CONTEXT.md for data rules'. Note: scaffold needs pandas (not in system python); ran with work-local venv pandas 3.1",
+ "reason": "Scaffold, token counter and CLAUDE.md wiring all produced the expected deliverables",
+ "duration_s": 40
+}

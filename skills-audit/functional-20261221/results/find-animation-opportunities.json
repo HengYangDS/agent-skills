@@ -1,0 +1,11 @@
+{
+ "skill": "find-animation-opportunities",
+ "batch": "review-2",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Swept a synthetic 7-component React/CSS dashboard fixture with grep for the skill's seam classes and gated every candidate through Frequency, Purpose, Speed and Function; wrote the required 3-part report.",
+ "evidence": "/tmp/functest-1221/work/find-animation-opportunities/report.md (30 lines): Part 1 table has 5 rows (<=7 cap) with exact token values (--ease-out cubic-bezier(0.23, 1, 0.32, 1), 150/160/200/250/400ms within the skill's budgets), reduced-motion notes and file:line; Part 2 lists 3 rejected candidates (keyboard command palette, functional chart, hover) with the killing gate question; Part 3 verdict names the handoff. Sweep output matched src/Toast.tsx:4, Button.tsx:3, Accordion.tsx:5, CommandMenu.tsx:3, animation.css:1.",
+ "reason": "Report matches the required format and hard rules: read-only, capped, exact values from the stated tokens, keyboard-initiated action rejected.",
+ "duration_s": 55
+}

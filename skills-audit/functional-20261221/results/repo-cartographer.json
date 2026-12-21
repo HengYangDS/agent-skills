@@ -1,0 +1,11 @@
+{
+ "skill": "repo-cartographer",
+ "batch": "visualization-1",
+ "tag": "visualization",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Built a tiny 6-file TypeScript repo (Checkout page -> useCart hook -> ShippingService -> Order model, CouponInput, axios POST /api/v1/coupons/apply) and ran scripts/cartographer.js init, trace, mermaid, query, callers, check, then scripts/preview-graph.js --no-open.",
+ "evidence": "/tmp/functest-1221/work/repo-cartographer/app/.code-map/: graph.json (6 nodes across layers 1-5, 5 edges with status 'confirmed', hashes/mtimes), INDEX.md (hubs + per-layer lists), preview.html (9.5 KB, contains node names); init/trace/mermaid/query/callers/check all exit 0; check printed 'Cache válido: todos os 6 nós conferem com o disco'; preview-graph reported 6 nodes, 5 connections.",
+ "reason": "Scanner, incremental cache validation, Mermaid/trace/query/callers output and visual preview HTML all generated correctly; preview run with --no-open so no browser was launched. EXECUTE-mode handshake.json (agent-authored) was not produced in this script test.",
+ "duration_s": 60
+}

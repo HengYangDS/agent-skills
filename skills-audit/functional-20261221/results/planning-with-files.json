@@ -1,0 +1,11 @@
+{
+  "skill": "planning-with-files",
+  "batch": "planning-2",
+  "tag": "planning",
+  "verdict": "pass",
+  "method": "script",
+  "what_tested": "Ran resolve-plan-dir.sh, init-session.sh 'Smoke Task' in a fresh project dir with HOME pinned to work/home, then check-complete.sh --validate and set-active-plan.sh --list --json.",
+  "evidence": "work/planning-with-files/proj/.planning/2026-12-21-smoke-task/{task_plan.md,findings.md,progress.md} + .active_plan created; validate printed '[planning-with-files] Plan format valid (5 phases).' rc=0; inventory JSON schema_version=1, phases parsed total=5 in_progress=1 pending=4.",
+  "reason": "Scripts initialized the plan structure and the validator accepted it.",
+  "duration_s": 2
+}

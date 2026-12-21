@@ -1,0 +1,11 @@
+{
+  "skill": "manage-skills",
+  "batch": "agent-ops-2",
+  "tag": "agent-ops",
+  "verdict": "pass",
+  "method": "cli",
+  "what_tested": "Resolved skills-manager-cli with the skill's own POSIX snippet, then ran read-only commands: `--json skills list` (with a scratch HOME and against the real library), `--json skills show mcporter`, `--json repo status`, `--json agents list`.",
+  "evidence": "/tmp/functest-1221/work/manage-skills/skills-list-real.json: exit 0, JSON array of 225 skills with id/name/description/path/enabled/tags/source_type/source_ref/preset_ids/presets/deployed_to; show-mcporter.json: exit 0 with keys id,name,description,path,enabled,tags,source_type,source_ref,presets,deployed_to,note,skill_file,files,markdown; repo-status.json and agents-list.json: valid JSON, agents list includes claude_code. Scratch-HOME run returned [] as expected for an empty store.",
+  "reason": "Documented read-only CLI commands executed without error and returned the valid, informative JSON the skill prescribes; no mutating command was needed to verify the core function.",
+  "duration_s": 25
+}

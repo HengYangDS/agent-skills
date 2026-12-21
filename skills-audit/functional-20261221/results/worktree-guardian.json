@@ -1,0 +1,11 @@
+{
+ "skill": "worktree-guardian",
+ "batch": "operations-3",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Read-only ownership inventory on a synthetic git repo plus a linked worktree (lane-b) with one modified and one untracked file",
+ "evidence": "/tmp/functest-1221/work/worktree-guardian: `git worktree list --porcelain` listed both checkouts with HEAD/branch; status showed main M a.txt and repo-wt ?? untracked.txt; rev-parse gave top-level and common dir",
+ "reason": "Inventory procedure (resolve top-level/common dir, porcelain worktree list, per-checkout status) ran and reported exact ownership and dirt state without any mutation",
+ "duration_s": 3
+}

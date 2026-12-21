@@ -1,0 +1,11 @@
+{
+  "skill": "risk-register",
+  "batch": "planning-2",
+  "tag": "planning",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Built a full risk register from a one-paragraph synthetic project brief: 6 risks with L/I/score/RAG, owners, mitigations, contingencies, heat map, top-5 summary, change log, closure criteria, assumptions.",
+  "evidence": "work/risk-register/brief.md -> work/risk-register/risk_register.md; script checked 6 risk rows: Score=L*I, RAG band matches (🔴 >=12, 🟡 4-11), named individual owners, non-'monitor and review' mitigations, contingency present; sections 1,2,4,5,6,7 present.",
+  "reason": "All register sections produced and internally consistent with the skill's scoring framework.",
+  "duration_s": 6
+}

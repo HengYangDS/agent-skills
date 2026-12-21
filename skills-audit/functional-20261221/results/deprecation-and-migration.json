@@ -1,0 +1,11 @@
+{
+ "skill": "deprecation-and-migration",
+ "batch": "operations-1",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the skill procedure to a synthetic users.name -> users.full_name schema migration: wrote a Deprecation Notice + expand/dual-write/backfill/switch-reads/contract plan, and exercised the five phases on a synthetic SQLite DB.",
+ "evidence": "/tmp/functest-1221/work/deprecation-and-migration/DEPRECATION_PLAN.md contains Status/Replacement/Removal date/Reason, Migration Guide and per-phase Down path (missing_sections=[]); app/test.db run printed phase_row (1,'Ada L.','Ada L.'), final_cols ['id','full_name'], final_row (1,'Ada L.').",
+ "reason": "Deliverable matches the skill's required notice fields and additive expand/contract rules, and the migration steps executed correctly on the fixture.",
+ "duration_s": 25
+}

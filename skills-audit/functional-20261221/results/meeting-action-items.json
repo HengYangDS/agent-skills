@@ -1,0 +1,11 @@
+{
+ "skill": "meeting-action-items",
+ "batch": "planning-1",
+ "tag": "planning",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Converted synthetic meeting notes into typed evidence lists, normalized action table (owner/date unresolved where unnamed), draft follow-up package; no tracker writes",
+ "evidence": "/tmp/functest-1221/work/meeting-action-items/{notes.md,minutes.md} — all five evidence types and unresolved values present, nothing sent",
+ "reason": "procedure and verification format satisfied; no external write attempted",
+ "duration_s": 120
+}

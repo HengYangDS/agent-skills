@@ -1,0 +1,11 @@
+{
+ "skill": "birdview",
+ "batch": "visualization-1",
+ "tag": "visualization",
+ "verdict": "fail",
+ "method": "cli",
+ "what_tested": "Built a tiny git project and a 2-module architecture.json, then ran scripts/birdview.mjs deliver arch.json project.html --architecture-only --repo <proj>, plus doctor.",
+ "evidence": "/tmp/functest-1221/work/birdview/deliver.out: exit 1, \"Cannot find package 'ajv' imported from .../birdview/scripts/contracts/parse.mjs\"; doctor prints the same ERR_MODULE_NOT_FOUND; no project.html written. The skill directory has no node_modules (package.json lists ajv, esbuild, playwright, typescript, typebox as devDependencies). The mode subcommand still works.",
+ "reason": "Documented deliver/doctor path fails on the installed package because its npm dependencies (ajv and others) are not installed in the library skill directory.",
+ "duration_s": 50
+}

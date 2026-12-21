@@ -1,0 +1,11 @@
+{
+ "skill": "pdf",
+ "batch": "office-1",
+ "tag": "office",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Built a PDF from a JSON spec with scripts/pdf_create.py, then ran pdf_read.py --meta/--text/--tables, pdf_merge.py and pdf_stamp.py on it using the Hermes documents venv interpreter.",
+ "evidence": "/tmp/functest-1221/work/pdf/out.pdf (%PDF-1.4, 1 page, metadata Title/Author set); --text returned heading, paragraph and table text; --tables returned 1 table with rows and t/page1_table0.csv; merged.pdf page_count=2; stamped.pdf stamped_pages=[1].",
+ "reason": "Create, read (text/meta/tables), merge and stamp helpers all ran and produced the expected JSON outputs and files.",
+ "duration_s": 45
+}

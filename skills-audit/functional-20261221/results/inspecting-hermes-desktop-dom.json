@@ -1,0 +1,11 @@
+{
+  "skill": "inspecting-hermes-desktop-dom",
+  "batch": "debugging-1",
+  "tag": "debugging",
+  "verdict": "blocked",
+  "method": "read-only",
+  "what_tested": "Checked for a live Hermes desktop dev-server CDP port on 127.0.0.1:9222 and 9333, verified the local apps/desktop scripts exist and parse, and ran eval.mjs read-only.",
+  "evidence": "curl /json/version on 9222 and 9333 refused (exit 7); node scripts/eval.mjs \"document.title\" in ~/projects/hermes-agent/apps/desktop printed 'no renderer debugging port on 127.0.0.1:9222' and exit 1; node --check passed on eval.mjs and cdp.mjs.",
+  "reason": "Blocked: no running Hermes desktop dev instance exposing CDP on 127.0.0.1:9222 (and no Vite server on 5174); launching an Electron instance is GUI/host-service work the test protocol forbids.",
+  "duration_s": 15
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "shipping-and-launch",
+ "batch": "operations-3",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the procedure to a synthetic 5-line launch input (CSV export behind flag csvExport, baseline error 0.4% / p95 280ms) and wrote the launch plan it prescribes",
+ "evidence": "/tmp/functest-1221/work/shipping-and-launch/launch-plan.md (+ input.md); check found all 18 required section headings present, 28 checklist items, 8 tables incl. rollout thresholds, rollback plan and error budget gate",
+ "reason": "Deliverable contains pre-launch checklist, flag lifecycle, staged rollout with advance/hold/rollback thresholds, monitoring, rollback plan and verification per the skill",
+ "duration_s": 6
+}

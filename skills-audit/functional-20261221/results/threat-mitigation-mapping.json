@@ -1,0 +1,11 @@
+{
+  "skill": "threat-mitigation-mapping",
+  "batch": "planning-2",
+  "tag": "planning",
+  "verdict": "pass",
+  "method": "script",
+  "what_tested": "Extracted the 4 Python templates from references/details.md, ran the MitigationModel/ControlLibrary/MitigationAnalyzer templates on 4 synthetic STRIDE threats and 5 controls, and generated the mitigation report.",
+  "evidence": "work/threat-mitigation-mapping/run_mapping.py -> work/threat-mitigation-mapping/report.md; 4 templates compiled and executed; report has Executive Summary (overall risk reduction 33.1%, 4 threats, 5 controls, 10 gaps, 3 critical gaps), Defense in Depth Coverage, Critical Gaps, Recommendations, Implementation Roadmap; coverage T1=50%, T2=37.5%, T3=0%, T4=40%.",
+  "reason": "Reference templates ran cleanly and produced the report; noted roadmap template lists duplicate library controls (template quirk, not blocking).",
+  "duration_s": 4
+}

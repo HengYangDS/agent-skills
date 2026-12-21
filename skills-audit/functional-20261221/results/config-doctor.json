@@ -1,0 +1,11 @@
+{
+  "skill": "config-doctor",
+  "batch": "debugging-1",
+  "tag": "debugging",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Traced precedence on a synthetic app (config/default.json + config/production.json + APP_* env overrides via a native consumer), validated with a key/type checker, introduced a log.levle typo, detected it, fixed the owning input production.json, re-verified the consumer, and confirmed the bundled validate-schema.sh fails as the SKILL.md documents.",
+  "evidence": "/tmp/functest-1221/work/config-doctor/app/validate.py printed 'unknown key log.levle' (exit 1) with drift and 'OK' (exit 0) after fix; /tmp/functest-1221/work/config-doctor/effective-after.json matched expected {log:{level:warn,json:true}, service:{port:9090,tls:true}}; env test preserved false/0/empty and raised ValueError on APP_SERVICE_PORT=abc; bash validate-schema.sh on tiny.sql printed 'bad substitution' as documented.",
+  "reason": "Documented trace-validate-fix-verify procedure worked end to end on synthetic config; precedence, typed failure, drift detection and owning-input fix all verified.",
+  "duration_s": 90
+}

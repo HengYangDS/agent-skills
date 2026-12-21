@@ -1,0 +1,11 @@
+{
+ "skill": "canvas-design",
+ "batch": "design-1",
+ "tag": "design",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Created a 6-paragraph design philosophy for a synthetic lighthouse-observatory poster request and rendered a 840x1080 PNG with fonts from the skill's canvas-fonts directory using PIL.",
+ "evidence": "/tmp/functest-1221/work/canvas-design/philosophy.md (6 paragraphs, all five craft phrases present), poster.png (magic bytes valid PNG, format PNG, size 840x1080, 18355 bytes).",
+ "reason": "Both prescribed outputs produced in the allowed formats (.md philosophy, .png artwork) and verified.",
+ "duration_s": 50
+}

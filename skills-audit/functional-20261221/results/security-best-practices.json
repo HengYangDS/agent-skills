@@ -1,0 +1,11 @@
+{
+ "skill": "security-best-practices",
+ "batch": "review-3",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the Flask security reference workflow to a synthetic 22-line app.py (command injection, SQL injection, debug=True on 0.0.0.0, hardcoded secret).",
+ "evidence": "/tmp/functest-1221/work/security-best-practices/security_best_practices_report.md; checks passed: executive summary, severity sections, numbered findings 1-4, one-sentence impacts, line numbers (12, 19, 22), secret redacted.",
+ "reason": "Produced a report with the skill's required sections, numeric IDs, line numbers and impact statements, and flagged all four vulnerabilities.",
+ "duration_s": 40
+}

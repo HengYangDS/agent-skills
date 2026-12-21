@@ -1,0 +1,11 @@
+{
+ "skill": "migration-buddy",
+ "batch": "operations-2",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Ran migration_planner.py, compatibility_checker.py and rollback_generator.py on the skill's sample_database_migration.json and database_schema before/after assets",
+ "evidence": "/tmp/functest-1221/work/migration-buddy/run.txt: migration_plan.json (5 phases, 95h, risks), compatibility.json potentially_incompatible with 0 breaking / 4 potentially breaking, rollback_runbook.json + .txt generated; all rc=0 and valid JSON",
+ "reason": "All three documented generators produced the declared output keys",
+ "duration_s": 1
+}

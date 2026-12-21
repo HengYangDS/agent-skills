@@ -1,0 +1,11 @@
+{
+ "skill": "animate",
+ "batch": "design-1",
+ "tag": "design",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the build sequence and stagger recipe to a synthetic request (pricing cards entering once on a landing page); wrote pricing-cards.css and output summary.",
+ "evidence": "/tmp/functest-1221/work/animate/pricing-cards.css (28 lines), output.md; grep shows transform/opacity only, --ease-out cubic-bezier(0.23, 1, 0.32, 1), 300ms with 50/90/120ms stagger, prefers-reduced-motion opacity-only fade; none of the Never Ship items present.",
+ "reason": "Deliverable follows the skill's gate, recipe, ingredients and reduced-motion rules with no Never Ship violations.",
+ "duration_s": 45
+}

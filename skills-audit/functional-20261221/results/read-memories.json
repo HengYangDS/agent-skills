@@ -1,0 +1,11 @@
+{
+ "skill": "read-memories",
+ "batch": "agent-ops-3",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Ran the skill's documented DuckDB query over a synthetic Claude session-log fixture (3 jsonl messages) searching keyword 'SQLite'.",
+ "evidence": "/tmp/functest-1221/work/read-memories/out.txt: duckdb v2.0.1, exit 0, returned exactly the 2 matching rows (project -tmp-fake-project, roles user and assistant) and excluded the unrelated lunch message. out.txt content: '| -tmp-fake-project | 2026-12-01 18:00 | user | decide: use SQLite not Postgres for the notes tool |' and the assistant row.",
+ "reason": "Documented query executed cleanly and returned the expected filtered rows with project, timestamp, role and content columns.",
+ "duration_s": 30
+}

@@ -1,0 +1,11 @@
+{
+  "skill": "weekly-review-planning",
+  "batch": "planning-2",
+  "tag": "planning",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Applied the 7-step procedure to a synthetic snapshot (completed-week calendar, 2-week horizon, tasks, notes inbox, waiting list) and wrote the review in the skill's 7-section output shape without mutating anything.",
+  "evidence": "work/weekly-review-planning/fixture_systems.md -> work/weekly-review-planning/weekly_review.md; checker confirmed all 7 output sections (Wins, Overdue/at risk, Waiting/follow-ups, Stalled/ambiguous, Next-week outcomes+capacity, Proposed updates awaiting approval, Coverage gaps); deferred items named; coverage gaps (no email access, unconfirmed owner) stated.",
+  "reason": "Procedure and output shape demonstrated on synthetic data; live Google Calendar/email/Obsidian connectors not exercised (read-only synthetic snapshot instead).",
+  "duration_s": 6
+}

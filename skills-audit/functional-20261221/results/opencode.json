@@ -1,0 +1,11 @@
+{
+ "skill": "opencode",
+ "batch": "agent-ops-3",
+ "tag": "agent-ops",
+ "verdict": "blocked",
+ "method": "read-only",
+ "what_tested": "Checked local prerequisite state: opencode --version, opencode auth list (masked), opencode run --help, opencode session list.",
+ "evidence": "/tmp/functest-1221/work/opencode: opencode v2.5.1 present at /opt/homebrew/bin/opencode; 'opencode auth list' shows one provider credential configured; 'opencode run --help' shows run/flags/--archived. The smoke test 'opencode run \"Respond with exactly: OPENCODE_SMOKE_OK\"' was not run.",
+ "reason": "Blocked on a live provider model call (network write, cost) and on opencode writing session state under the real HOME (~/.local/share/opencode); protocol forbids both, and auth cannot be isolated without reading credential files. CLI and auth prerequisites are present.",
+ "duration_s": 25
+}

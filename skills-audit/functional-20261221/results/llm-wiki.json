@@ -1,0 +1,11 @@
+{
+ "skill": "llm-wiki",
+ "batch": "knowledge-1",
+ "tag": "knowledge",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Initialized a synthetic wiki (SCHEMA.md, index.md, log.md, raw/entities/concepts/comparisons/queries), ingested one source with raw frontmatter + sha256, created 4 pages with wikilinks, updated index and log, then ran the skill's lint checks.",
+ "evidence": "/tmp/functest-1221/work/llm-wiki/wiki/; lint script result: pages ['columnar-storage','duckdb','storage-showdown','vectorized-execution'], issues [], source-drift [], log entries 2; YAML frontmatter parsed, all tags in taxonomy, every page >=2 outbound links, no orphans/broken links.",
+ "reason": "Structure, ingest artifacts, cross-links, index and log all conform to the skill's templates and lint rules.",
+ "duration_s": 90
+}

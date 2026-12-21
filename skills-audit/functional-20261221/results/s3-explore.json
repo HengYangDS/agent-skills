@@ -1,0 +1,11 @@
+{
+ "skill": "s3-explore",
+ "batch": "data-2",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "duckdb httpfs against public AWS Open Data bucket s3://noaa-ghcn-pds: glob listing and DESCRIBE/count/LIMIT on 1763.csv (public read-only GET)",
+ "evidence": "/tmp/functest-1221/work/s3-explore/query.out: glob listed 1750.csv,1763.csv,...; schema ID/DATE/ELEMENT/DATA_VALUE/M_FLAG/Q_FLAG/S_FLAG/OBS_TIME; row_count 730; 5 sample rows returned",
+ "reason": "Bucket listing, schema, row count and preview all worked via DuckDB httpfs on a public S3 bucket (exit 0); note the read_blob('.../*') listing returned empty for overturemaps and glob worked, so glob is the working listing path",
+ "duration_s": 15
+}

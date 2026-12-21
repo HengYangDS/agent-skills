@@ -1,0 +1,11 @@
+{
+ "skill": "define-goal",
+ "batch": "planning-1",
+ "tag": "planning",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Repaired synthetic fuzzy intent 'make weekly reports faster' into measurable objective with threshold, evidence, scope, stop condition; checked against Goal Quality Bar",
+ "evidence": "/tmp/functest-1221/work/define-goal/{request.md,goal.md} — all five quality-bar questions answered",
+ "reason": "goal shaping demonstrated; create_goal/get_goal not exposed in this session so tool step untested",
+ "duration_s": 90
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "owner-intent",
+ "batch": "agent-ops-3",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the skill's capture rules to a synthetic two-instruction owner utterance (constraint + task), split into two record items, plus a restatement draft under 待你, and validated the deliverable against the skill's stated field rules.",
+ "evidence": "/tmp/functest-1221/work/owner-intent/{input.txt,owner-words.md,restatement-draft.md,check.txt}: 2 items split; headings match '### ID · level · state'; constraint carries all five fields with Reading marked '很可能' and 'not confirmed'; task carries Words/Relations/History; restatement uses 「我这样理解：」 under 待你; check ALL_OK=True.",
+ "reason": "Record and restatement followed the skill's format and precedence rules and passed the structural check.",
+ "duration_s": 70
+}

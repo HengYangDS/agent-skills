@@ -1,0 +1,11 @@
+{
+ "skill": "source-driven-development",
+ "batch": "development-3",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Followed DETECT-FETCH-IMPLEMENT-CITE on a synthetic package.json (React 19.1.0, Vite 6.2.0) for a form pending-state feature: fetched the official react.dev useActionState page, extracted signature, and wrote the component with citations.",
+ "evidence": "/tmp/functest-1221/work/source-driven-development: fetched https://react.dev/reference/react/useActionState (HTTP 200, 487825 bytes, saved useActionState.html) -> OrderForm.jsx uses useActionState with isPending and a 'Source: https://react.dev/reference/react/useActionState#usage' comment; report.md contains STACK DETECTED, quoted docs passage, citations and an explicit UNVERIFIED item.",
+ "reason": "Official docs fetched, signature and quote matched the page, and implementation carries full-URL citations plus an unverified note.",
+ "duration_s": 20
+}

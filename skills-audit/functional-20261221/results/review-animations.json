@@ -1,0 +1,11 @@
+{
+ "skill": "review-animations",
+ "batch": "review-2",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Reviewed a synthetic 6-file motion-only commit (dropdown transition: all + ease-in + center origin, keyboard command-palette animation, scale(0) modal, keyframe toast, ungated card hover, 450ms tooltip, no reduced-motion) against the ten standards and STANDARDS.md.",
+ "evidence": "/tmp/functest-1221/work/review-animations/review.md (44 lines): Part 1 single Before/After/Why table with 8 rows citing file:line; Part 2 verdict grouped by the skill's six impact tiers with exact STANDARDS.md values (cubic-bezier(0.23, 1, 0.32, 1), 150ms dropdown, 400ms ease toast, 150ms tooltip, scale(0.95), @starting-style, prefers-reduced-motion, hover gating); modal transform-origin: center correctly exempted; closes with Decision: Block; fixture diff at /tmp/functest-1221/work/review-animations/repo (commit 'add motion', 6 files +33).",
+ "reason": "Output matches the required two-part format, cites file:line and exact standard values, and reaches the correct Block decision for the feel-breaking regressions.",
+ "duration_s": 60
+}

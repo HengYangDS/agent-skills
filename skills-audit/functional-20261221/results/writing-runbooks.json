@@ -1,0 +1,11 @@
+{
+ "skill": "writing-runbooks",
+ "batch": "writing-3",
+ "tag": "writing",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Wrote a runbook for a synthetic secret-key rotation on a demo service, grounded in a real run of the procedure in the work dir (openssl 4.1.1: backup, openssl rand -base64 32, size check 45 bytes, chmod 600 + mv swap, verify, rollback rehearsal).",
+ "evidence": "/tmp/functest-1221/work/writing-runbooks/runbook.md (86 lines); check confirmed all skill-structure elements present: scope title, what-it-does-not-cover line, legend table, TL;DR happy path, version-pinned prerequisites with check commands, numbered one-action steps with actor/risk tags, inline wrong-order consequence, per-step rollback with no-rollback statement, draft-labelled unexercised branch (service restart), 'Verify it worked' section, 'When tooling lands' note. Real run artifacts in /tmp/functest-1221/work/writing-runbooks/svc/ (key.secret 28B mode 600, dated backup present).",
+ "reason": "Deliverable matches the skill's prescribed runbook structure and honesty rules, with every stated step backed by an actual command run.",
+ "duration_s": 150
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "archify-review",
+ "batch": "review-1",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the Value/Cost/Impact review to a synthetic PR description (duplicate LRU cache around invoice export).",
+ "evidence": "/tmp/functest-1221/work/archify-review/pr.md -> review.md (Value, Cost, Impact, Alternative, Unresolved questions sections). Linked files ../../../REVIEWING.md and ../../../CONTRIBUTING.md do not exist (resolved to skills-manager/REVIEWING.md, skills-manager/CONTRIBUTING.md).",
+ "reason": "Value/cost/impact review produced with evidence labels; two referenced files are missing from the package so the readiness-gate and visual comparison procedures are unreachable.",
+ "duration_s": 40
+}

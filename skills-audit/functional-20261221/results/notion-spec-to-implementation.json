@@ -1,0 +1,11 @@
+{
+  "skill": "notion-spec-to-implementation",
+  "batch": "planning-2",
+  "tag": "planning",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Parsed a synthetic 40-line spec (FR1-4, NFR1-3, AC1-3, constraints, out-of-scope, open decision) and wrote the standard implementation plan with requirement-to-task coverage; Notion tools are not exposed, so the skill's documented fallback applied (usable plan + explicit unsaved note).",
+  "evidence": "work/notion-spec-to-implementation/spec.md -> work/notion-spec-to-implementation/implementation-plan.md; all FR/NFR/AC mapped to phases, progress 0% (0/9 tasks), explicit 'nothing saved to Notion' note. Check: Requirements Summary, Phases, Dependencies, Risks, Success Criteria, Progress Tracking all present.",
+  "reason": "Spec-to-plan conversion demonstrated; Notion page creation not exercised (no Notion tool in session).",
+  "duration_s": 6
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "hindsight-server-operations",
+ "batch": "operations-2",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "read-only",
+ "what_tested": "Read-only daemon status per skill: GET 127.0.0.1:9077/health, launchctl list grep hindsight, ps eww non-secret HINDSIGHT_API_ env of pid, Ollama /api/ps",
+ "evidence": "/tmp/functest-1221/work/hindsight-server-operations/status.txt: /health HTTP 200 status=healthy database=connected; io.vectorize.hindsight.api pid 79722 running; live env shows HINDSIGHT_API_LLM_MODEL=qwen3.8:27b-q4_K_M etc.; no restart or writes performed",
+ "reason": "Live-process environment and health verified read-only; no restart/repair attempted (not permitted in test)",
+ "duration_s": 1
+}

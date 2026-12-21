@@ -1,0 +1,11 @@
+{
+ "skill": "git-workflow-and-versioning",
+ "batch": "operations-1",
+ "tag": "operations",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the skill's commit/branch/release procedure to a synthetic git repo: typed atomic commits with a why-body, feature branch merged to main, annotated v0.2.0 tag, curated CHANGELOG.md, .gitignore, and the pre-commit secret scan command.",
+ "evidence": "/tmp/functest-1221/work/git-workflow-and-versioning/repo: log has 5 commits all matching type: prefix (chore/feat/fix/docs/merge), why_body_present=true, tag v0.2.0 exists with changelog sections ### Added and ### Fixed under [0.2.0] - 2026-12-21, .gitignore covers node_modules/, dist/, .env, *.pem; `git diff --staged -i -G'password|secret|api_key|token' --name-only` flagged secret_test.py.",
+ "reason": "Exercised procedure produced history, tag, changelog and secret-scan behavior that satisfy the skill's verification checklist.",
+ "duration_s": 35
+}

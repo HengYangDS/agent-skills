@@ -1,0 +1,11 @@
+{
+ "skill": "find-skills",
+ "batch": "agent-ops-1",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Ran the documented `npx skills find changelog` search with HOME and npm cache redirected into the work dir, then wrote a recommendation from the results.",
+ "evidence": "/tmp/functest-1221/work/find-skills/find.out (exit 0, results with install counts, top riekelt/technical-writer@writing-changelogs 41.2K installs) and recommendation.md containing name, installs, source, install command and skills.sh link.",
+ "reason": "Discovery command returned live registry results and the quality-checked recommendation matches the skill's Step 5 format; nothing installed.",
+ "duration_s": 25
+}

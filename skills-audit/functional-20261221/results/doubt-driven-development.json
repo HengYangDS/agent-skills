@@ -1,0 +1,11 @@
+{
+ "skill": "doubt-driven-development",
+ "batch": "review-2",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Ran the 5-step doubt cycle on a synthetic 17-line Cache.get_or_set artifact and 4-point SPEC contract; conducted the adversarial pass as the skill's documented degraded fallback because the test protocol forbids spawning subagents; confirmed the finding with a real 8-thread repro and verified the proposed fix.",
+ "evidence": "/tmp/functest-1221/work/doubt-driven-development/doubt-cycle.md (61 lines: CLAIM, ARTIFACT+CONTRACT without CLAIM, adversarial findings F1-F4, RECONCILE with precedence classes, STOP, verification checklist); repro_race.py output fn_calls= 8 on a cold key; repro_fixed.py with cache_fixed.py output fn_calls= 1.",
+ "reason": "All prescribed steps and output elements present, findings classified by the skill's precedence order, cross-model skip announced, stop condition met.",
+ "duration_s": 70
+}

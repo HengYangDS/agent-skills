@@ -1,0 +1,11 @@
+{
+ "skill": "agentic-actions-auditor",
+ "batch": "review-1",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Audited a synthetic .github/workflows/review.yml with issue_comment trigger, env COMMENT_BODY from github.event.comment.body fed to claude-code-action prompt, Bash(*) and allowed_non_write_users '*'.",
+ "evidence": "/tmp/functest-1221/work/agentic-actions-auditor/.github/workflows/review.yml -> REPORT.md; vectors A, F, H, I detected; report has executive summary, summary table, per-finding Title/Severity/File/Step/Impact/Evidence/Data Flow/Remediation, and amplification notes. All 13 references/*.md files exist; SKILL.md leaves 15 literal {baseDir} placeholders unexpanded.",
+ "reason": "Detected the env-var intermediary, subshell, sandbox and wildcard vectors and produced the prescribed report; note {baseDir} placeholders are not expanded in SKILL.md.",
+ "duration_s": 90
+}

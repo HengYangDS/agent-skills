@@ -1,0 +1,11 @@
+{
+ "skill": "risk-aging-review",
+ "batch": "review-3",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the review workflow to a 4-row synthetic risk register (expired date, absent owner/trigger, owner-approved closure, accepted risk).",
+ "evidence": "/tmp/functest-1221/work/risk-aging-review/review.md; checked all 4 rows classified with exact actions (mitigate, escalate, close, accept); R-3 close cites policy.md approval; no schedule invented.",
+ "reason": "Each row classified with one of the five actions, missing/expired fields got triggers/owners, and no risk was closed without evidence.",
+ "duration_s": 35
+}

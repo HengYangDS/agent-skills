@@ -1,0 +1,11 @@
+{
+  "skill": "architecture-decision-records",
+  "batch": "writing-1",
+  "tag": "writing",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Created an ADR directory (README index, template.md, 0001-use-sqlite-for-ledger.md) following the skill's lightweight template.",
+  "evidence": "/tmp/functest-1221/work/architecture-decision-records/docs/adr/: naming matches NNNN-title-with-dashes.md; ADR has Status/Date/Context/Decision/Consequences; README index table links to 0001 with Accepted status.",
+  "reason": "ADR structure and index match the skill's documented convention.",
+  "duration_s": 40
+}

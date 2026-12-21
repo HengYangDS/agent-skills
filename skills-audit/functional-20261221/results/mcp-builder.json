@@ -1,0 +1,11 @@
+{
+  "skill": "mcp-builder",
+  "batch": "development-2",
+  "tag": "development",
+  "verdict": "pass",
+  "method": "cli",
+  "what_tested": "Followed the v2 TypeScript guide (reference/node_mcp_server_v2.md) to build a tiny notes MCP server (package.json, tsconfig.json, src/index.ts, scripts/smoke.ts) with two tools, ran npm run build and the guide's self-check smoke client over stdio; also exercised the bundled scripts/evaluation.py XML parser via import stubs (anthropic and mcp python packages are not installed).",
+  "evidence": "/tmp/functest-1221/work/mcp-builder/notes-mcp-server/src/index.ts, scripts/smoke.ts, dist/index.js; `npm run build` exit 0; `npm run smoke` exit 0 with 'Smoke test passed' (tools list exact, notes_add, notes_search structuredContent, invalid query rejected); evaluation.py parse_evaluation_file on example_evaluation.xml -> 5 qa_pairs, missing file -> []. Note: py_compile avoided (in-memory compile) so no __pycache__ was written into the library.",
+  "reason": "Built server passes the skill's own self-check against its stated procedure; the bundled evaluation harness CLI itself could not run because its `anthropic`/`mcp` Python deps are absent (not installed per protocol), so only its parser was exercised. Side note: the initial `npm view` registry lookup ran before HOME was redirected and touched ~/.npm cache/logs; the later npm install/build/smoke ran with HOME inside the work dir.",
+  "duration_s": 150
+}

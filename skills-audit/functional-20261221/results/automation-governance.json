@@ -1,0 +1,11 @@
+{
+ "skill": "automation-governance",
+ "batch": "review-1",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Scored a synthetic request (nightly deletion of merged branches via GitHub API) on the four dimensions and gave an explicit verdict with owner, fallback, idempotency, naming and test baseline.",
+ "evidence": "/tmp/functest-1221/work/automation-governance/request.md -> decision.md; PARTIAL AUTOMATION verdict with all required governance fields present.",
+ "reason": "Four-dimension score and explicit verdict produced with required owner/fallback/idempotency items.",
+ "duration_s": 45
+}

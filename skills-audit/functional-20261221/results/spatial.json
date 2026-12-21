@@ -1,0 +1,11 @@
+{
+ "skill": "spatial",
+ "batch": "data-2",
+ "tag": "data",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "DuckDB spatial on synthetic 2-point GeoJSON: ST_Distance_Spheroid between Berlin and Munich, ST_Contains point-in-polygon, COPY TO GeoPackage with geometry_always_xy=true",
+ "evidence": "/tmp/functest-1221/work/spatial/spatial.out: Berlin-Munich 504.7 km, berlin_inside true / paris_inside false; /tmp/functest-1221/work/spatial/out.gpkg 96K, `file` reports OGC GeoPackage, re-read returned Berlin,Munich",
+ "reason": "Distance, containment and format conversion all produced correct values and a valid GeoPackage file; minor doc drift: duckdb 2.0 ST_Read flattens GeoJSON properties into columns (name, geom) rather than properties struct",
+ "duration_s": 10
+}

@@ -1,0 +1,11 @@
+{
+ "skill": "screenshot-qa",
+ "batch": "review-3",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "script",
+ "what_tested": "Ran scripts/imgdiff.py via the pinned Python 3.12 runtime on two synthetic 100x80 PNGs differing by a 6 px rectangle shift.",
+ "evidence": "/tmp/functest-1221/work/screenshot-qa/out/diff.png (valid PNG 100x80); stdout JSON: changed_pixels=240, changed_percent=3.0, ssim=0.947, regions=2 boxes [10,10,6,20] and [40,10,6,20].",
+ "reason": "imgdiff.py executed and produced correct changed-pixel/region/SSIM output and a valid diff PNG; uv run with fresh HOME was slow so the already-installed locked runtime at ~/.local/share/skill-runtimes/screenshot-qa was used read-only.",
+ "duration_s": 150
+}

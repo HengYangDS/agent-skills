@@ -1,0 +1,11 @@
+{
+ "skill": "code-review-and-quality",
+ "batch": "review-1",
+ "tag": "review",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Reviewed a synthetic pricing.py change with its unit tests; ran the prescribed mutation experiment (changed '>' to '>=' and 'and' to 'or', then restored).",
+ "evidence": "/tmp/functest-1221/work/code-review-and-quality/{pricing.py,test_pricing.py} -> review.md with severity labels (Required/Nit/FYI), five-axis table, verification story and verdict. Evidence: baseline tests OK; '>=' mutation stayed OK (missing total==100 boundary test); 'or' mutation failed 1 test; original restored and OK. Linked references/shared/*.md exist.",
+ "reason": "Mutation experiment exposed a real test gap and the review followed the skill's severity and verification structure.",
+ "duration_s": 70
+}

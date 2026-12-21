@@ -1,0 +1,11 @@
+{
+ "skill": "data-department-work",
+ "batch": "planning-1",
+ "tag": "planning",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Chose newest release v11.2.0 from GitHub tags, read task map and reached sections (deliver.md Close the Work/Before Acting, charter.md Stop and Escalate) from local clone via git show, produced routing report with release, location, sections applied, not-read list",
+ "evidence": "/tmp/functest-1221/work/data-department-work/{task-map.md,deliver.md,charter.md,deliverable.md}; tags v11.2.0 read via git ls-remote and git show OK",
+ "reason": "skill procedure followed end to end and evidence fields present",
+ "duration_s": 140
+}

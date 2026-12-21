@@ -1,0 +1,11 @@
+{
+ "skill": "evaluation-methodology",
+ "batch": "agent-ops-1",
+ "tag": "agent-ops",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the static-layer rubric to a 25-line synthetic SKILL.md (short description without trigger, 48 MUST/ALWAYS/NEVER) and computed flags, penalty, renormalized dimension weights and badge using the documented formulas.",
+ "evidence": "/tmp/functest-1221/work/evaluation-methodology/sample-skill/SKILL.md -> score-report.md; flags EMPTY_DESCRIPTION/MISSING_TRIGGER/OVER_CONSTRAINED, penalty max(0.5,1-0.05*3)=0.85, composite 32.0, badge none. Note: plugin-eval CLI is not installed on PATH, so sub-scores were hand-estimated from references/improving-scores.md and the composite is illustrative.",
+ "reason": "Methodology applied and arithmetic checked against the published formula; the plugin-eval CLI path was not testable.",
+ "duration_s": 45
+}

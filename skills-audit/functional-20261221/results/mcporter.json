@@ -1,0 +1,11 @@
+{
+  "skill": "mcporter",
+  "batch": "agent-ops-2",
+  "tag": "agent-ops",
+  "verdict": "pass",
+  "method": "cli",
+  "what_tested": "Built a 30-line synthetic stdio MCP server exposing one `echo` tool and exercised the skill's quick-start commands with a scratch HOME: `mcporter --version`, `mcporter list --stdio \"<python> mcp_server.py\" --json --no-oauth`, `mcporter call --stdio \"...\" echo text=hello-functest --output json`, and `mcporter config list --json`.",
+  "evidence": "/tmp/functest-1221/work/mcporter/list.out: exit 0, JSON status=ok, transport STDIO, tool `echo` with inputSchema; call.out: exit 0, JSON content=[{type:text,text:\"echo:hello-functest\"}]; config-list.out: exit 0, {\"servers\": []}. Version 0.18.0.",
+  "reason": "Documented list/call/config commands worked end to end against a real MCP stdio server and returned the expected JSON payload.",
+  "duration_s": 30
+}

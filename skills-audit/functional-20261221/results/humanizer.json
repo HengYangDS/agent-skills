@@ -1,0 +1,11 @@
+{
+  "skill": "humanizer",
+  "batch": "writing-1",
+  "tag": "writing",
+  "verdict": "pass",
+  "method": "agent",
+  "what_tested": "Rewrote a synthetic AI-sounding paragraph per the paste-mode workflow and ran the package validator.",
+  "evidence": "/tmp/functest-1221/work/humanizer/final.md: finishes with zero of the checked tells (no em/en dashes, no 'not just', no closer, no chatbot residue, no stacked qualifiers, no sales words); all four input claims kept; scripts/validate-package.py printed 'Humanizer package v4.0.0 is valid'.",
+  "reason": "Rewrite removes listed tells while preserving the text's facts; package valid.",
+  "duration_s": 40
+}

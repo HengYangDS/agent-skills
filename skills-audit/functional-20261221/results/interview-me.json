@@ -1,0 +1,11 @@
+{
+ "skill": "interview-me",
+ "batch": "planning-1",
+ "tag": "planning",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Applied the procedure to a synthetic 'build me a dashboard' transcript: HYPOTHESIS with confidence + reason, one Q/GUESS per turn, restate with Out of scope, explicit yes, stop rule",
+ "evidence": "/tmp/functest-1221/work/interview-me/transcript.md — verification markers found by grep",
+ "reason": "procedure and turn format demonstrated; replies were canned, live interactivity not exercised",
+ "duration_s": 95
+}

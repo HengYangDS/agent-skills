@@ -1,0 +1,11 @@
+{
+ "skill": "fireworks-tech-graph",
+ "batch": "visualization-1",
+ "tag": "visualization",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Wrote a 3-node style-1 architecture JSON (Client -> Cache -> Database) and ran scripts/fireworks.py validate architecture, render architecture diag.json cache-read.svg, check, plus scripts/validate-svg.sh (with a prior generate-from-template.py attempt that failed on my hand-placed label coordinates).",
+ "evidence": "/tmp/functest-1221/work/fireworks-tech-graph/cache-read.svg (7.6 KB, contains <svg> and title 'Cache Read Path'); validate.out ok=true (3 nodes, 2 edges, style 1 Flat Icon); check.out ok=true for xml/markers/geometry/composition; validate-svg.sh exit 0 with geometry, composition and render validation all Pass via rsvg-convert.",
+ "reason": "Render, semantic validation and all geometry/marker/composition gates passed on a fresh synthetic diagram.",
+ "duration_s": 70
+}

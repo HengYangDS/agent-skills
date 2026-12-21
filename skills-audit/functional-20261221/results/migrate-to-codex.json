@@ -1,0 +1,11 @@
+{
+  "skill": "migrate-to-codex",
+  "batch": "agent-ops-2",
+  "tag": "agent-ops",
+  "verdict": "pass",
+  "method": "script",
+  "what_tested": "Built a synthetic Claude project (.claude/CLAUDE.md, commands/pr-review.md, agents/release-lead.md, skills/demo-skill/SKILL.md, settings.json with a PreToolUse hook, .mcp.json with one server) and ran the skill's migrator through the documented flow: --scan-only, --doctor, --dry-run, real run to ./.codex/, --validate-target ./.codex/.",
+  "evidence": "/tmp/functest-1221/work/migrate-to-codex/proj: out-scan.txt/out-doctor.txt/out-dryrun.txt exit 0; real run exit 0 produced .codex/config.toml (valid TOML: personality, model, mcp_servers.demo, features.codex_hooks=true), .codex/hooks.json, .codex/agents/release-lead.toml, .agents/skills/demo-skill/SKILL.md, .agents/skills/source-command-pr-review/SKILL.md, and .codex/migrate-to-codex-report.txt; dry-run created no .codex; validate-target exit 0 with all 5 checks ok (config TOML, MCP command on PATH, skill frontmatter x2, agent TOML fields).",
+  "reason": "Migrator ran all staged steps without error, dry-run wrote nothing, real run produced the expected Codex artifacts and report rows, and the validator passed on the generated target.",
+  "duration_s": 40
+}

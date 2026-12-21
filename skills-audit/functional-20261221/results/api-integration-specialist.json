@@ -1,0 +1,11 @@
+{
+ "skill": "api-integration-specialist",
+ "batch": "development-1",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "agent",
+ "what_tested": "Implemented the skill's documented client patterns (APIError, exponential-backoff retry on 5xx only, client-side rate limiter, paginated generator, response transform, HMAC webhook signature verify) against a fake fetch and ran assertions.",
+ "evidence": "/tmp/functest-1221/work/api-integration-specialist/client.mjs + test.mjs -> out.json; node exit 0: 503 retried twice then succeeded, 404 not retried, limiter waited 121ms, pages [[1,2],[3]], valid signature accepted and tampered rejected.",
+ "reason": "All documented behaviors executed and asserted.",
+ "duration_s": 35
+}

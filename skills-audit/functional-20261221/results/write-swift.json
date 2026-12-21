@@ -1,0 +1,11 @@
+{
+ "skill": "write-swift",
+ "batch": "development-3",
+ "tag": "development",
+ "verdict": "pass",
+ "method": "cli",
+ "what_tested": "Wrote a tiny Swift 6.2 package (struct Order with enum Status, guard/typed throws, if-expression label, Swift Testing suite with @Test(arguments:), #expect(throws:), try #require) per the skill's guidance and ran swift test with the installed Swift 6.4.4 toolchain.",
+ "evidence": "/tmp/functest-1221/work/write-swift/OrderKit -> swift test output: 'Test run with 3 tests in 1 suite passed' (rejectsNonPositiveAmounts with 2 parameterized cases, paysAPendingOrder, cannotPayTwice).",
+ "reason": "Guidance-derived code compiled and all Swift Testing tests passed on the present toolchain.",
+ "duration_s": 25
+}

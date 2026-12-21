@@ -1,0 +1,11 @@
+{
+ "skill": "notion-knowledge-capture",
+ "batch": "knowledge-1",
+ "tag": "knowledge",
+ "verdict": "blocked",
+ "method": "read-only",
+ "what_tested": "Checked for a Notion connection/tool in this session and produced the skill's documented fallback copy-ready draft from a synthetic 3-line discussion.",
+ "evidence": "/tmp/functest-1221/work/notion-knowledge-capture/{source-notes.md,draft.md} (16-line draft, saved in chat/work dir only); no Notion MCP/connector tool is exposed in this session, so no page was fetched or created.",
+ "reason": "Missing prerequisite: a connected Notion workspace with search/create/update-page tools (Notion connection or API credential). Only the documented draft fallback could be exercised.",
+ "duration_s": 20
+}
