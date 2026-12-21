@@ -296,6 +296,18 @@ These are side observations from tester reports, not failures unless listed abov
 - Tests that used public read-only network where the skill's function is fetching public data: `source-driven-development` (react.dev), `s3-explore` (public NOAA bucket), `public-market-data-ingestion` (Frankfurter), `blogwatcher` (xkcd feed), `arxiv` and `blocked-page-recovery` (the two failures above), `agent-reach` (example.com), `gh` (public GitHub API).
 - `hermes-agent` was checked in an isolated HOME, where `hermes --help` refuses because the install lives in the real HERMES_HOME; `hindsight-server-operations` and `local-model-ops` were checked read-only against the running services.
 
+## Upstream reports
+
+The owner asked on 2026-12-21 to report the five failures upstream. Three were new issues; two already had an open issue with the same root cause, so a reproduction comment was added instead of a duplicate.
+
+| Skill                     | Upstream report                                                                                                                                                              |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `birdview`                | https://github.com/Qiuner/birdview/issues/42 (new)                                                                                                                           |
+| `duckdb-docs`             | https://github.com/duckdb/duckdb-skills/issues/26 (new)                                                                                                                      |
+| `blocked-page-recovery`   | https://github.com/NousResearch/hermes-agent/issues/174075 (new)                                                                                                             |
+| `gh-address-comments`     | https://github.com/openai/skills/issues/495 (existing, open) and comment https://github.com/openai/skills/issues/495#issuecomment-7910050480                                 |
+| `literature-search-arxiv` | https://github.com/google-deepmind/science-skills/issues/13 (existing, open) and comment https://github.com/google-deepmind/science-skills/issues/13#issuecomment-7910051292 |
+
 ## Limit
 
 One bounded task per skill on synthetic inputs. Pass means the skill's procedure or script produced a deliverable that meets the skill's own stated requirements on that task; it does not prove every branch, edge case or live-account path. Interactive skills (grilling, interview-me, idea-refine) were exercised on single-turn inputs. Service-backed skills were tested only where a read-only local path existed; the 11 blocked ones need the named prerequisite before their core function can be exercised.
