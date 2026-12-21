@@ -8,7 +8,7 @@ All 225 library skills ordered by genuine invocations across claude_code, codex 
 - Recency: 46 skills were used in December 2026, 10 in November, 6 in October, 3 in September, 26 only in July (the July codex burst, 770 of the 1,175 codex calls).
 - Listing cost: 88,394 chars across the three harnesses (claude_code 60,092, codex 13,759, hermes 14,543), about 22.1k tokens at 4 chars per token. It is the description-plus-name cost of the deployed skills, not the skill bodies.
 - 67 deployed skills (created before 12-14) and 29 stale skills have no genuine invocation since 10-01; together 96 skills, 40,625 chars (46% of the listing cost, about 10.2k tokens).
-- Claude listing budget setting: owner asked for 2% of the 1M context on 12-21; `~/.claude/settings.json` held `skillListingBudgetFraction: 0.04` since 11-16 and was set to `0.02` (backup `~/.claude/backups/settings.json.before-skill-listing-budget-20261221`). The change halves the budget; 2% of 1M is about 20k tokens and the measured claude_code listing (managed 15.3k + unmanaged 0.8k + plugins 4.3k) sits at that line.
+- Claude listing budget setting: owner asked for 2% of the 1M context on 12-21; `~/.claude/settings.json` held `skillListingBudgetFraction: 0.04` since 11-16 and was set to `0.02` (backup `~/.claude/backups/settings.json.before-skill-listing-budget-20261221`). The report showed that 0.02 halved the existing value and that the measured claude_code listing (managed 15.3k + unmanaged 0.8k + plugins 4.3k, about 20.4k tokens) sits at the 2% line. The owner then chose to restore `0.04`; it was set back at 14:36 CST and read back as 0.04. The backup file was left in place.
 
 ## Method
 
