@@ -101,7 +101,7 @@ Worktree and `-candidate-dev` siblings (`agentic-workstation-notes-worktrees`, `
 
 ## Applied
 
-On the owner's 2026-12-21 instruction 「移出非活源」 the 174 non-live packages were removed from `skills/` in `personal-agent-skills` commit `df01e578` (pushed to main): 83 in the library whose source is elsewhere and 91 not in the library. Each `provenance/<name>/lineage.json` gained a `retired_20261221` record (owner words, reason, library id and source where present, last content `c2acd479:skills/<name>`, restore instruction). `skills/` now holds the 31 live packages. `deno task check` and `deno task test` (23 passed) ran after the change; the library, Skills Manager database and deployments were not touched.
+On the owner's 2026-12-21 instruction 「移出非活源」 the 174 non-live packages were removed from `skills/` in `personal-agent-skills` commit `df01e578` (pushed to main): 83 in the library whose source is elsewhere and 91 not in the library. Each `provenance/<name>/lineage.json` gained a `retired_20261221` record (owner words, reason, library id and source where present, last content `c2acd479:skills/<name>`, restore instruction). `skills/` now holds the 31 live packages. `deno task check` and `deno task test` (23 passed) ran after the change; the library, Skills Manager database and deployments were not touched. On the owner's follow-up 「把 worktree-guardian 的仓库副本同步到库副本」 the repository copy was set to the library copy byte for byte (commit `ef54775f`); `skills update worktree-guardian` then reported `up_to_date` and the two copies still match.
 
 ## Limit
 
