@@ -1,0 +1,10 @@
+已写好《How Tides Work》的分镜方案，**官方模板项目尚未初始化**。HyperFrames 登录检查显示当前账号缺少 Pro 模板权限。
+
+- [out.md](./out.md) — 模板目录说明、场景规划、科学资料来源和文件清单。
+- [STORYBOARD.md](./STORYBOARD.md) — 9 个镜头、英文旁白、画面及音效设计，预计共 60 秒。
+
+我已核对两个文件的分镜和时间轴，内容一致。
+
+如需继续下载官方模板，请在提示框输入 `!npx hyperframes billing subscribe --feature templates --skill style-sampling` 完成订阅。
+
+**未证实**：分镜与官方模板的实际匹配度。按你的要求，没有渲染视频。

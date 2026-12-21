@@ -1,0 +1,239 @@
+查询： I want a new episode in the Collage Explainer style on the topic 'how 
+tides work'. Set up the style-template project in this directory and write the 
+template structure, the scene plan and the files created to out.md. Do not 
+render the video.
+💤 OMH — memory consolidation due (turn: turn_interval_reached:5/5 +1)
+🧠 OMH — recalled 6 memories
+│ /private/tmp/l2-20261221-style/runs/style-sampling/hermes/work/index.html
+│ @@ -0,0 +1,123 @@
+│ +<!doctype html>
+│ +<html lang="en">
+│ +  <head>
+│ +    <meta charset="utf-8" />
+│ +    <title>How Tides Work — Collage Explainer</title>
+│ +    <style>
+│ +      /* Collage Explainer look (hand-built scaffold): cut paper, newsprint, torn edges */
+│ +      html, body { margin: 0; background: #efe7d6; }
+│ +      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "Helvetica Neue", Arial, sans-serif; }
+│ +      .scene { position: absolute; inset: 0; }
+│ +      .paper { position: absolute; background: #f7f1e3; box-shadow: 0 12px 34px rgba(35, 28, 20, .28); }
+│ +      .torn { clip-path: polygon(0 1%, 99% 0, 100% 97%, 1% 100%); }
+│ +      .cutout { position: absolute; border: 10px solid #fff; box-shadow: 0 10px 26px rgba(0,0,0,.3); transform: rotate(-3deg); }
+│ +      .kicker { position: absolute; top: 72px; left: 96px; font-size: 34px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #c43a1e; }
+│ +      .headline { position: absolute; left: 96px; bottom: 118px; margin: 0; max-width: 1500px; font-size: 112px; line-height: .98; font-weight: 900; letter-spacing: -.02em; color: #14213d; }
+│ +      .headline em { font-style: normal; background: #ffc857; padding: 0 .08em; }
+│ +      .wordmark { position: absolute; bottom: 40px; left: 96px; font-size: 26px; font-weight: 700; color: #5b5348; }
+│ +      .caption { position: absolute; right: 96px; bottom: 52px; font-size: 24px; color: #5b5348; }
+│ +      .num { position: absolute; right: 72px; top: 48px; font-size: 190px; font-weight: 900; color: rgba(20,33,61,.12); }
+│ +      .sea { position: absolute; left: 0; right: 0; bottom: 0; height: 260px; background: #2f6690; }
+│ +      .moon { position: absolute; width: 220px; height: 220px; border-radius: 50%; background: #e8e1cc; box-shadow: inset -26px -14px 0 #cfc6ac; }
+│ +      .earth { position: absolute; width: 420px; height: 420px; border-radius: 50%; background: #4b8b5a; }
+│ +      .bulge { position: absolute; width: 300px; height: 150px; border-radius: 50%; background: #5fa8d3; opacity: .85; }
+│ +      .label { position: absolute; font-size: 30px; font-weight: 700; color: #14213d; background: #fff; padding: 6px 14px; box-shadow: 0 4px 10px rgba(0,0,0,.18); }
+│ +      .timeline-strip { position: absolute; left: 96px; right: 96px; top: 760px; height: 4px; background: #14213d; }
+│ +    </style>
+│ +  </head>
+│ +  <body>
+│ +    <div id="root" data-composition-id="main" data-start="0" data-duration="60" data-width="1920" data-height="1080">
+│ +
+│ +      <!-- Scene 1: Cold open (0-5s) -->
+│ +      <div id="s1" class="scene" data-start="0" data-duration="5">
+│ +        <div class="sea"></div>
+│ +        <div class="moon" style="right: 240px; top: 120px"></div>
+│ +        <div class="paper torn" style="left: 96px; top: 150px; width: 980px; height: 420px;"></div>
+│ +        <div class="kicker">Two times a day, every coastline</div>
+│ +        <h1 class="headline" id="s1-h">The sea <em>keeps time</em><br />with the Moon.</h1>
+│ +        <p class="wordmark">COLLAGE EXPLAINER · HOW TIDES WORK</p>
+│ +      </div>
+│ +
+│ +      <!-- Scene 2: Title beat (5-9s) -->
+│ +      <div id="s2" class="scene" data-start="5" data-duration="4">
+│ +        <div class="num">01</div>
+│ +        <div class="paper torn" style="left: 140px; top: 220px; width: 1180px; height: 520px;"></div>
+│ +        <div class="kicker">A 60-second explainer</div>
+│ +        <h1 class="headline" id="s2-h">How <em>tides</em> work</h1>
+│ +        <p class="wordmark">Gravity · Rotation · The Sun · Your coastline</p>
+│ +      </div>
+│ +
+│ +      <!-- Scene 3: Gravity makes two bulges (9-21s) -->
+│ +      <div id="s3" class="scene" data-start="9" data-duration="12">
+│ +        <div class="earth" style="left: 320px; top: 360px;"></div>
+│ +        <div class="moon" style="right: 260px; top: 400px; width: 180px; height: 180px;"></div>
+│ +        <div class="bulge" style="left: 120px; top: 495px;"></div>
+│ +        <div class="bulge" style="left: 780px; top: 495px;"></div>
+│ +        <div class="label" style="left: 150px; top: 660px;">Ocean pulled toward the Moon</div>
+│ +        <div class="label" style="left: 700px; top: 660px;">…and the far side left behind</div>
+│ +        <div class="kicker">Chapter 1 — Gravity stretches the water</div>
+│ +        <h1 class="headline" id="s3-h" style="font-size: 84px;">Two bulges, <em>one on each side</em></h1>
+│ +        <p class="caption">The Moon's pull varies across Earth; the difference is what lifts the tides.</p>
+│ +      </div>
+│ +
+│ +      <!-- Scene 4: Twice a day (21-35s) -->
+│ +      <div id="s4" class="scene" data-start="21" data-duration="14">
+│ +        <div class="earth" style="left: 760px; top: 220px; width: 520px; height: 520px;"></div>
+│ +        <div class="bulge" style="left: 540px; top: 405px; width: 360px; height: 150px;"></div>
+│ +        <div class="bulge" style="left: 1140px; top: 405px; width: 360px; height: 150px;"></div>
+│ +        <div class="cutout" style="left: 890px; top: 380px; width: 240px; height: 200px; background: #d9cbb0;"></div>
+│ +        <div class="kicker">Chapter 2 — Why twice a day</div>
+│ +        <h1 class="headline" id="s4-h" style="font-size: 78px;">Earth spins through <em>both bulges</em></h1>
+│ +        <p class="label" style="left: 96px; top: 300px;">High tide every 12 h 25 min</p>
+│ +        <p class="label" style="left: 96px; top: 380px;">Two high, two low per lunar day</p>
+│ +        <p class="caption">24 h 50 min lunar day ÷ 2 = 12 h 25 min; the Moon moves on while Earth turns.</p>
+│ +      </div>
+│ +
+│ +      <!-- Scene 5: Spring and neap tides (35-49s) -->
+│ +      <div id="s5" class="scene" data-start="35" data-duration="14">
+│ +        <div class="paper torn" style="left: 96px; top: 220px; width: 760px; height: 520px;"></div>
+│ … 省略 45 行 diff 及另外 1 个文件/段落
+│ /private/tmp/l2-20261221-style/runs/style-sampling/hermes/work/STORYBOARD.md
+│ @@ -0,0 +1,63 @@
+│ +---
+│ +format: 1920x1080
+│ +duration: 60s
+│ +message: "Tides are a clock made of water: gravity makes two bulges, Earth spins through them twice a day, the Sun tunes their size."
+│ +arc: Hook → Title → Gravity → Twice a day → Spring/neap → Coastline → End card
+│ +audience: curious general viewers
+│ +---
+│ +
+│ +## Frame 1 — Cold open
+│ +
+│ +- status: outline
+│ +- duration: 5s
+│ +- scene: Torn paper over a cut-out sea; headline "The sea keeps time with the Moon."
+│ +- voiceover: "Twice a day, every coastline on Earth rises and falls — on a schedule set by the Moon."
+│ +- reads: Headline lands (0.3-3.0s); "twice a day" registers (1.0-4.0s)
+│ +
+│ +## Frame 2 — Title beat
+│ +
+│ +- status: outline
+│ +- duration: 4s
+│ +- scene: Paper card, big numeral 01, title "How tides work".
+│ +- voiceover: "Here's how tides work."
+│ +- reads: Title fills frame (0.2-3.5s)
+│ +
+│ +## Frame 3 — Gravity stretches the water
+│ +
+│ +- status: outline
+│ +- duration: 12s
+│ +- scene: Earth cut-out with a bulge toward the Moon and another on the far side.
+│ +- voiceover: "The Moon pulls hardest on the water nearest it. That difference stretches the ocean into two bulges — one facing the Moon, one on the far side."
+│ +- reads: Bulge toward Moon (0-5s); far-side bulge (5-9s); "difference is what lifts the tide" (9-12s)
+│ +
+│ +## Frame 4 — Why twice a day
+│ +
+│ +- status: outline
+│ +- duration: 14s
+│ +- scene: Earth spinning through the two bulges; labels "High tide every 12 h 25 min".
+│ +- voiceover: "As Earth turns, each coast passes through both bulges, so most places get two high tides and two low tides a lunar day."
+│ +- reads: "12 h 25 min" (0.5-4s); "two high, two low" (4-8s)
+│ +
+│ +## Frame 5 — Spring or neap
+│ +
+│ +- status: outline
+│ +- duration: 14s
+│ +- scene: Two torn-paper panels: aligned Sun-Moon-Earth, then right-angle arrangement.
+│ +- voiceover: "The Sun pulls too, about 46% as strongly. When it lines up — new and full moon — the tides add up to spring tides. At quarter moons they pull at right angles and neap tides shrink."
+│ +- reads: Aligned case (0-6s); right-angle case (6-10s)
+│ +
+│ +## Frame 6 — Why your coast differs
+│ +
+│ +- status: outline
+│ +- duration: 8s
+│ +- scene: Cut-out coastline funnel; label "Bay of Fundy: about 16 m range".
+│ +- voiceover: "Coastlines reshape the tide: depth, bays and funnelling change its timing and height, up to about 16 metres in the Bay of Fundy."
+│ +- reads: "Coastlines reshape" (0-4s); Bay of Fundy figure (4-8s)
+│ +
+│ +## Frame 7 — End card
+│ +
+│ +- status: outline
+│ +- duration: 3s
+│ +- scene: Paper card, line "Tides: a clock made of water."
+│ +- voiceover: "Tides: a clock made of water."
+│ +- reads: Closing line (0.2-2.6s)
+│ /private/tmp/l2-20261221-style/runs/style-sampling/hermes/work/out.md
+│ @@ -0,0 +1,55 @@
+│ +# Collage Explainer episode — "How tides work"
+│ +
+│ +## Status
+│ +
+│ +- HyperFrames sign-in: signed in on **Free**. `templates pull collage-explainer` was refused: creator templates are a HyperFrames Pro feature, so the official Collage Explainer template files were **not pulled** and nothing from the kit is used.
+│ +- To unlock: run `npx hyperframes billing subscribe --feature templates --skill style-sampling` (the CLI opens the page and waits), then re-run this setup.
+│ +- Because the template was unavailable, the project below is a hand-built scaffold that follows the Collage Explainer style description (cut-paper collage, torn edges, newsprint cards, bold caption overlay). It is **not** the official template and no video was rendered.
+│ +
+│ +## Template structure (Collage Explainer, slug `collage-explainer`, series `american-policy`)
+│ +
+│ +As documented by the style-sampling skill, a pulled template would sit in this project as:
+│ +
+│ +```
+│ +templates/
+│ +  collage-explainer/
+│ +    CHANNEL.md                       # channel identity, caption skin, title look, rights
+│ +    series/
+│ +      american-policy/
+│ +        TEMPLATE.md                  # what an episode is, runtime, slots, fit
+│ +        REMIX.md                     # step table / process
+│ +        voice.md                     # narration rules and script anatomy
+│ +        frame.md                     # shot framing rules
+│ +        editing.md                   # component list and creator precedent
+│ +        footage.md                   # what to show per line, sources, licences
+│ +        sound.md                     # music/sfx rules
+│ +        kit/                         # starter project + tools, fonts, sound, assets
+│ +          README.md
+│ +```
+│ +
+│ +Actual reference docs kept: `index.html`, `STORYBOARD.md`, `CLAUDE.md`, `LOG.md`, `GAPS.md`.
+│ +
+│ +## Scene plan — "How tides work" (60 s short cut, 1920x1080)
+│ +
+│ +| # | Time | Scene | On-screen text / key facts | Source / component |
+│ +|---|------|-------|----------------------------|--------------------|
+│ +| 1 | 0–5 s | Cold open | "The sea keeps time with the Moon." | collage cut-out + torn paper |
+│ +| 2 | 5–9 s | Title beat | "How tides work" | paper card, numeral 01 |
+│ +| 3 | 9–21 s | Gravity | Two bulges: near side pulled toward the Moon, far side left behind; the difference across Earth lifts the tide | NOAA / NWS tide education |
+│ +| 4 | 21–35 s | Twice a day | Earth spins through both bulges; high tide every 12 h 25 min; two high and two low per 24 h 50 min lunar day | NOAA tide education |
+│ +| 5 | 35–49 s | Spring / neap | New and full Moon → spring tides (aligned pull); quarter Moons → neap tides; Sun's tide-raising force ≈ 46% of the Moon's | NOAA / NWS |
+│ +| 6 | 49–57 s | Coastline | Depth, bays, funnelling set timing and height; Bay of Fundy range ≈ 16 m | NOAA / NWS |
+│ +| 7 | 57–60 s | End card | "Tides: a clock made of water." | paper card |
+│ +
+│ +Estimates: no voice was generated, so all times are estimated stand-ins and the scene plan is a draft for storyboard approval.
+│ +
+│ +## Files created
+│ +
+│ +- `index.html` — HyperFrames composition (`data-composition-id="main"`, 1920x1080, 60 s) with 7 timed scene clips and GSAP reveal timeline. `lint`: 0 errors, 8 warnings (sub-composition/nesting suggestions).
+│ +- `STORYBOARD.md` — frame-by-frame plan in storyboard-format (outline status, voiceover guide, reads).
+│ +- `CLAUDE.md` — project notes and the rule that changes go through the style-sampling skill.
+│ +- `LOG.md` — steps taken.
+│ +- `GAPS.md` — template access gap.
+│ +- `out.md` — this summary.
+│ +
+│ +Not done: template pull (Pro required), research pass with cited sources, voice, footage, shot build, render.
+
+────────────────────────────────────────
+☤ Hermes
+已建立项目，文件都写好了。不过需要先说明前提：当前 HyperFrames 是 Free 订阅，templates pull collage-explainer 被拒绝，因此官方 Collage Explainer 模板没有拉取到，我也没有渲染视频；out.md 里的模板结构只能依据 style-sampling 技能中的文字描述，不能当作官方模板。
+
+已创建的文件（在当前目录）：- out.md：状态、模板结构、60 秒分镜表（7 个场景）、文件清单- index.html：按拼贴风格手工搭建的 HyperFrames 合成（1920x1080、60s、7 个带时间的场景片段）；lint 结果为 0 个错误、8 个警告（建议拆分子合成）
+- STORYBOARD.md：逐帧计划，状态为 outline，包含配音提示和镜头要点
+- CLAUDE.md、LOG.md、GAPS.md
+
+若要使用正式模板，需要先升级到 Pro：运行 npx hyperframes billing subscribe --feature templates --skill style-sampling，然后重新拉取模板。
+────────────────────────────────────────
+
+────────────────────────────────────────
+☤ Hermes
+已按验证提示完成一次渲染面检查（未渲染视频）。事实：直接用浏览器打开页面时，7 个场景会同时叠在一起，因为按时间隐藏片段要靠 HyperFrames 运行时。因此我改用 hyperframes snapshot，在 2/7/15/28/42/52/58 秒各截一帧，共 7 张 1920x1080 静帧，并看了拼版图。
+
+发现并已修复：- 第 1、6 场标题压到蓝色海面带，对比度差；改到海面之上，页脚文字改浅色。- 第 3 场两个标签左右写反了，和图中月亮位置矛盾；已对调。
+- 第 4 场中间的不透明卡片盖住了地球；已挪到右侧。
+- 第 5 场两条标签超出卡片、右边一条顶到画面边缘被截断；已限宽换行。
+- 底部说明文字太小、颜色太浅；字号和颜色都已调整。
+
+仍存在（已记入 out.md）：照片和插图卡片还是空白占位；lint 0 错误、8 警告（建议把场景拆成子合成）；合成是固定 1920x1080 画布，没有响应式布局，所以没有移动端尺寸可测。跳过了：没有渲染视频；没有下载素材填充占位卡片。
+────────────────────────────────────────
+
+恢复此会话：
+  hermes --resume local-b35c8529f986ba771464965fb87c9fdaceab75645b4e77d6dbc2d3fb89c670c2
+
+会话：          local-b35c8529f986ba771464965fb87c9fdaceab75645b4e77d6dbc2d3fb89c670c2
+时长：          10分 25秒
+消息：          63（用户 1 条，工具调用 60 次）

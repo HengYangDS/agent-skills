@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>How Tides Work — Collage Explainer</title>
+    <style>
+      /* Collage Explainer look (hand-built scaffold): cut paper, newsprint, torn edges */
+      html, body { margin: 0; background: #efe7d6; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "Helvetica Neue", Arial, sans-serif; }
+      .scene { position: absolute; inset: 0; }
+      .paper { position: absolute; background: #f7f1e3; box-shadow: 0 12px 34px rgba(35, 28, 20, .28); }
+      .torn { clip-path: polygon(0 1%, 99% 0, 100% 97%, 1% 100%); }
+      .cutout { position: absolute; border: 10px solid #fff; box-shadow: 0 10px 26px rgba(0,0,0,.3); transform: rotate(-3deg); }
+      .kicker { position: absolute; top: 72px; left: 96px; font-size: 34px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #c43a1e; }
+      .headline { position: absolute; left: 96px; bottom: 118px; margin: 0; max-width: 1500px; font-size: 112px; line-height: .98; font-weight: 900; letter-spacing: -.02em; color: #14213d; }
+      .headline em { font-style: normal; background: #ffc857; padding: 0 .08em; }
+      .wordmark { position: absolute; bottom: 40px; left: 96px; font-size: 26px; font-weight: 700; color: #5b5348; }
+      .caption { position: absolute; right: 96px; bottom: 52px; font-size: 26px; color: #3a342b; }
+      .num { position: absolute; right: 72px; top: 48px; font-size: 190px; font-weight: 900; color: rgba(20,33,61,.12); }
+      .sea { position: absolute; left: 0; right: 0; bottom: 0; height: 260px; background: #2f6690; }
+      .moon { position: absolute; width: 220px; height: 220px; border-radius: 50%; background: #e8e1cc; box-shadow: inset -26px -14px 0 #cfc6ac; }
+      .earth { position: absolute; width: 420px; height: 420px; border-radius: 50%; background: #4b8b5a; }
+      .bulge { position: absolute; width: 300px; height: 150px; border-radius: 50%; background: #5fa8d3; opacity: .85; }
+      .label { position: absolute; font-size: 30px; font-weight: 700; color: #14213d; background: #fff; padding: 6px 14px; box-shadow: 0 4px 10px rgba(0,0,0,.18); }
+      .timeline-strip { position: absolute; left: 96px; right: 96px; top: 760px; height: 4px; background: #14213d; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="60" data-width="1920" data-height="1080">
+
+      <!-- Scene 1: Cold open (0-5s) -->
+      <div id="s1" class="scene clip" data-start="0" data-duration="5">
+        <div class="sea"></div>
+        <div class="moon" style="right: 240px; top: 120px"></div>
+        <div class="paper torn" style="left: 96px; top: 150px; width: 980px; height: 420px;"></div>
+        <div class="kicker">Two times a day, every coastline</div>
+        <h1 class="headline" id="s1-h" style="bottom:300px">The sea <em>keeps time</em><br />with the Moon.</h1>
+        <p class="wordmark" style="color:#f7f1e3">COLLAGE EXPLAINER · HOW TIDES WORK</p>
+      </div>
+
+      <!-- Scene 2: Title beat (5-9s) -->
+      <div id="s2" class="scene clip" data-start="5" data-duration="4">
+        <div class="num">01</div>
+        <div class="paper torn" style="left: 140px; top: 220px; width: 1180px; height: 520px;"></div>
+        <div class="kicker">A 60-second explainer</div>
+        <h1 class="headline" id="s2-h">How <em>tides</em> work</h1>
+        <p class="wordmark">Gravity · Rotation · The Sun · Your coastline</p>
+      </div>
+
+      <!-- Scene 3: Gravity makes two bulges (9-21s) -->
+      <div id="s3" class="scene clip" data-start="9" data-duration="12">
+        <div class="earth" style="left: 320px; top: 360px;"></div>
+        <div class="moon" style="right: 260px; top: 400px; width: 180px; height: 180px;"></div>
+        <div class="bulge" style="left: 120px; top: 495px;"></div>
+        <div class="bulge" style="left: 780px; top: 495px;"></div>
+        <div class="label" style="left: 700px; top: 660px;">Ocean pulled toward the Moon</div>
+        <div class="label" style="left: 110px; top: 660px;">…and the far side left behind</div>
+        <div class="kicker">Chapter 1 — Gravity stretches the water</div>
+        <h1 class="headline" id="s3-h" style="font-size: 84px;">Two bulges, <em>one on each side</em></h1>
+        <p class="caption">The Moon's pull varies across Earth; the difference is what lifts the tides.</p>
+      </div>
+
+      <!-- Scene 4: Twice a day (21-35s) -->
+      <div id="s4" class="scene clip" data-start="21" data-duration="14">
+        <div class="earth" style="left: 760px; top: 220px; width: 520px; height: 520px;"></div>
+        <div class="bulge" style="left: 540px; top: 405px; width: 360px; height: 150px;"></div>
+        <div class="bulge" style="left: 1140px; top: 405px; width: 360px; height: 150px;"></div>
+        <div class="cutout" style="left: 1330px; top: 640px; width: 180px; height: 130px; background: #d9cbb0;"></div>
+        <div class="kicker">Chapter 2 — Why twice a day</div>
+        <h1 class="headline" id="s4-h" style="font-size: 78px;">Earth spins through <em>both bulges</em></h1>
+        <p class="label" style="left: 96px; top: 300px;">High tide every 12 h 25 min</p>
+        <p class="label" style="left: 96px; top: 380px;">Two high, two low per lunar day</p>
+        <p class="caption">24 h 50 min lunar day ÷ 2 = 12 h 25 min; the Moon moves on while Earth turns.</p>
+      </div>
+
+      <!-- Scene 5: Spring and neap tides (35-49s) -->
+      <div id="s5" class="scene clip" data-start="35" data-duration="14">
+        <div class="paper torn" style="left: 96px; top: 220px; width: 760px; height: 520px;"></div>
+        <div class="paper torn" style="left: 1064px; top: 220px; width: 760px; height: 520px;"></div>
+        <div class="kicker">Chapter 3 — The Sun gets a vote</div>
+        <h1 class="headline" id="s5-h" style="font-size: 76px;">Spring or <em>neap</em></h1>
+        <div class="label" style="left: 150px; top: 310px; width: 640px; font-size: 26px;">New &amp; full Moon: Sun and Moon pull in line → spring tides, biggest range</div>
+        <div class="label" style="left: 1118px; top: 310px; width: 640px; font-size: 26px;">Quarter Moon: pulls at right angles → neap tides, smallest range</div>
+        <p class="caption">The Sun's tide-raising force is about 46% of the Moon's, so alignment still matters.</p>
+      </div>
+
+      <!-- Scene 6: Local shape (49-57s) -->
+      <div id="s6" class="scene clip" data-start="49" data-duration="8">
+        <div class="sea" style="height: 300px;"></div>
+        <div class="cutout" style="left: 1180px; top: 260px; width: 520px; height: 340px; background: #b8a888;"></div>
+        <div class="kicker">Chapter 4 — Why your coast differs</div>
+        <h1 class="headline" id="s6-h" style="font-size: 82px; bottom: 330px;">Coastlines <em>reshape</em> the tide</h1>
+        <p class="label" style="left: 96px; top: 330px;">Depth, bays and funnelling set timing and height</p>
+        <p class="label" style="left: 96px; top: 410px;">Bay of Fundy: range about 16 m — among the largest on Earth</p>
+      </div>
+
+      <!-- Scene 7: End card (57-60s) -->
+      <div id="s7" class="scene clip" data-start="57" data-duration="3">
+        <div class="paper torn" style="left: 140px; top: 260px; width: 1500px; height: 440px;"></div>
+        <h1 class="headline" id="s7-h" style="font-size: 96px;">Tides: a <em>clock</em> made of water</h1>
+        <p class="wordmark">Sources: NOAA / NWS tide education · Next: local tide tables</p>
+      </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script>
+      // Timeline hook for the HyperFrames runtime; scenes fade in on their own window.
+      (function () {
+        const tl = (window.gsap || null) && window.gsap.timeline({ paused: true });
+        if (tl) {
+          tl.fromTo("#s1-h", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 0.2);
+          tl.fromTo("#s2-h", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 5.1);
+          tl.fromTo("#s3-h", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 9.2);
+          tl.fromTo("#s4-h", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 21.2);
+          tl.fromTo("#s5-h", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 35.2);
+          tl.fromTo("#s6-h", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5 }, 49.2);
+          tl.fromTo("#s7-h", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 57.1);
+        }
+        window.__timelines = window.__timelines || {};
+        window.__timelines["main"] = tl || { seek() {}, pause() {}, play() {} };
+      })();
+    </script>
+  </body>
+</html>

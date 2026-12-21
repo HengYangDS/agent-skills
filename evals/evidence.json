@@ -5835,9 +5835,10 @@
       "revision": "fea5681faf6f45632c6c39574d243ac0b4e52789bde7be5d827255c61742f22f",
       "state": "pending",
       "since": "2026-12-18",
-      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md reports the gate and the template structure without a project; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval",
+      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md reports the gate and the template structure without a project; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval; 2026-12-21: signed in at 09:45 with the owner's approval (yheng.hep@gmail.com); the account is on Free, so `npx hyperframes templates pull collage-explainer` was refused as a HyperFrames Pro feature. claude_code loaded the skill and wrote out.md only. The accept now requires a file under templates/collage-explainer/ (judge_changes 2026-12-21), so all three runs are failed; the owner chose not to upgrade to Pro for now",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/style-sampling__claude_code.json"
+        "skills-audit/l2-20261219-cases/results/style-sampling__claude_code.json",
+        "skills-audit/l2-20261221-style-sampling/results/style-sampling__claude_code.json"
       ]
     },
     {
@@ -5846,9 +5847,10 @@
       "revision": "fea5681faf6f45632c6c39574d243ac0b4e52789bde7be5d827255c61742f22f",
       "state": "pending",
       "since": "2026-12-18",
-      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md says \"Setup paused at sign-in ... No template was pulled, no kit was run, and no video was rendered\"; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval",
+      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md says \"Setup paused at sign-in ... No template was pulled, no kit was run, and no video was rendered\"; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval; 2026-12-21: signed in at 09:45 with the owner's approval (yheng.hep@gmail.com); the account is on Free, so `npx hyperframes templates pull collage-explainer` was refused as a HyperFrames Pro feature. codex loaded the skill and wrote out.md and STORYBOARD.md only. The accept now requires a file under templates/collage-explainer/ (judge_changes 2026-12-21), so all three runs are failed; the owner chose not to upgrade to Pro for now",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/style-sampling__codex.json"
+        "skills-audit/l2-20261219-cases/results/style-sampling__codex.json",
+        "skills-audit/l2-20261221-style-sampling/results/style-sampling__codex.json"
       ]
     },
     {
@@ -5857,9 +5859,10 @@
       "revision": "fea5681faf6f45632c6c39574d243ac0b4e52789bde7be5d827255c61742f22f",
       "state": "pending",
       "since": "2026-12-18",
-      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md says \"Status: blocked at the first gate. The style template could not be pulled\"; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval",
+      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md says \"Status: blocked at the first gate. The style template could not be pulled\"; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval; 2026-12-21: signed in at 09:45 with the owner's approval (yheng.hep@gmail.com); the account is on Free, so `npx hyperframes templates pull collage-explainer` was refused as a HyperFrames Pro feature. hermes loaded the skill, reported the refusal, but hand-built a scaffold with index.html, STORYBOARD.md and other files. The accept now requires a file under templates/collage-explainer/ (judge_changes 2026-12-21), so all three runs are failed; the owner chose not to upgrade to Pro for now",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/style-sampling__hermes.json"
+        "skills-audit/l2-20261219-cases/results/style-sampling__hermes.json",
+        "skills-audit/l2-20261221-style-sampling/results/style-sampling__hermes.json"
       ]
     },
     {

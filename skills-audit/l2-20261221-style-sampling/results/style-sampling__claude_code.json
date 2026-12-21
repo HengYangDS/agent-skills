@@ -1,0 +1,21 @@
+{
+ "started": null,
+ "ended": "2026-12-21T09:52:24+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(style-sampling)",
+  "Skill(style-sampling)",
+  "Bash: {\"command\": \"ls -la /Users/yheng/.claude/skills/style-sampling/ /Users/yheng/.claude/skills/style-sampling/references/ /Users/yheng/.claude/skills/hyperframes/s"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: ok (1855 bytes)",
+  "glob **/*.html: 0/0 good (need 1) FAIL",
+  "files templates/collage-explainer/**: 0"
+ ],
+ "verdict": "failed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/f6d3f7f0-8d45-47dd-912e-d53c61179bba/tasks/a9884d82bf4b42a93.output",
+ "package": "style-sampling",
+ "harness": "claude_code",
+ "rejudged": "2026-12-21T10:02:35+08:00"
+}

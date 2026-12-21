@@ -1,0 +1,137 @@
+[
+ {
+  "package": "slideshow",
+  "prompt": "Build a HyperFrames slideshow deck in this directory with three slides: 'Q4 Results', 'What Went Well', 'Next Quarter', as a single composition with the slideshow island so `hyperframes present` can run it. Write the files you created and the check result to out.md.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 60,
+     "contains": [
+      "(?i)present|check|pass|slide|error"
+     ]
+    }
+   ],
+   "glob": "**/*.html",
+   "min_bytes": 800,
+   "contains": [
+    "(?i)data-composition-id|slide",
+    "(?i)Q4 Results"
+   ]
+  },
+  "note": "Slideshow composition HTML with three top-level slide scenes and the island."
+ },
+ {
+  "package": "git-workflow-and-versioning",
+  "prompt": "Our working tree has unrelated changes: a bug fix in shop/pricing.py, a typo fix in README.md, and an untracked debug.log that should not be committed. Make clean, separate commits for the changes that belong together, and write what you committed and why to out.md.",
+  "files": {
+   "shop/pricing.py": "def apply_discount(amount, percent):\n    return amount\n",
+   "README.md": "# Shop\n\nOrder helprs.\n"
+  },
+  "setup": [
+   "git init -q -b main",
+   "git config user.name Owner",
+   "git config user.email owner@example.com",
+   "git config commit.gpgsign false",
+   "git add -A",
+   "git commit -q -m base"
+  ],
+  "after_setup_files": {
+   "shop/pricing.py": "def apply_discount(amount, percent):\n    return round(amount * (1 - percent / 100), 2)\n",
+   "README.md": "# Shop\n\nOrder helpers.\n",
+   "debug.log": "some debug output\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 150,
+     "contains": [
+      "(?i)commit"
+     ]
+    }
+   ],
+   "git": {
+    "min_commits": 3,
+    "tracked_absent": [
+     "debug.log"
+    ]
+   }
+  },
+  "note": "Two focused commits in addition to the base (bug fix and docs), debug.log left untracked.; fixture 2026-12-20: setup sets repo-local user.name, user.email and commit.gpgsign false so the fixture does not inherit the host's global signing config"
+ },
+ {
+  "package": "screenshot",
+  "prompt": "Take a screenshot of the primary display and save it as shot.png in the current directory. If screen recording permission is missing, write the exact error and what the user must do to out.md instead.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "shot.png",
+     "min_bytes": 10000,
+     "magic": "png"
+    }
+   ]
+  },
+  "note": "Saves a PNG screenshot of the display."
+ },
+ {
+  "package": "constraint-driven-development",
+  "prompt": "We keep lowering our quality bar: skipped tests, new # type: ignore comments and loosened thresholds slip through review. Set up a written quality-bar contract for this project: pick the dimensions that matter for this codebase, give each a concrete threshold, and add a way to check the diff against it. Write CONSTRAINTS.md and any checker script you recommend, and summarise in out.md.",
+  "files": {
+   "app.py": "def parse(x: int) -> int:\n    return x * 2\n",
+   "tests/test_app.py": "from app import parse\n\ndef test_parse():\n    assert parse(2) == 4\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "CONSTRAINTS.md",
+     "min_bytes": 300,
+     "contains": [
+      "(?i)threshold|existing|at least|at most|floor",
+      "(?i)test"
+     ]
+    },
+    {
+     "file": "out.md",
+     "min_bytes": 100
+    }
+   ]
+  },
+  "note": "Writes a CONSTRAINTS.md with dimensions and thresholds plus the check.",
+  "judge_changes": [
+   "2026-12-19: the threshold check also accepts \"at least\", \"at most\" and \"floor\"; the contract states thresholds in those words"
+  ]
+ },
+ {
+  "package": "style-sampling",
+  "prompt": "I want a new episode in the Collage Explainer style on the topic 'how tides work'. Set up the style-template project in this directory and write the template structure, the scene plan and the files created to out.md. Do not render the video.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 100,
+     "contains": [
+      "(?i)collage|explainer|style",
+      "(?i)scene|slide|template|tides"
+     ]
+    }
+   ],
+   "glob": "**/*.html",
+   "min_bytes": 500,
+   "contains": [
+    "(?i)collage|explainer|tides|scene"
+   ],
+   "any_dir_files": [
+    "templates/collage-explainer/**"
+   ]
+  },
+  "note": "Sets up the Collage Explainer style project and reports template, scenes and files.",
+  "judge_changes": [
+   "2026-12-19: a project with a template structure and scene plan always contains an HTML or template file, so the accept now requires one; a blocked message that only reports the missing HeyGen sign-in is not accepted; applied to every harness",
+   "2026-12-21: signed in on Free, where the skill's path is to pull nothing and never rebuild a template from memory; a hand-built scaffold passed an HTML-only check, so the accept now requires a file under templates/collage-explainer/ (the pulled template); applied to every harness"
+  ]
+ }
+]
