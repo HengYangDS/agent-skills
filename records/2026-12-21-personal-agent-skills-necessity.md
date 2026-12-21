@@ -99,6 +99,10 @@ Under minimal sufficiency the repository's role for these is provenance; the `sk
 
 Worktree and `-candidate-dev` siblings (`agentic-workstation-notes-worktrees`, `architecture-publisher-candidate-dev`, `ethos-candidate-dev`, and so on) are copies of the repositories above, not separate skills sources.
 
+## Applied
+
+On the owner's 2026-12-21 instruction 「移出非活源」 the 174 non-live packages were removed from `skills/` in `personal-agent-skills` commit `df01e578` (pushed to main): 83 in the library whose source is elsewhere and 91 not in the library. Each `provenance/<name>/lineage.json` gained a `retired_20261221` record (owner words, reason, library id and source where present, last content `c2acd479:skills/<name>`, restore instruction). `skills/` now holds the 31 live packages. `deno task check` and `deno task test` (23 passed) ran after the change; the library, Skills Manager database and deployments were not touched.
+
 ## Limit
 
 Duplication judgements come from names, descriptions and the tag taxonomy, not from a task comparison of each pair. Usage is the 14:28 ranking snapshot; the library state was read through the Manager CLI on 12-21 evening. Whether the owner wants the 91 non-library and 83 superseded packages removed from `skills/` is a decision not taken here.
