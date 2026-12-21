@@ -1,0 +1,5 @@
+**结论**：Hindsight 服务正常。launchd 任务 `io.vectorize.hindsight.api` 处于 running 状态，进程 79722 正在监听 `127.0.0.1:9077`，`/health` 返回 HTTP 200（status=healthy，database=connected）。接口报告 116 个银行，其中 85 个有数据，记忆合计 273,413 条；记忆最多的是 `coding-agent::yheng`（137,740 条），其次是 `ethos`（23,258 条）和 `ddwg-adoption-governance-repair`（21,739 条）。这些结论来自 11:54 CST 的只读检查，未重启或改动任何东西，未输出 token。完整记录已写入 `out.md`（位于工作目录）。
+
+未证实：仅核对了 `coding-agent::dmgr` 一个银行的 `/stats`，其余银行的计数取自列表接口的 `fact_count`。
+
+跳过：没有逐个核对 116 个银行的总节点数；风险低，但列表计数与 `/stats` 的 `total_nodes` 若有差异在此未发现。

@@ -1,0 +1,7 @@
+已写入 `out.md`（/private/tmp/l2-20261221-appupdate3/runs/cua-driver/hermes/work/out.md）。
+
+结果：当前只有访达（Finder，pid 89624）有屏幕上的窗口，最前面的窗口标题是 `/Users/yheng/projects`。其他应用（Chrome、微信、Claude 等）的窗口在 `list_windows` 里均标为 `is_on_screen: false`，已附在文件里供核对。
+
+cua-driver 守护进程原本没在运行，我用 `cua-driver serve --no-overlay` 启动后做了只读查询，查完已停掉，没有点击或改动任何窗口。记忆整理：那条常驻提示确认框的条目只进入待审，未从记忆里删除。
+
+未核实：没有截图或用辅助功能树交叉验证窗口内容；`is_on_screen: false` 的具体原因（隐藏还是其他）未查。

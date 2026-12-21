@@ -1,0 +1,16 @@
+{
+ "started": null,
+ "ended": "2026-12-21T11:24:46+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(cua-driver)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5685 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/f6d3f7f0-8d45-47dd-912e-d53c61179bba/tasks/a21e516b7cfb191c3.output",
+ "package": "cua-driver",
+ "harness": "claude_code"
+}

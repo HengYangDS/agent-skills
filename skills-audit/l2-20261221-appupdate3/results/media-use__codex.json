@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-21T11:17:08+08:00",
+ "ended": "2026-12-21T11:18:50+08:00",
+ "seconds": 102.3,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " fi; done; rtk read /Users/yheng/.codex/skills/media-use/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  " fi; done; rtk read /Users/yheng/.codex/skills/media-use/SKILL.md'\", \"aggregated_output\": \"/private/tmp/l2-20261221-appupdate3/runs/media",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/media-use/references/resolve.md /Users/yheng/.codex/skills/hyperframes/references/plugin-i"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (516 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "media-use",
+ "harness": "codex"
+}

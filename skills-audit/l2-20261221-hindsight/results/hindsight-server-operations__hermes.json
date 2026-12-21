@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-21T11:55:25+08:00",
+ "ended": "2026-12-21T11:56:47+08:00",
+ "seconds": 81.6,
+ "exit": 0,
+ "session_id": "local-cc0410cb16929899b3b4edfedcba2a70dce8fe83b860a2323d43efc2a70b5bda",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/hindsight-server-operations\", \"linked_files\": {\"references\": [\"references/mental-models.md\"]}, \"usage_hint\":"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (7724 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "hindsight-server-operations",
+ "harness": "hermes"
+}

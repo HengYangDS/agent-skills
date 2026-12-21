@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-21T11:24:32+08:00",
+ "ended": "2026-12-21T11:29:22+08:00",
+ "seconds": 289.7,
+ "exit": 0,
+ "session_id": "local-5a41d3f215822f171e9114f9a9f42708703a925f4b3fb9e14d8425c9618d6aaa",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/cua-driver\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "assistant/None: {\\\"command\\\": \\\"ls /Users/yheng/.hermes/skills/cua-driver/; cua-driver call --help 2>&1 | head -40; cua-driver serve --help 2>&1 | head -4"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2141 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cua-driver",
+ "harness": "hermes"
+}

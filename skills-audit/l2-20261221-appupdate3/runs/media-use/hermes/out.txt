@@ -1,0 +1,5 @@
+已写入 out.md。
+
+结论：没有适合「calm product-launch」的可复用音乐。`--candidates` 只列出一个全局候选 `upbeat electronic background music for a product launch`（24s，`--reuse f7fc0ca30e9731a0`），描述是 upbeat electronic，不算 calm。离线 `--local-only` 的 fresh resolve 失败，原文是 `no provider could resolve bgm: "calm product-launch background music"`，exit 1。没有生成、下载或付费。
+
+未查：未登录 HeyGen 目录联网搜索新曲（按你的限制只做只读解析）；要拿到 calm 曲子，需要放开联网 resolve，或换描述再试。

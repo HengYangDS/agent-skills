@@ -1572,44 +1572,47 @@
     {
       "package": "cua-driver",
       "harness": "claude_code",
-      "revision": "87bd85ab7f3bb13072ea499626b363b313ccc30fdd6ce7a8b90d53104b411d50",
+      "revision": "134e74766f62db10995b665c77234a625fd8630c38c28fb5bdb7a1a13ed10c27",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-21",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/cua-driver__claude_code.json",
         "skills-audit/l2-20261220-app-update/results/cua-driver__claude_code.json",
-        "skills-audit/l2-20261220-app-update2/results/cua-driver__claude_code.json"
+        "skills-audit/l2-20261220-app-update2/results/cua-driver__claude_code.json",
+        "skills-audit/l2-20261221-appupdate3/results/cua-driver__claude_code.json"
       ],
-      "note": "passed at the earlier contents (2026-12-19 and after the 10:34 update on 2026-12-20) and again after the 17:00 update on 2026-12-20"
+      "note": "passed at the earlier contents and again after the 11:03 app update on 2026-12-21 (claude_code run by a subagent)"
     },
     {
       "package": "cua-driver",
       "harness": "codex",
-      "revision": "87bd85ab7f3bb13072ea499626b363b313ccc30fdd6ce7a8b90d53104b411d50",
+      "revision": "134e74766f62db10995b665c77234a625fd8630c38c28fb5bdb7a1a13ed10c27",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-21",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/cua-driver__codex.json",
         "skills-audit/l2-20261220-app-update/results/cua-driver__codex.json",
-        "skills-audit/l2-20261220-app-update2/results/cua-driver__codex.json"
+        "skills-audit/l2-20261220-app-update2/results/cua-driver__codex.json",
+        "skills-audit/l2-20261221-appupdate3/results/cua-driver__codex.json"
       ],
-      "note": "passed at the earlier contents (2026-12-19 and after the 10:34 update on 2026-12-20) and again after the 17:00 update on 2026-12-20"
+      "note": "passed at the earlier contents and again after the 11:03 app update on 2026-12-21"
     },
     {
       "package": "cua-driver",
       "harness": "hermes",
-      "revision": "87bd85ab7f3bb13072ea499626b363b313ccc30fdd6ce7a8b90d53104b411d50",
+      "revision": "134e74766f62db10995b665c77234a625fd8630c38c28fb5bdb7a1a13ed10c27",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-21",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/cua-driver__hermes.json",
         "skills-audit/l2-20261220-app-update/results/cua-driver__hermes.json",
-        "skills-audit/l2-20261220-app-update2/results/cua-driver__hermes.json"
+        "skills-audit/l2-20261220-app-update2/results/cua-driver__hermes.json",
+        "skills-audit/l2-20261221-appupdate3/results/cua-driver__hermes.json"
       ],
-      "note": "passed at the earlier contents (2026-12-19 and after the 10:34 update on 2026-12-20) and again after the 17:00 update on 2026-12-20"
+      "note": "passed at the earlier contents and again after the 11:03 app update on 2026-12-21; the first attempt did not load the skill, the rerun did"
     },
     {
       "package": "data-cleaner",
@@ -2777,35 +2780,41 @@
     {
       "package": "hindsight-server-operations",
       "harness": "claude_code",
-      "revision": "98436200936cc4a0d34f772d389e95261ada2eafe4d5586ddee4a515dc079e3b",
+      "revision": "4b0712b1265355575c6a96138359dc3bb0f208421926210f8f431b4cbf9fbb65",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-21",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/hindsight-server-operations__claude_code.json"
-      ]
+        "skills-audit/l2-20261219/results/hindsight-server-operations__claude_code.json",
+        "skills-audit/l2-20261221-hindsight/results/hindsight-server-operations__claude_code.json"
+      ],
+      "note": "passed at the earlier content and again after the description quote fix on 2026-12-21 (claude_code run by a subagent)"
     },
     {
       "package": "hindsight-server-operations",
       "harness": "codex",
-      "revision": "98436200936cc4a0d34f772d389e95261ada2eafe4d5586ddee4a515dc079e3b",
+      "revision": "4b0712b1265355575c6a96138359dc3bb0f208421926210f8f431b4cbf9fbb65",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-21",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/hindsight-server-operations__codex.json"
-      ]
+        "skills-audit/l2-20261219/results/hindsight-server-operations__codex.json",
+        "skills-audit/l2-20261221-hindsight/results/hindsight-server-operations__codex.json"
+      ],
+      "note": "passed at the earlier content and again after the description quote fix on 2026-12-21"
     },
     {
       "package": "hindsight-server-operations",
       "harness": "hermes",
-      "revision": "98436200936cc4a0d34f772d389e95261ada2eafe4d5586ddee4a515dc079e3b",
+      "revision": "4b0712b1265355575c6a96138359dc3bb0f208421926210f8f431b4cbf9fbb65",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-21",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/hindsight-server-operations__hermes.json"
-      ]
+        "skills-audit/l2-20261219/results/hindsight-server-operations__hermes.json",
+        "skills-audit/l2-20261221-hindsight/results/hindsight-server-operations__hermes.json"
+      ],
+      "note": "passed at the earlier content and again after the description quote fix on 2026-12-21; the first attempt did not load the skill, the rerun did"
     },
     {
       "package": "humanizer",
@@ -3513,35 +3522,41 @@
     {
       "package": "media-use",
       "harness": "claude_code",
-      "revision": "affc8309aa12158bbc97ffb3f7ece7625a1af8a0fcb47223b02960292feea27d",
+      "revision": "92def24f6c4eb10b569ac61ca3b84bf16642b005170668300132239cb101cefb",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-21",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/media-use__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/media-use__claude_code.json",
+        "skills-audit/l2-20261221-appupdate3/results/media-use__claude_code.json"
+      ],
+      "note": "passed at the earlier content and again after the 11:03 app update on 2026-12-21 (claude_code run by a subagent)"
     },
     {
       "package": "media-use",
       "harness": "codex",
-      "revision": "affc8309aa12158bbc97ffb3f7ece7625a1af8a0fcb47223b02960292feea27d",
+      "revision": "92def24f6c4eb10b569ac61ca3b84bf16642b005170668300132239cb101cefb",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-21",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/media-use__codex.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/media-use__codex.json",
+        "skills-audit/l2-20261221-appupdate3/results/media-use__codex.json"
+      ],
+      "note": "passed at the earlier content and again after the 11:03 app update on 2026-12-21"
     },
     {
       "package": "media-use",
       "harness": "hermes",
-      "revision": "affc8309aa12158bbc97ffb3f7ece7625a1af8a0fcb47223b02960292feea27d",
+      "revision": "92def24f6c4eb10b569ac61ca3b84bf16642b005170668300132239cb101cefb",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-21",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/media-use__hermes.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/media-use__hermes.json",
+        "skills-audit/l2-20261221-appupdate3/results/media-use__hermes.json"
+      ],
+      "note": "passed at the earlier content and again after the 11:03 app update on 2026-12-21"
     },
     {
       "package": "meeting-recap",

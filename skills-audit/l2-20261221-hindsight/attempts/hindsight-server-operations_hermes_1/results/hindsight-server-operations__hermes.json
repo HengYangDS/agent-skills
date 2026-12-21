@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-21T11:53:34+08:00",
+ "ended": "2026-12-21T11:54:46+08:00",
+ "seconds": 72.0,
+ "exit": 0,
+ "session_id": "local-40564b67bc47f01ff32543e3150b65902516de9ed045100e40e3b4647b06cef4",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1839 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "hindsight-server-operations",
+ "harness": "hermes"
+}

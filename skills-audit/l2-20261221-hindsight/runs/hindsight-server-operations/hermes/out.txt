@@ -1,0 +1,8 @@
+已完成只读检查，结果写入 `/private/tmp/l2-20261221-hindsight/runs/hindsight-server-operations/hermes/work/out.md`。
+
+- 守护进程正在运行：launchd 任务 `io.vectorize.hindsight.api` 处于 running/active 状态，进程为 pid 79722，监听 127.0.0.1:9077。
+- `/health` 返回 HTTP 200，状态为 `healthy`，数据库已连接。
+- 服务共报告 116 个 bank，其中 85 个存有记忆，31 个为空。记忆节点共 273,413 个，文档共 2,454 个。另有 1,871 个节点待整理，2 个 bank 合计有 8 次失败操作，2 个已暂停的 mental model。
+- 完整的 116 个 bank 的名称与计数表在 out.md 中；API token 仅在脚本内读取，未写入文件，也未打印。
+
+跳过项：未逐一验证每个 bank 的返回明细，只汇总了列表接口和 stats 接口，二者计数一致。风险：无更改，未重启服务。
