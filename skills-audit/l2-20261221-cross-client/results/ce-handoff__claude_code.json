@@ -1,0 +1,18 @@
+{
+  "package": "ce-handoff",
+  "harness": "claude_code",
+  "revision": "c1bc64f80fb27b1de876f7d9391e5075c5a38381d5457444ecedc3d5c20fa185",
+  "case": "skills-audit/l2-20261219-cases/cases.json",
+  "ended": "2026-12-21T23:00:26+08:00",
+  "skill_loaded": true,
+  "skill_evidence": [
+    "Skill ce-handoff"
+  ],
+  "accept_ok": true,
+  "accept_details": [
+    "handoff.md: ok (2439 bytes)"
+  ],
+  "note": "Explicitly named skill. Inventory dashboard handoff.",
+  "verdict": "passed",
+  "artifact_sha256": "6f794303352c11c29f41091028f020efa6ba4bb8485ef81300a199fd66b9ee84"
+}

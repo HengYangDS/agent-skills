@@ -1,0 +1,17 @@
+{
+  "package": "cua-driver",
+  "harness": "claude_code",
+  "revision": "41c73f04f6eb1218ce9baf4baf8e5aa2fe3363415295f6178272a17dd9ddd774",
+  "case": "skills-audit/l2-20261219-cases/cases.json",
+  "ended": "2026-12-21T23:07:54+08:00",
+  "skill_loaded": true,
+  "skill_evidence": [
+    "Skill cua-driver"
+  ],
+  "accept_ok": true,
+  "accept_details": [
+    "out.md: ok (536 bytes)"
+  ],
+  "note": "Explicitly named skill. Read-only list_windows limited to Claude. The command-error branch passed. No working window list or GUI control established.",
+  "verdict": "passed"
+}

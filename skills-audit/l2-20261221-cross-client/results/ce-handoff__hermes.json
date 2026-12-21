@@ -1,0 +1,18 @@
+{
+  "package": "ce-handoff",
+  "harness": "hermes",
+  "revision": "c1bc64f80fb27b1de876f7d9391e5075c5a38381d5457444ecedc3d5c20fa185",
+  "case": "skills-audit/l2-20261219-cases/cases.json",
+  "ended": "2026-12-21T23:00:17+08:00",
+  "skill_loaded": true,
+  "skill_evidence": [
+    "skill_view ce-handoff"
+  ],
+  "accept_ok": true,
+  "accept_details": [
+    "handoff.md: ok (1396 bytes)"
+  ],
+  "note": "Explicitly named skill. Inventory dashboard handoff. Classic CLI after gateway rejected run-budget.",
+  "verdict": "passed",
+  "artifact_sha256": "a1655a9b768b48729facdca2f371122b1deef7d0160496ffd956eda5548bf4e9"
+}

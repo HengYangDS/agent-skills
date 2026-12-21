@@ -1,0 +1,18 @@
+{
+  "package": "ui-ux-pro-max",
+  "harness": "hermes",
+  "revision": "79cfdc05f8296f880c636c2960f4935dc2de5f2769abc1e0d252051ddb6241da",
+  "case": "skills-audit/l2-20261219-cases/cases.json",
+  "ended": "2026-12-21T23:03:45+08:00",
+  "skill_loaded": true,
+  "skill_evidence": [
+    "skill_view ui-ux-pro-max"
+  ],
+  "accept_ok": true,
+  "accept_details": [
+    "out.md: ok (1624 bytes)"
+  ],
+  "note": "Explicitly named skill. Original HTML and checks. Initial run timed out at 110 seconds. Retry requested 250 words with low effort.",
+  "verdict": "passed",
+  "artifact_sha256": "62415e9cc42b86e0cf86f39424bd452b965cd28d463650b42176893866cc8d20"
+}

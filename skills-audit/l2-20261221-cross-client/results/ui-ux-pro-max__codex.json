@@ -1,0 +1,18 @@
+{
+  "package": "ui-ux-pro-max",
+  "harness": "codex",
+  "revision": "79cfdc05f8296f880c636c2960f4935dc2de5f2769abc1e0d252051ddb6241da",
+  "case": "skills-audit/l2-20261219-cases/cases.json",
+  "ended": "2026-12-21T23:01:46+08:00",
+  "skill_loaded": true,
+  "skill_evidence": [
+    "SKILL.md read ui-ux-pro-max"
+  ],
+  "accept_ok": true,
+  "accept_details": [
+    "out.md: ok (5418 bytes)"
+  ],
+  "note": "Explicitly named skill. Original HTML and checks.",
+  "verdict": "passed",
+  "artifact_sha256": "3e4b74350f6837517aee99425d9c8e15a9431a065bb17d8278fbd332882afb3b"
+}

@@ -246,6 +246,377 @@ kind = "acceptance_failed"
 reason = "real-task acceptance failed on codex on 2026-12-19: the Codex model refused the red-team scan on the plain request and with the skill named; the same task passed on claude_code and hermes (records/2026-12-19-l2-acceptance.md, ledger evidence skills-audit/l2-20261219/results/promptfoo-redteam-setup__codex.json); the pair was undeployed from codex the same day"
 since = "2026-12-19"
 
+[[exception]]
+package = "ai-sdk"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "ai-sdk"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "ai-sdk"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "animation-vocabulary"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "animation-vocabulary"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "animation-vocabulary"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "ask-sonner"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "ask-sonner"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "ask-sonner"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "browser-testing-with-devtools"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "browser-testing-with-devtools"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "browser-testing-with-devtools"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "canvas-design"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "canvas-design"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "canvas-design"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "differential-review"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "differential-review"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "improve-animations"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "improve-animations"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "improve-animations"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "media-use"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "media-use"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "media-use"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "notion-knowledge-capture"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "notion-knowledge-capture"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "notion-knowledge-capture"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "notion-meeting-prep"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "notion-meeting-prep"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "notion-meeting-prep"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "pick-ui-library"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "pick-ui-library"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "pick-ui-library"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "prototype"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "prototype"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "prototype"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "source-driven-development"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "source-driven-development"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "source-driven-development"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "spatial"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "spatial"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "spatial"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "stride-analysis-patterns"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "stride-analysis-patterns"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "stride-analysis-patterns"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "supply-chain-risk-auditor"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "supply-chain-risk-auditor"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "supply-chain-risk-auditor"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "threat-mitigation-mapping"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "threat-mitigation-mapping"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "threat-mitigation-mapping"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "write-swift"
+harness = "claude_code"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "write-swift"
+harness = "codex"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
+[[exception]]
+package = "write-swift"
+harness = "hermes"
+kind = "withdrawn"
+reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
+since = "2026-12-21"
+
 # Pins: a package whose source is pinned to a tag at this commit.
 # tools/skills-consistency.py reports pin_drift when the Manager holds another
 # branch or revision, or the remote tag moved. The 32 entries pinned in the

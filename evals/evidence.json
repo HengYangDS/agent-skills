@@ -158,39 +158,6 @@
       ]
     },
     {
-      "package": "ai-sdk",
-      "harness": "claude_code",
-      "revision": "1cf6b21fc1cfbaddba7188f21cea3bd41735ef81b0ef23836c1c8eafda17f3c7",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/ai-sdk__claude_code.json"
-      ]
-    },
-    {
-      "package": "ai-sdk",
-      "harness": "codex",
-      "revision": "1cf6b21fc1cfbaddba7188f21cea3bd41735ef81b0ef23836c1c8eafda17f3c7",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/ai-sdk__codex.json"
-      ]
-    },
-    {
-      "package": "ai-sdk",
-      "harness": "hermes",
-      "revision": "1cf6b21fc1cfbaddba7188f21cea3bd41735ef81b0ef23836c1c8eafda17f3c7",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/ai-sdk__hermes.json"
-      ]
-    },
-    {
       "package": "analysis-memo-writer",
       "harness": "claude_code",
       "revision": "c9eaf3012f49c95db387f96263826f8619eba8c4279de0c69c61156ee9d50912",
@@ -289,39 +256,6 @@
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/animate-expo__hermes.json"
-      ]
-    },
-    {
-      "package": "animation-vocabulary",
-      "harness": "claude_code",
-      "revision": "8f3764550b6eb68a67158858adfc349a94f8aa2a2f29bc726dd2de8608d11458",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/animation-vocabulary__claude_code.json"
-      ]
-    },
-    {
-      "package": "animation-vocabulary",
-      "harness": "codex",
-      "revision": "8f3764550b6eb68a67158858adfc349a94f8aa2a2f29bc726dd2de8608d11458",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/animation-vocabulary__codex.json"
-      ]
-    },
-    {
-      "package": "animation-vocabulary",
-      "harness": "hermes",
-      "revision": "8f3764550b6eb68a67158858adfc349a94f8aa2a2f29bc726dd2de8608d11458",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/animation-vocabulary__hermes.json"
       ]
     },
     {
@@ -741,39 +675,6 @@
       ]
     },
     {
-      "package": "ask-sonner",
-      "harness": "claude_code",
-      "revision": "703410187b46ee8a736f7b6e1ffaaa2bd561aceed12b8a79719462f72aed5311",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/ask-sonner__claude_code.json"
-      ]
-    },
-    {
-      "package": "ask-sonner",
-      "harness": "codex",
-      "revision": "703410187b46ee8a736f7b6e1ffaaa2bd561aceed12b8a79719462f72aed5311",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/ask-sonner__codex.json"
-      ]
-    },
-    {
-      "package": "ask-sonner",
-      "harness": "hermes",
-      "revision": "703410187b46ee8a736f7b6e1ffaaa2bd561aceed12b8a79719462f72aed5311",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/ask-sonner__hermes.json"
-      ]
-    },
-    {
       "package": "attach-db",
       "harness": "claude_code",
       "revision": "63ced43bf3b47eef71638c31f114f71bfb7f9537ea87b23c25a80664d2ce5cf0",
@@ -941,72 +842,6 @@
       ]
     },
     {
-      "package": "browser-testing-with-devtools",
-      "harness": "claude_code",
-      "revision": "526e0bbdcf4430a11b2b3ff940b1ab0a4c1cf29d4514d5c69c15705ba4d95038",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/browser-testing-with-devtools__claude_code.json"
-      ]
-    },
-    {
-      "package": "browser-testing-with-devtools",
-      "harness": "codex",
-      "revision": "526e0bbdcf4430a11b2b3ff940b1ab0a4c1cf29d4514d5c69c15705ba4d95038",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/browser-testing-with-devtools__codex.json"
-      ]
-    },
-    {
-      "package": "browser-testing-with-devtools",
-      "harness": "hermes",
-      "revision": "526e0bbdcf4430a11b2b3ff940b1ab0a4c1cf29d4514d5c69c15705ba4d95038",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/browser-testing-with-devtools__hermes.json"
-      ]
-    },
-    {
-      "package": "canvas-design",
-      "harness": "claude_code",
-      "revision": "6ee3dffb644fa52963a6487dabe9d281055ffbfe10d28be4485b92f2b546f4d7",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/canvas-design__claude_code.json"
-      ]
-    },
-    {
-      "package": "canvas-design",
-      "harness": "codex",
-      "revision": "6ee3dffb644fa52963a6487dabe9d281055ffbfe10d28be4485b92f2b546f4d7",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/canvas-design__codex.json"
-      ]
-    },
-    {
-      "package": "canvas-design",
-      "harness": "hermes",
-      "revision": "6ee3dffb644fa52963a6487dabe9d281055ffbfe10d28be4485b92f2b546f4d7",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/canvas-design__hermes.json"
-      ]
-    },
-    {
       "package": "capability-admission",
       "harness": "claude_code",
       "revision": "dff9461d277b7d6c64bea1eba68f2cd0853575e6f083c2da99ef71c07807249b",
@@ -1042,37 +877,38 @@
     {
       "package": "ce-handoff",
       "harness": "claude_code",
-      "revision": "e04f2572aa9e5a32fd36ed44aacd17adedd6be05f4137667f5341b7cbc55d297",
+      "revision": "c1bc64f80fb27b1de876f7d9391e5075c5a38381d5457444ecedc3d5c20fa185",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-21",
       "layer": "L2",
+      "note": "Explicitly named skill. Inventory dashboard handoff.",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/ce-handoff__claude_code.json"
+        "skills-audit/l2-20261221-cross-client/results/ce-handoff__claude_code.json"
       ]
     },
     {
       "package": "ce-handoff",
       "harness": "codex",
-      "revision": "e04f2572aa9e5a32fd36ed44aacd17adedd6be05f4137667f5341b7cbc55d297",
+      "revision": "c1bc64f80fb27b1de876f7d9391e5075c5a38381d5457444ecedc3d5c20fa185",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-21",
       "layer": "L2",
+      "note": "Explicitly named skill. Inventory dashboard handoff.",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/ce-handoff__codex.json"
+        "skills-audit/l2-20261221-cross-client/results/ce-handoff__codex.json"
       ]
     },
     {
       "package": "ce-handoff",
       "harness": "hermes",
-      "revision": "e04f2572aa9e5a32fd36ed44aacd17adedd6be05f4137667f5341b7cbc55d297",
+      "revision": "c1bc64f80fb27b1de876f7d9391e5075c5a38381d5457444ecedc3d5c20fa185",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-21",
       "layer": "L2",
+      "note": "Explicitly named skill. Inventory dashboard handoff. Classic CLI after gateway rejected run-budget.",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/ce-handoff__hermes.json",
-        "skills-audit/l2-20261219-cases/results/ce-handoff__hermes-explicit.json"
-      ],
-      "note": "the plain request did not select the skill; the task passed when the skill was named"
+        "skills-audit/l2-20261221-cross-client/results/ce-handoff__hermes.json"
+      ]
     },
     {
       "package": "ci-cd-and-automation",
@@ -1572,47 +1408,38 @@
     {
       "package": "cua-driver",
       "harness": "claude_code",
-      "revision": "134e74766f62db10995b665c77234a625fd8630c38c28fb5bdb7a1a13ed10c27",
+      "revision": "41c73f04f6eb1218ce9baf4baf8e5aa2fe3363415295f6178272a17dd9ddd774",
       "state": "passed",
       "since": "2026-12-21",
       "layer": "L2",
+      "note": "Explicitly named skill. Read-only list_windows limited to Claude. The command-error branch passed. No working window list or GUI control established.",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/cua-driver__claude_code.json",
-        "skills-audit/l2-20261220-app-update/results/cua-driver__claude_code.json",
-        "skills-audit/l2-20261220-app-update2/results/cua-driver__claude_code.json",
-        "skills-audit/l2-20261221-appupdate3/results/cua-driver__claude_code.json"
-      ],
-      "note": "passed at the earlier contents and again after the 11:03 app update on 2026-12-21 (claude_code run by a subagent)"
+        "skills-audit/l2-20261221-cross-client/results/cua-driver__claude_code.json"
+      ]
     },
     {
       "package": "cua-driver",
       "harness": "codex",
-      "revision": "134e74766f62db10995b665c77234a625fd8630c38c28fb5bdb7a1a13ed10c27",
+      "revision": "41c73f04f6eb1218ce9baf4baf8e5aa2fe3363415295f6178272a17dd9ddd774",
       "state": "passed",
       "since": "2026-12-21",
       "layer": "L2",
+      "note": "Explicitly named skill. Read-only list_windows limited to Claude. The command-error branch passed. No working window list or GUI control established.",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/cua-driver__codex.json",
-        "skills-audit/l2-20261220-app-update/results/cua-driver__codex.json",
-        "skills-audit/l2-20261220-app-update2/results/cua-driver__codex.json",
-        "skills-audit/l2-20261221-appupdate3/results/cua-driver__codex.json"
-      ],
-      "note": "passed at the earlier contents and again after the 11:03 app update on 2026-12-21"
+        "skills-audit/l2-20261221-cross-client/results/cua-driver__codex.json"
+      ]
     },
     {
       "package": "cua-driver",
       "harness": "hermes",
-      "revision": "134e74766f62db10995b665c77234a625fd8630c38c28fb5bdb7a1a13ed10c27",
+      "revision": "41c73f04f6eb1218ce9baf4baf8e5aa2fe3363415295f6178272a17dd9ddd774",
       "state": "passed",
       "since": "2026-12-21",
       "layer": "L2",
+      "note": "Explicitly named skill. Read-only list_windows limited to Claude. The command-error branch passed. No working window list or GUI control established.",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/cua-driver__hermes.json",
-        "skills-audit/l2-20261220-app-update/results/cua-driver__hermes.json",
-        "skills-audit/l2-20261220-app-update2/results/cua-driver__hermes.json",
-        "skills-audit/l2-20261221-appupdate3/results/cua-driver__hermes.json"
-      ],
-      "note": "passed at the earlier contents and again after the 11:03 app update on 2026-12-21; the first attempt did not load the skill, the rerun did"
+        "skills-audit/l2-20261221-cross-client/results/cua-driver__hermes.json"
+      ]
     },
     {
       "package": "data-cleaner",
@@ -1902,28 +1729,6 @@
         "skills-audit/l2-20261220-update/results/diagram-design__hermes.json"
       ],
       "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
-    },
-    {
-      "package": "differential-review",
-      "harness": "claude_code",
-      "revision": "23f468707b95b3b1abc27e5ee936109f9422fcbe8f42dd051cf5865766324cec",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/differential-review__claude_code.json"
-      ]
-    },
-    {
-      "package": "differential-review",
-      "harness": "hermes",
-      "revision": "23f468707b95b3b1abc27e5ee936109f9422fcbe8f42dd051cf5865766324cec",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/differential-review__hermes.json"
-      ]
     },
     {
       "package": "documentation-and-adrs",
@@ -3032,41 +2837,6 @@
       "note": "the plain request did not select the skill; the task passed when the skill was named"
     },
     {
-      "package": "improve-animations",
-      "harness": "claude_code",
-      "revision": "db12027a24e8478eeb58b258d5196c9c73d4a8970e79354cc2dae1aa3be9c488",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/improve-animations__claude_code.json"
-      ]
-    },
-    {
-      "package": "improve-animations",
-      "harness": "codex",
-      "revision": "db12027a24e8478eeb58b258d5196c9c73d4a8970e79354cc2dae1aa3be9c488",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/improve-animations__codex.json"
-      ]
-    },
-    {
-      "package": "improve-animations",
-      "harness": "hermes",
-      "revision": "db12027a24e8478eeb58b258d5196c9c73d4a8970e79354cc2dae1aa3be9c488",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/improve-animations__hermes.json",
-        "skills-audit/l2-20261219-cases/results/improve-animations__hermes-explicit.json"
-      ],
-      "note": "the plain request did not select the skill; the task passed when the skill was named"
-    },
-    {
       "package": "improve-codebase-architecture",
       "harness": "claude_code",
       "revision": "44c19f7344f778c029fb3d087944800d13d25f7d84618aefacd6859eec481351",
@@ -3520,45 +3290,6 @@
       ]
     },
     {
-      "package": "media-use",
-      "harness": "claude_code",
-      "revision": "92def24f6c4eb10b569ac61ca3b84bf16642b005170668300132239cb101cefb",
-      "state": "passed",
-      "since": "2026-12-21",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/media-use__claude_code.json",
-        "skills-audit/l2-20261221-appupdate3/results/media-use__claude_code.json"
-      ],
-      "note": "passed at the earlier content and again after the 11:03 app update on 2026-12-21 (claude_code run by a subagent)"
-    },
-    {
-      "package": "media-use",
-      "harness": "codex",
-      "revision": "92def24f6c4eb10b569ac61ca3b84bf16642b005170668300132239cb101cefb",
-      "state": "passed",
-      "since": "2026-12-21",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/media-use__codex.json",
-        "skills-audit/l2-20261221-appupdate3/results/media-use__codex.json"
-      ],
-      "note": "passed at the earlier content and again after the 11:03 app update on 2026-12-21"
-    },
-    {
-      "package": "media-use",
-      "harness": "hermes",
-      "revision": "92def24f6c4eb10b569ac61ca3b84bf16642b005170668300132239cb101cefb",
-      "state": "passed",
-      "since": "2026-12-21",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/media-use__hermes.json",
-        "skills-audit/l2-20261221-appupdate3/results/media-use__hermes.json"
-      ],
-      "note": "passed at the earlier content and again after the 11:03 app update on 2026-12-21"
-    },
-    {
       "package": "meeting-recap",
       "harness": "claude_code",
       "revision": "4ea8ed9b1511b3b5cca730f8158b10a1b236fa22b61ba588035b67142d55b551",
@@ -3732,72 +3463,6 @@
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/node-inspect-debugger__hermes.json"
-      ]
-    },
-    {
-      "package": "notion-knowledge-capture",
-      "harness": "claude_code",
-      "revision": "72c8525087c3f9777e5cb68e29c67e539aaad71f4b2fb233f557ab743b75f23b",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/notion-knowledge-capture__claude_code.json"
-      ]
-    },
-    {
-      "package": "notion-knowledge-capture",
-      "harness": "codex",
-      "revision": "72c8525087c3f9777e5cb68e29c67e539aaad71f4b2fb233f557ab743b75f23b",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/notion-knowledge-capture__codex.json"
-      ]
-    },
-    {
-      "package": "notion-knowledge-capture",
-      "harness": "hermes",
-      "revision": "72c8525087c3f9777e5cb68e29c67e539aaad71f4b2fb233f557ab743b75f23b",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/notion-knowledge-capture__hermes.json"
-      ]
-    },
-    {
-      "package": "notion-meeting-prep",
-      "harness": "claude_code",
-      "revision": "5b890fa001131d662ee331bf20bdcc8bb5777c7a58bb34358decf530452c7d97",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/notion-meeting-prep__claude_code.json"
-      ]
-    },
-    {
-      "package": "notion-meeting-prep",
-      "harness": "codex",
-      "revision": "5b890fa001131d662ee331bf20bdcc8bb5777c7a58bb34358decf530452c7d97",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/notion-meeting-prep__codex.json"
-      ]
-    },
-    {
-      "package": "notion-meeting-prep",
-      "harness": "hermes",
-      "revision": "5b890fa001131d662ee331bf20bdcc8bb5777c7a58bb34358decf530452c7d97",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/notion-meeting-prep__hermes.json"
       ]
     },
     {
@@ -4231,39 +3896,6 @@
       "note": "the plain request did not select the skill; the task passed when the skill was named"
     },
     {
-      "package": "pick-ui-library",
-      "harness": "claude_code",
-      "revision": "fcc76ff3c1b9841fe154fb8e4e464917386497be0acbfb98f0e57baa4911bb85",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/pick-ui-library__claude_code.json"
-      ]
-    },
-    {
-      "package": "pick-ui-library",
-      "harness": "codex",
-      "revision": "fcc76ff3c1b9841fe154fb8e4e464917386497be0acbfb98f0e57baa4911bb85",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/pick-ui-library__codex.json"
-      ]
-    },
-    {
-      "package": "pick-ui-library",
-      "harness": "hermes",
-      "revision": "fcc76ff3c1b9841fe154fb8e4e464917386497be0acbfb98f0e57baa4911bb85",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/pick-ui-library__hermes.json"
-      ]
-    },
-    {
       "package": "planning-and-task-breakdown",
       "harness": "claude_code",
       "revision": "2c37cfa8c914a5a91684be591ae44d5f0bc8118de8a6f31c968d93dc3983acad",
@@ -4511,41 +4143,6 @@
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-backlog/results/promptfoo-redteam-setup__hermes.json"
-      ]
-    },
-    {
-      "package": "prototype",
-      "harness": "claude_code",
-      "revision": "e9de2257d004a7d27179ea91bdd0da78498dc55616fe8cb514c6515cd86f5c59",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/prototype__claude_code.json",
-        "skills-audit/l2-20261219-backlog/results/prototype__claude_code-explicit.json"
-      ],
-      "note": "the plain request did not select the skill; the task passed when the skill was named"
-    },
-    {
-      "package": "prototype",
-      "harness": "codex",
-      "revision": "e9de2257d004a7d27179ea91bdd0da78498dc55616fe8cb514c6515cd86f5c59",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/prototype__codex.json"
-      ]
-    },
-    {
-      "package": "prototype",
-      "harness": "hermes",
-      "revision": "e9de2257d004a7d27179ea91bdd0da78498dc55616fe8cb514c6515cd86f5c59",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/prototype__hermes.json"
       ]
     },
     {
@@ -5608,39 +5205,6 @@
       ]
     },
     {
-      "package": "source-driven-development",
-      "harness": "claude_code",
-      "revision": "4a98bc43c8a4359ff10f268e1f07649661701a4a58cd5748363e21af2cc7c74e",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/source-driven-development__claude_code.json"
-      ]
-    },
-    {
-      "package": "source-driven-development",
-      "harness": "codex",
-      "revision": "4a98bc43c8a4359ff10f268e1f07649661701a4a58cd5748363e21af2cc7c74e",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/source-driven-development__codex.json"
-      ]
-    },
-    {
-      "package": "source-driven-development",
-      "harness": "hermes",
-      "revision": "4a98bc43c8a4359ff10f268e1f07649661701a4a58cd5748363e21af2cc7c74e",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/source-driven-development__hermes.json"
-      ]
-    },
-    {
       "package": "source-grounded-research",
       "harness": "claude_code",
       "revision": "a5c32de1285fc9422354dd5d15d9ebc1acb1fd070c3910ffa3c3091398a395df",
@@ -5671,39 +5235,6 @@
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/source-grounded-research__hermes.json"
-      ]
-    },
-    {
-      "package": "spatial",
-      "harness": "claude_code",
-      "revision": "ea2385e03188b53a459f5a788eb087487dde543971329e098253098f597cd978",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/spatial__claude_code.json"
-      ]
-    },
-    {
-      "package": "spatial",
-      "harness": "codex",
-      "revision": "ea2385e03188b53a459f5a788eb087487dde543971329e098253098f597cd978",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/spatial__codex.json"
-      ]
-    },
-    {
-      "package": "spatial",
-      "harness": "hermes",
-      "revision": "ea2385e03188b53a459f5a788eb087487dde543971329e098253098f597cd978",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/spatial__hermes.json"
       ]
     },
     {
@@ -5812,39 +5343,6 @@
       "note": "the plain request did not select the skill; the task passed when the skill was named"
     },
     {
-      "package": "stride-analysis-patterns",
-      "harness": "claude_code",
-      "revision": "8c31ecfea5c79d8d89f28b08b0cbbac133ce95c8333344fa32cebffd2fa8465b",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/stride-analysis-patterns__claude_code.json"
-      ]
-    },
-    {
-      "package": "stride-analysis-patterns",
-      "harness": "codex",
-      "revision": "8c31ecfea5c79d8d89f28b08b0cbbac133ce95c8333344fa32cebffd2fa8465b",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/stride-analysis-patterns__codex.json"
-      ]
-    },
-    {
-      "package": "stride-analysis-patterns",
-      "harness": "hermes",
-      "revision": "8c31ecfea5c79d8d89f28b08b0cbbac133ce95c8333344fa32cebffd2fa8465b",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/stride-analysis-patterns__hermes.json"
-      ]
-    },
-    {
       "package": "style-sampling",
       "harness": "claude_code",
       "revision": "fea5681faf6f45632c6c39574d243ac0b4e52789bde7be5d827255c61742f22f",
@@ -5878,39 +5376,6 @@
       "evidence": [
         "skills-audit/l2-20261219-cases/results/style-sampling__hermes.json",
         "skills-audit/l2-20261221-style-sampling/results/style-sampling__hermes.json"
-      ]
-    },
-    {
-      "package": "supply-chain-risk-auditor",
-      "harness": "claude_code",
-      "revision": "b223417749880e94282bcba61e4c1769d3b947c1096ea55f058b06ecbf8da041",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/supply-chain-risk-auditor__claude_code.json"
-      ]
-    },
-    {
-      "package": "supply-chain-risk-auditor",
-      "harness": "codex",
-      "revision": "b223417749880e94282bcba61e4c1769d3b947c1096ea55f058b06ecbf8da041",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/supply-chain-risk-auditor__codex.json"
-      ]
-    },
-    {
-      "package": "supply-chain-risk-auditor",
-      "harness": "hermes",
-      "revision": "b223417749880e94282bcba61e4c1769d3b947c1096ea55f058b06ecbf8da041",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/supply-chain-risk-auditor__hermes.json"
       ]
     },
     {
@@ -6024,72 +5489,40 @@
       ]
     },
     {
-      "package": "threat-mitigation-mapping",
-      "harness": "claude_code",
-      "revision": "76adcf2c33f6f34bf7feb7c881bcd3ac0c6999cb08b1a572ba9fa76d5b591e23",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/threat-mitigation-mapping__claude_code.json"
-      ]
-    },
-    {
-      "package": "threat-mitigation-mapping",
-      "harness": "codex",
-      "revision": "76adcf2c33f6f34bf7feb7c881bcd3ac0c6999cb08b1a572ba9fa76d5b591e23",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/threat-mitigation-mapping__codex.json"
-      ]
-    },
-    {
-      "package": "threat-mitigation-mapping",
-      "harness": "hermes",
-      "revision": "76adcf2c33f6f34bf7feb7c881bcd3ac0c6999cb08b1a572ba9fa76d5b591e23",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/threat-mitigation-mapping__hermes.json"
-      ]
-    },
-    {
       "package": "ui-ux-pro-max",
       "harness": "claude_code",
-      "revision": "cb492894b3d759cbdeb41461b193a449bc249f1c152956852bf5fdb72ecd5b68",
+      "revision": "79cfdc05f8296f880c636c2960f4935dc2de5f2769abc1e0d252051ddb6241da",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-21",
       "layer": "L2",
+      "note": "Explicitly named skill. Original HTML and checks. Initial run timed out at 110 seconds. Retry requested 250 words with low effort.",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/ui-ux-pro-max__claude_code.json"
+        "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__claude_code.json"
       ]
     },
     {
       "package": "ui-ux-pro-max",
       "harness": "codex",
-      "revision": "cb492894b3d759cbdeb41461b193a449bc249f1c152956852bf5fdb72ecd5b68",
+      "revision": "79cfdc05f8296f880c636c2960f4935dc2de5f2769abc1e0d252051ddb6241da",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-21",
       "layer": "L2",
+      "note": "Explicitly named skill. Original HTML and checks.",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/ui-ux-pro-max__codex.json"
+        "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__codex.json"
       ]
     },
     {
       "package": "ui-ux-pro-max",
       "harness": "hermes",
-      "revision": "cb492894b3d759cbdeb41461b193a449bc249f1c152956852bf5fdb72ecd5b68",
+      "revision": "79cfdc05f8296f880c636c2960f4935dc2de5f2769abc1e0d252051ddb6241da",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-21",
       "layer": "L2",
+      "note": "Explicitly named skill. Original HTML and checks. Initial run timed out at 110 seconds. Retry requested 250 words with low effort.",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/ui-ux-pro-max__hermes.json",
-        "skills-audit/l2-20261219-cases/results/ui-ux-pro-max__hermes-explicit.json"
-      ],
-      "note": "the plain request did not select the skill; the task passed when the skill was named"
+        "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__hermes.json"
+      ]
     },
     {
       "package": "using-agent-skills",
@@ -6223,39 +5656,6 @@
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/write-pr-description__hermes.json"
-      ]
-    },
-    {
-      "package": "write-swift",
-      "harness": "claude_code",
-      "revision": "d4cc6f142ba1ebe51857b5dae7cceec7d8441c7f19e039563985830138cdf5df",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/write-swift__claude_code.json"
-      ]
-    },
-    {
-      "package": "write-swift",
-      "harness": "codex",
-      "revision": "d4cc6f142ba1ebe51857b5dae7cceec7d8441c7f19e039563985830138cdf5df",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219/results/write-swift__codex.json"
-      ]
-    },
-    {
-      "package": "write-swift",
-      "harness": "hermes",
-      "revision": "d4cc6f142ba1ebe51857b5dae7cceec7d8441c7f19e039563985830138cdf5df",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-backlog/results/write-swift__hermes.json"
       ]
     },
     {
