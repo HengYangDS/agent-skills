@@ -32,7 +32,9 @@ were applied on the day the Manager reported them (2026-12-16 and 12-17).
 The Skills Manager desktop app still applies updates by itself
 (`records/2026-12-17-retrospective.md`, `records/2026-12-18-retrospective.md`
 item 5), whatever this rule says; this rule binds this session's updates only,
-and the daily check reports the app's as `evidence_expired`.
+and the daily check reports the app's as `evidence_expired`. On 2026-12-21 the
+owner decided not to bring the app's auto-updates into this wait (「不纳入」,
+answering the question put in the side session "SKILLS 管理").
 
 ## Evidence
 
