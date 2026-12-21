@@ -328,4 +328,4 @@ Hold, by tag:
 
 ### Optional: harness narrowing
 
-Independent of the rules: 23 used and 28 low-use skills are deployed to a harness where they were never invoked; deploying each only where it is used saves about 9,610 chars while keeping every used skill. This needs one `[[exception]]` per package and harness in `intent.toml`, so it is a separate change.
+Independent of the rules: 23 used and 28 low-use skills are deployed to a harness where they were never invoked; deploying each only where it is used saves about 9,610 chars while keeping every used skill. This needs one `[[exception]]` per package and harness in `intent.toml`, so it is a separate change. The owner declined this on 2026-12-21; it is not proposed again.
