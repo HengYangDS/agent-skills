@@ -255,7 +255,7 @@ Ties are ordered by listing chars, then name. Columns: C = claude_code Skill cal
 
 Nothing was removed or undeployed. "Undeploy" removes the skill from the harness listings and keeps the library copy, reversible with `skills deploy`; "remove" also deletes the library copy and its source record. All rules apply to all three harnesses unless one is named.
 
-This replaces the earlier recommendation written in this record, which the owner rejected on 2026-12-21. Two rules changed: a skill with real use is never cut for age, and each tag cluster keeps every used skill as its anchor.
+This replaces the earlier recommendation written in this record, which the owner rejected on 2026-12-21. Two rules changed: a skill with real use is never cut for age, and each tag cluster keeps every used skill as its anchor. The owner rejected this recommendation too on 2026-12-21: 「我不赞成撤下来，我希望所有技能先测试」. No skill is to be undeployed, and the optional harness narrowing was declined as well (「这个不做」). The rules and lists below stay for the record only and are not proposed again.
 
 ### Rule 1: used skill, kept
 

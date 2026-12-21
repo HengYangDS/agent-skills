@@ -193,9 +193,9 @@ State at 10:09 CST 2026-12-21:
 5. This session, when the owner changes a host condition (Pro, sandbox
    policy, hermes approval): rerun the affected pending row with the same
    case.
-6. Later, if the owner wants it: look at skill descriptions for the rows
-   Hermes does not select on the plain request; it touches upstream packages
-   and is not started without that request.
+6. Declined by the owner on 2026-12-21: looking at or editing upstream skill
+   descriptions for the rows Hermes does not select on the plain request;
+   upstream descriptions are not changed.
 7. Later: decide an archive retention rule for `skills-audit/` work folders
    (keep results and logs, review large work outputs), at the next
    retrospective.

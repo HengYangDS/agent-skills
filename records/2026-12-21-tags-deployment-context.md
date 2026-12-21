@@ -78,7 +78,9 @@ descriptions. Measured from the deployed `SKILL.md` frontmatter:
 Managed description lengths: mean 304 chars, max 1,019 (`answer-me-with-html`),
 23 over 500 chars, 84 over 300. Capping each managed description at 300 chars
 would remove about 13,200 chars (~3,300 tokens); at 200 chars, about 23,900
-chars (~6,000 tokens).
+chars (~6,000 tokens). The owner declined capping descriptions on
+2026-12-21 (「这个不做，容易出错，且和官方不匹配」); descriptions stay as the
+publishers wrote them.
 
 Official behaviour, read 12-21:
 
