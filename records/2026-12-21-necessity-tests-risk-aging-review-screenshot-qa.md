@@ -23,7 +23,7 @@ Fixtures: `RISKS.md` is a five-row register with stale review dates, missing own
 ## Verdict
 
 - `risk-aging-review`: necessary. It was selected naturally on the plain task, and its output uses the review-specific actions, trigger analysis and red-flag rules that the baseline with `risk-register` did not produce. It is complementary to `risk-register`, not a duplicate: it explicitly defers the register template to that skill.
-- `screenshot-qa`: weak necessity. It was selected naturally and adds a standard comparator (SSIM, regions, diff image) and explicit limits, but the baseline without it found the same regressions with the same coordinates using a short self-written scan. Under minimal sufficiency the core capability does not depend on it; keeping it is a choice for standardised metrics and stated limits, not a need.
+- `screenshot-qa`: weak necessity. It was selected naturally and adds a standard comparator (SSIM, regions, diff image) and explicit limits, but the baseline without it found the same regressions with the same coordinates using a short self-written scan. Under minimal sufficiency the core capability does not depend on it; keeping it is a choice for standardised metrics and stated limits, not a need. The owner chose to keep it on 2026-12-21 (「先保留」); it is not proposed for retirement again.
 
 ## Limit
 
