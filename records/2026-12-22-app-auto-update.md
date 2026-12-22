@@ -48,6 +48,8 @@ one `read_error`: `skills-manager-cli --json skills check --all` timed out after
 1120 s, so the remote check did not complete in that run. `diagram-design` was
 updated after the check and is handled separately below.
 
+A second run at 17:32 CST, after the ledger rebinds and the `diagram-design` rerun, reported 0 new findings and 8 accepted (exit 0); `skills check --all` completed in that run.
+
 ## Rerun
 
 All twelve packages' rows were rerun at the new content with the same cases and
