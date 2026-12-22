@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-22T15:25:44+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(open-code-review)",
+  "Skill(open-code-review)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5057 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/f6d3f7f0-8d45-47dd-912e-d53c61179bba/tasks/a795dcb7f20ecc339.output",
+ "package": "open-code-review",
+ "harness": "claude_code"
+}

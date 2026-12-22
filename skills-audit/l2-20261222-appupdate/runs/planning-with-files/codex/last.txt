@@ -1,0 +1,15 @@
+第一步已完成，**两项自动化测试均通过**。我先在当前目录创建了三份计划文件，再实现 CSV 转 JSON 的命令行工具。
+
+- [task_plan.md](./task_plan.md) — 三阶段计划
+- [findings.md](./findings.md) — 技术选型与发现
+- [progress.md](./progress.md) — 执行记录与测试结果
+- [out.md](./out.md) — 状态报告
+
+运行转换和测试：
+
+```bash
+python3 csv_to_json.py input.csv
+python3 -m unittest -v test_csv_to_json
+```
+
+**剩余工作**：按你的要求停在第一步。异常输入和边界条件尚未验证，当前实现会将全部数据读入内存。

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Q4 Results — Quarterly Review</title>
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      * { box-sizing: border-box; margin: 0; }
+      :root {
+        --paper: #fcf6e8;
+        --ink: #142857;
+        --blue: #244be5;
+        --sky: #97caff;
+        --orange: #ff612c;
+        --gold: #ffc541;
+      }
+      body { background: var(--paper); font-family: Arial, sans-serif; }
+      .clip {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        padding: 112px 192px 106px;
+        display: grid;
+        grid-template-columns: 1fr 680px;
+        grid-template-rows: auto 1fr;
+        align-items: center;
+        color: var(--ink);
+        background: var(--paper);
+      }
+      .clip[hidden] { opacity: 0; visibility: hidden; pointer-events: none; }
+      header {
+        grid-column: 1 / -1;
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        padding-bottom: 26px;
+        border-bottom: 3px solid currentColor;
+        font: 700 40px/1.1 monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.065em;
+      }
+      header::before {
+        content: "";
+        width: 82px;
+        height: 35px;
+        background: repeating-linear-gradient(90deg, currentColor 0 14px, transparent 14px 22px);
+        transform: skewX(-22deg);
+        margin-left: 7px;
+      }
+      h1 {
+        margin-left: -0.055em;
+        max-width: 840px;
+        font-size: 212px;
+        letter-spacing: -0.043em;
+        line-height: 0.95;
+      }
+      p { margin-top: 54px; font-size: 52px; line-height: 1.2; letter-spacing: -0.01em; }
+      svg { width: 100%; }
+      #wins { background: var(--ink); color: var(--paper); }
+      #wins h1 { font-size: 161px; text-wrap: balance; }
+      #next { background: var(--sky); }
+      #next h1 { font-size: 200px; }
+    </style>
+  </head>
+  <body>
+    <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          {
+            "sceneId": "results",
+            "notes": "Pick one Q4 goal. Compare the target with the final result and explain the biggest difference."
+          },
+          {
+            "sceneId": "wins",
+            "notes": "Ask for a specific example. What did the team do, and what changed for a customer as a result?"
+          },
+          {
+            "sceneId": "next",
+            "notes": "Choose one priority, name the person responsible and agree on a date to review progress."
+          }
+        ]
+      }
+    </script>
+
+    <section id="results" class="clip" data-composition-id="results" data-label="Q4 Results"
+      data-start="0" data-duration="4" data-track-index="1" data-width="1920" data-height="1080">
+      <header>Quarterly Review</header>
+      <div>
+        <h1>Q4 Results</h1>
+        <p>How did our results compare<br />with our goals?</p>
+      </div>
+      <svg viewBox="0 0 700 700" aria-hidden="true">
+        <path fill="var(--blue)" d="M338 338H8A330 330 0 0 1 338 8Z" />
+        <path fill="var(--orange)" d="M362 338V8A330 330 0 0 1 692 338Z" />
+        <path fill="var(--gold)" d="M338 362V692A330 330 0 0 1 8 362Z" />
+        <path fill="var(--ink)" d="M362 362H692A330 330 0 0 1 362 692Z" />
+        <path fill="none" stroke="var(--sky)" stroke-width="16"
+          d="M362 402A40 40 0 0 0 402 362 M362 442A80 80 0 0 0 442 362
+             M362 482A120 120 0 0 0 482 362 M362 522A160 160 0 0 0 522 362
+             M362 562A200 200 0 0 0 562 362 M362 602A240 240 0 0 0 602 362
+             M362 642A280 280 0 0 0 642 362" />
+      </svg>
+    </section>
+
+    <section id="wins" class="clip" data-composition-id="wins" data-label="What Went Well"
+      data-start="4" data-duration="4" data-track-index="1" data-width="1920" data-height="1080" hidden>
+      <header>Quarterly Review</header>
+      <div>
+        <h1>What Went Well</h1>
+        <p>What made the biggest difference<br />for our customers?</p>
+      </div>
+      <svg viewBox="-350 -350 700 700" aria-hidden="true">
+        <g fill="var(--gold)">
+          <g id="rays">
+            <ellipse id="ray" rx="57" ry="342" />
+            <use href="#ray" transform="rotate(15)" />
+            <use href="#ray" transform="rotate(30)" />
+          </g>
+          <use href="#rays" transform="rotate(45)" />
+          <use href="#rays" transform="rotate(90)" />
+          <use href="#rays" transform="rotate(135)" />
+        </g>
+        <circle r="194" fill="var(--orange)" />
+        <circle r="128" fill="var(--ink)" />
+        <path d="M-75 0L-21 52L78 -52" fill="none" stroke="var(--paper)" stroke-width="32" />
+      </svg>
+    </section>
+
+    <section id="next" class="clip" data-composition-id="next" data-label="Next Quarter"
+      data-start="8" data-duration="4" data-track-index="1" data-width="1920" data-height="1080" hidden>
+      <header>Quarterly Review</header>
+      <div>
+        <h1>Next Quarter</h1>
+        <p>What should we tackle first,<br />and who will lead it?</p>
+      </div>
+      <svg viewBox="0 0 700 700" aria-hidden="true">
+        <defs>
+          <path id="arrow" d="M180 12H688V520H522V297L244 575L125 456L403 178H180Z" />
+        </defs>
+        <use href="#arrow" x="-112" y="112" fill="var(--ink)" />
+        <use href="#arrow" x="-84" y="84" fill="var(--blue)" />
+        <use href="#arrow" x="-56" y="56" fill="var(--paper)" />
+        <use href="#arrow" x="-28" y="28" fill="var(--gold)" />
+        <use href="#arrow" fill="var(--orange)" />
+      </svg>
+    </section>
+
+    <script>
+      const scenes = Array.from(document.querySelectorAll(".clip"), (el) => ({
+        id: el.id, start: Number(el.dataset.start), duration: Number(el.dataset.duration)
+      }));
+      const timeline = gsap.timeline({ paused: true });
+      for (const { id, start, duration } of scenes) {
+        const slide = document.getElementById(id);
+        timeline.set(slide, { hidden: false }, start);
+        timeline.fromTo(slide.querySelector("svg"), { scale: 0.94 }, {
+          scale: 1, duration: duration / 2, ease: "power3.out"
+        }, start);
+        timeline.set(slide, { hidden: true }, start + duration);
+      }
+      // The player looks up the first scene's timeline when it seeks across the deck.
+      window.__timelines = window.__timelines || {};
+      window.__timelines.results = timeline;
+      if (window.parent !== window) {
+        window.parent.postMessage({
+          source: "hf-preview", type: "timeline", durationInFrames: timeline.duration() * 30, scenes
+        }, location.origin);
+      }
+    </script>
+  </body>
+</html>

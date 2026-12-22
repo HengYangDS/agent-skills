@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-22T15:25:29+08:00",
+ "ended": "2026-12-22T15:26:12+08:00",
+ "seconds": 42.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "  6551 Dec 22 14:02 /Users/yheng/.codex/skills/figma/SKILL.md\\n-rw-r--r--@ 1 yheng  staff    8216 Dec 20 21:30 /Users/yheng/.codex/sk",
+  "ill-lifecycle.md`.\\n/Users/yheng/.codex/skills/figma/SKILL.md:2:name: figma\\n/Users/yheng/.codex/skills/figma/SKILL.md:3:description:",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/figma/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (572 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "figma",
+ "harness": "codex"
+}

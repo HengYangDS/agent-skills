@@ -1,0 +1,9 @@
+已装好，结果写在 `out.md`（与项目同目录）。
+
+- 查询：`hyperframes catalog --query "animated number counter" --json`，on-device 层
+- 选中的条目：`count-up`（component，带缓动与落点脉冲的数值计数）
+- 安装：`hyperframes add count-up` 写入 `counter-demo/compositions/components/count-up.html`；新建项目文件 `counter-demo/{AGENTS.md,CLAUDE.md,hyperframes.json,hyperframes.lock.json,index.html,meta.json,package.json}`
+- 我还把 `count-up` 挂进 `counter-demo/index.html`（`end:250, suffix:"+"`），`hyperframes check` 七项全 ok、0 error（2 craft + 1 lint 警告）
+- 已按技能要求发了 usage note（`events --skill=hyperframes-registry`）；`check` 提示 CLI 0.10.60 可用、8 个技能过期、1 个缺失，未更新
+
+未做：未预览/未渲染（没要求）；只装了计数，没装 glitch title。

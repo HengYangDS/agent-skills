@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-22T16:29:17+08:00",
+ "ended": "2026-12-22T16:30:29+08:00",
+ "seconds": 72.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/cua-driver/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/cua-driver/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261222-appupdate/runs/cua-d",
+  "ua-driver; rtk read /Users/yheng/.codex/skills/cua-driver/RUNTIME.md /Users/yheng/.codex/skills/cua-driver/MACOS.md'\", \"aggregated_output\""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (406 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cua-driver",
+ "harness": "codex"
+}

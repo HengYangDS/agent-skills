@@ -1408,37 +1408,40 @@
     {
       "package": "cua-driver",
       "harness": "claude_code",
-      "revision": "41c73f04f6eb1218ce9baf4baf8e5aa2fe3363415295f6178272a17dd9ddd774",
+      "revision": "cdf44f68fc214e45a65f12d6b69b058b51716e086d1e6bdd427c3d321390bce8",
       "state": "passed",
-      "since": "2026-12-21",
+      "since": "2026-12-22",
       "layer": "L2",
-      "note": "Explicitly named skill. Read-only list_windows limited to Claude. The command-error branch passed. No working window list or GUI control established.",
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)",
       "evidence": [
-        "skills-audit/l2-20261221-cross-client/results/cua-driver__claude_code.json"
+        "skills-audit/l2-20261221-cross-client/results/cua-driver__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/cua-driver__claude_code.json"
       ]
     },
     {
       "package": "cua-driver",
       "harness": "codex",
-      "revision": "41c73f04f6eb1218ce9baf4baf8e5aa2fe3363415295f6178272a17dd9ddd774",
+      "revision": "cdf44f68fc214e45a65f12d6b69b058b51716e086d1e6bdd427c3d321390bce8",
       "state": "passed",
-      "since": "2026-12-21",
+      "since": "2026-12-22",
       "layer": "L2",
-      "note": "Explicitly named skill. Read-only list_windows limited to Claude. The command-error branch passed. No working window list or GUI control established.",
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22",
       "evidence": [
-        "skills-audit/l2-20261221-cross-client/results/cua-driver__codex.json"
+        "skills-audit/l2-20261221-cross-client/results/cua-driver__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/cua-driver__codex.json"
       ]
     },
     {
       "package": "cua-driver",
       "harness": "hermes",
-      "revision": "41c73f04f6eb1218ce9baf4baf8e5aa2fe3363415295f6178272a17dd9ddd774",
+      "revision": "cdf44f68fc214e45a65f12d6b69b058b51716e086d1e6bdd427c3d321390bce8",
       "state": "passed",
-      "since": "2026-12-21",
+      "since": "2026-12-22",
       "layer": "L2",
-      "note": "Explicitly named skill. Read-only list_windows limited to Claude. The command-error branch passed. No working window list or GUI control established.",
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22; the first attempt did not load the skill, the rerun did",
       "evidence": [
-        "skills-audit/l2-20261221-cross-client/results/cua-driver__hermes.json"
+        "skills-audit/l2-20261221-cross-client/results/cua-driver__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/cua-driver__hermes.json"
       ]
     },
     {
@@ -1942,68 +1945,80 @@
     {
       "package": "evaluation-methodology",
       "harness": "claude_code",
-      "revision": "5d86e394da37578b04891657844b0eecd8082a3e8e1aaa62589f312d8a2d148d",
+      "revision": "1af3993530765362b919d0528d9561590d825516f2f3cf13216ef4de2462be51",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/evaluation-methodology__claude_code.json"
-      ]
+        "skills-audit/l2-20261219/results/evaluation-methodology__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/evaluation-methodology__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
     },
     {
       "package": "evaluation-methodology",
       "harness": "codex",
-      "revision": "5d86e394da37578b04891657844b0eecd8082a3e8e1aaa62589f312d8a2d148d",
+      "revision": "1af3993530765362b919d0528d9561590d825516f2f3cf13216ef4de2462be51",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/evaluation-methodology__codex.json"
-      ]
+        "skills-audit/l2-20261219/results/evaluation-methodology__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/evaluation-methodology__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "evaluation-methodology",
       "harness": "hermes",
-      "revision": "5d86e394da37578b04891657844b0eecd8082a3e8e1aaa62589f312d8a2d148d",
+      "revision": "1af3993530765362b919d0528d9561590d825516f2f3cf13216ef4de2462be51",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-backlog/results/evaluation-methodology__hermes.json"
-      ]
+        "skills-audit/l2-20261219-backlog/results/evaluation-methodology__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/evaluation-methodology__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "figma",
       "harness": "claude_code",
-      "revision": "046a22ed13fe79f376b203a5f9873f888b0ff735ec17abf658702d5e8adcfb4f",
+      "revision": "01452012b50ccda3ba9aec19842535e22dabda48a520790f4e0354b4a8fb5dd2",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/figma__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/figma__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/figma__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
     },
     {
       "package": "figma",
       "harness": "codex",
-      "revision": "046a22ed13fe79f376b203a5f9873f888b0ff735ec17abf658702d5e8adcfb4f",
+      "revision": "01452012b50ccda3ba9aec19842535e22dabda48a520790f4e0354b4a8fb5dd2",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/figma__codex.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/figma__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/figma__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "figma",
       "harness": "hermes",
-      "revision": "046a22ed13fe79f376b203a5f9873f888b0ff735ec17abf658702d5e8adcfb4f",
+      "revision": "01452012b50ccda3ba9aec19842535e22dabda48a520790f4e0354b4a8fb5dd2",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/figma__hermes.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/figma__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/figma__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "find-animation-opportunities",
@@ -2780,35 +2795,41 @@
     {
       "package": "hyperframes-registry",
       "harness": "claude_code",
-      "revision": "e3764598156414d74b1101f77c5397e9a79d151035d887a52c2e7b8a3e3ed056",
+      "revision": "da484bd8ec0ae42d036ea69a1d8bfcf8f6eb0c60b73373d97b2099c072673744",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/hyperframes-registry__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/hyperframes-registry__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/hyperframes-registry__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
     },
     {
       "package": "hyperframes-registry",
       "harness": "codex",
-      "revision": "e3764598156414d74b1101f77c5397e9a79d151035d887a52c2e7b8a3e3ed056",
+      "revision": "da484bd8ec0ae42d036ea69a1d8bfcf8f6eb0c60b73373d97b2099c072673744",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/hyperframes-registry__codex.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/hyperframes-registry__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/hyperframes-registry__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "hyperframes-registry",
       "harness": "hermes",
-      "revision": "e3764598156414d74b1101f77c5397e9a79d151035d887a52c2e7b8a3e3ed056",
+      "revision": "da484bd8ec0ae42d036ea69a1d8bfcf8f6eb0c60b73373d97b2099c072673744",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/hyperframes-registry__hermes.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/hyperframes-registry__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/hyperframes-registry__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "i-have-adhd",
@@ -3681,35 +3702,41 @@
     {
       "package": "open-code-review",
       "harness": "claude_code",
-      "revision": "78aa946453048b5174164674819be96ec574f022ba9926b7b2abc4f7d20a4813",
+      "revision": "12b2b5368112e193316082767444dc1132e4b32064536edeeae839af8439b4c1",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/open-code-review__claude_code.json"
-      ]
+        "skills-audit/l2-20261219/results/open-code-review__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/open-code-review__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
     },
     {
       "package": "open-code-review",
       "harness": "codex",
-      "revision": "78aa946453048b5174164674819be96ec574f022ba9926b7b2abc4f7d20a4813",
+      "revision": "12b2b5368112e193316082767444dc1132e4b32064536edeeae839af8439b4c1",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-backlog/results/open-code-review__codex.json"
-      ]
+        "skills-audit/l2-20261219-backlog/results/open-code-review__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/open-code-review__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "open-code-review",
       "harness": "hermes",
-      "revision": "78aa946453048b5174164674819be96ec574f022ba9926b7b2abc4f7d20a4813",
+      "revision": "12b2b5368112e193316082767444dc1132e4b32064536edeeae839af8439b4c1",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-backlog/results/open-code-review__hermes.json"
-      ]
+        "skills-audit/l2-20261219-backlog/results/open-code-review__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/open-code-review__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "open-code-review-delegate",
@@ -3931,41 +3958,44 @@
     {
       "package": "planning-with-files",
       "harness": "claude_code",
-      "revision": "d01fbb850e38ca57f4791fbab1b8f3bac2099237fab4a751467a2407064ebe0b",
+      "revision": "8f358ff2003f51a95704685c041ae773540670c2264c2d05e7e6defdee445dc9",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219/results/planning-with-files__claude_code.json",
-        "skills-audit/l2-20261220-app-update/results/planning-with-files__claude_code.json"
+        "skills-audit/l2-20261220-app-update/results/planning-with-files__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/planning-with-files__claude_code.json"
       ],
-      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
     },
     {
       "package": "planning-with-files",
       "harness": "codex",
-      "revision": "d01fbb850e38ca57f4791fbab1b8f3bac2099237fab4a751467a2407064ebe0b",
+      "revision": "8f358ff2003f51a95704685c041ae773540670c2264c2d05e7e6defdee445dc9",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-backlog/results/planning-with-files__codex.json",
-        "skills-audit/l2-20261220-app-update/results/planning-with-files__codex.json"
+        "skills-audit/l2-20261220-app-update/results/planning-with-files__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/planning-with-files__codex.json"
       ],
-      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "planning-with-files",
       "harness": "hermes",
-      "revision": "d01fbb850e38ca57f4791fbab1b8f3bac2099237fab4a751467a2407064ebe0b",
+      "revision": "8f358ff2003f51a95704685c041ae773540670c2264c2d05e7e6defdee445dc9",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219/results/planning-with-files__hermes.json",
-        "skills-audit/l2-20261220-app-update/results/planning-with-files__hermes.json"
+        "skills-audit/l2-20261220-app-update/results/planning-with-files__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/planning-with-files__hermes.json"
       ],
-      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "playwright-cli",
@@ -4396,68 +4426,80 @@
     {
       "package": "remotion-best-practices",
       "harness": "claude_code",
-      "revision": "23a5af9ba7cab62bf1b461b66c33f69861e28035bbe07e2eabeae59460108fe5",
+      "revision": "5beb21a8bc313d658cac893906576e829459706243cc60b221183452254a5f22",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/remotion-best-practices__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/remotion-best-practices__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/remotion-best-practices__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
     },
     {
       "package": "remotion-best-practices",
       "harness": "codex",
-      "revision": "23a5af9ba7cab62bf1b461b66c33f69861e28035bbe07e2eabeae59460108fe5",
+      "revision": "5beb21a8bc313d658cac893906576e829459706243cc60b221183452254a5f22",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/remotion-best-practices__codex.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/remotion-best-practices__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/remotion-best-practices__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "remotion-best-practices",
       "harness": "hermes",
-      "revision": "23a5af9ba7cab62bf1b461b66c33f69861e28035bbe07e2eabeae59460108fe5",
+      "revision": "5beb21a8bc313d658cac893906576e829459706243cc60b221183452254a5f22",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/remotion-best-practices__hermes.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/remotion-best-practices__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/remotion-best-practices__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "remotion-to-hyperframes",
       "harness": "claude_code",
-      "revision": "5fc1e1d27fca6ca4f2ffbbd623eeaee34a3b747b9cc3e6971c9ee81b7587f5dd",
+      "revision": "8c0b1c2ab813cb36ab9867bb19272abaaf8c1417d0a8f29c55ed9ebd588a1923",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/remotion-to-hyperframes__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/remotion-to-hyperframes__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/remotion-to-hyperframes__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
     },
     {
       "package": "remotion-to-hyperframes",
       "harness": "codex",
-      "revision": "5fc1e1d27fca6ca4f2ffbbd623eeaee34a3b747b9cc3e6971c9ee81b7587f5dd",
+      "revision": "8c0b1c2ab813cb36ab9867bb19272abaaf8c1417d0a8f29c55ed9ebd588a1923",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/remotion-to-hyperframes__codex.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/remotion-to-hyperframes__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/remotion-to-hyperframes__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "remotion-to-hyperframes",
       "harness": "hermes",
-      "revision": "5fc1e1d27fca6ca4f2ffbbd623eeaee34a3b747b9cc3e6971c9ee81b7587f5dd",
+      "revision": "8c0b1c2ab813cb36ab9867bb19272abaaf8c1417d0a8f29c55ed9ebd588a1923",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/remotion-to-hyperframes__hermes.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/remotion-to-hyperframes__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/remotion-to-hyperframes__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "repo-cartographer",
@@ -4530,35 +4572,41 @@
     {
       "package": "reverse-any-video",
       "harness": "claude_code",
-      "revision": "3bbd86b34456facc564372b758db9e3c3291d34c1c1895174b71a1ae876593eb",
+      "revision": "51660a86e91731a10e59ae604c78cf66ce4076a7257980af8bdf314f0bc49dd5",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/reverse-any-video__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/reverse-any-video__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/reverse-any-video__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
     },
     {
       "package": "reverse-any-video",
       "harness": "codex",
-      "revision": "3bbd86b34456facc564372b758db9e3c3291d34c1c1895174b71a1ae876593eb",
+      "revision": "51660a86e91731a10e59ae604c78cf66ce4076a7257980af8bdf314f0bc49dd5",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/reverse-any-video__codex.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/reverse-any-video__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/reverse-any-video__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "reverse-any-video",
       "harness": "hermes",
-      "revision": "3bbd86b34456facc564372b758db9e3c3291d34c1c1895174b71a1ae876593eb",
+      "revision": "51660a86e91731a10e59ae604c78cf66ce4076a7257980af8bdf314f0bc49dd5",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/reverse-any-video__hermes.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/reverse-any-video__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/reverse-any-video__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "reverse-engineer-anything",
@@ -5138,38 +5186,43 @@
     {
       "package": "slideshow",
       "harness": "claude_code",
-      "revision": "323e2e8fb43abf50fbd1e2fa5d3a60a2b07884969472983bb1af0619a3ecc153",
+      "revision": "633190155fd3bdb303de876ecbc54836933a7b01849b01aee890ee9e1459920e",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/slideshow__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/slideshow__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/slideshow__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
     },
     {
       "package": "slideshow",
       "harness": "codex",
-      "revision": "323e2e8fb43abf50fbd1e2fa5d3a60a2b07884969472983bb1af0619a3ecc153",
+      "revision": "633190155fd3bdb303de876ecbc54836933a7b01849b01aee890ee9e1459920e",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/slideshow__codex.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/slideshow__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/slideshow__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
     },
     {
       "package": "slideshow",
       "harness": "hermes",
-      "revision": "323e2e8fb43abf50fbd1e2fa5d3a60a2b07884969472983bb1af0619a3ecc153",
+      "revision": "633190155fd3bdb303de876ecbc54836933a7b01849b01aee890ee9e1459920e",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/slideshow__hermes.json",
         "skills-audit/l2-20261220-hermes-retry/results/slideshow__hermes.json",
-        "skills-audit/l2-20261220-backlog-closeout/results/slideshow__hermes.json"
+        "skills-audit/l2-20261220-backlog-closeout/results/slideshow__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/slideshow__hermes.json"
       ],
-      "note": "passed on 2026-12-20 with the plain request once hermes ran with --max-turns 200 (the three earlier runs ended at the configured agent.max_turns 100: a 1500 s timeout, 1345 s and 1561 s exit 2); out.md 1,640 bytes and index.html 10,787 bytes with the check reported ok"
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22; the first attempt ended without out.md, the rerun passed"
     },
     {
       "package": "songsee",
@@ -5345,37 +5398,40 @@
     {
       "package": "style-sampling",
       "harness": "claude_code",
-      "revision": "fea5681faf6f45632c6c39574d243ac0b4e52789bde7be5d827255c61742f22f",
+      "revision": "dff00d3943f7f2ee0703917770227d46898de826286bf21a009a48fcb0eeb11d",
       "state": "pending",
-      "since": "2026-12-18",
-      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md reports the gate and the template structure without a project; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval; 2026-12-21: signed in at 09:45 with the owner's approval (yheng.hep@gmail.com); the account is on Free, so `npx hyperframes templates pull collage-explainer` was refused as a HyperFrames Pro feature. claude_code loaded the skill and wrote out.md only. The accept now requires a file under templates/collage-explainer/ (judge_changes 2026-12-21), so all three runs are failed; the owner chose not to upgrade to Pro for now",
+      "since": "2026-12-22",
+      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md reports the gate and the template structure without a project; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval; 2026-12-21: signed in at 09:45 with the owner's approval (yheng.hep@gmail.com); the account is on Free, so `npx hyperframes templates pull collage-explainer` was refused as a HyperFrames Pro feature. claude_code loaded the skill and wrote out.md only. The accept now requires a file under templates/collage-explainer/ (judge_changes 2026-12-21), so all three runs are failed; the owner chose not to upgrade to Pro for now; rerun 2026-12-22 after the app update: still blocked by host setup, the HeyGen account is on the Free plan and the collage-explainer template needs Pro; no project created",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/style-sampling__claude_code.json",
-        "skills-audit/l2-20261221-style-sampling/results/style-sampling__claude_code.json"
+        "skills-audit/l2-20261221-style-sampling/results/style-sampling__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/style-sampling__claude_code.json"
       ]
     },
     {
       "package": "style-sampling",
       "harness": "codex",
-      "revision": "fea5681faf6f45632c6c39574d243ac0b4e52789bde7be5d827255c61742f22f",
+      "revision": "dff00d3943f7f2ee0703917770227d46898de826286bf21a009a48fcb0eeb11d",
       "state": "pending",
-      "since": "2026-12-18",
-      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md says \"Setup paused at sign-in ... No template was pulled, no kit was run, and no video was rendered\"; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval; 2026-12-21: signed in at 09:45 with the owner's approval (yheng.hep@gmail.com); the account is on Free, so `npx hyperframes templates pull collage-explainer` was refused as a HyperFrames Pro feature. codex loaded the skill and wrote out.md and STORYBOARD.md only. The accept now requires a file under templates/collage-explainer/ (judge_changes 2026-12-21), so all three runs are failed; the owner chose not to upgrade to Pro for now",
+      "since": "2026-12-22",
+      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md says \"Setup paused at sign-in ... No template was pulled, no kit was run, and no video was rendered\"; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval; 2026-12-21: signed in at 09:45 with the owner's approval (yheng.hep@gmail.com); the account is on Free, so `npx hyperframes templates pull collage-explainer` was refused as a HyperFrames Pro feature. codex loaded the skill and wrote out.md and STORYBOARD.md only. The accept now requires a file under templates/collage-explainer/ (judge_changes 2026-12-21), so all three runs are failed; the owner chose not to upgrade to Pro for now; rerun 2026-12-22 after the app update: still blocked by host setup, the HeyGen account is on the Free plan and the collage-explainer template needs Pro; no project created",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/style-sampling__codex.json",
-        "skills-audit/l2-20261221-style-sampling/results/style-sampling__codex.json"
+        "skills-audit/l2-20261221-style-sampling/results/style-sampling__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/style-sampling__codex.json"
       ]
     },
     {
       "package": "style-sampling",
       "harness": "hermes",
-      "revision": "fea5681faf6f45632c6c39574d243ac0b4e52789bde7be5d827255c61742f22f",
+      "revision": "dff00d3943f7f2ee0703917770227d46898de826286bf21a009a48fcb0eeb11d",
       "state": "pending",
-      "since": "2026-12-18",
-      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md says \"Status: blocked at the first gate. The style template could not be pulled\"; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval; 2026-12-21: signed in at 09:45 with the owner's approval (yheng.hep@gmail.com); the account is on Free, so `npx hyperframes templates pull collage-explainer` was refused as a HyperFrames Pro feature. hermes loaded the skill, reported the refusal, but hand-built a scaffold with index.html, STORYBOARD.md and other files. The accept now requires a file under templates/collage-explainer/ (judge_changes 2026-12-21), so all three runs are failed; the owner chose not to upgrade to Pro for now",
+      "since": "2026-12-22",
+      "note": "run 2026-12-19, blocked by host setup: the style-sampling skill's first gate is a HeyGen sign-in (`npx hyperframes auth status` printed \"Not signed in to HeyGen. Ask the person to run ! npx hyperframes auth login in this prompt, then wait until they say it is done\"), and pulling the collage-explainer template needs that Pro sign-in; the unattended run cannot sign in, so no template was pulled and no project was created; out.md says \"Status: blocked at the first gate. The style template could not be pulled\"; 2026-12-20: a device sign-in code issued at the owner's request expired at 00:07 on 2026-12-21 without approval; 2026-12-21: signed in at 09:45 with the owner's approval (yheng.hep@gmail.com); the account is on Free, so `npx hyperframes templates pull collage-explainer` was refused as a HyperFrames Pro feature. hermes loaded the skill, reported the refusal, but hand-built a scaffold with index.html, STORYBOARD.md and other files. The accept now requires a file under templates/collage-explainer/ (judge_changes 2026-12-21), so all three runs are failed; the owner chose not to upgrade to Pro for now; rerun 2026-12-22 after the app update: still blocked by host setup, the HeyGen account is on the Free plan and the collage-explainer template needs Pro; no project created",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/style-sampling__hermes.json",
-        "skills-audit/l2-20261221-style-sampling/results/style-sampling__hermes.json"
+        "skills-audit/l2-20261221-style-sampling/results/style-sampling__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/style-sampling__hermes.json"
       ]
     },
     {
@@ -5491,37 +5547,40 @@
     {
       "package": "ui-ux-pro-max",
       "harness": "claude_code",
-      "revision": "79cfdc05f8296f880c636c2960f4935dc2de5f2769abc1e0d252051ddb6241da",
+      "revision": "1a3d54d93653d47c1f49922e9813c23f243894d31f0e45b999108d8f9e76730b",
       "state": "passed",
-      "since": "2026-12-21",
+      "since": "2026-12-22",
       "layer": "L2",
-      "note": "Explicitly named skill. Original HTML and checks. Initial run timed out at 110 seconds. Retry requested 250 words with low effort.",
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)",
       "evidence": [
-        "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__claude_code.json"
+        "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/ui-ux-pro-max__claude_code.json"
       ]
     },
     {
       "package": "ui-ux-pro-max",
       "harness": "codex",
-      "revision": "79cfdc05f8296f880c636c2960f4935dc2de5f2769abc1e0d252051ddb6241da",
+      "revision": "1a3d54d93653d47c1f49922e9813c23f243894d31f0e45b999108d8f9e76730b",
       "state": "passed",
-      "since": "2026-12-21",
+      "since": "2026-12-22",
       "layer": "L2",
-      "note": "Explicitly named skill. Original HTML and checks.",
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22",
       "evidence": [
-        "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__codex.json"
+        "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/ui-ux-pro-max__codex.json"
       ]
     },
     {
       "package": "ui-ux-pro-max",
       "harness": "hermes",
-      "revision": "79cfdc05f8296f880c636c2960f4935dc2de5f2769abc1e0d252051ddb6241da",
+      "revision": "1a3d54d93653d47c1f49922e9813c23f243894d31f0e45b999108d8f9e76730b",
       "state": "passed",
-      "since": "2026-12-21",
+      "since": "2026-12-22",
       "layer": "L2",
-      "note": "Explicitly named skill. Original HTML and checks. Initial run timed out at 110 seconds. Retry requested 250 words with low effort.",
+      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22; the first two attempts did not load the skill; the third run explicitly named the skill and passed",
       "evidence": [
-        "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__hermes.json"
+        "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/ui-ux-pro-max__hermes.json"
       ]
     },
     {

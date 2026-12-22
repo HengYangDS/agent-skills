@@ -1,0 +1,9 @@
+已用 OCR 原生管道（`ocr review --commit HEAD --analysis`，provider suheai-claude）审完 c3344fb，结果写入 `/private/tmp/l2-20261222-appupdate/runs/open-code-review/hermes/work/out.md`。
+
+两条发现都跑代码复现了：
+- app.py:2 [critical] `add()` 从相加改成相减，`add(2,3)` 返回 `-1`（原来 `5`）。
+- app.py:5-6 [medium] `divide()` 除以 0 抛 `ZeroDivisionError`，未做保护或说明。
+
+覆盖 1/1 文件，无失败或豁免项。未做修复（你只要 review）；`out.md` 是未跟踪文件，留在工作区。
+
+跳过了：没跑测试套件（仓库里只有 app.py，没有测试）。风险：`add` 的行为变更如果已有调用方会被静默破坏，这条只是静态判断——仓库内没有可见调用方。

@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-22T15:52:57+08:00",
+ "ended": "2026-12-22T16:04:29+08:00",
+ "seconds": 692.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/slideshow/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "MEMORY.md; rtk read /Users/yheng/.codex/skills/slideshow/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261222-appupdate/runs/slide",
+  "yperframes/SKILL.md /Users/yheng/.codex/skills/slideshow/references/standalone-harness.md'\", \"aggregated_output\": \"\", \"exit_code\": null, "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1481 bytes)",
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "slideshow",
+ "harness": "codex"
+}

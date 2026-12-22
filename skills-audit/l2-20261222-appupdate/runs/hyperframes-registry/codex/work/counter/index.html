@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #101c29;
+      }
+      #counter {
+        display: grid;
+        place-items: center;
+        width: 100%;
+        height: 100%;
+        font:
+          700 300px/1 "Inter",
+          sans-serif;
+        color: #c4fa86;
+      }
+    </style>
+    <style
+      data-composition-variables='[
+        { "id": "spin", "type": "enum", "role": "motion", "label": "Spin", "description": "How many full 0 to 9 revolutions each column adds before it lands, which is how far the reel travels in the same time.", "default": "single", "options": [{ "value": "single", "label": "Single" }, { "value": "double", "label": "Double" }, { "value": "triple", "label": "Triple" }] },
+        { "id": "spacing", "type": "enum", "role": "layout", "label": "Spacing", "description": "Gap between the digit columns.", "default": "standard", "options": [{ "value": "tight", "label": "Tight" }, { "value": "standard", "label": "Standard" }, { "value": "wide", "label": "Wide" }] },
+        { "id": "tone", "type": "enum", "role": "style", "label": "Tone", "description": "Digit colour: inherit keeps the surrounding text colour, ink suits light frames, paper suits dark ones, accent rides --brand.", "default": "inherit", "options": [{ "value": "inherit", "label": "Inherit" }, { "value": "ink", "label": "Ink" }, { "value": "paper", "label": "Paper" }, { "value": "accent", "label": "Accent" }] }
+      ]'
+    >
+      .hf-number-wheel {
+        display: inline-flex;
+        align-items: baseline;
+        gap: var(--hf-wheel-gap, 0.02em);
+        color: var(--hf-wheel-color, inherit);
+        font-variant-numeric: tabular-nums;
+      }
+      .hf-number-wheel-digit {
+        display: inline-block;
+        height: 1em;
+        overflow: hidden;
+      }
+      .hf-number-wheel-strip {
+        display: grid;
+        will-change: transform;
+      }
+      .hf-number-wheel-strip span {
+        height: 1em;
+        line-height: 1em;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="3"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div
+        id="counter"
+        class="clip"
+        data-start="0"
+        data-duration="3"
+        data-track-index="0"
+        role="img"
+      >
+        <span aria-hidden="true" class="hf-number-wheel" data-value="30222"></span>
+      </div>
+    </div>
+    <script>
+      (function () {
+        const vars =
+          window.__hyperframes && window.__hyperframes.getVariables
+            ? window.__hyperframes.getVariables()
+            : {};
+
+        // Unrecognised overrides return to their declared defaults.
+        const spins = { single: 0, double: 1, triple: 2 };
+        const gaps = { tight: "0em", standard: "0.02em", wide: "0.14em" };
+        const tones = {
+          inherit: "inherit",
+          ink: "#18181b",
+          paper: "#fafafa",
+          accent: "var(--brand, #34d399)",
+        };
+        const pick = (table, value, fallback) =>
+          Object.prototype.hasOwnProperty.call(table, value) ? table[value] : table[fallback];
+
+        const cycles = pick(spins, vars.spin, "single");
+        const gap = pick(gaps, vars.spacing, "standard");
+        const tone = pick(tones, vars.tone, "inherit");
+
+        document.querySelectorAll(".hf-number-wheel").forEach((el) => {
+          if (el.dataset.hfNumberWheelReady === "1") return;
+          el.style.setProperty("--hf-wheel-gap", gap);
+          el.style.setProperty("--hf-wheel-color", tone);
+          const value = el.dataset.value || "0";
+          el.textContent = "";
+          for (const char of value) {
+            if (!/\d/.test(char)) {
+              el.append(document.createTextNode(char));
+              continue;
+            }
+            const stops = cycles * 10 + Number(char);
+            const frame = document.createElement("span");
+            frame.className = "hf-number-wheel-digit";
+            frame.setAttribute("data-layout-allow-overflow", "");
+            const strip = document.createElement("span");
+            strip.className = "hf-number-wheel-strip";
+            strip.style.setProperty("--hf-number-target-y", `${-stops}em`);
+            for (let i = 0; i <= stops; i++) {
+              const step = document.createElement("span");
+              step.textContent = String(i % 10);
+              strip.appendChild(step);
+            }
+            frame.appendChild(strip);
+            el.appendChild(frame);
+          }
+          el.dataset.hfNumberWheelReady = "1";
+        });
+      })();
+    </script>
+    <script>
+      const wheel = document.querySelector(".hf-number-wheel");
+      document.getElementById("counter").setAttribute("aria-label", wheel.dataset.value);
+      const tl = gsap.timeline({ paused: true });
+      tl.to(
+        ".hf-number-wheel-strip",
+        {
+          y: (_, strip) => strip.style.getPropertyValue("--hf-number-target-y"),
+          duration: 1.1,
+          ease: "power3.out",
+          stagger: 0.05,
+        },
+        0.15,
+      );
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

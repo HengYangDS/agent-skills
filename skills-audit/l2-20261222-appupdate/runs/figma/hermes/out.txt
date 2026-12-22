@@ -1,0 +1,5 @@
+No Figma token is configured: `FIGMA_TOKEN` is not in the shell environment and the project has no `.env` file. I set nothing up and imported nothing. The exact missing-token instructions are in `/private/tmp/l2-20261222-appupdate/runs/figma/hermes/work/out.md`.
+
+In short: create a personal access token at figma.com → Settings → Security → Personal access tokens with read-only **File content** and **File metadata** scopes (plus **Library content** for tokens on non-Enterprise plans), then set it as `FIGMA_TOKEN` in the shell or the project `.env`. Do not paste it in chat. The Figma file URL or file key for the brand assets is also needed to run the import commands.
+
+Skipped: no import commands run and no `.env` created. Risk: none.

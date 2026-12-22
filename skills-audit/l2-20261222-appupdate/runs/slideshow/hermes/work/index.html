@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/hyperframe.runtime.iife.js"></script>
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0e1116; }
+      .slide {
+        position: absolute; inset: 0; width: 1920px; height: 1080px;
+        display: flex; flex-direction: column; justify-content: center;
+        padding: 0 180px;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        color: #f5f2ea;
+      }
+      .kicker { font-size: 28px; letter-spacing: 0.18em; text-transform: uppercase; color: #9aa3ad; margin-bottom: 28px; }
+      h1 { font-size: 132px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
+      h2 { font-size: 100px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.02; }
+      .rule { width: 160px; height: 8px; background: #e8b04b; margin-top: 48px; }
+      ul { margin-top: 48px; list-style: none; font-size: 48px; line-height: 1.5; }
+      li::before { content: "— "; color: #e8b04b; }
+    </style>
+  </head>
+  <body>
+    <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          { "sceneId": "q4-results", "notes": "Q4 Results. Set the frame: the quarter closed." },
+          { "sceneId": "what-went-well", "notes": "What Went Well. Three wins, keep it short." },
+          { "sceneId": "next-quarter", "notes": "Next Quarter. What we are betting on next." }
+        ]
+      }
+    </script>
+
+    <div id="q4-results" class="slide" data-composition-id="q4-results" data-start="0" data-duration="10"
+         data-label="Q4 Results" data-hold data-width="1920" data-height="1080">
+      <div class="kicker" id="s1-k">Q4 Review</div>
+      <h1 id="s1-t">Q4 Results</h1>
+      <div class="rule" id="s1-r"></div>
+    </div>
+
+    <div id="what-went-well" class="slide" data-composition-id="what-went-well" data-start="10" data-duration="10"
+         data-label="What Went Well" data-hold data-width="1920" data-height="1080">
+      <div class="kicker" id="s2-k">Q4 Review</div>
+      <h2 id="s2-t">What Went Well</h2>
+      <ul id="s2-l">
+        <li>Shipped the quarterly roadmap on time</li>
+        <li>Cut support response time in half</li>
+        <li>Grew active accounts quarter over quarter</li>
+      </ul>
+    </div>
+
+    <div id="next-quarter" class="slide" data-composition-id="next-quarter" data-start="20" data-duration="10"
+         data-label="Next Quarter" data-hold data-width="1920" data-height="1080">
+      <div class="kicker" id="s3-k">Q1 Plan</div>
+      <h2 id="s3-t">Next Quarter</h2>
+      <ul id="s3-l">
+        <li>Launch the new onboarding flow</li>
+        <li>Expand coverage of the reporting suite</li>
+        <li>Tighten the feedback loop with customers</li>
+      </ul>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      function build(id, tweens) {
+        const tl = gsap.timeline({ paused: true });
+        tweens.forEach(([sel, from, to, at]) => tl.fromTo(sel, from, to, at));
+        window.__timelines[id] = tl;
+        tl.seek(0);
+      }
+      build("q4-results", [
+        ["#s1-r", { scaleX: 0 }, { scaleX: 1, duration: 1.0, ease: "power3.out", transformOrigin: "left" }, 0.6],
+      ]);
+      build("what-went-well", [
+        ["#s2-k", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 1.0, ease: "power3.out" }, 0],
+        ["#s2-t", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 1.2, ease: "power3.out" }, 0.2],
+        ["#s2-l", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 1.2, ease: "power3.out" }, 0.6],
+      ]);
+      build("next-quarter", [
+        ["#s3-k", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 1.0, ease: "power3.out" }, 0],
+        ["#s3-t", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 1.2, ease: "power3.out" }, 0.2],
+        ["#s3-l", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 1.2, ease: "power3.out" }, 0.6],
+      ]);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-22T15:52:46+08:00",
+ "ended": "2026-12-22T16:00:53+08:00",
+ "seconds": 486.9,
+ "exit": 0,
+ "session_id": "local-bb22fb9daf46aaae68992c9634a70e714836319e071d8818b188e5b94b7bbdd5",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1769 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "cua-driver",
+ "harness": "hermes"
+}

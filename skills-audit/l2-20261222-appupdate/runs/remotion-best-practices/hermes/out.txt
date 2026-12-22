@@ -1,0 +1,3 @@
+Done—wrote the answer to `/private/tmp/l2-20261222-appupdate/runs/remotion-best-practices/hermes/work/out.md` (core concepts, minimal snippet, markup/assets/animation practices, commands).
+
+Skipped: actually scaffolding or rendering a project; the snippet wasn't executed. Risk: API details are from the installed remotion-best-practices skill, not verified against a live render here.

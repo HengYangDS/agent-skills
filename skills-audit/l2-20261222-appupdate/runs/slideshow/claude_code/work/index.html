@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Q4 Review</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script>
+      // Load the HyperFrames runtime locally so `hyperframes present` gets the scene bridge.
+      (function () {
+        var runtime = document.createElement("script");
+        runtime.src = "assets/vendor/hyperframe.runtime.iife.js";
+        document.head.appendChild(runtime);
+      })();
+    </script>
+    <style>
+      :root {
+        --bg: #0b1220;
+        --bg-2: #111a2e;
+        --ink: #f5efe6;
+        --muted: #a9b3c4;
+        --accent: #ff6b4a;
+        --mint: #43d6b5;
+        --gold: #f2c14e;
+        --line: rgba(245, 239, 230, 0.16);
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: Inter, sans-serif;
+      }
+      #root {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+      }
+      .slide {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        padding: 84px 120px 96px;
+        background: var(--bg);
+        font-family: Inter, sans-serif;
+      }
+      .display {
+        font-family: Outfit, sans-serif;
+      }
+      .topbar {
+        position: relative;
+        z-index: 3;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 56px;
+      }
+      .eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        font-size: 40px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+      }
+      .eyebrow .dot {
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background: var(--accent);
+      }
+      .page-tag {
+        font-size: 40px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+      }
+      .accent {
+        color: var(--accent);
+      }
+      .mint {
+        color: var(--mint);
+      }
+      .gold {
+        color: var(--gold);
+      }
+
+      /* ---------- Slide 1: Q4 Results ---------- */
+      #slide-q4 {
+        background:
+          radial-gradient(1100px 700px at 88% 8%, rgba(255, 107, 74, 0.22), transparent 62%),
+          radial-gradient(900px 700px at 6% 100%, rgba(67, 214, 181, 0.16), transparent 60%),
+          var(--bg);
+      }
+      #slide-q4 .rings {
+        position: absolute;
+        right: -180px;
+        top: -180px;
+        width: 900px;
+        height: 900px;
+        border-radius: 50%;
+        border: 2px solid rgba(245, 239, 230, 0.1);
+        box-shadow:
+          0 0 0 90px rgba(245, 239, 230, 0.04),
+          0 0 0 180px rgba(245, 239, 230, 0.03);
+        pointer-events: none;
+      }
+      #slide-q4 .hero {
+        position: relative;
+        z-index: 2;
+        margin-top: 104px;
+      }
+      #slide-q4 .hero-title {
+        font-family: Outfit, sans-serif;
+        font-size: 196px;
+        line-height: 0.95;
+        font-weight: 800;
+        letter-spacing: -0.04em;
+      }
+      #slide-q4 .hero-sub {
+        margin-top: 44px;
+        max-width: 1240px;
+        font-size: 44px;
+        line-height: 1.35;
+        color: var(--muted);
+      }
+      #slide-q4 .metrics {
+        position: absolute;
+        left: 120px;
+        right: 120px;
+        bottom: 96px;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+      }
+      #slide-q4 .metric {
+        padding: 36px 40px 40px;
+        border-radius: 28px;
+        background: rgba(17, 26, 46, 0.78);
+        border: 1px solid var(--line);
+      }
+      #slide-q4 .metric-value {
+        font-family: Outfit, sans-serif;
+        font-size: 112px;
+        line-height: 1;
+        font-weight: 800;
+        letter-spacing: -0.03em;
+      }
+      #slide-q4 .metric-label {
+        margin-top: 18px;
+        font-size: 40px;
+        font-weight: 700;
+      }
+      #slide-q4 .metric-note {
+        margin-top: 10px;
+        font-size: 40px;
+        line-height: 1.25;
+        color: var(--muted);
+      }
+
+      /* ---------- Slide 2: What Went Well ---------- */
+      #slide-well {
+        background:
+          radial-gradient(900px 800px at 100% 100%, rgba(67, 214, 181, 0.16), transparent 60%),
+          linear-gradient(160deg, var(--bg-2), var(--bg) 55%);
+      }
+      #slide-well .split {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: 640px 1fr;
+        gap: 96px;
+        margin-top: 112px;
+      }
+      #slide-well .kicker {
+        font-size: 40px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: var(--mint);
+      }
+      #slide-well .title {
+        margin-top: 24px;
+        font-family: Outfit, sans-serif;
+        font-size: 132px;
+        line-height: 0.98;
+        font-weight: 800;
+        letter-spacing: -0.035em;
+      }
+      #slide-well .lede {
+        margin-top: 36px;
+        font-size: 44px;
+        line-height: 1.35;
+        color: var(--muted);
+      }
+      #slide-well .wins {
+        display: flex;
+        flex-direction: column;
+      }
+      #slide-well .win {
+        display: grid;
+        grid-template-columns: 120px 1fr;
+        gap: 28px;
+        padding: 34px 0;
+        border-top: 2px solid var(--line);
+      }
+      #slide-well .win:last-child {
+        border-bottom: 2px solid var(--line);
+      }
+      #slide-well .win-num {
+        font-family: Outfit, sans-serif;
+        font-size: 56px;
+        font-weight: 800;
+        line-height: 1.1;
+        color: var(--accent);
+      }
+      #slide-well .win h3 {
+        font-family: Outfit, sans-serif;
+        font-size: 58px;
+        line-height: 1.1;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+      #slide-well .win p {
+        margin-top: 14px;
+        font-size: 40px;
+        line-height: 1.3;
+        color: var(--muted);
+      }
+
+      /* ---------- Slide 3: Next Quarter ---------- */
+      #slide-next {
+        background:
+          radial-gradient(1000px 700px at 0% 0%, rgba(242, 193, 78, 0.16), transparent 60%),
+          linear-gradient(200deg, var(--bg-2), var(--bg) 58%);
+      }
+      #slide-next .head {
+        position: relative;
+        z-index: 2;
+        margin-top: 84px;
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 64px;
+      }
+      #slide-next .title {
+        font-family: Outfit, sans-serif;
+        font-size: 156px;
+        line-height: 0.95;
+        font-weight: 800;
+        letter-spacing: -0.04em;
+      }
+      #slide-next .lede {
+        max-width: 640px;
+        padding-bottom: 14px;
+        font-size: 44px;
+        line-height: 1.35;
+        color: var(--muted);
+      }
+      #slide-next .cards {
+        position: relative;
+        z-index: 2;
+        margin-top: 84px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 36px;
+      }
+      #slide-next .card {
+        display: flex;
+        flex-direction: column;
+        min-height: 500px;
+        padding: 40px 40px 44px;
+        border-radius: 28px;
+        background: rgba(17, 26, 46, 0.82);
+        border: 1px solid var(--line);
+        border-top: 6px solid var(--gold);
+      }
+      #slide-next .card:nth-child(2) {
+        border-top-color: var(--accent);
+      }
+      #slide-next .card:nth-child(3) {
+        border-top-color: var(--mint);
+      }
+      #slide-next .card-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      #slide-next .card-num {
+        font-family: Outfit, sans-serif;
+        font-size: 56px;
+        font-weight: 800;
+        color: var(--muted);
+      }
+      #slide-next .pill {
+        padding: 10px 24px;
+        border-radius: 999px;
+        background: rgba(242, 193, 78, 0.14);
+        border: 1px solid rgba(242, 193, 78, 0.45);
+        font-size: 40px;
+        font-weight: 700;
+        color: var(--gold);
+      }
+      #slide-next .card h3 {
+        margin-top: 44px;
+        font-family: Outfit, sans-serif;
+        font-size: 60px;
+        line-height: 1.06;
+        font-weight: 700;
+        letter-spacing: -0.015em;
+      }
+      #slide-next .card p {
+        margin-top: 22px;
+        font-size: 40px;
+        line-height: 1.3;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <script type="application/hyperframes-slideshow+json">
+      {
+        "slides": [
+          {
+            "sceneId": "q4-results",
+            "notes": "Open with the headline: Q4 closed strong on revenue, retention and margin."
+          },
+          {
+            "sceneId": "what-went-well",
+            "notes": "Walk through the three wins: enterprise logos, faster onboarding, and peak-season uptime."
+          },
+          {
+            "sceneId": "next-quarter",
+            "notes": "Close on the three Q1 priorities and their owners: billing beta, guided setup, APAC region."
+          }
+        ]
+      }
+    </script>
+
+    <div
+      id="root"
+      data-composition-id="main"
+      data-root="true"
+      data-start="0"
+      data-duration="30"
+      data-width="1920"
+      data-height="1080"
+    >
+    <!-- Slide 1: Q4 Results -->
+    <section
+      id="slide-q4"
+      class="slide clip"
+      data-composition-id="q4-results"
+      data-start="0"
+      data-duration="10"
+      data-label="Q4 Results"
+      data-width="1920"
+      data-height="1080"
+      data-hold
+    >
+      <div class="rings" data-layout-ignore></div>
+      <header class="topbar">
+        <div class="eyebrow"><span class="dot"></span>FY25 · Q4 REVIEW</div>
+        <div class="page-tag">01 / 03</div>
+      </header>
+      <div class="hero">
+        <h1 class="hero-title">Q4 <span class="accent">Results</span></h1>
+        <p class="hero-sub">
+          A strong close to the year: revenue up, churn down, and the platform held through peak
+          season.
+        </p>
+      </div>
+      <div class="metrics">
+        <div class="metric">
+          <div class="metric-value">$48.2M</div>
+          <div class="metric-label">Quarterly revenue</div>
+          <div class="metric-note"><span class="mint">▲ 18%</span> quarter over quarter</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value">112%</div>
+          <div class="metric-label">Net revenue retention</div>
+          <div class="metric-note">up from 108% in Q3</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value">74%</div>
+          <div class="metric-label">Gross margin</div>
+          <div class="metric-note">3 points higher than Q3</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2: What Went Well -->
+    <section
+      id="slide-well"
+      class="slide clip"
+      data-composition-id="what-went-well"
+      data-start="10"
+      data-duration="10"
+      data-label="What Went Well"
+      data-width="1920"
+      data-height="1080"
+      data-hold
+    >
+      <header class="topbar">
+        <div class="eyebrow"><span class="dot"></span>FY25 · Q4 REVIEW</div>
+        <div class="page-tag">02 / 03</div>
+      </header>
+      <div class="split">
+        <div class="split-left">
+          <div class="kicker">THE HIGHLIGHTS</div>
+          <h2 class="title">What Went <span class="mint">Well</span></h2>
+          <p class="lede">Three things that moved the business forward this quarter.</p>
+        </div>
+        <div class="split-right wins">
+          <div class="win">
+            <span class="win-num">01</span>
+            <div>
+              <h3>14 new enterprise logos</h3>
+              <p>Our largest enterprise quarter on record, led by fintech and healthcare.</p>
+            </div>
+          </div>
+          <div class="win">
+            <span class="win-num">02</span>
+            <div>
+              <h3>Onboarding cut to 9 days</h3>
+              <p>Down from 21 days after we rebuilt the setup flow around guided checklists.</p>
+            </div>
+          </div>
+          <div class="win">
+            <span class="win-num">03</span>
+            <div>
+              <h3>99.98% uptime in peak week</h3>
+              <p>Black Friday traffic tripled with no customer-facing incidents.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3: Next Quarter -->
+    <section
+      id="slide-next"
+      class="slide clip"
+      data-composition-id="next-quarter"
+      data-start="20"
+      data-duration="10"
+      data-label="Next Quarter"
+      data-width="1920"
+      data-height="1080"
+      data-hold
+    >
+      <header class="topbar">
+        <div class="eyebrow"><span class="dot"></span>FY25 · Q4 REVIEW</div>
+        <div class="page-tag">03 / 03</div>
+      </header>
+      <div class="head">
+        <h2 class="title">Next <span class="gold">Quarter</span></h2>
+        <p class="lede">Three priorities for Q1, each with a clear outcome and a deadline.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="card-top">
+            <span class="card-num">01</span>
+            <span class="pill">By Feb 15</span>
+          </div>
+          <h3>Self-serve billing beta</h3>
+          <p>Ship usage-based billing to 50 design partners.</p>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <span class="card-num">02</span>
+            <span class="pill">By Mar 1</span>
+          </div>
+          <h3>Five-day onboarding</h3>
+          <p>Cut time to first value in half with guided setup.</p>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <span class="card-num">03</span>
+            <span class="pill">By Mar 31</span>
+          </div>
+          <h3>APAC region launch</h3>
+          <p>Open Singapore to serve customers around the clock.</p>
+        </div>
+      </div>
+    </section>
+
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+
+      // Root timeline spans all three slides; the runtime drives each slide's own timeline.
+      (function () {
+        var tl = gsap.timeline({ paused: true });
+        tl.to({}, { duration: 30 });
+        window.__timelines["main"] = tl;
+      })();
+
+      // Slide 1: Q4 Results
+      (function () {
+        var tl = gsap.timeline({ paused: true });
+        tl.fromTo(
+          "#slide-q4 .hero-title",
+          { y: 56 },
+          { y: 0, duration: 0.75, ease: "power3.out" },
+          0,
+        );
+        tl.fromTo(
+          "#slide-q4 .hero-sub",
+          { opacity: 0, y: 36 },
+          { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" },
+          0.4,
+        );
+        tl.fromTo(
+          "#slide-q4 .metric",
+          { opacity: 0, y: 48 },
+          { opacity: 1, y: 0, duration: 0.6, ease: "power3.out", stagger: 0.12 },
+          0.55,
+        );
+        window.__timelines["q4-results"] = tl;
+      })();
+
+      // Slide 2: What Went Well
+      (function () {
+        var tl = gsap.timeline({ paused: true });
+        tl.fromTo("#slide-well .topbar", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.05);
+        tl.fromTo(
+          "#slide-well .split-left",
+          { opacity: 0, x: -48 },
+          { opacity: 1, x: 0, duration: 0.7, ease: "power3.out" },
+          0.15,
+        );
+        tl.fromTo(
+          "#slide-well .win",
+          { opacity: 0, y: 44 },
+          { opacity: 1, y: 0, duration: 0.6, ease: "power3.out", stagger: 0.14 },
+          0.35,
+        );
+        window.__timelines["what-went-well"] = tl;
+      })();
+
+      // Slide 3: Next Quarter
+      (function () {
+        var tl = gsap.timeline({ paused: true });
+        tl.fromTo("#slide-next .topbar", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.05);
+        tl.fromTo(
+          "#slide-next .head",
+          { opacity: 0, y: 44 },
+          { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" },
+          0.15,
+        );
+        tl.fromTo(
+          "#slide-next .card",
+          { opacity: 0, y: 56 },
+          { opacity: 1, y: 0, duration: 0.6, ease: "power3.out", stagger: 0.14 },
+          0.4,
+        );
+        window.__timelines["next-quarter"] = tl;
+      })();
+    </script>
+  </body>
+</html>

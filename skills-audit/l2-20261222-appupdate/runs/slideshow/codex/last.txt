@@ -1,0 +1,10 @@
+已完成三页 HyperFrames 演示，按指定顺序放在同一个 composition 中。
+
+- [index.html](index.html) — 演示文稿
+- [out.md](out.md) — 文件清单与检查结果
+
+**检查通过**，0 个错误、0 个警告。实际验证了三页前后翻动及观众窗口同步。
+
+[打开放映页面](http://localhost:3004)，按 **P** 打开观众窗口。也可在当前目录运行 `hyperframes present .`。
+
+未提供季度数据，因此各页采用讨论问题，没有虚构业绩数字。

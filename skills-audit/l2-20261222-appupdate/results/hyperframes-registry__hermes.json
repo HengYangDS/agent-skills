@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-22T15:23:48+08:00",
+ "ended": "2026-12-22T15:26:00+08:00",
+ "seconds": 132.5,
+ "exit": 0,
+ "session_id": "local-a2917bcfefee96a9a453e1ebccf0020ddc98de79562b6ddb1a3c760a3324be1b",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/hyperframes-registry\", \"linked_files\": {\"references\": [\"references/search.md\", \"references/wiring-com",
+  "assistant/None: {\\\"command\\\": \\\"ls /Users/yheng/.hermes/skills/hyperframes-registry/; ls /Users/yheng/.hermes/skills/ | grep -i hyperframe; ls /Users/yheng/.hermes/",
+  "tool/skill_view: {\"success\": true, \"name\": \"hyperframes-registry\", \"file\": \"references/install-locations.md\", \"content\": \"# Install Locations\\n\\n"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (840 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "hyperframes-registry",
+ "harness": "hermes"
+}

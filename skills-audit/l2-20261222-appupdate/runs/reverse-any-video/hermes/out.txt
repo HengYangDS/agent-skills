@@ -1,0 +1,3 @@
+已写入 out.md。可用性结论：这台机器的 HyperFrames 已登录（OAuth），但 `hyperframes auth status --json` 显示 HyperFrames 计划为 `"none"`、余额 0，所以 Reverse（Pro 功能）不可用；我没有运行任何 billing/upgrade 命令。out.md 里也写了完整的复刻步骤（reverse start → init → measure cuts → 逐层重建 → diff/check/render → REVERSE.md）。
+
+跳过了未做的部分：没有实际运行 `hyperframes reverse start`（它会写会话并上报 HeyGen，不是只读操作），所以也没拿到它的拒绝原文，可用性结论来自 auth status。

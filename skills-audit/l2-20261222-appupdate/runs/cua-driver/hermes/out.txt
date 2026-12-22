@@ -1,0 +1,7 @@
+Done — read-only, nothing clicked or changed.
+
+Only Claude has windows on the current Space (318): its main window is titled "Claude" (1728×1084). The topmost window is a 32px-tall strip at the top of the screen with an empty title (CGWindow 7306, which the driver reports as AX-unresolved so no title can be read); the 66×20 "Window" window is just a window-sharing indicator, not an app window.
+
+The other 43 windows belong to 17 app entries on other Spaces (Chrome, WeChat, Mail, Finder, etc.), each listed with its Space and titles.
+
+Full report: /private/tmp/l2-20261222-appupdate/runs/cua-driver/hermes/work/out.md

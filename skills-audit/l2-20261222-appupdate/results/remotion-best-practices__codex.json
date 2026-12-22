@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-22T16:15:13+08:00",
+ "ended": "2026-12-22T16:19:14+08:00",
+ "seconds": 241.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " fi; done; rtk read /Users/yheng/.codex/skills/remotion-best-practices/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  " fi; done; rtk read /Users/yheng/.codex/skills/remotion-best-practices/SKILL.md'\", \"aggregated_output\": \"/private/tmp/l2-20261222-appupdate/runs/remoti",
+  ": \"/bin/zsh -lc 'cd /Users/yheng/.codex/skills/remotion-best-practices && rtk read remotion-{create,markup,interactivity,render,docs}/REFERENCE.md; com"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3529 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "remotion-best-practices",
+ "harness": "codex"
+}

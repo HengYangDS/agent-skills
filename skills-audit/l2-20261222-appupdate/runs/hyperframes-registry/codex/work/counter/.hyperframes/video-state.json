@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "historyId": "ae293c1c-ad63-4ee7-8ae9-b9c415699b8d",
+  "currentRevision": "7ded7fc0-fe6a-4132-9e87-5f21f218ffb9",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/7a/7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/90/90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "hyperframes.json": {
+      "hash": "370ff9947e8f545ea04f5c839c3d4879c53b0214e259e8413378d75003c2800c",
+      "content": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/37/370ff9947e8f545ea04f5c839c3d4879c53b0214e259e8413378d75003c2800c"
+    },
+    "index.html": {
+      "hash": "2cf62be170dc7b143d9300c0c078410683bac8a943d08659f35710f82f9b6a50",
+      "content": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/2c/2cf62be170dc7b143d9300c0c078410683bac8a943d08659f35710f82f9b6a50"
+    },
+    "meta.json": {
+      "hash": "4d5d30995837743e700f521f61d643a097f45664c173d6e1efb50eaa90b81642",
+      "content": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/4d/4d5d30995837743e700f521f61d643a097f45664c173d6e1efb50eaa90b81642"
+    },
+    "package.json": {
+      "hash": "8724e111569f412b85e3dffa06a4ffbb87a079cb77bd882eaec6f579983bab38",
+      "content": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/87/8724e111569f412b85e3dffa06a4ffbb87a079cb77bd882eaec6f579983bab38"
+    },
+    "compositions/components/number-wheel.html": {
+      "hash": "04e3b1d13a044f9e8ad88b701b27315fc69eded6e951ab99b046ab760dc91110",
+      "content": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/04/04e3b1d13a044f9e8ad88b701b27315fc69eded6e951ab99b046ab760dc91110"
+    },
+    "hyperframes.lock.json": {
+      "hash": "b30e02e496d44e555d0370117bb92485f9dbb82113d335fadd30ee6217780117",
+      "content": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/b3/b30e02e496d44e555d0370117bb92485f9dbb82113d335fadd30ee6217780117"
+    }
+  },
+  "revisions": {
+    "6e74e2e4-9204-40d6-afaf-61a3d292e49e": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "label": "hyperframes add number-wheel",
+      "startedAt": 1797924515994,
+      "endedAt": 1797924516456,
+      "files": {
+        "compositions/components/number-wheel.html": {
+          "before": null,
+          "after": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/04/04e3b1d13a044f9e8ad88b701b27315fc69eded6e951ab99b046ab760dc91110"
+        },
+        "hyperframes.json": {
+          "before": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+          "after": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/37/370ff9947e8f545ea04f5c839c3d4879c53b0214e259e8413378d75003c2800c"
+        },
+        "hyperframes.lock.json": {
+          "before": null,
+          "after": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/b3/b30e02e496d44e555d0370117bb92485f9dbb82113d335fadd30ee6217780117"
+        }
+      }
+    },
+    "7ded7fc0-fe6a-4132-9e87-5f21f218ffb9": {
+      "actor": {
+        "kind": "agent",
+        "name": "codex"
+      },
+      "label": "Show Number Wheel in the main composition",
+      "startedAt": 1797924607833,
+      "endedAt": 1797924682522,
+      "files": {
+        "index.html": {
+          "before": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/bb/bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15",
+          "after": "/private/tmp/hyperframes-counter.2FSrpCH2/.cache/hyperframes/history/ae293c1c-ad63-4ee7-8ae9-b9c415699b8d/blobs/2c/2cf62be170dc7b143d9300c0c078410683bac8a943d08659f35710f82f9b6a50"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "7ded7fc0-fe6a-4132-9e87-5f21f218ffb9",
+      "id": "8552f3d2-3c64-4626-8acc-d97e7827d7f5"
+    },
+    "revisions": {
+      "7ded7fc0-fe6a-4132-9e87-5f21f218ffb9": [
+        {
+          "id": "8552f3d2-3c64-4626-8acc-d97e7827d7f5",
+          "scope": "scoped",
+          "report": "/private/tmp/l2-20261222-appupdate/runs/hyperframes-registry/codex/work/counter/.hyperframes/artifacts/checks/8552f3d2-3c64-4626-8acc-d97e7827d7f5.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "scope": {
+              "range": [
+                0,
+                1.6
+              ],
+              "hiddenFindings": 0,
+              "notes": [
+                "Static lint, audio and unscoped runtime failures remain project-wide.",
+                "Whole-timeline motion assertions, frozen-sweep detection and craft warnings are skipped for range checks."
+              ]
+            },
+            "options": {
+              "samples": 3,
+              "range": [
+                0,
+                1.6
+              ],
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "budget": {
+                "ms": 30000,
+                "stopAt": 1797924702373
+              },
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797924683804,
+          "contentHash": "52d7124ee2e6990de73639d96bcda1c417e8a35da2bc39a7d7755f1d0503346d",
+          "revision": "7ded7fc0-fe6a-4132-9e87-5f21f218ffb9",
+          "inputFingerprint": "6ada0e463bbfcb0cc606d4112c7bb012b86c3bd367791f319fcdbd9fccb7f7b6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "7ded7fc0-fe6a-4132-9e87-5f21f218ffb9",
+      "id": "03c3368c-a22a-4828-8d84-ac56dde644b8-2"
+    },
+    "revisions": {
+      "7ded7fc0-fe6a-4132-9e87-5f21f218ffb9": [
+        {
+          "scope": "full",
+          "id": "03c3368c-a22a-4828-8d84-ac56dde644b8-0",
+          "image": "/private/tmp/hyperframes-counter.2FSrpCH2/stills/frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797924691096,
+          "contentHash": "ec56e109b0650af2fefb4176e9b0d63cd4ecb999de8337ea4646ccb036b88174",
+          "revision": "7ded7fc0-fe6a-4132-9e87-5f21f218ffb9",
+          "inputFingerprint": "6ada0e463bbfcb0cc606d4112c7bb012b86c3bd367791f319fcdbd9fccb7f7b6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "03c3368c-a22a-4828-8d84-ac56dde644b8-1",
+          "image": "/private/tmp/hyperframes-counter.2FSrpCH2/stills/frame-01-at-0.38s.png",
+          "time": 0.38,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797924691096,
+          "contentHash": "7ca410022d3a27918c6b721f828b968812b5735bbddcdc131557cbd5e990919b",
+          "revision": "7ded7fc0-fe6a-4132-9e87-5f21f218ffb9",
+          "inputFingerprint": "6ada0e463bbfcb0cc606d4112c7bb012b86c3bd367791f319fcdbd9fccb7f7b6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "03c3368c-a22a-4828-8d84-ac56dde644b8-2",
+          "image": "/private/tmp/hyperframes-counter.2FSrpCH2/stills/frame-02-at-2.5s.png",
+          "time": 2.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797924691096,
+          "contentHash": "6d9d5a5eeded91c101b71cb6c740dfce13120e13ca64fbf7e6f603bb3c7929fb",
+          "revision": "7ded7fc0-fe6a-4132-9e87-5f21f218ffb9",
+          "inputFingerprint": "6ada0e463bbfcb0cc606d4112c7bb012b86c3bd367791f319fcdbd9fccb7f7b6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  }
+}

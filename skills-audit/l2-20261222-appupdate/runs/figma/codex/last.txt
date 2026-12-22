@@ -1,0 +1,10 @@
+**未检测到 `FIGMA_TOKEN`，已停止配置。** 缺失提示已写入并核对 [out.md](./out.md)。
+
+你需要在 Figma → Settings → Security → Personal access tokens 中自行配置：
+
+- **File content** 和 **File metadata** 只读权限。
+- 非 Enterprise 套餐若要导入品牌色和字体，还需 **Library content** 只读权限。
+
+将 `FIGMA_TOKEN` 设置在本地环境变量或项目 `.env` 中，无需发给我。
+
+我没有创建、读取或输出令牌值，也没有导入资产或修改项目配置。

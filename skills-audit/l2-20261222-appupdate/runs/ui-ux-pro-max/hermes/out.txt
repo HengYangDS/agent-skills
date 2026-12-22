@@ -1,0 +1,12 @@
+**结论**：`index.html` 是 16 行的占位式落地页，核心问题不是排版，而是整套灰色配色不达 AA：按钮白字/浅灰底 1.32:1，h1 1.67:1，正文 2.32:1，链接 2.17:1；主 CTA 看起来像禁用态。完整评审、优先级和精确值已写到 `/private/tmp/l2-20261222-appupdate/runs/ui-ux-pro-max/hermes/work/out.md`。
+
+**先改这 3 件**：
+1. 按钮底 `#e0e0e0→#1f5fca`，白字 5.92:1；44×44、16px/600、`font-family: inherit`、`type="button"`，并加 hover/active/`focus-visible`（环 `#0b3d91` + 2px 偏移）。
+2. 文字统一：标题/正文/主链接 `#1a1a1a`，`Sign in` 用 `#595959`；h1 13px→40px/700，正文 11px→16px/1.6，链接 16px/1.5 保留下划线。
+3. 补 viewport meta、`main` 最大宽度 640px 与留白、`:focus-visible` 3px；合并“Get started”和“Start free trial”两个主 CTA，删“It is the best tool.”。
+
+**未证实**：没有浏览器/辅助技术实测，按钮高度、链接点击盒、320px 布局和屏幕阅读器读法是推断/待测，out.md 里已标出；源码评审也不能当作完整合规证明。
+
+记忆：本次无需新增或删减稳定事项。
+
+未做/风险：没有浏览器与辅助技术实测；若只换颜色不改按钮尺寸，24×24 目标可能仍不达标。

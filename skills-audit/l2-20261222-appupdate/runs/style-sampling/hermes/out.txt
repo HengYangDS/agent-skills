@@ -1,0 +1,7 @@
+**结论**：项目没能建起来。当前登录的 HyperFrames 账号是 Free 计划，`collage-explainer` 模板属于 Pro，执行 `hyperframes templates pull collage-explainer` 时被拒绝（“nothing was downloaded”），所以模板结构没拿到、场景计划也没写；这些情况我如实记在了 out.md 里。
+
+**待你**：升级到 HyperFrames Pro 后告诉我继续，命令是 `npx hyperframes billing subscribe --feature templates --skill style-sampling`（会打开页面等待完成）。
+
+**已发生**：查了 `auth status`（yheng.hep@gmail.com，Free）和 `templates list`（五个模板都在，collage-explainer 35.0 MB），试拉取被拒；拉取时留下的空目录 `.hyperframes/` 已删掉。工作目录里现在只有 out.md，没有渲染任何视频。
+
+没验证：Pro 之后模板内容是否和 skill 描述一致（要拉下来才知道）。风险：若订阅在别的 workspace，需先切到该账号再拉。

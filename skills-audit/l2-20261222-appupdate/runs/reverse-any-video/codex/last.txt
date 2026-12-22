@@ -1,0 +1,5 @@
+已将重建步骤和只读核验结果写入 [out.md](./out.md)。
+
+**本机已安装 HyperFrames 0.10.58**，`reverse --help` 和 `reverse start --help` 均成功返回。
+
+**未证实**：当前账号是否拥有 Reverse 所需的 Pro 权限。工作目录也没有原视频，因此未实际重建。全程未购买、升级或运行计费命令。

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "historyId": "da77effd-5757-496d-8573-dec28bde757b",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "/Users/yheng/.cache/hyperframes/history/da77effd-5757-496d-8573-dec28bde757b/blobs/7a/7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "/Users/yheng/.cache/hyperframes/history/da77effd-5757-496d-8573-dec28bde757b/blobs/90/90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/Users/yheng/.cache/hyperframes/history/da77effd-5757-496d-8573-dec28bde757b/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15",
+      "content": "/Users/yheng/.cache/hyperframes/history/da77effd-5757-496d-8573-dec28bde757b/blobs/bb/bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15"
+    },
+    "meta.json": {
+      "hash": "57733c446ac36f07404ce6f8605dad2c8e1de6c4ee233ba800482728784be1b1",
+      "content": "/Users/yheng/.cache/hyperframes/history/da77effd-5757-496d-8573-dec28bde757b/blobs/57/57733c446ac36f07404ce6f8605dad2c8e1de6c4ee233ba800482728784be1b1"
+    },
+    "package.json": {
+      "hash": "71add1d0886e8a0bae41149fc71025ca3f4390e82826e39742a760644652c12b",
+      "content": "/Users/yheng/.cache/hyperframes/history/da77effd-5757-496d-8573-dec28bde757b/blobs/71/71add1d0886e8a0bae41149fc71025ca3f4390e82826e39742a760644652c12b"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  }
+}

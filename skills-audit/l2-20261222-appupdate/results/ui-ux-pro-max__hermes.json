@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-22T16:30:19+08:00",
+ "ended": "2026-12-22T16:32:14+08:00",
+ "seconds": 114.9,
+ "exit": 0,
+ "session_id": "local-5d3ccb8f8beaa28b54a83d32e8db12cfda8024ad7a2b09274abbf3ece9512382",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/ui-ux-pro-max\", \"linked_files\": {\"references\": [\"references/quick-reference.md\", \"references/p",
+  "assistant/None: {\\\"command\\\": \\\"cd /Users/yheng/.hermes/skills/ui-ux-pro-max && python3 scripts/search.py \\\\\\\"text contrast color accessibility\\\\\\\" --domain ",
+  "tool/terminal: lication Support/skills-manager/library/skills/ui-ux-pro-max\"} "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (8011 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "ui-ux-pro-max",
+ "harness": "hermes-explicit"
+}

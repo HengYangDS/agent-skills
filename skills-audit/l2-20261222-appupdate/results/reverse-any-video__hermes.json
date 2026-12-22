@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-22T15:29:16+08:00",
+ "ended": "2026-12-22T15:30:44+08:00",
+ "seconds": 87.5,
+ "exit": 0,
+ "session_id": "local-db475e8748846fcb5c7e616d37902d254e1816c4d76aea94135348a674774ede",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/reverse-any-video\", \"linked_files\": {\"references\": [\"references/people.md\", \"references/match.md\",",
+  "tool/skill_view: {\"success\": true, \"name\": \"reverse-any-video\", \"file\": \"references/start.md\", \"content\": \"# Opening a Reverse\\n\\nWhat the per"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3575 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "reverse-any-video",
+ "harness": "hermes"
+}

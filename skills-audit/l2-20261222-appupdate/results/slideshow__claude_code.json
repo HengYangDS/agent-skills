@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-22T15:48:47+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(slideshow)",
+  "Skill(slideshow)",
+  "Bash: {\"command\": \"ls -la /Users/yheng/.claude/skills/slideshow /Users/yheng/.claude/skills/slideshow/references 2>/dev/null; ls /Users/yheng/.claude/skills/hyperfram"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1706 bytes)",
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/f6d3f7f0-8d45-47dd-912e-d53c61179bba/tasks/a4c3efe32e3fb118b.output",
+ "package": "slideshow",
+ "harness": "claude_code"
+}

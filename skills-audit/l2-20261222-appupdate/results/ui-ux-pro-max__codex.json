@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-22T16:24:06+08:00",
+ "ended": "2026-12-22T16:27:45+08:00",
+ "seconds": 219.6,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "c index.html out.md /Users/yheng/.codex/skills/ui-ux-pro-max/SKILL.md; command -v tool-survey'\", \"aggregated_output\": \"\", \"exit_code\": null, ",
+  "c index.html out.md /Users/yheng/.codex/skills/ui-ux-pro-max/SKILL.md; command -v tool-survey'\", \"aggregated_output\": \"/private/tmp/l2-202612",
+  "n/zsh -lc 'rtk read /Users/yheng/.codex/skills/ui-ux-pro-max/SKILL.md; rtk read -n index.html; shasum -a 256 index.html; /bin/ls -la /Users/y"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6385 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "ui-ux-pro-max",
+ "harness": "codex"
+}

@@ -1,0 +1,5 @@
+写好了：/private/tmp/l2-20261222-appupdate/runs/evaluation-methodology/hermes/work/out.md
+
+要点：静态层只看 SKILL.md 的结构，确定可复现，但证明不了 skill 有用；LLM judge 的触发分是模型给自己出的题打分，且只看前 3000 字符，每次跑分都会漂；Monte Carlo 只用「应当触发」的提示，所以测不到该不该触发，激活率只说明模型有没有回话，长度也不等于质量；综合分的置信区间恒为空，深度标签只说明跑了哪几层，不代表人工核对过。所以这个分数只适合同一深度下做相对排序，低分值得拆开看反模式清单。
+
+没核实真实 CLI 输出，只依据已加载的 evaluation-methodology skill 文档；若实现与该文档有出入，结论需按实际代码修正。

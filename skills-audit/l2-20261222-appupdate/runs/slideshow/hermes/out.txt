@@ -1,0 +1,5 @@
+已在这目录里建好三页 HyperFrames slideshow deck：`index.html` 里三个顶层场景（Q4 Results、What Went Well、Next Quarter，各 10 秒，1920×1080），配了 slideshow island 和演讲备注；`out.md` 记录了文件清单和检查结果。`hyperframes check --json` 结果为 ok（只剩一条无声的 info），`hyperframes present` 服务时首页和 `/composition/index.html` 都返回 200。
+
+没做的：没跑浏览器里实际翻页看过画面，也没做配音/动效之外的润色。
+
+Ponytail：略去自建控制栏和渲染 MP4（slideshow 不需要）。
