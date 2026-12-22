@@ -97,7 +97,18 @@ pending, 0 failed.
 
 `diagram-design` was updated by the app at 16:31:30 after the consistency check.
 Its three ledger rows were at content `12a5a5492638`; the new content hash is
-`93a666fe8e00`. Rerun pending.
+`93a666fe8e00`. All three rows were rerun at the new content with the same case
+and archived in the same batch directory:
+
+| Row                            | Result              | Notes                                                                                                                                                                                                                                                     |
+| ------------------------------ | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `diagram-design` / claude_code | passed              | fresh subagent; wrote `api-gateway-flowchart.html`, case check met                                                                                                                                                                                        |
+| `diagram-design` / codex       | passed              | 455 s; case check met                                                                                                                                                                                                                                     |
+| `diagram-design` / hermes      | passed on third run | first attempt did not load the skill and produced 3 HTML files; second attempt did not load it and the HTML check failed (`attempts/diagram-design_hermes_1.json`, `_2.json`); the third run named the skill in the prompt (`hermes-explicit`) and passed |
+
+The three rows were rebound to `93a666fe8e00`, `since` 2026-12-22, with the new
+result paths appended; the note keeps the earlier 12-19 and 12-20 passes and
+adds the 12-22 pass.
 
 ## Not proved
 

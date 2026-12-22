@@ -1697,41 +1697,44 @@
     {
       "package": "diagram-design",
       "harness": "claude_code",
-      "revision": "12a5a549263880dcd11f28499bad75be719ebc882d9342bc4229f132dddce622",
+      "revision": "93a666fe8e00a28ec780bfd693fd6838ac3d627f296f132eb1e7891ce3ef7a0a",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/diagram-design__claude_code.json",
-        "skills-audit/l2-20261220-update/results/diagram-design__claude_code.json"
+        "skills-audit/l2-20261220-update/results/diagram-design__claude_code.json",
+        "skills-audit/l2-20261222-appupdate/results/diagram-design__claude_code.json"
       ],
-      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
+      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20; passed again after the 16:31 app update on 2026-12-22 (claude_code run by a subagent)"
     },
     {
       "package": "diagram-design",
       "harness": "codex",
-      "revision": "12a5a549263880dcd11f28499bad75be719ebc882d9342bc4229f132dddce622",
+      "revision": "93a666fe8e00a28ec780bfd693fd6838ac3d627f296f132eb1e7891ce3ef7a0a",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/diagram-design__codex.json",
-        "skills-audit/l2-20261220-update/results/diagram-design__codex.json"
+        "skills-audit/l2-20261220-update/results/diagram-design__codex.json",
+        "skills-audit/l2-20261222-appupdate/results/diagram-design__codex.json"
       ],
-      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
+      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20; passed again after the 16:31 app update on 2026-12-22"
     },
     {
       "package": "diagram-design",
       "harness": "hermes",
-      "revision": "12a5a549263880dcd11f28499bad75be719ebc882d9342bc4229f132dddce622",
+      "revision": "93a666fe8e00a28ec780bfd693fd6838ac3d627f296f132eb1e7891ce3ef7a0a",
       "state": "passed",
-      "since": "2026-12-20",
+      "since": "2026-12-22",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/diagram-design__hermes.json",
-        "skills-audit/l2-20261220-update/results/diagram-design__hermes.json"
+        "skills-audit/l2-20261220-update/results/diagram-design__hermes.json",
+        "skills-audit/l2-20261222-appupdate/results/diagram-design__hermes.json"
       ],
-      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20"
+      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20; passed again after the 16:31 app update on 2026-12-22; the first two attempts did not load the skill; the third run explicitly named the skill and passed"
     },
     {
       "package": "documentation-and-adrs",

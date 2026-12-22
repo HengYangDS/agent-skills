@@ -1,0 +1,3 @@
+已生成 `/private/tmp/l2-20261222-appupdate/runs/diagram-design/hermes-explicit/work/api-gateway-flowchart.html`：单文件内联 SVG/CSS，展示请求从 Client request 到 API gateway，再分到 Orders service（写 PostgreSQL）或 Search service（查 Elasticsearch），两条结果用虚线回到网关，网关后中心线返回 Response；7 个节点、8 条箭头，网关是唯一焦点色。self_check 与 verify_geometry 均通过（0 发现），渲染图目检无重叠、裁切或接线错误；皮肤是技能内置默认值（纸白、墨黑、焦点橙），要换品牌配色告诉我。
+
+本轮无需新增记忆，现有条目无需修改。

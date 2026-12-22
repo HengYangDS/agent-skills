@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-22T16:52:53+08:00",
+ "ended": "2026-12-22T16:55:17+08:00",
+ "seconds": 143.7,
+ "exit": 0,
+ "session_id": "local-32dbd3e99cf7fc7f973743c8eb3c5839c563a4fc3093aa1262029c3f2615ecbd",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": false,
+ "accept_details": [
+  "glob **/*.html: 0/1 good (need 1) FAIL"
+ ],
+ "verdict": "failed",
+ "package": "diagram-design",
+ "harness": "hermes"
+}

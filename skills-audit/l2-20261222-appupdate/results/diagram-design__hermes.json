@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-22T16:55:34+08:00",
+ "ended": "2026-12-22T17:06:13+08:00",
+ "seconds": 638.6,
+ "exit": 0,
+ "session_id": "local-d1e0c4316f3ef8d6e5c8c501f31dfa60b047f25f0a9c1a4cb80e88ebf82cb30f",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/diagram-design\", \"linked_files\": {\"references\": [\"references/type-git-graph.md\", \"references/ty",
+  "tool/skill_view: {\"success\": true, \"name\": \"diagram-design\", \"file\": \"references/type-flowchart.md\", \"content\": \"# Flowchart\\n\\n**Best for:",
+  "tool/skill_view: {\"success\": true, \"name\": \"diagram-design\", \"file\": \"references/style-guide.md\", \"content\": \"# Style Guide\\n\\n**The single"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "diagram-design",
+ "harness": "hermes-explicit"
+}

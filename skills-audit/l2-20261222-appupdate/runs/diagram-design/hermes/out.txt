@@ -1,0 +1,3 @@
+图文件已写好：/private/tmp/l2-20261222-appupdate/runs/diagram-design/hermes/work/api-gateway-flow.html。单文件、无外部依赖，浏览器直接打开即可查看；流程是客户端 → API 网关 → 订单服务（写 PostgreSQL）或搜索服务（查 Elasticsearch），网关再把响应返回客户端。页面已用浏览器截图检查过，六个节点和六条边的标签都不重叠、没有裁切。
+
+跳过了：服务内部到网关的返回线（图里只画了网关 → 客户端的最终响应），以及数据格式等细节。
