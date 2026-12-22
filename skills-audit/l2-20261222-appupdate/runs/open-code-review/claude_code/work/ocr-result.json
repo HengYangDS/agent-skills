@@ -1,0 +1,164 @@
+{
+  "schema_version": "ocr.review-with-analysis/v2",
+  "review_status": "complete",
+  "analysis": "The change silently breaks the existing `add` contract: `add(a, b)` now returns `a - b` instead of `a + b`, while a new `divide(a, b)` helper (`a / b`) is added with no zero-divisor handling. Any caller relying on `add` as addition gets wrong numerical results with no error or warning, and `divide(a, 0)` raises `ZeroDivisionError`.\n\n### Behavior and impact\n\nIn the old revision `app.py` contained a single function, `def add(a, b): return a + b`. The new revision changes that body to `return a - b` and appends `def divide(a, b): return a / b`,. The stated background (\"changes add() and introduces divide()\") matches what the diff actually does, but the change to `add` inverts the semantics of a function whose name and prior implementation define its contract.\n\nThe practical consequence for the existing workflow is silent arithmetic corruption: `add(2, 3)` went from `5` to `-1`, and `add(3, 2)` went from `5` to `1`. Because the signature is unchanged and no exception is raised, callers cannot detect the regression by catching errors. The new `divide` helper has no guard for `b == 0`, so a zero divisor propagates a runtime `ZeroDivisionError`; for non-zero inputs it behaves as ordinary true division, returning a float in Python 3.\n\nThe change inventory lists only `app.py` as modified and no tests, README, or other files in the repository, so there are no in-repo callers, fixtures, or documentation to update or to reveal an intentional rename/repurpose of `add`. If the intent was to introduce a subtraction helper, keeping the name `add` with a subtract body is the defect; if the intent was a deliberate contract change, every consumer must be migrated, and nothing in the supplied comparison shows such a migration.\n\n### Verification and limits\n\nBehavior is established directly from the two revisions' source (old body `a + b` at line 2; new body `a - b` and `divide` at lines 2 and 6). No tests exist in the visible inventory and none were executed, so the regression is inferred from source rather than observed in a failing run. Whether any external consumer depends on `add`'s addition semantics cannot be verified from this repository because no callers are present.\n\n### Pre-merge maintainer decisions\n\n- Required fix: restore `add(a, b)` to `return a + b`, or, if a subtraction helper is genuinely wanted, add it under a distinct name such as `subtract(a, b) = a - b` and leave `add` unchanged. The established contract is the function's name and prior `a + b` implementation; the new body violates it for every input pair unless `b == 0`.\n- Maintainer choice: decide whether `divide` should guard against `b == 0`. Current code raises `ZeroDivisionError` for zero divisors; if a defined result (e.g. a documented exception or `None`) is expected by callers, add explicit handling and document it. The bare `a / b` is otherwise consistent with ordinary Python division.\n- Acceptance check: add a test asserting `add(2, 3) == 5` and `add(3, 2) == 5`, and if `divide`'s zero behavior is specified, a test for `divide(x, 0)`. These checks are not present in the visible inventory and should pass against the corrected code.",
+  "analysis_raw": "The change silently breaks the existing `add` contract: `add(a, b)` now returns `a - b` instead of `a + b`, while a new `divide(a, b)` helper (`a / b`) is added with no zero-divisor handling. Any caller relying on `add` as addition gets wrong numerical results with no error or warning, and `divide(a, 0)` raises `ZeroDivisionError`.\n\n### Behavior and impact\n\nIn the old revision `app.py` contained a single function, `def add(a, b): return a + b` [[obs-000002]]. The new revision changes that body to `return a - b` and appends `def divide(a, b): return a / b` [[obs-000001]], [[obs-000003]]. The stated background (\"changes add() and introduces divide()\") matches what the diff actually does, but the change to `add` inverts the semantics of a function whose name and prior implementation define its contract.\n\nThe practical consequence for the existing workflow is silent arithmetic corruption: `add(2, 3)` went from `5` to `-1`, and `add(3, 2)` went from `5` to `1`. Because the signature is unchanged and no exception is raised, callers cannot detect the regression by catching errors. The new `divide` helper has no guard for `b == 0`, so a zero divisor propagates a runtime `ZeroDivisionError`; for non-zero inputs it behaves as ordinary true division, returning a float in Python 3.\n\nThe change inventory lists only `app.py` as modified and no tests, README, or other files in the repository, so there are no in-repo callers, fixtures, or documentation to update or to reveal an intentional rename/repurpose of `add`. If the intent was to introduce a subtraction helper, keeping the name `add` with a subtract body is the defect; if the intent was a deliberate contract change, every consumer must be migrated, and nothing in the supplied comparison shows such a migration.\n\n### Verification and limits\n\nBehavior is established directly from the two revisions' source (old body `a + b` at line 2 [[obs-000002]]; new body `a - b` and `divide` at lines 2 and 6 [[obs-000003]]). No tests exist in the visible inventory and none were executed, so the regression is inferred from source rather than observed in a failing run. Whether any external consumer depends on `add`'s addition semantics cannot be verified from this repository because no callers are present.\n\n### Pre-merge maintainer decisions\n\n- Required fix: restore `add(a, b)` to `return a + b`, or, if a subtraction helper is genuinely wanted, add it under a distinct name such as `subtract(a, b) = a - b` and leave `add` unchanged. The established contract is the function's name and prior `a + b` implementation [[obs-000002]]; the new body violates it for every input pair unless `b == 0` [[obs-000003]].\n- Maintainer choice: decide whether `divide` should guard against `b == 0`. Current code raises `ZeroDivisionError` for zero divisors; if a defined result (e.g. a documented exception or `None`) is expected by callers, add explicit handling and document it. The bare `a / b` is otherwise consistent with ordinary Python division.\n- Acceptance check: add a test asserting `add(2, 3) == 5` and `add(3, 2) == 5`, and if `divide`'s zero behavior is specified, a test for `divide(x, 0)`. These checks are not present in the visible inventory and should pass against the corrected code.",
+  "analysis_meta": {
+    "schema_version": "ocr.review-analysis/v2",
+    "execution_status": "completed",
+    "comparison": {
+      "id": "f8ba2feeef4ebfc3459eb84dc513708b1f03b472c590a5a928a65a602ce1f0cf",
+      "repository": "/private/tmp/l2-20261222-appupdate/runs/open-code-review/claude_code/work",
+      "mode": "commit",
+      "old": "22c4be1b2182c0a07773f792b8bb51f9ff968fe7",
+      "head": "3a08561c6a40aac781688850849842d44e4bc9ca",
+      "base_is_empty": false
+    },
+    "scope": [
+      {
+        "old_path": "app.py",
+        "new_path": "app.py",
+        "deleted": false,
+        "added": false,
+        "renamed": false
+      }
+    ],
+    "submission_accepted": true,
+    "declared_completion": "complete",
+    "stop_reason": "none",
+    "submission_status": "accepted",
+    "errors": [],
+    "warnings": [],
+    "tool_failures": null,
+    "usage": {
+      "total_tokens": 18512,
+      "input_tokens": 17100,
+      "output_tokens": 1412,
+      "cache_read_tokens": 14649,
+      "cache_write_tokens": 2445
+    },
+    "model": "claude-code-fable-5-2",
+    "session_id": "5250b3cd-db80-4cf7-bc14-0ae7b693806d",
+    "artifact_dir": "/Users/yheng/.opencodereview/sessions/private-tmp-l2-20261222-appupdate-runs-open-code-review-claude_code-work/5250b3cd-db80-4cf7-bc14-0ae7b693806d/analysis",
+    "observation_ids": [
+      "obs-000001",
+      "obs-000002",
+      "obs-000003"
+    ],
+    "cited_observation_ids": [
+      "obs-000002",
+      "obs-000001",
+      "obs-000003"
+    ],
+    "context_index": [
+      {
+        "id": "background",
+        "kind": "background",
+        "collected_at": "2026-12-22T07:23:53Z",
+        "source": "review background input",
+        "content_hash": "550f33b124272884b97f10f18343d28dca0386a1f4210e453958fef33af0e753"
+      }
+    ]
+  },
+  "status": "complete",
+  "llm": {
+    "provider": "suheai-claude",
+    "model": "claude-code-fable-5-2"
+  },
+  "message": "Review complete: 2 finding(s) across 1 selected item(s).",
+  "summary": {
+    "files_reviewed": 1,
+    "comments": 2,
+    "total_tokens": 26729,
+    "input_tokens": 25866,
+    "output_tokens": 863,
+    "cache_read_tokens": 16842,
+    "cache_write_tokens": 9010,
+    "elapsed": "15s"
+  },
+  "tool_calls": {
+    "total": 1,
+    "by_tool": {
+      "code_comment": 1
+    },
+    "failure": 0,
+    "failure_by_tool": {},
+    "failure_details": []
+  },
+  "comments": [
+    {
+      "path": "app.py",
+      "content": "`divide` performs a raw `/` with no guard for a zero divisor, so `divide(1, 0)` raises `ZeroDivisionError` instead of being handled or documented. Either validate `b` and raise a clear error (e.g. `ValueError`), or explicitly document that `ZeroDivisionError` propagates to callers.",
+      "suggestion_code": "def divide(a, b):\n    if b == 0:\n        raise ValueError(\"cannot divide by zero\")\n    return a / b",
+      "existing_code": "def divide(a, b):\n    return a / b",
+      "start_line": 5,
+      "end_line": 6,
+      "category": "bug",
+      "severity": "high"
+    },
+    {
+      "path": "app.py",
+      "content": "`add(a, b)` now returns `a - b` instead of `a + b`. This breaks the function's contract and any existing caller — subtraction also isn't commutative, so `add(a, b) != add(b, a)`. This looks like an unintended edit; restore the addition.",
+      "suggestion_code": "    return a + b",
+      "existing_code": "    return a - b",
+      "start_line": 2,
+      "end_line": 2,
+      "category": "bug",
+      "severity": "critical"
+    }
+  ],
+  "groups": [
+    {
+      "label": "app.py",
+      "files": [
+        "app.py"
+      ]
+    }
+  ],
+  "session_id": "5250b3cd-db80-4cf7-bc14-0ae7b693806d",
+  "manifest": {
+    "schema_version": "ocr.run-manifest/v1",
+    "run_id": "5250b3cd-db80-4cf7-bc14-0ae7b693806d",
+    "operation": "review",
+    "terminal_state": "complete",
+    "repository": {},
+    "input": {
+      "mode": "commit",
+      "requested_head": "HEAD",
+      "resolved_base": "22c4be1b2182c0a07773f792b8bb51f9ff968fe7",
+      "resolved_head": "3a08561c6a40aac781688850849842d44e4bc9ca",
+      "exact_range": "22c4be1b2182c0a07773f792b8bb51f9ff968fe7..3a08561c6a40aac781688850849842d44e4bc9ca",
+      "source_artifact_sha256": "de787b4f85b621fb808494f441970c140a43f92df540ee4fde4fbc87818d0afe"
+    },
+    "execution": {
+      "ocr_version": "1.14.17",
+      "provider": "suheai-claude",
+      "model": "claude-code-fable-5-2",
+      "configured_concurrency": 8,
+      "max_tool_request_times": 100,
+      "rule_config_sha256": "c33657b25b17f32d0aa883963cc2991988bf12b257b684e9887048eedd90ed20",
+      "runtime_config_sha256": "fb3a42750d103643bf930e5530100bcd7270ecb521876275a0187e3b741389da"
+    },
+    "coverage": {
+      "selected": [
+        {
+          "item_id": "cfd915710fc152f95663ea8facf6ae0fd984d63d66ec6d1a343168ec9d342a1d",
+          "path": "app.py",
+          "fingerprint": "d3e9ad3324888a820f04ea7e2f26432295ac37b12630d7be57546320d6c81aec"
+        }
+      ],
+      "completed": [
+        {
+          "item_id": "cfd915710fc152f95663ea8facf6ae0fd984d63d66ec6d1a343168ec9d342a1d",
+          "path": "app.py",
+          "fingerprint": "d3e9ad3324888a820f04ea7e2f26432295ac37b12630d7be57546320d6c81aec"
+        }
+      ],
+      "reused": [],
+      "failed": [],
+      "waived": [],
+      "excluded": []
+    },
+    "elapsed_ms": 15498
+  }
+}
