@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-23T10:18:35+08:00",
+ "ended": "2026-12-23T10:30:28+08:00",
+ "seconds": 712.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "in/ls -la; rtk read /Users/yheng/.codex/skills/cua-driver/SKILL.md; command -v cua-driver'\", \"aggregated_output\": \"\", \"exit_code\": null, \"",
+  "in/ls -la; rtk read /Users/yheng/.codex/skills/cua-driver/SKILL.md; command -v cua-driver'\", \"aggregated_output\": \"/private/tmp/l2-2026122"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (176 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cua-driver",
+ "harness": "codex"
+}

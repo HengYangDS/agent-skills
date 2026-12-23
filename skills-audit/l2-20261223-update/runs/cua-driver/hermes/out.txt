@@ -1,0 +1,8 @@
+Written to `/private/tmp/l2-20261223-update/runs/cua-driver/hermes/work/out.md`.
+
+- Only ChatGPT (pid 21566) has windows on screen: an untitled 1728x32 strip (window 9994, z_index 1) and the main window "ARCHIFY 项目实现" (window 9982, z_index 0).
+- By the tool's rule (max z_index), the frontmost window's title is empty; the frontmost titled window is "ARCHIFY 项目实现".
+- 16 apps have windows known to WindowServer including off-screen ones (Finder, Chrome, Mail, WeCom, Claude, Orca, etc.).
+- No permission or command error. The daemon wasn't running, so I started it for these read-only calls and stopped it afterwards.
+
+Skipped: per-window AX/screenshot reads, since list_windows already answered the question.

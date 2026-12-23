@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-23T11:05:59+08:00",
+ "ended": "2026-12-23T11:14:28+08:00",
+ "seconds": 509.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "---\\\\\\\\n'; rtk read /Users/yheng/.codex/skills/repo-cartographer/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "---\\\\\\\\n'; rtk read /Users/yheng/.codex/skills/repo-cartographer/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261223-update/runs/repo-car"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2950 bytes)",
+  "files .code-map/**: 3"
+ ],
+ "verdict": "passed",
+ "package": "repo-cartographer",
+ "harness": "codex"
+}

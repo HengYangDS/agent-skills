@@ -1,0 +1,5 @@
+Done: /private/tmp/l2-20261223-update/runs/diagram-design/hermes/work/request-flow.html
+
+Flowchart: Client request → API Gateway → (Orders Service → PostgreSQL with WRITE, or Search Service → Elasticsearch with QUERY), dashed return paths back to the gateway, then Response. Both the skill's `self_check.py` and `verify_geometry.py` pass with zero findings, and the rendered preview was reviewed.
+
+Skipped: no style customization (this project had no style profile, so it uses the shipped default skin and can be restyled on request); no export files were produced. Risk: the Google Fonts link needs network for the exact editorial faces; it falls back to system fonts offline.

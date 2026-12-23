@@ -1,0 +1,8 @@
+已写好，没有改动任何源码。
+
+- `out.md`：记录了入口、调用链、依赖和尚未确认的地方。仓库里只有三个 Python 文件（routes、services、db），整条链路是 `post_checkout` → `checkout` → `get_cart` / `save_order` → 内存字典 `ORDERS`，再原样返回订单字典。
+- `.code-map/INDEX.md` 和 `.code-map/graph.json`：代码地图缓存，节点和边按 confirmed / unknown 标注。
+
+有三处没法定死：HTTP 方法和路径（仓库里没有框架、路由注册或入口文件）；`ORDERS` 只写不读，持久化和下游看不见；`get_cart` 是写死的桩，没读任何存储。另外 `ORDERS[1]` 键固定为 1，每次结账会覆盖上一单，缺键会抛 `KeyError`，这两点都只是从代码推断的。
+
+没跑 skill 自带的 `cartographer.js` 扫描器——它只解析 JS/TS，对 Python 仓库没有产出，所以缓存是手写的。

@@ -1408,40 +1408,43 @@
     {
       "package": "cua-driver",
       "harness": "claude_code",
-      "revision": "cdf44f68fc214e45a65f12d6b69b058b51716e086d1e6bdd427c3d321390bce8",
+      "revision": "861775a4d0aacd6b4000794a021071904f315e2e0dc7ed3ff7c78e5110ebd8c9",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-23",
       "layer": "L2",
-      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)",
+      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23 (claude_code run by a subagent)",
       "evidence": [
         "skills-audit/l2-20261221-cross-client/results/cua-driver__claude_code.json",
-        "skills-audit/l2-20261222-appupdate/results/cua-driver__claude_code.json"
+        "skills-audit/l2-20261222-appupdate/results/cua-driver__claude_code.json",
+        "skills-audit/l2-20261223-update/results/cua-driver__claude_code.json"
       ]
     },
     {
       "package": "cua-driver",
       "harness": "codex",
-      "revision": "cdf44f68fc214e45a65f12d6b69b058b51716e086d1e6bdd427c3d321390bce8",
+      "revision": "861775a4d0aacd6b4000794a021071904f315e2e0dc7ed3ff7c78e5110ebd8c9",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-23",
       "layer": "L2",
-      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22",
+      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23",
       "evidence": [
         "skills-audit/l2-20261221-cross-client/results/cua-driver__codex.json",
-        "skills-audit/l2-20261222-appupdate/results/cua-driver__codex.json"
+        "skills-audit/l2-20261222-appupdate/results/cua-driver__codex.json",
+        "skills-audit/l2-20261223-update/results/cua-driver__codex.json"
       ]
     },
     {
       "package": "cua-driver",
       "harness": "hermes",
-      "revision": "cdf44f68fc214e45a65f12d6b69b058b51716e086d1e6bdd427c3d321390bce8",
+      "revision": "861775a4d0aacd6b4000794a021071904f315e2e0dc7ed3ff7c78e5110ebd8c9",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-23",
       "layer": "L2",
-      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22; the first attempt did not load the skill, the rerun did",
+      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23",
       "evidence": [
         "skills-audit/l2-20261221-cross-client/results/cua-driver__hermes.json",
-        "skills-audit/l2-20261222-appupdate/results/cua-driver__hermes.json"
+        "skills-audit/l2-20261222-appupdate/results/cua-driver__hermes.json",
+        "skills-audit/l2-20261223-update/results/cua-driver__hermes.json"
       ]
     },
     {
@@ -1697,44 +1700,47 @@
     {
       "package": "diagram-design",
       "harness": "claude_code",
-      "revision": "93a666fe8e00a28ec780bfd693fd6838ac3d627f296f132eb1e7891ce3ef7a0a",
+      "revision": "51b71300322fbf2401f65db7389fd759acf9835489ba4395d5ffe3553f6cc206",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-23",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/diagram-design__claude_code.json",
         "skills-audit/l2-20261220-update/results/diagram-design__claude_code.json",
-        "skills-audit/l2-20261222-appupdate/results/diagram-design__claude_code.json"
+        "skills-audit/l2-20261222-appupdate/results/diagram-design__claude_code.json",
+        "skills-audit/l2-20261223-update/results/diagram-design__claude_code.json"
       ],
-      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20; passed again after the 16:31 app update on 2026-12-22 (claude_code run by a subagent)"
+      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23 (claude_code run by a subagent)"
     },
     {
       "package": "diagram-design",
       "harness": "codex",
-      "revision": "93a666fe8e00a28ec780bfd693fd6838ac3d627f296f132eb1e7891ce3ef7a0a",
+      "revision": "51b71300322fbf2401f65db7389fd759acf9835489ba4395d5ffe3553f6cc206",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-23",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/diagram-design__codex.json",
         "skills-audit/l2-20261220-update/results/diagram-design__codex.json",
-        "skills-audit/l2-20261222-appupdate/results/diagram-design__codex.json"
+        "skills-audit/l2-20261222-appupdate/results/diagram-design__codex.json",
+        "skills-audit/l2-20261223-update/results/diagram-design__codex.json"
       ],
-      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20; passed again after the 16:31 app update on 2026-12-22"
+      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23"
     },
     {
       "package": "diagram-design",
       "harness": "hermes",
-      "revision": "93a666fe8e00a28ec780bfd693fd6838ac3d627f296f132eb1e7891ce3ef7a0a",
+      "revision": "51b71300322fbf2401f65db7389fd759acf9835489ba4395d5ffe3553f6cc206",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-23",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/diagram-design__hermes.json",
         "skills-audit/l2-20261220-update/results/diagram-design__hermes.json",
-        "skills-audit/l2-20261222-appupdate/results/diagram-design__hermes.json"
+        "skills-audit/l2-20261222-appupdate/results/diagram-design__hermes.json",
+        "skills-audit/l2-20261223-update/results/diagram-design__hermes.json"
       ],
-      "note": "passed at the earlier content on 2026-12-19 and again after the update on 2026-12-20; passed again after the 16:31 app update on 2026-12-22; the first two attempts did not load the skill; the third run explicitly named the skill and passed"
+      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23"
     },
     {
       "package": "documentation-and-adrs",
@@ -4507,35 +4513,41 @@
     {
       "package": "repo-cartographer",
       "harness": "claude_code",
-      "revision": "66a576d56ba04ba5b242f37bf831fcc768f50e7d38b655d644b7ebc66da88daa",
+      "revision": "49b16dca0eb79ac103969c4cf1bdea13dd56f6a1c21e7d78a577638bc66bbeb7",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-23",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/repo-cartographer__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/repo-cartographer__claude_code.json",
+        "skills-audit/l2-20261223-update/results/repo-cartographer__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23 (claude_code run by a subagent)"
     },
     {
       "package": "repo-cartographer",
       "harness": "codex",
-      "revision": "66a576d56ba04ba5b242f37bf831fcc768f50e7d38b655d644b7ebc66da88daa",
+      "revision": "49b16dca0eb79ac103969c4cf1bdea13dd56f6a1c21e7d78a577638bc66bbeb7",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-23",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/repo-cartographer__codex.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/repo-cartographer__codex.json",
+        "skills-audit/l2-20261223-update/results/repo-cartographer__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23; the first two attempts and an explicit run failed before writing (codex reported a tool-state switch, then the execution interface unavailable); the third plain run passed"
     },
     {
       "package": "repo-cartographer",
       "harness": "hermes",
-      "revision": "66a576d56ba04ba5b242f37bf831fcc768f50e7d38b655d644b7ebc66da88daa",
+      "revision": "49b16dca0eb79ac103969c4cf1bdea13dd56f6a1c21e7d78a577638bc66bbeb7",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-23",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/repo-cartographer__hermes.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/repo-cartographer__hermes.json",
+        "skills-audit/l2-20261223-update/results/repo-cartographer__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23"
     },
     {
       "package": "research-synthesis",

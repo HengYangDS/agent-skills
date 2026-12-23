@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-23T10:28:37+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(cua-driver)",
+  "Bash: {\"command\": \"grep -n -i -E \\\"serve|daemon|start\\\" /Users/yheng/.claude/skills/cua-driver/RUNTIME.md | head -60\", \"description\": \"Find daemon startup instruction",
+  "Bash: {\"command\": \"sed -n 1,32p /Users/yheng/.claude/skills/cua-driver/RUNTIME.md\", \"description\": \"Read runtime guide opening section\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3361 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/f6d3f7f0-8d45-47dd-912e-d53c61179bba/tasks/a97d271e8b01ab564.output",
+ "package": "cua-driver",
+ "harness": "claude_code"
+}

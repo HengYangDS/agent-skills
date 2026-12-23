@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-23T10:44:04+08:00",
+ "ended": "2026-12-23T10:49:03+08:00",
+ "seconds": 298.3,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "status --short; cat /Users/yheng/.codex/skills/repo-cartographer/SKILL.md; rg -n '\\\\\\\\''repo-cartographer|l2-20261223-update'\\\\\\\\'' /Users/yheng/",
+  "status --short; cat /Users/yheng/.codex/skills/repo-cartographer/SKILL.md; rg -n '\\\\\\\\''repo-cartographer|l2-20261223-update'\\\\\\\\'' /Users/yheng/"
+ ],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: missing",
+  "files .code-map/**: 0"
+ ],
+ "verdict": "failed",
+ "package": "repo-cartographer",
+ "harness": "codex"
+}

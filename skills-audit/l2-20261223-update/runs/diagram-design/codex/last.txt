@@ -1,0 +1,7 @@
+已创建 `request-routing-flowchart.html`。图中完整表达了请求进入 API Gateway 后分流到 Orders Service → PostgreSQL 或 Search Service → Elasticsearch，并由 Gateway 返回响应。
+
+我已运行 `diagram-design` 的自检和几何检查，均为 0 个问题，并额外检查了 HTML 自包含性、SVG 可访问性和关键节点文本。文件 SHA-256 为 `105e7cceb61a31284dcd45a7db5a5fe8bbbdf53fb00478e0f57f4a89d91ce210`。
+
+我采用了技能的默认浅色样式，因为没有收到明确的样式选项值。自动 PNG 预览未完成，因为当前 Python 环境缺少 Playwright，所以这份交付通过了结构和几何检查，但没有做最终像素级视觉复核。
+
+跳过了额外动画、交互和导出文件。风险只在未做浏览器渲染后的视觉复核。

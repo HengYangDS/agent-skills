@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "generatedBy": "repo-cartographer (hand-authored: bundled scanner only parses JS/TS, repo is Python)",
+  "nodes": [
+    { "id": "route:post_checkout", "layer": "route", "file": "app/routes.py", "symbol": "post_checkout", "status": "confirmed" },
+    { "id": "service:checkout", "layer": "service", "file": "app/services.py", "symbol": "checkout", "status": "confirmed" },
+    { "id": "db:get_cart", "layer": "data", "file": "app/db.py", "symbol": "get_cart", "status": "confirmed" },
+    { "id": "db:save_order", "layer": "data", "file": "app/db.py", "symbol": "save_order", "status": "confirmed" },
+    { "id": "store:ORDERS", "layer": "store", "file": "app/db.py", "symbol": "ORDERS", "status": "confirmed" }
+  ],
+  "edges": [
+    { "from": "route:post_checkout", "to": "service:checkout", "status": "confirmed", "evidence": "from app.services import checkout" },
+    { "from": "service:checkout", "to": "db:get_cart", "status": "confirmed", "evidence": "from app.db import save_order, get_cart" },
+    { "from": "service:checkout", "to": "db:save_order", "status": "confirmed", "evidence": "from app.db import save_order, get_cart" },
+    { "from": "db:save_order", "to": "store:ORDERS", "status": "confirmed", "evidence": "ORDERS[1] = order" }
+  ],
+  "unknowns": [
+    { "relation": "HTTP framework -> post_checkout", "status": "unknown", "reason": "No router registration, decorator, app object, or entry module in the repo." },
+    { "relation": "ORDERS -> consumer", "status": "unknown", "reason": "ORDERS is written but never read in the repo." },
+    { "relation": "get_cart -> store", "status": "unknown", "reason": "get_cart returns a hardcoded dict and touches no store." }
+  ]
+}

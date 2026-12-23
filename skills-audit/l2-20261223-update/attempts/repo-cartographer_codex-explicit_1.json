@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-23T11:04:12+08:00",
+ "ended": "2026-12-23T11:05:14+08:00",
+ "seconds": 62.1,
+ "exit": 0,
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": false,
+ "accept_details": [
+  "out.md: missing",
+  "files .code-map/**: 0"
+ ],
+ "verdict": "failed",
+ "package": "repo-cartographer",
+ "harness": "codex-explicit"
+}
