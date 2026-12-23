@@ -82,6 +82,11 @@ the owner: the update was made by the Hindsight daily audit session under the
 library; if the owner wants earlier content back it would need a deliberate
 re-install from the upstream revision.
 
+## Consistency check
+
+After the ledger rebind, `tools/skills-consistency.py` at 11:23 CST reported 0 new
+findings and 8 accepted (exit 0).
+
 ## Not proved
 
 - No byte-level compare of the new library copies with upstream trees; the
