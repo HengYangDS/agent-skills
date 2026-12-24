@@ -1822,35 +1822,41 @@
     {
       "package": "domain-modeling",
       "harness": "claude_code",
-      "revision": "6e38c158a1db106790aa472d2a9d97e1e0e896c0d0c2b2126f3101533a24b0ab",
+      "revision": "45dbfa0a42fb1ff55e90daa7367832c967070223c0d0b8b2da7e48c33541c079",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-24",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/domain-modeling__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/domain-modeling__claude_code.json",
+        "skills-audit/l2-20261224-domain-modeling/results/domain-modeling__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 20:04 update on 2026-12-24 (claude_code run by a subagent)"
     },
     {
       "package": "domain-modeling",
       "harness": "codex",
-      "revision": "6e38c158a1db106790aa472d2a9d97e1e0e896c0d0c2b2126f3101533a24b0ab",
+      "revision": "45dbfa0a42fb1ff55e90daa7367832c967070223c0d0b8b2da7e48c33541c079",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-24",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/domain-modeling__codex.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/domain-modeling__codex.json",
+        "skills-audit/l2-20261224-domain-modeling/results/domain-modeling__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 20:04 update on 2026-12-24"
     },
     {
       "package": "domain-modeling",
       "harness": "hermes",
-      "revision": "6e38c158a1db106790aa472d2a9d97e1e0e896c0d0c2b2126f3101533a24b0ab",
+      "revision": "45dbfa0a42fb1ff55e90daa7367832c967070223c0d0b8b2da7e48c33541c079",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-24",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-cases/results/domain-modeling__hermes.json"
-      ]
+        "skills-audit/l2-20261219-cases/results/domain-modeling__hermes.json",
+        "skills-audit/l2-20261224-domain-modeling/results/domain-modeling__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the 20:04 update on 2026-12-24"
     },
     {
       "package": "doubt-driven-development",

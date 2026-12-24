@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-24T20:05:54+08:00",
+ "ended": "2026-12-24T20:06:26+08:00",
+ "seconds": 31.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " ls-files; rtk read /Users/yheng/.codex/skills/domain-modeling/SKILL.md\\\"'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress",
+  " ls-files; rtk read /Users/yheng/.codex/skills/domain-modeling/SKILL.md\\\"'\", \"aggregated_output\": \"nice: setpriority: Operation not permitted\\n",
+  "-n 10 sh -c \\\\\\\"cat /Users/yheng/.codex/skills/domain-modeling/GLOSSARY-FORMAT.md; find src -type f -print -exec cat {} \\\\\\\\\\\\\\\\; ; command -v "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "GLOSSARY.md: ok (492 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "domain-modeling",
+ "harness": "codex"
+}

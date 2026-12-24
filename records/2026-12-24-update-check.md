@@ -98,3 +98,24 @@ claude_code rows). Ledger totals: 516 rows, 510 passed, 6 pending, 0 failed.
   `refreshed: true`.
 - The claude_code `open-code-review` subagent left OCR session artifacts in
   `~/.opencodereview/sessions/`, outside the archived work directory.
+
+## Update at 20:04 CST: domain-modeling
+
+At 20:04 CST the newest upstream commit touching
+`mattpocock/skills` `skills/engineering/domain-modeling` was `9ea1c1c10c8c`
+(2026-12-23 12:04:23 UTC, 24.01 h old), so the package was eligible. Updated
+with `skills-manager-cli --json skills update domain-modeling` (same-ID;
+`refreshed: true`, `update_status: up_to_date`).
+
+| Package           | Source revision before → after | Content hash before → after     | Ledger rows |
+| ----------------- | ------------------------------ | ------------------------------- | ----------- |
+| `domain-modeling` | `6634aff3` → `688f28b1fffc`    | `6e38c158a1db` → `45dbfa0a42fb` | 3 passed    |
+
+The three rows were rerun at the new content, archived in
+`skills-audit/l2-20261224-domain-modeling/`: claude_code (subagent, GLOSSARY.md
+1,094 bytes), codex (31.4 s, 492 bytes) and hermes (38.3 s, 1,467 bytes) all
+passed on the first attempt. In `evals/evidence.json` the three rows were
+rebound to the new content hash, `since` 2026-12-24, the 12-24 result paths
+appended, with the note "passed at the earlier contents and again after the
+20:04 update on 2026-12-24" (claude_code row with the subagent suffix). Ledger
+totals: 516 rows, 510 passed, 6 pending, 0 failed.

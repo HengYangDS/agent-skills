@@ -1,0 +1,37 @@
+{
+  "estimated_cost_usd": 0.0,
+  "cost_status": "unknown",
+  "cost_source": "none",
+  "input_tokens": 376278,
+  "output_tokens": 3068,
+  "cache_read_tokens": 335296,
+  "cache_write_tokens": 0,
+  "reasoning_tokens": 1654,
+  "total_tokens": 379346,
+  "api_calls": 8,
+  "model": "deepseek-v4.1-flash-1214",
+  "provider": "custom",
+  "session_id": "local-ccb2fec91130c82671f1e869d56f5b9b6e74651c6b74666277a4b0cf8dee6e17",
+  "completed": true,
+  "partial": false,
+  "interrupted": false,
+  "turn_exit_reason": "text_response(finish_reason=stop)",
+  "failed": false,
+  "service_tier": null,
+  "auxiliary": {
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "reasoning_tokens": 0,
+    "estimated_cost_usd": 0,
+    "total_tokens": 0,
+    "by_task": {}
+  },
+  "total_including_auxiliary": {
+    "estimated_cost_usd": 0.0,
+    "total_tokens": 379346,
+    "api_calls": 8
+  }
+}
