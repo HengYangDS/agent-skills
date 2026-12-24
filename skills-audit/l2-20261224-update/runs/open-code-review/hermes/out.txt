@@ -1,0 +1,6 @@
+OCR 已完成对 `5c86de1` 的原生评审，结果已写入 `/private/tmp/l2-20261224-update/runs/open-code-review/hermes/work/out.md`。
+
+- 高优先级：`add(2, 3)` 返回 `-1`，确认 `a + b` 被改成 `a - b`。
+- 中优先级：`divide(1, 0)` 抛出 `ZeroDivisionError`，确认未处理除零。
+
+未运行测试套件（仓库无测试），仅做了最小复现；下游影响仅依据 diff 和函数名推断。记忆无需改动。

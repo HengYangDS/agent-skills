@@ -36,3 +36,65 @@ When a package becomes eligible, the same-day action is: `skills update <name>`
 return to pending), rerun the real-task L2 rows, and record the result. If the
 Manager app updates a package earlier on its own, the rows become stale and the
 next daily check reports `evidence_expired`.
+
+## Updates at 15:31 CST
+
+At 15:30 CST the owner's 「到期的先更新」 was carried out for the packages whose
+folder commit had passed 24 hours. Read again just before the update:
+
+- `open-code-review` and `open-code-review-delegate` were eligible. Their
+  upstream remote head had moved past the morning's `a5f10efa` to
+  `49033af08d48`, so the CLI update took `49033af08d48`.
+- `ui-ux-pro-max` was eligible on the morning reading (`96cb3933`, folder
+  commit 2026-12-23 07:04:49 UTC), but the upstream pushed `ac914674f1`
+  (folder commit 2026-12-24 07:07:32 UTC) at 15:07 CST, which resets its
+  eligibility to 12-25 15:07 CST. It was not updated; the Manager database
+  still shows remote `96cb3933` from the morning check.
+
+Both packages were updated with `skills-manager-cli --json skills update
+<name>` (same-ID; `refreshed: true`, `update_status: up_to_date`).
+
+| Package                     | Source revision before → after | Content hash before → after     | Ledger rows |
+| --------------------------- | ------------------------------ | ------------------------------- | ----------- |
+| `open-code-review`          | `b4f617a6` → `49033af08d48`    | `12b2b5368112` → `d06e18d66304` | 3 passed    |
+| `open-code-review-delegate` | `b4f617a6` → `49033af08d48`    | `0d21bc006720` → `9104df24df7c` | 3 passed    |
+
+## L2 rerun at the new contents
+
+Both packages were rerun at the new content across the three harnesses with the
+same cases and runner as before, archived in
+`skills-audit/l2-20261224-update/`.
+
+| Row                                  | Result | Notes                                                       |
+| ------------------------------------ | ------ | ----------------------------------------------------------- |
+| `open-code-review` / claude_code     | passed | out.md (5,616 bytes); subagent also wrote `ocr_out.json`    |
+| `open-code-review` / codex           | passed | 94.0 s, out.md (3,654 bytes)                                |
+| `open-code-review` / hermes          | passed | 72.2 s, out.md (4,546 bytes)                                |
+| `open-code-review-delegate` / claude_code | passed | out.md (1,469 bytes)                                    |
+| `open-code-review-delegate` / codex  | passed | 39.1 s, out.md (1,045 bytes)                                |
+| `open-code-review-delegate` / hermes | passed | 26.2 s, out.md (911 bytes)                                  |
+
+## Ledger at 15:38 CST
+
+In `evals/evidence.json` the six rows of the two packages were rebound to the
+new content hashes, `since` 2026-12-24, the 12-24 result paths appended to
+`evidence`, and the note "passed at the earlier contents and again after the
+15:31 update on 2026-12-24" (with the claude_code-subagent suffix on the two
+claude_code rows). Ledger totals: 516 rows, 510 passed, 6 pending, 0 failed.
+
+## Remaining eligibility
+
+| Package               | Eligible (CST) |
+| --------------------- | -------------- |
+| `domain-modeling`     | 12-24 20:04    |
+| `answer-me-with-html` | 12-24 23:24    |
+| `cua-driver`          | 12-25 07:30    |
+| `ui-ux-pro-max`       | 12-25 15:07    |
+
+## Not proved
+
+- No byte-level compare of the new library copies with upstream trees; the
+  Manager recorded `source_revision` equal to `remote_revision` and
+  `refreshed: true`.
+- The claude_code `open-code-review` subagent left OCR session artifacts in
+  `~/.opencodereview/sessions/`, outside the archived work directory.

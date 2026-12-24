@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-24T15:34:39+08:00",
+ "ended": "2026-12-24T15:36:13+08:00",
+ "seconds": 94.0,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "nd -v ocr; rtk read /Users/yheng/.codex/skills/open-code-review/SKILL.md; if test -f AGENTS.md; then cat AGENTS.md; fi'\", \"aggregated_output\": \"",
+  "nd -v ocr; rtk read /Users/yheng/.codex/skills/open-code-review/SKILL.md; if test -f AGENTS.md; then cat AGENTS.md; fi'\", \"aggregated_output\": \""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3654 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "open-code-review",
+ "harness": "codex"
+}

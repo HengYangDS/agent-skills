@@ -3711,74 +3711,83 @@
     {
       "package": "open-code-review",
       "harness": "claude_code",
-      "revision": "12b2b5368112e193316082767444dc1132e4b32064536edeeae839af8439b4c1",
+      "revision": "d06e18d66304db4ca46b7e48ab2aed1f82a817a55083bc9e0a00b49cfcc1dab3",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-24",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219/results/open-code-review__claude_code.json",
-        "skills-audit/l2-20261222-appupdate/results/open-code-review__claude_code.json"
+        "skills-audit/l2-20261222-appupdate/results/open-code-review__claude_code.json",
+        "skills-audit/l2-20261224-update/results/open-code-review__claude_code.json"
       ],
-      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
+      "note": "passed at the earlier contents and again after the 15:31 update on 2026-12-24 (claude_code run by a subagent)"
     },
     {
       "package": "open-code-review",
       "harness": "codex",
-      "revision": "12b2b5368112e193316082767444dc1132e4b32064536edeeae839af8439b4c1",
+      "revision": "d06e18d66304db4ca46b7e48ab2aed1f82a817a55083bc9e0a00b49cfcc1dab3",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-24",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-backlog/results/open-code-review__codex.json",
-        "skills-audit/l2-20261222-appupdate/results/open-code-review__codex.json"
+        "skills-audit/l2-20261222-appupdate/results/open-code-review__codex.json",
+        "skills-audit/l2-20261224-update/results/open-code-review__codex.json"
       ],
-      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
+      "note": "passed at the earlier contents and again after the 15:31 update on 2026-12-24"
     },
     {
       "package": "open-code-review",
       "harness": "hermes",
-      "revision": "12b2b5368112e193316082767444dc1132e4b32064536edeeae839af8439b4c1",
+      "revision": "d06e18d66304db4ca46b7e48ab2aed1f82a817a55083bc9e0a00b49cfcc1dab3",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-24",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-backlog/results/open-code-review__hermes.json",
-        "skills-audit/l2-20261222-appupdate/results/open-code-review__hermes.json"
+        "skills-audit/l2-20261222-appupdate/results/open-code-review__hermes.json",
+        "skills-audit/l2-20261224-update/results/open-code-review__hermes.json"
       ],
-      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
+      "note": "passed at the earlier contents and again after the 15:31 update on 2026-12-24"
     },
     {
       "package": "open-code-review-delegate",
       "harness": "claude_code",
-      "revision": "0d21bc00672001e8503167b9828f871e80e929c9ac9e7f6b0e6a4cd54f4608c4",
+      "revision": "9104df24df7cc1eee0398df91e0eeca7e8363b82dc999de52a43bd09cdfcf272",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-24",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/open-code-review-delegate__claude_code.json"
-      ]
+        "skills-audit/l2-20261219/results/open-code-review-delegate__claude_code.json",
+        "skills-audit/l2-20261224-update/results/open-code-review-delegate__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 15:31 update on 2026-12-24 (claude_code run by a subagent)"
     },
     {
       "package": "open-code-review-delegate",
       "harness": "codex",
-      "revision": "0d21bc00672001e8503167b9828f871e80e929c9ac9e7f6b0e6a4cd54f4608c4",
+      "revision": "9104df24df7cc1eee0398df91e0eeca7e8363b82dc999de52a43bd09cdfcf272",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-24",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-backlog/results/open-code-review-delegate__codex.json"
-      ]
+        "skills-audit/l2-20261219-backlog/results/open-code-review-delegate__codex.json",
+        "skills-audit/l2-20261224-update/results/open-code-review-delegate__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 15:31 update on 2026-12-24"
     },
     {
       "package": "open-code-review-delegate",
       "harness": "hermes",
-      "revision": "0d21bc00672001e8503167b9828f871e80e929c9ac9e7f6b0e6a4cd54f4608c4",
+      "revision": "9104df24df7cc1eee0398df91e0eeca7e8363b82dc999de52a43bd09cdfcf272",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-24",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-backlog/results/open-code-review-delegate__hermes.json"
-      ]
+        "skills-audit/l2-20261219-backlog/results/open-code-review-delegate__hermes.json",
+        "skills-audit/l2-20261224-update/results/open-code-review-delegate__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the 15:31 update on 2026-12-24"
     },
     {
       "package": "openhue",

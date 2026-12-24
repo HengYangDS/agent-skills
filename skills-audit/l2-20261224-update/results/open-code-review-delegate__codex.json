@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-24T15:36:15+08:00",
+ "ended": "2026-12-24T15:36:54+08:00",
+ "seconds": 39.1,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " -lc 'pwd; rtk read /Users/yheng/.codex/skills/open-code-review-delegate/SKILL.md; rtk git status --short; rtk git log -1 --oneline; /bin/ls -la; if test",
+  " -lc 'pwd; rtk read /Users/yheng/.codex/skills/open-code-review-delegate/SKILL.md; rtk git status --short; rtk git log -1 --oneline; /bin/ls -la; if test"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1045 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "open-code-review-delegate",
+ "harness": "codex"
+}

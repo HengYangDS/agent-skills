@@ -1,0 +1,8 @@
+Done. Reviewed HEAD commit `242e985` in delegation mode: OCR selected `app.py` (1 reviewable, 0 excluded; 100% coverage) and supplied the Python rule, and I wrote the defect review to `out.md`.
+
+Findings:
+- Critical: `app.py:2` — `add` returns `a - b` instead of `a + b`.
+- High: `app.py:6` — `divide` has no `b == 0` guard and raises unhandled `ZeroDivisionError`.
+- Material behavior change noted: `add` now subtracts for all callers.
+
+Skipped: none; no tests were run (the change is a trivial 6-line file, defects are evident from the diff). Risk: none beyond the two findings above.
