@@ -119,3 +119,12 @@ rebound to the new content hash, `since` 2026-12-24, the 12-24 result paths
 appended, with the note "passed at the earlier contents and again after the
 20:04 update on 2026-12-24" (claude_code row with the subagent suffix). Ledger
 totals: 516 rows, 510 passed, 6 pending, 0 failed.
+
+## Owner instruction at 22:34 CST: cua-driver with answer-me-with-html at 23:24
+
+In answer to the question whether `cua-driver` should be updated early together
+with `answer-me-with-html`, the owner said 「等到 23:24 一并跑就行」 (2026-12-24
+22:34 CST). Both packages will be updated and rerun at 23:24 CST. `cua-driver`
+is then updated before its folder commit (2026-12-23 23:30:57 UTC) is 24 h old;
+its normal eligibility is 12-25 07:30 CST. This is the owner's explicit
+instruction for this package; the release-age rule itself is unchanged.
