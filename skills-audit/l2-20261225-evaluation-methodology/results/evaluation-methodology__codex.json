@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-25T22:02:48+08:00",
+ "ended": "2026-12-25T22:03:45+08:00",
+ "seconds": 57.2,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "epository-layout.md; rtk wc -l ~/.codex/skills/wshobson--evaluation-methodology/SKILL.md; rtk grep -inE 'evaluation-methodology|monte carlo' ~/.codex/memories/M",
+  "epository-layout.md; rtk wc -l ~/.codex/skills/wshobson--evaluation-methodology/SKILL.md; rtk grep -inE 'evaluation-methodology|monte carlo' ~/.codex/memories/M",
+  "ules/rules/AGENTS.md; rtk read ~/.codex/skills/wshobson--evaluation-methodology/SKILL.md; test \\\"'! -e out.md && echo '\\\"'new out.md'\\\"\", \"aggregated_output\": \""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2980 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "evaluation-methodology",
+ "harness": "codex",
+ "rejudged": "2026-12-25T22:09:02+08:00"
+}

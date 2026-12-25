@@ -1,0 +1,5 @@
+Wrote the full explanation to `/private/tmp/l2-20261225-evaluation-methodology/runs/evaluation-methodology/hermes/work/out.md`.
+
+In short: the static layer can rank packaging hygiene repeatably; the judge and Monte Carlo layers are unvalidated proxies (judge sees 3,000 chars, Monte Carlo measures reply length and activation, not correctness or real triggering), so the 0–100 composite should be used for triage within one depth, with small gaps treated as ties — not as a standalone ranking of skill quality.
+
+Skipped live score runs and `plugin-eval calibrate` (no corpus or human labels in the workspace); the document therefore states the methodology as defined in the skill rather than empirically measured reliability.

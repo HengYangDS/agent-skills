@@ -1,0 +1,21 @@
+[
+ {
+  "package": "evaluation-methodology",
+  "prompt": "Our team wants a single 0-100 score to rank agent skills. Explain what the static layer, LLM judge and Monte Carlo layers can and cannot tell us, and how such a score should be interpreted. Write the answer to out.md.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 300,
+     "contains": [
+      "(?i)static",
+      "(?i)judge",
+      "(?i)Monte Carlo"
+     ]
+    }
+   ]
+  },
+  "note": "Explains the three layers and that LLM judge/Monte Carlo scores are rough signals, not validated."
+ }
+]

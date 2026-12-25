@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-25T22:09:10+08:00",
+ "ended": "2026-12-25T22:11:07+08:00",
+ "seconds": 116.7,
+ "exit": 0,
+ "session_id": "local-5b5157cee16dc9dceeb8e11725360191e047dc6a964c77c7fdfcba6ccb8074fc",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/wshobson--evaluation-methodology\", \"linked_files\": {\"references\": [\"references/rubrics.md\", \"references/improving",
+  "tool/skill_view: {\"success\": true, \"name\": \"evaluation-methodology\", \"file\": \"references/improving-scores.md\", \"content\": \"# Improving a PluginEval",
+  "tool/skill_view: {\"success\": true, \"name\": \"evaluation-methodology\", \"file\": \"references/rubrics.md\", \"content\": \"# Judge rubric anchors\\n\\nThis fi"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (9864 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "evaluation-methodology",
+ "harness": "hermes"
+}

@@ -2013,41 +2013,44 @@
   {
    "package": "wshobson--evaluation-methodology",
    "harness": "claude_code",
-   "revision": "1af3993530765362b919d0528d9561590d825516f2f3cf13216ef4de2462be51",
+   "revision": "aafbff3e3ec73160b632d79b953a2af9dadd15c4e05fb9f53226529b25c8e2ae",
    "state": "passed",
-   "since": "2026-12-22",
+   "since": "2026-12-25",
    "layer": "L2",
    "evidence": [
     "skills-audit/l2-20261219/results/evaluation-methodology__claude_code.json",
-    "skills-audit/l2-20261222-appupdate/results/evaluation-methodology__claude_code.json"
+    "skills-audit/l2-20261222-appupdate/results/evaluation-methodology__claude_code.json",
+    "skills-audit/l2-20261225-evaluation-methodology/results/evaluation-methodology__claude_code.json"
    ],
-   "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
+   "note": "passed at the earlier contents and again after the 22:01 update on 2026-12-25 (claude_code run by a subagent; it loaded the prefixed name wshobson--evaluation-methodology)"
   },
   {
    "package": "wshobson--evaluation-methodology",
    "harness": "codex",
-   "revision": "1af3993530765362b919d0528d9561590d825516f2f3cf13216ef4de2462be51",
+   "revision": "aafbff3e3ec73160b632d79b953a2af9dadd15c4e05fb9f53226529b25c8e2ae",
    "state": "passed",
-   "since": "2026-12-22",
+   "since": "2026-12-25",
    "layer": "L2",
    "evidence": [
     "skills-audit/l2-20261219/results/evaluation-methodology__codex.json",
-    "skills-audit/l2-20261222-appupdate/results/evaluation-methodology__codex.json"
+    "skills-audit/l2-20261222-appupdate/results/evaluation-methodology__codex.json",
+    "skills-audit/l2-20261225-evaluation-methodology/results/evaluation-methodology__codex.json"
    ],
-   "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
+   "note": "passed at the earlier contents and again after the 22:01 update on 2026-12-25"
   },
   {
    "package": "wshobson--evaluation-methodology",
    "harness": "hermes",
-   "revision": "1af3993530765362b919d0528d9561590d825516f2f3cf13216ef4de2462be51",
+   "revision": "aafbff3e3ec73160b632d79b953a2af9dadd15c4e05fb9f53226529b25c8e2ae",
    "state": "passed",
-   "since": "2026-12-22",
+   "since": "2026-12-25",
    "layer": "L2",
    "evidence": [
     "skills-audit/l2-20261219-backlog/results/evaluation-methodology__hermes.json",
-    "skills-audit/l2-20261222-appupdate/results/evaluation-methodology__hermes.json"
+    "skills-audit/l2-20261222-appupdate/results/evaluation-methodology__hermes.json",
+    "skills-audit/l2-20261225-evaluation-methodology/results/evaluation-methodology__hermes.json"
    ],
-   "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
+   "note": "passed at the earlier contents and again after the 22:01 update on 2026-12-25"
   },
   {
    "package": "heygen-com--figma",
