@@ -54,8 +54,13 @@ harness.
 
 ## Sync rules
 
-1. Frontmatter `name` is globally unique in the library; plugin namespaces
-   never compete with it.
+1. Each package's library name is globally unique, and is the same value as its
+   library directory name and the basename of every deployed link. The name is
+   `<publisher>-<upstream name>` (see
+   `decisions/2026-12-25-namespace-prefix-identity.md`); a name that already
+   carries its publisher's prefix stays. Upstream `SKILL.md` frontmatter
+   `name:` is upstream content and is not rewritten. Plugin namespaces never
+   compete with the library name.
 2. Deployment state has one source of record: the Manager library database
    and its CLI output (`deployed_to`). The empty database at
    `~/.skills-manager/skills-manager.db` is not it.

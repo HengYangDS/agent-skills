@@ -1,0 +1,2262 @@
+[
+ {
+  "old": "accessibility-audit",
+  "new": "hengyangds-accessibility-audit",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/accessibility-audit",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/accessibility-audit"
+ },
+ {
+  "old": "agent-merge-conflict-arbiter",
+  "new": "nousresearch-agent-merge-conflict-arbiter",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter",
+  "identity": "https://github.com/NousResearch/hermes-agent#optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter"
+ },
+ {
+  "old": "agent-reach",
+  "new": "hengyangds-agent-reach",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/agent-reach",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/agent-reach"
+ },
+ {
+  "old": "agent-swarm",
+  "new": "hengyangds-agent-swarm",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/agent-swarm",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/agent-swarm"
+ },
+ {
+  "old": "agentic-actions-auditor",
+  "new": "trailofbits-agentic-actions-auditor",
+  "changed": true,
+  "publisher": "trailofbits",
+  "source_type": "git",
+  "source_ref": "https://github.com/trailofbits/skills/tree/main/plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
+  "source_subpath": "plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
+  "identity": "https://github.com/trailofbits/skills#plugins/agentic-actions-auditor/skills/agentic-actions-auditor"
+ },
+ {
+  "old": "ai-sdk",
+  "new": "vercel-ai-sdk",
+  "changed": true,
+  "publisher": "vercel",
+  "source_type": "git",
+  "source_ref": "https://github.com/vercel/ai.git",
+  "source_subpath": "skills/ai-sdk",
+  "identity": "https://github.com/vercel/ai#skills/ai-sdk"
+ },
+ {
+  "old": "analysis-memo-writer",
+  "new": "imtiazrayhan-analysis-memo-writer",
+  "changed": true,
+  "publisher": "imtiazrayhan",
+  "source_type": "git",
+  "source_ref": "https://github.com/imtiazrayhan/agentscamp-library.git",
+  "source_subpath": "skills/analysis-memo-writer",
+  "identity": "https://github.com/imtiazrayhan/agentscamp-library#skills/analysis-memo-writer"
+ },
+ {
+  "old": "animate",
+  "new": "emilkowalski-animate",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/animate",
+  "identity": "https://github.com/emilkowalski/skills#skills/animate"
+ },
+ {
+  "old": "animate-expo",
+  "new": "emilkowalski-animate-expo",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/animate-expo",
+  "identity": "https://github.com/emilkowalski/skills#skills/animate-expo"
+ },
+ {
+  "old": "animation-vocabulary",
+  "new": "emilkowalski-animation-vocabulary",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/animation-vocabulary",
+  "identity": "https://github.com/emilkowalski/skills#skills/animation-vocabulary"
+ },
+ {
+  "old": "answer-me-with-html",
+  "new": "qingyuna-answer-me-with-html",
+  "changed": true,
+  "publisher": "qingyuna",
+  "source_type": "git",
+  "source_ref": "https://github.com/QingYunA/answer-me-with-html.git",
+  "source_subpath": "skills/answer-me-with-html",
+  "identity": "https://github.com/QingYunA/answer-me-with-html#skills/answer-me-with-html"
+ },
+ {
+  "old": "api-and-interface-design",
+  "new": "addyosmani-api-and-interface-design",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/api-and-interface-design",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/api-and-interface-design"
+ },
+ {
+  "old": "api-contract-guard",
+  "new": "soumyarauth-api-contract-guard",
+  "changed": true,
+  "publisher": "soumyarauth",
+  "source_type": "git",
+  "source_ref": "https://github.com/soumyaRauth/skills-hub/tree/main/skills/api-contract-guard",
+  "source_subpath": "skills/api-contract-guard",
+  "identity": "https://github.com/soumyaRauth/skills-hub#skills/api-contract-guard"
+ },
+ {
+  "old": "api-integration-specialist",
+  "new": "davila7-api-integration-specialist",
+  "changed": true,
+  "publisher": "davila7",
+  "source_type": "git",
+  "source_ref": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/development/api-integration-specialist",
+  "source_subpath": "cli-tool/components/skills/development/api-integration-specialist",
+  "identity": "https://github.com/davila7/claude-code-templates#cli-tool/components/skills/development/api-integration-specialist"
+ },
+ {
+  "old": "apple-design",
+  "new": "emilkowalski-apple-design",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/apple-design",
+  "identity": "https://github.com/emilkowalski/skills#skills/apple-design"
+ },
+ {
+  "old": "apple-notes",
+  "new": "openclaw-apple-notes",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/apple-notes",
+  "identity": "https://github.com/openclaw/openclaw#skills/apple-notes"
+ },
+ {
+  "old": "apple-reminders",
+  "new": "openclaw-apple-reminders",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/apple-reminders",
+  "identity": "https://github.com/openclaw/openclaw#skills/apple-reminders"
+ },
+ {
+  "old": "archify",
+  "new": "tt-a1i-archify",
+  "changed": true,
+  "publisher": "tt-a1i",
+  "source_type": "git",
+  "source_ref": "https://github.com/tt-a1i/archify/tree/main/archify",
+  "source_subpath": "archify",
+  "identity": "https://github.com/tt-a1i/archify#archify"
+ },
+ {
+  "old": "archify-pr",
+  "new": "tt-a1i-archify-pr",
+  "changed": true,
+  "publisher": "tt-a1i",
+  "source_type": "git",
+  "source_ref": "https://github.com/tt-a1i/archify/tree/main/archify-pr",
+  "source_subpath": "archify-pr",
+  "identity": "https://github.com/tt-a1i/archify#archify-pr"
+ },
+ {
+  "old": "archify-review",
+  "new": "tt-a1i-archify-review",
+  "changed": true,
+  "publisher": "tt-a1i",
+  "source_type": "git",
+  "source_ref": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-review",
+  "source_subpath": ".agents/skills/archify-review",
+  "identity": "https://github.com/tt-a1i/archify#.agents/skills/archify-review"
+ },
+ {
+  "old": "architecture-decision-records",
+  "new": "wshobson-architecture-decision-records",
+  "changed": true,
+  "publisher": "wshobson",
+  "source_type": "git",
+  "source_ref": "https://github.com/wshobson/agents/tree/main/plugins/documentation-generation/skills/architecture-decision-records",
+  "source_subpath": "plugins/documentation-generation/skills/architecture-decision-records",
+  "identity": "https://github.com/wshobson/agents#plugins/documentation-generation/skills/architecture-decision-records"
+ },
+ {
+  "old": "architecture-designer",
+  "new": "jeffallan-architecture-designer",
+  "changed": true,
+  "publisher": "jeffallan",
+  "source_type": "git",
+  "source_ref": "https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/architecture-designer",
+  "source_subpath": "plugin/skills/architecture-designer",
+  "identity": "https://github.com/jeffallan/claude-skills#plugin/skills/architecture-designer"
+ },
+ {
+  "old": "ask-sonner",
+  "new": "emilkowalski-ask-sonner",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/ask-sonner",
+  "identity": "https://github.com/emilkowalski/skills#skills/ask-sonner"
+ },
+ {
+  "old": "attach-db",
+  "new": "duckdb-attach-db",
+  "changed": true,
+  "publisher": "duckdb",
+  "source_type": "git",
+  "source_ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/attach-db",
+  "source_subpath": "skills/attach-db",
+  "identity": "https://github.com/duckdb/duckdb-skills#skills/attach-db"
+ },
+ {
+  "old": "automation-governance",
+  "new": "monoes-automation-governance",
+  "changed": true,
+  "publisher": "monoes",
+  "source_type": "git",
+  "source_ref": "https://github.com/monoes/monomind.git",
+  "source_subpath": "packages/@monomind/cli/org-skills/automation-governance",
+  "identity": "https://github.com/monoes/monomind#packages/@monomind/cli/org-skills/automation-governance"
+ },
+ {
+  "old": "backup-and-restore-verification",
+  "new": "hengyangds-backup-and-restore-verification",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "local",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/backup-and-restore-verification",
+  "source_subpath": null,
+  "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/backup-and-restore-verification"
+ },
+ {
+  "old": "baoyu-infographic",
+  "new": "jimliu-baoyu-infographic",
+  "changed": true,
+  "publisher": "jimliu",
+  "source_type": "git",
+  "source_ref": "https://github.com/JimLiu/baoyu-skills",
+  "source_subpath": "skills/baoyu-infographic",
+  "identity": "https://github.com/JimLiu/baoyu-skills#skills/baoyu-infographic"
+ },
+ {
+  "old": "birdview",
+  "new": "qiuner-birdview",
+  "changed": true,
+  "publisher": "qiuner",
+  "source_type": "git",
+  "source_ref": "https://github.com/Qiuner/birdview.git",
+  "source_subpath": null,
+  "identity": "https://github.com/Qiuner/birdview#None"
+ },
+ {
+  "old": "blocked-page-recovery",
+  "new": "nousresearch-blocked-page-recovery",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/web/blocked-page-recovery",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/web/blocked-page-recovery"
+ },
+ {
+  "old": "blogwatcher",
+  "new": "openclaw-blogwatcher",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/blogwatcher",
+  "identity": "https://github.com/openclaw/openclaw#skills/blogwatcher"
+ },
+ {
+  "old": "browser-testing-with-devtools",
+  "new": "addyosmani-browser-testing-with-devtools",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/browser-testing-with-devtools",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/browser-testing-with-devtools"
+ },
+ {
+  "old": "canvas-design",
+  "new": "anthropics-canvas-design",
+  "changed": true,
+  "publisher": "anthropics",
+  "source_type": "git",
+  "source_ref": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+  "source_subpath": "skills/canvas-design",
+  "identity": "https://github.com/anthropics/skills#skills/canvas-design"
+ },
+ {
+  "old": "capability-admission",
+  "new": "hengyangds-capability-admission",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/capability-admission",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/capability-admission"
+ },
+ {
+  "old": "ce-handoff",
+  "new": "everyinc-ce-handoff",
+  "changed": true,
+  "publisher": "everyinc",
+  "source_type": "git",
+  "source_ref": "https://github.com/EveryInc/compound-engineering-plugin/tree/main/skills/ce-handoff",
+  "source_subpath": "skills/ce-handoff",
+  "identity": "https://github.com/EveryInc/compound-engineering-plugin#skills/ce-handoff"
+ },
+ {
+  "old": "ci-cd-and-automation",
+  "new": "addyosmani-ci-cd-and-automation",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/ci-cd-and-automation",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/ci-cd-and-automation"
+ },
+ {
+  "old": "claude-design",
+  "new": "nousresearch-claude-design",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/creative/claude-design",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/creative/claude-design"
+ },
+ {
+  "old": "cli-anything",
+  "new": "hkuds-cli-anything",
+  "changed": true,
+  "publisher": "hkuds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HKUDS/CLI-Anything/tree/main/codex-skill",
+  "source_subpath": "codex-skill",
+  "identity": "https://github.com/HKUDS/CLI-Anything#codex-skill"
+ },
+ {
+  "old": "cli-creator",
+  "new": "openai-cli-creator",
+  "changed": true,
+  "publisher": "openai",
+  "source_type": "git",
+  "source_ref": "https://github.com/openai/skills.git",
+  "source_subpath": "skills/.curated/cli-creator",
+  "identity": "https://github.com/openai/skills#skills/.curated/cli-creator"
+ },
+ {
+  "old": "cli-hub-meta-skill",
+  "new": "hkuds-cli-hub-meta-skill",
+  "changed": true,
+  "publisher": "hkuds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HKUDS/CLI-Anything.git",
+  "source_subpath": "skills/cli-hub-meta-skill",
+  "identity": "https://github.com/HKUDS/CLI-Anything#skills/cli-hub-meta-skill"
+ },
+ {
+  "old": "code-review",
+  "new": "getsentry-code-review",
+  "changed": true,
+  "publisher": "getsentry",
+  "source_type": "git",
+  "source_ref": "https://github.com/getsentry/skills.git",
+  "source_subpath": "skills/code-review",
+  "identity": "https://github.com/getsentry/skills#skills/code-review"
+ },
+ {
+  "old": "code-review-and-quality",
+  "new": "addyosmani-code-review-and-quality",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/code-review-and-quality",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/code-review-and-quality"
+ },
+ {
+  "old": "code-simplification",
+  "new": "addyosmani-code-simplification",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/code-simplification",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/code-simplification"
+ },
+ {
+  "old": "codebase-design",
+  "new": "mattpocock-codebase-design",
+  "changed": true,
+  "publisher": "mattpocock",
+  "source_type": "git",
+  "source_ref": "https://github.com/mattpocock/skills.git",
+  "source_subpath": "skills/engineering/codebase-design",
+  "identity": "https://github.com/mattpocock/skills#skills/engineering/codebase-design"
+ },
+ {
+  "old": "codebase-onboarding",
+  "new": "alirezarezvani-codebase-onboarding",
+  "changed": true,
+  "publisher": "alirezarezvani",
+  "source_type": "git",
+  "source_ref": "https://github.com/alirezarezvani/claude-skills.git",
+  "source_subpath": "engineering/skills/codebase-onboarding",
+  "identity": "https://github.com/alirezarezvani/claude-skills#engineering/skills/codebase-onboarding"
+ },
+ {
+  "old": "codex-memory-curator",
+  "new": "stark-ai-de-codex-memory-curator",
+  "changed": true,
+  "publisher": "stark-ai-de",
+  "source_type": "git",
+  "source_ref": "https://github.com/stark-ai-de/agent-skills/tree/main/skills/codex-operations/codex-memory-curator",
+  "source_subpath": "skills/codex-operations/codex-memory-curator",
+  "identity": "https://github.com/stark-ai-de/agent-skills#skills/codex-operations/codex-memory-curator"
+ },
+ {
+  "old": "codex-thread-messaging",
+  "new": "hengyangds-codex-thread-messaging",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/codex-thread-messaging",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/codex-thread-messaging"
+ },
+ {
+  "old": "competitor-news-monitor",
+  "new": "nousresearch-competitor-news-monitor",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/research/competitor-news-monitor",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/research/competitor-news-monitor"
+ },
+ {
+  "old": "config-doctor",
+  "new": "hengyangds-config-doctor",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/config-doctor",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/config-doctor"
+ },
+ {
+  "old": "constraint-driven-development",
+  "new": "addyosmani-constraint-driven-development",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/constraint-driven-development",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/constraint-driven-development"
+ },
+ {
+  "old": "context-engineering",
+  "new": "addyosmani-context-engineering",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/context-engineering",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/context-engineering"
+ },
+ {
+  "old": "convergence-engine",
+  "new": "hengyangds-convergence-engine",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/convergence-engine",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/convergence-engine"
+ },
+ {
+  "old": "convert-file",
+  "new": "duckdb-convert-file",
+  "changed": true,
+  "publisher": "duckdb",
+  "source_type": "git",
+  "source_ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/convert-file",
+  "source_subpath": "skills/convert-file",
+  "identity": "https://github.com/duckdb/duckdb-skills#skills/convert-file"
+ },
+ {
+  "old": "creative-ideation",
+  "new": "nousresearch-creative-ideation",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "optional-skills/creative/creative-ideation",
+  "identity": "https://github.com/NousResearch/hermes-agent#optional-skills/creative/creative-ideation"
+ },
+ {
+  "old": "cua-driver",
+  "new": "trycua-cua-driver",
+  "changed": true,
+  "publisher": "trycua",
+  "source_type": "git",
+  "source_ref": "https://github.com/trycua/cua.git",
+  "source_subpath": "libs/cua-driver/rust/Skills/cua-driver",
+  "identity": "https://github.com/trycua/cua#libs/cua-driver/rust/Skills/cua-driver"
+ },
+ {
+  "old": "data-cleaner",
+  "new": "xcrrr-data-cleaner",
+  "changed": true,
+  "publisher": "xcrrr",
+  "source_type": "git",
+  "source_ref": "https://github.com/xcrrr/claude-skills.git",
+  "source_subpath": "skills/data/data-cleaner",
+  "identity": "https://github.com/xcrrr/claude-skills#skills/data/data-cleaner"
+ },
+ {
+  "old": "data-context-setup",
+  "new": "nimrodfisher-data-context-setup",
+  "changed": true,
+  "publisher": "nimrodfisher",
+  "source_type": "git",
+  "source_ref": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/06-workflow-optimization/data-context-setup",
+  "source_subpath": "06-workflow-optimization/data-context-setup",
+  "identity": "https://github.com/nimrodfisher/data-analytics-skills#06-workflow-optimization/data-context-setup"
+ },
+ {
+  "old": "data-department-work",
+  "new": "hengyangds-data-department-work",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/data-department-work-guidelines/tree/v11.0.0/.agents/skills/data-department-work",
+  "source_subpath": ".agents/skills/data-department-work",
+  "identity": "https://github.com/HengYangDS/data-department-work-guidelines#.agents/skills/data-department-work"
+ },
+ {
+  "old": "data-lineage",
+  "new": "j4flmao-data-lineage",
+  "changed": true,
+  "publisher": "j4flmao",
+  "source_type": "git",
+  "source_ref": "https://github.com/j4flmao/agent-skills.git",
+  "source_subpath": "skills/data/data-lineage",
+  "identity": "https://github.com/j4flmao/agent-skills#skills/data/data-lineage"
+ },
+ {
+  "old": "define-goal",
+  "new": "openai-define-goal",
+  "changed": true,
+  "publisher": "openai",
+  "source_type": "git",
+  "source_ref": "https://github.com/openai/skills.git",
+  "source_subpath": "skills/.curated/define-goal",
+  "identity": "https://github.com/openai/skills#skills/.curated/define-goal"
+ },
+ {
+  "old": "dependency-guard",
+  "new": "soumyarauth-dependency-guard",
+  "changed": true,
+  "publisher": "soumyarauth",
+  "source_type": "git",
+  "source_ref": "https://github.com/soumyaRauth/skills-hub.git",
+  "source_subpath": "skills/dependency-guard",
+  "identity": "https://github.com/soumyaRauth/skills-hub#skills/dependency-guard"
+ },
+ {
+  "old": "deprecation-and-migration",
+  "new": "addyosmani-deprecation-and-migration",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/deprecation-and-migration",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/deprecation-and-migration"
+ },
+ {
+  "old": "diagnose-ci-failures",
+  "new": "warpdotdev-diagnose-ci-failures",
+  "changed": true,
+  "publisher": "warpdotdev",
+  "source_type": "git",
+  "source_ref": "https://github.com/warpdotdev/common-skills/tree/main/.agents/skills/diagnose-ci-failures",
+  "source_subpath": ".agents/skills/diagnose-ci-failures",
+  "identity": "https://github.com/warpdotdev/common-skills#.agents/skills/diagnose-ci-failures"
+ },
+ {
+  "old": "diagram-design",
+  "new": "cathrynlavery-diagram-design",
+  "changed": true,
+  "publisher": "cathrynlavery",
+  "source_type": "git",
+  "source_ref": "https://github.com/cathrynlavery/diagram-design.git",
+  "source_subpath": "skills/diagram-design",
+  "identity": "https://github.com/cathrynlavery/diagram-design#skills/diagram-design"
+ },
+ {
+  "old": "differential-review",
+  "new": "trailofbits-differential-review",
+  "changed": true,
+  "publisher": "trailofbits",
+  "source_type": "git",
+  "source_ref": "https://github.com/trailofbits/skills/tree/main/plugins/differential-review/skills/differential-review",
+  "source_subpath": "plugins/differential-review/skills/differential-review",
+  "identity": "https://github.com/trailofbits/skills#plugins/differential-review/skills/differential-review"
+ },
+ {
+  "old": "document-to-action-items",
+  "new": "nousresearch-document-to-action-items",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/productivity/document-to-action-items",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/productivity/document-to-action-items"
+ },
+ {
+  "old": "documentation-and-adrs",
+  "new": "addyosmani-documentation-and-adrs",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/documentation-and-adrs",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/documentation-and-adrs"
+ },
+ {
+  "old": "documenting-legacy-codebases",
+  "new": "riekelt-documenting-legacy-codebases",
+  "changed": true,
+  "publisher": "riekelt",
+  "source_type": "git",
+  "source_ref": "https://github.com/riekelt/technical-writer.git",
+  "source_subpath": "plugins/technical-writer/skills/documenting-legacy-codebases",
+  "identity": "https://github.com/riekelt/technical-writer#plugins/technical-writer/skills/documenting-legacy-codebases"
+ },
+ {
+  "old": "docx",
+  "new": "anthropics-docx",
+  "changed": true,
+  "publisher": "anthropics",
+  "source_type": "git",
+  "source_ref": "https://github.com/anthropics/skills/tree/main/skills/docx",
+  "source_subpath": "skills/docx",
+  "identity": "https://github.com/anthropics/skills#skills/docx"
+ },
+ {
+  "old": "dogfood",
+  "new": "nousresearch-dogfood",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/software-development/dogfood",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/software-development/dogfood"
+ },
+ {
+  "old": "domain-modeling",
+  "new": "mattpocock-domain-modeling",
+  "changed": true,
+  "publisher": "mattpocock",
+  "source_type": "git",
+  "source_ref": "https://github.com/mattpocock/skills.git",
+  "source_subpath": "skills/engineering/domain-modeling",
+  "identity": "https://github.com/mattpocock/skills#skills/engineering/domain-modeling"
+ },
+ {
+  "old": "doubt-driven-development",
+  "new": "addyosmani-doubt-driven-development",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/doubt-driven-development",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/doubt-driven-development"
+ },
+ {
+  "old": "duckdb-docs",
+  "new": "duckdb-docs",
+  "changed": false,
+  "publisher": "duckdb",
+  "source_type": "git",
+  "source_ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/duckdb-docs",
+  "source_subpath": "skills/duckdb-docs",
+  "identity": "https://github.com/duckdb/duckdb-skills#skills/duckdb-docs"
+ },
+ {
+  "old": "email-inbox-triage",
+  "new": "nousresearch-email-inbox-triage",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/email/email-inbox-triage",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/email/email-inbox-triage"
+ },
+ {
+  "old": "emil-design-eng",
+  "new": "emilkowalski-emil-design-eng",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/emil-design-eng",
+  "identity": "https://github.com/emilkowalski/skills#skills/emil-design-eng"
+ },
+ {
+  "old": "evaluation-methodology",
+  "new": "wshobson-evaluation-methodology",
+  "changed": true,
+  "publisher": "wshobson",
+  "source_type": "git",
+  "source_ref": "https://github.com/wshobson/agents/tree/main/plugins/plugin-eval/skills/evaluation-methodology",
+  "source_subpath": "plugins/plugin-eval/skills/evaluation-methodology",
+  "identity": "https://github.com/wshobson/agents#plugins/plugin-eval/skills/evaluation-methodology"
+ },
+ {
+  "old": "figma",
+  "new": "heygen-com-figma",
+  "changed": true,
+  "publisher": "heygen-com",
+  "source_type": "git",
+  "source_ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/figma",
+  "source_subpath": "skills/figma",
+  "identity": "https://github.com/heygen-com/hyperframes#skills/figma"
+ },
+ {
+  "old": "find-animation-opportunities",
+  "new": "emilkowalski-find-animation-opportunities",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/find-animation-opportunities",
+  "identity": "https://github.com/emilkowalski/skills#skills/find-animation-opportunities"
+ },
+ {
+  "old": "find-skills",
+  "new": "vercel-labs-find-skills",
+  "changed": true,
+  "publisher": "vercel-labs",
+  "source_type": "git",
+  "source_ref": "https://github.com/vercel-labs/skills.git",
+  "source_subpath": "skills/find-skills",
+  "identity": "https://github.com/vercel-labs/skills#skills/find-skills"
+ },
+ {
+  "old": "fireworks-tech-graph",
+  "new": "yizhiyanhua-ai-fireworks-tech-graph",
+  "changed": true,
+  "publisher": "yizhiyanhua-ai",
+  "source_type": "git",
+  "source_ref": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph/tree/v1.2.0/skills/fireworks-tech-graph",
+  "source_subpath": "skills/fireworks-tech-graph",
+  "identity": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph#skills/fireworks-tech-graph"
+ },
+ {
+  "old": "framework-builder",
+  "new": "framework-creator-framework-builder",
+  "changed": true,
+  "publisher": "framework-creator",
+  "source_type": "git",
+  "source_ref": "https://github.com/framework-creator/framework-builder",
+  "source_subpath": null,
+  "identity": "https://github.com/framework-creator/framework-builder#None"
+ },
+ {
+  "old": "frontend-design",
+  "new": "anthropics-frontend-design",
+  "changed": true,
+  "publisher": "anthropics",
+  "source_type": "git",
+  "source_ref": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "source_subpath": "skills/frontend-design",
+  "identity": "https://github.com/anthropics/skills#skills/frontend-design"
+ },
+ {
+  "old": "frontend-ui-engineering",
+  "new": "addyosmani-frontend-ui-engineering",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/frontend-ui-engineering",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/frontend-ui-engineering"
+ },
+ {
+  "old": "gh",
+  "new": "cli-gh",
+  "changed": true,
+  "publisher": "cli",
+  "source_type": "git",
+  "source_ref": "https://github.com/cli/cli.git",
+  "source_subpath": "skills/gh",
+  "identity": "https://github.com/cli/cli#skills/gh"
+ },
+ {
+  "old": "gh-address-comments",
+  "new": "openai-gh-address-comments",
+  "changed": true,
+  "publisher": "openai",
+  "source_type": "git",
+  "source_ref": "https://github.com/openai/skills.git",
+  "source_subpath": "skills/.curated/gh-address-comments",
+  "identity": "https://github.com/openai/skills#skills/.curated/gh-address-comments"
+ },
+ {
+  "old": "git-history-backup",
+  "new": "hengyangds-git-history-backup",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "local",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/git-history-backup",
+  "source_subpath": null,
+  "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/git-history-backup"
+ },
+ {
+  "old": "git-workflow-and-versioning",
+  "new": "addyosmani-git-workflow-and-versioning",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/git-workflow-and-versioning",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/git-workflow-and-versioning"
+ },
+ {
+  "old": "github",
+  "new": "openclaw-github",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/github",
+  "identity": "https://github.com/openclaw/openclaw#skills/github"
+ },
+ {
+  "old": "gpt-image-2-style-library",
+  "new": "freestylefly-gpt-image-2-style-library",
+  "changed": true,
+  "publisher": "freestylefly",
+  "source_type": "git",
+  "source_ref": "https://github.com/freestylefly/awesome-gpt-image-2.git",
+  "source_subpath": "agents/skills/gpt-image-2-style-library",
+  "identity": "https://github.com/freestylefly/awesome-gpt-image-2#agents/skills/gpt-image-2-style-library"
+ },
+ {
+  "old": "grilling",
+  "new": "mattpocock-grilling",
+  "changed": true,
+  "publisher": "mattpocock",
+  "source_type": "git",
+  "source_ref": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling",
+  "source_subpath": "skills/productivity/grilling",
+  "identity": "https://github.com/mattpocock/skills#skills/productivity/grilling"
+ },
+ {
+  "old": "grounded-citations",
+  "new": "nousresearch-grounded-citations",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/research/grounded-citations",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/research/grounded-citations"
+ },
+ {
+  "old": "hallmark",
+  "new": "nutlope-hallmark",
+  "changed": true,
+  "publisher": "nutlope",
+  "source_type": "git",
+  "source_ref": "https://github.com/Nutlope/hallmark",
+  "source_subpath": "skills/hallmark",
+  "identity": "https://github.com/Nutlope/hallmark#skills/hallmark"
+ },
+ {
+  "old": "hermes-agent",
+  "new": "nousresearch-hermes-agent",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/autonomous-ai-agents/hermes-agent",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/autonomous-ai-agents/hermes-agent"
+ },
+ {
+  "old": "hermes-agent-skill-authoring",
+  "new": "nousresearch-hermes-agent-skill-authoring",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "optional-skills/software-development/hermes-agent-skill-authoring",
+  "identity": "https://github.com/NousResearch/hermes-agent#optional-skills/software-development/hermes-agent-skill-authoring"
+ },
+ {
+  "old": "hermes-local-maintenance",
+  "new": "hengyangds-hermes-local-maintenance",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "local",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/hermes-local-maintenance",
+  "source_subpath": null,
+  "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/hermes-local-maintenance"
+ },
+ {
+  "old": "hf-cli",
+  "new": "huggingface-hf-cli",
+  "changed": true,
+  "publisher": "huggingface",
+  "source_type": "git",
+  "source_ref": "https://github.com/huggingface/skills.git",
+  "source_subpath": "skills/hf-cli",
+  "identity": "https://github.com/huggingface/skills#skills/hf-cli"
+ },
+ {
+  "old": "himalaya",
+  "new": "openclaw-himalaya",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/himalaya",
+  "identity": "https://github.com/openclaw/openclaw#skills/himalaya"
+ },
+ {
+  "old": "hindsight-coding-agent",
+  "new": "vectorize-io-hindsight-coding-agent",
+  "changed": true,
+  "publisher": "vectorize-io",
+  "source_type": "git",
+  "source_ref": "https://github.com/vectorize-io/hindsight.git",
+  "source_subpath": "hindsight-integrations/coding-agents/skill/hindsight-coding-agent",
+  "identity": "https://github.com/vectorize-io/hindsight#hindsight-integrations/coding-agents/skill/hindsight-coding-agent"
+ },
+ {
+  "old": "hindsight-coding-agent-setup",
+  "new": "vectorize-io-hindsight-coding-agent-setup",
+  "changed": true,
+  "publisher": "vectorize-io",
+  "source_type": "git",
+  "source_ref": "https://github.com/vectorize-io/hindsight.git",
+  "source_subpath": "hindsight-integrations/coding-agents/skill/hindsight-coding-agent-setup",
+  "identity": "https://github.com/vectorize-io/hindsight#hindsight-integrations/coding-agents/skill/hindsight-coding-agent-setup"
+ },
+ {
+  "old": "hindsight-server-operations",
+  "new": "hengyangds-hindsight-server-operations",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "local",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/hindsight-server-operations",
+  "source_subpath": null,
+  "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/hindsight-server-operations"
+ },
+ {
+  "old": "humanizer",
+  "new": "blader-humanizer",
+  "changed": true,
+  "publisher": "blader",
+  "source_type": "git",
+  "source_ref": "https://github.com/blader/humanizer.git",
+  "source_subpath": null,
+  "identity": "https://github.com/blader/humanizer#None"
+ },
+ {
+  "old": "humanizer-zh",
+  "new": "op7418-humanizer-zh",
+  "changed": true,
+  "publisher": "op7418",
+  "source_type": "git",
+  "source_ref": "https://github.com/op7418/Humanizer-zh.git",
+  "source_subpath": null,
+  "identity": "https://github.com/op7418/Humanizer-zh#None"
+ },
+ {
+  "old": "hyperframes",
+  "new": "heygen-com-hyperframes",
+  "changed": true,
+  "publisher": "heygen-com",
+  "source_type": "git",
+  "source_ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes",
+  "source_subpath": "skills/hyperframes",
+  "identity": "https://github.com/heygen-com/hyperframes#skills/hyperframes"
+ },
+ {
+  "old": "hyperframes-cli",
+  "new": "heygen-com-hyperframes-cli",
+  "changed": true,
+  "publisher": "heygen-com",
+  "source_type": "git",
+  "source_ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-cli",
+  "source_subpath": "skills/hyperframes-cli",
+  "identity": "https://github.com/heygen-com/hyperframes#skills/hyperframes-cli"
+ },
+ {
+  "old": "hyperframes-registry",
+  "new": "heygen-com-hyperframes-registry",
+  "changed": true,
+  "publisher": "heygen-com",
+  "source_type": "git",
+  "source_ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-registry",
+  "source_subpath": "skills/hyperframes-registry",
+  "identity": "https://github.com/heygen-com/hyperframes#skills/hyperframes-registry"
+ },
+ {
+  "old": "i-have-adhd",
+  "new": "ayghri-i-have-adhd",
+  "changed": true,
+  "publisher": "ayghri",
+  "source_type": "git",
+  "source_ref": "https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd",
+  "source_subpath": "skills/i-have-adhd",
+  "identity": "https://github.com/ayghri/i-have-adhd#skills/i-have-adhd"
+ },
+ {
+  "old": "idea-refine",
+  "new": "addyosmani-idea-refine",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/idea-refine",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/idea-refine"
+ },
+ {
+  "old": "improve-animations",
+  "new": "emilkowalski-improve-animations",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/improve-animations",
+  "identity": "https://github.com/emilkowalski/skills#skills/improve-animations"
+ },
+ {
+  "old": "improve-codebase-architecture",
+  "new": "mattpocock-improve-codebase-architecture",
+  "changed": true,
+  "publisher": "mattpocock",
+  "source_type": "git",
+  "source_ref": "https://github.com/mattpocock/skills.git",
+  "source_subpath": "skills/engineering/improve-codebase-architecture",
+  "identity": "https://github.com/mattpocock/skills#skills/engineering/improve-codebase-architecture"
+ },
+ {
+  "old": "improve-skill",
+  "new": "hengyangds-improve-skill",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/improve-skill",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/improve-skill"
+ },
+ {
+  "old": "incremental-implementation",
+  "new": "addyosmani-incremental-implementation",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/incremental-implementation",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/incremental-implementation"
+ },
+ {
+  "old": "inspecting-hermes-desktop-dom",
+  "new": "nousresearch-inspecting-hermes-desktop-dom",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "optional-skills/software-development/inspecting-hermes-desktop-dom",
+  "identity": "https://github.com/NousResearch/hermes-agent#optional-skills/software-development/inspecting-hermes-desktop-dom"
+ },
+ {
+  "old": "install-duckdb",
+  "new": "duckdb-install-duckdb",
+  "changed": true,
+  "publisher": "duckdb",
+  "source_type": "git",
+  "source_ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/install-duckdb",
+  "source_subpath": "skills/install-duckdb",
+  "identity": "https://github.com/duckdb/duckdb-skills#skills/install-duckdb"
+ },
+ {
+  "old": "internal-comms",
+  "new": "anthropics-internal-comms",
+  "changed": true,
+  "publisher": "anthropics",
+  "source_type": "git",
+  "source_ref": "https://github.com/anthropics/skills.git",
+  "source_subpath": "skills/internal-comms",
+  "identity": "https://github.com/anthropics/skills#skills/internal-comms"
+ },
+ {
+  "old": "interview-me",
+  "new": "addyosmani-interview-me",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/interview-me",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/interview-me"
+ },
+ {
+  "old": "jupyter-notebook",
+  "new": "openai-jupyter-notebook",
+  "changed": true,
+  "publisher": "openai",
+  "source_type": "git",
+  "source_ref": "https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook",
+  "source_subpath": "skills/.curated/jupyter-notebook",
+  "identity": "https://github.com/openai/skills#skills/.curated/jupyter-notebook"
+ },
+ {
+  "old": "knowledge-base",
+  "new": "hengyangds-knowledge-base",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/knowledge-base",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/knowledge-base"
+ },
+ {
+  "old": "knowledge-distillation-writer",
+  "new": "hengyangds-knowledge-distillation-writer",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/knowledge-distillation-writer",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/knowledge-distillation-writer"
+ },
+ {
+  "old": "literature-search-arxiv",
+  "new": "google-deepmind-literature-search-arxiv",
+  "changed": true,
+  "publisher": "google-deepmind",
+  "source_type": "git",
+  "source_ref": "https://github.com/google-deepmind/science-skills",
+  "source_subpath": "skills/literature_search_arxiv",
+  "identity": "https://github.com/google-deepmind/science-skills#skills/literature_search_arxiv"
+ },
+ {
+  "old": "llm-wiki",
+  "new": "nousresearch-llm-wiki",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "optional-skills/research/llm-wiki",
+  "identity": "https://github.com/NousResearch/hermes-agent#optional-skills/research/llm-wiki"
+ },
+ {
+  "old": "local-model-ops",
+  "new": "hengyangds-local-model-ops",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "local",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/local-model-ops",
+  "source_subpath": null,
+  "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/local-model-ops"
+ },
+ {
+  "old": "manage-skills",
+  "new": "xingkongliang-manage-skills",
+  "changed": true,
+  "publisher": "xingkongliang",
+  "source_type": "git",
+  "source_ref": "https://github.com/xingkongliang/skills-manager/tree/v1.44.0/skills/manage-skills",
+  "source_subpath": "skills/manage-skills",
+  "identity": "https://github.com/xingkongliang/skills-manager#skills/manage-skills"
+ },
+ {
+  "old": "market-data-contract-test",
+  "new": "hengyangds-market-data-contract-test",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/market-data-contract-test",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/market-data-contract-test"
+ },
+ {
+  "old": "marketplace-inventory-router",
+  "new": "hengyangds-marketplace-inventory-router",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/marketplace-inventory-router",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/marketplace-inventory-router"
+ },
+ {
+  "old": "mcp-builder",
+  "new": "anthropics-mcp-builder",
+  "changed": true,
+  "publisher": "anthropics",
+  "source_type": "git",
+  "source_ref": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+  "source_subpath": "skills/mcp-builder",
+  "identity": "https://github.com/anthropics/skills#skills/mcp-builder"
+ },
+ {
+  "old": "mcporter",
+  "new": "openclaw-mcporter",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/mcporter",
+  "identity": "https://github.com/openclaw/openclaw#skills/mcporter"
+ },
+ {
+  "old": "media-use",
+  "new": "heygen-com-media-use",
+  "changed": true,
+  "publisher": "heygen-com",
+  "source_type": "git",
+  "source_ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/media-use",
+  "source_subpath": "skills/media-use",
+  "identity": "https://github.com/heygen-com/hyperframes#skills/media-use"
+ },
+ {
+  "old": "meeting-action-items",
+  "new": "nousresearch-meeting-action-items",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/productivity/meeting-action-items",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/productivity/meeting-action-items"
+ },
+ {
+  "old": "meeting-recap",
+  "new": "andreaswasita-meeting-recap",
+  "changed": true,
+  "publisher": "andreaswasita",
+  "source_type": "git",
+  "source_ref": "https://github.com/andreaswasita/copilot-cowork-dojo/tree/main/skills/meeting-recap",
+  "source_subpath": "skills/meeting-recap",
+  "identity": "https://github.com/andreaswasita/copilot-cowork-dojo#skills/meeting-recap"
+ },
+ {
+  "old": "mermaid-design-review",
+  "new": "hengyangds-mermaid-design-review",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/mermaid-design-review",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/mermaid-design-review"
+ },
+ {
+  "old": "migrate-to-codex",
+  "new": "openai-migrate-to-codex",
+  "changed": true,
+  "publisher": "openai",
+  "source_type": "git",
+  "source_ref": "https://github.com/openai/skills.git",
+  "source_subpath": "skills/.curated/migrate-to-codex",
+  "identity": "https://github.com/openai/skills#skills/.curated/migrate-to-codex"
+ },
+ {
+  "old": "migration-buddy",
+  "new": "hengyangds-migration-buddy",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/migration-buddy",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/migration-buddy"
+ },
+ {
+  "old": "mobile-native",
+  "new": "emilkowalski-mobile-native",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/mobile-native",
+  "identity": "https://github.com/emilkowalski/skills#skills/mobile-native"
+ },
+ {
+  "old": "node-inspect-debugger",
+  "new": "openclaw-node-inspect-debugger",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/node-inspect-debugger",
+  "identity": "https://github.com/openclaw/openclaw#skills/node-inspect-debugger"
+ },
+ {
+  "old": "notion-knowledge-capture",
+  "new": "makenotion-notion-knowledge-capture",
+  "changed": true,
+  "publisher": "makenotion",
+  "source_type": "git",
+  "source_ref": "https://github.com/makenotion/notion-cookbook.git",
+  "source_subpath": "skills/mcp-clients/knowledge-capture",
+  "identity": "https://github.com/makenotion/notion-cookbook#skills/mcp-clients/knowledge-capture"
+ },
+ {
+  "old": "notion-meeting-prep",
+  "new": "makenotion-notion-meeting-prep",
+  "changed": true,
+  "publisher": "makenotion",
+  "source_type": "git",
+  "source_ref": "https://github.com/makenotion/notion-cookbook.git",
+  "source_subpath": "skills/mcp-clients/meeting-prep",
+  "identity": "https://github.com/makenotion/notion-cookbook#skills/mcp-clients/meeting-prep"
+ },
+ {
+  "old": "notion-research-documentation",
+  "new": "makenotion-notion-research-documentation",
+  "changed": true,
+  "publisher": "makenotion",
+  "source_type": "git",
+  "source_ref": "https://github.com/makenotion/notion-cookbook.git",
+  "source_subpath": "skills/mcp-clients/research-documentation",
+  "identity": "https://github.com/makenotion/notion-cookbook#skills/mcp-clients/research-documentation"
+ },
+ {
+  "old": "notion-spec-to-implementation",
+  "new": "makenotion-notion-spec-to-implementation",
+  "changed": true,
+  "publisher": "makenotion",
+  "source_type": "git",
+  "source_ref": "https://github.com/makenotion/notion-cookbook.git",
+  "source_subpath": "skills/mcp-clients/spec-to-implementation",
+  "identity": "https://github.com/makenotion/notion-cookbook#skills/mcp-clients/spec-to-implementation"
+ },
+ {
+  "old": "observability-and-instrumentation",
+  "new": "addyosmani-observability-and-instrumentation",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/observability-and-instrumentation",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/observability-and-instrumentation"
+ },
+ {
+  "old": "obsidian-bases",
+  "new": "obsidianmd-obsidian-bases",
+  "changed": true,
+  "publisher": "obsidianmd",
+  "source_type": "git",
+  "source_ref": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-bases",
+  "source_subpath": "plugins/obsidian/skills/obsidian-bases",
+  "identity": "https://github.com/obsidianmd/obsidian-skills#plugins/obsidian/skills/obsidian-bases"
+ },
+ {
+  "old": "obsidian-cli",
+  "new": "obsidianmd-obsidian-cli",
+  "changed": true,
+  "publisher": "obsidianmd",
+  "source_type": "git",
+  "source_ref": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-cli",
+  "source_subpath": "plugins/obsidian/skills/obsidian-cli",
+  "identity": "https://github.com/obsidianmd/obsidian-skills#plugins/obsidian/skills/obsidian-cli"
+ },
+ {
+  "old": "obsidian-markdown",
+  "new": "obsidianmd-obsidian-markdown",
+  "changed": true,
+  "publisher": "obsidianmd",
+  "source_type": "git",
+  "source_ref": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-markdown",
+  "source_subpath": "plugins/obsidian/skills/obsidian-markdown",
+  "identity": "https://github.com/obsidianmd/obsidian-skills#plugins/obsidian/skills/obsidian-markdown"
+ },
+ {
+  "old": "omh-memory-curation",
+  "new": "hengyangds-omh-memory-curation",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "local",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/omh-memory-curation",
+  "source_subpath": null,
+  "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/omh-memory-curation"
+ },
+ {
+  "old": "open-code-review",
+  "new": "alibaba-open-code-review",
+  "changed": true,
+  "publisher": "alibaba",
+  "source_type": "git",
+  "source_ref": "https://github.com/alibaba/open-code-review.git",
+  "source_subpath": "plugins/open-code-review/skills/open-code-review",
+  "identity": "https://github.com/alibaba/open-code-review#plugins/open-code-review/skills/open-code-review"
+ },
+ {
+  "old": "open-code-review-delegate",
+  "new": "alibaba-open-code-review-delegate",
+  "changed": true,
+  "publisher": "alibaba",
+  "source_type": "git",
+  "source_ref": "https://github.com/alibaba/open-code-review.git",
+  "source_subpath": "plugins/open-code-review/skills/open-code-review-delegate",
+  "identity": "https://github.com/alibaba/open-code-review#plugins/open-code-review/skills/open-code-review-delegate"
+ },
+ {
+  "old": "opencode",
+  "new": "nousresearch-opencode",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "optional-skills/autonomous-ai-agents/opencode",
+  "identity": "https://github.com/NousResearch/hermes-agent#optional-skills/autonomous-ai-agents/opencode"
+ },
+ {
+  "old": "openhue",
+  "new": "openclaw-openhue",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/openhue",
+  "identity": "https://github.com/openclaw/openclaw#skills/openhue"
+ },
+ {
+  "old": "openmontage",
+  "new": "calesthio-openmontage",
+  "changed": true,
+  "publisher": "calesthio",
+  "source_type": "local",
+  "source_ref": "/Users/yheng/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/agent-skill",
+  "source_subpath": null,
+  "identity": "local:/Users/yheng/.local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7/.runtime/agent-skill"
+ },
+ {
+  "old": "owner-intent",
+  "new": "hengyangds-owner-intent",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "local",
+  "source_ref": "/Users/yheng/projects/agentic-workstation-notes/intent-and-communication/skill",
+  "source_subpath": null,
+  "identity": "local:/Users/yheng/projects/agentic-workstation-notes/intent-and-communication/skill"
+ },
+ {
+  "old": "pdf",
+  "new": "nousresearch-pdf",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/productivity/pdf",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/productivity/pdf"
+ },
+ {
+  "old": "performance-optimization",
+  "new": "addyosmani-performance-optimization",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/performance-optimization",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/performance-optimization"
+ },
+ {
+  "old": "pick-ui-library",
+  "new": "emilkowalski-pick-ui-library",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/pick-ui-library",
+  "identity": "https://github.com/emilkowalski/skills#skills/pick-ui-library"
+ },
+ {
+  "old": "planning-and-task-breakdown",
+  "new": "addyosmani-planning-and-task-breakdown",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/planning-and-task-breakdown",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/planning-and-task-breakdown"
+ },
+ {
+  "old": "planning-with-files",
+  "new": "othmanadi-planning-with-files",
+  "changed": true,
+  "publisher": "othmanadi",
+  "source_type": "git",
+  "source_ref": "https://github.com/OthmanAdi/planning-with-files.git",
+  "source_subpath": "skills/planning-with-files",
+  "identity": "https://github.com/OthmanAdi/planning-with-files#skills/planning-with-files"
+ },
+ {
+  "old": "playwright-cli",
+  "new": "microsoft-playwright-cli",
+  "changed": true,
+  "publisher": "microsoft",
+  "source_type": "git",
+  "source_ref": "https://github.com/microsoft/playwright/tree/main/packages/playwright-core/src/tools/skills/playwright-cli",
+  "source_subpath": "packages/playwright-core/src/tools/skills/playwright-cli",
+  "identity": "https://github.com/microsoft/playwright#packages/playwright-core/src/tools/skills/playwright-cli"
+ },
+ {
+  "old": "popular-web-designs",
+  "new": "nousresearch-popular-web-designs",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/creative/popular-web-designs",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/creative/popular-web-designs"
+ },
+ {
+  "old": "pptx",
+  "new": "anthropics-pptx",
+  "changed": true,
+  "publisher": "anthropics",
+  "source_type": "git",
+  "source_ref": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+  "source_subpath": "skills/pptx",
+  "identity": "https://github.com/anthropics/skills#skills/pptx"
+ },
+ {
+  "old": "pptx-generator",
+  "new": "minimax-ai-pptx-generator",
+  "changed": true,
+  "publisher": "minimax-ai",
+  "source_type": "git",
+  "source_ref": "https://github.com/MiniMax-AI/skills.git",
+  "source_subpath": "skills/pptx-generator",
+  "identity": "https://github.com/MiniMax-AI/skills#skills/pptx-generator"
+ },
+ {
+  "old": "product-price-monitor",
+  "new": "nousresearch-product-price-monitor",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/productivity/product-price-monitor",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/productivity/product-price-monitor"
+ },
+ {
+  "old": "promptfoo-evals",
+  "new": "promptfoo-evals",
+  "changed": false,
+  "publisher": "promptfoo",
+  "source_type": "git",
+  "source_ref": "https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo/skills/promptfoo-evals",
+  "source_subpath": "plugins/promptfoo/skills/promptfoo-evals",
+  "identity": "https://github.com/promptfoo/promptfoo#plugins/promptfoo/skills/promptfoo-evals"
+ },
+ {
+  "old": "promptfoo-provider-setup",
+  "new": "promptfoo-provider-setup",
+  "changed": false,
+  "publisher": "promptfoo",
+  "source_type": "git",
+  "source_ref": "https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo/skills/promptfoo-provider-setup",
+  "source_subpath": "plugins/promptfoo/skills/promptfoo-provider-setup",
+  "identity": "https://github.com/promptfoo/promptfoo#plugins/promptfoo/skills/promptfoo-provider-setup"
+ },
+ {
+  "old": "promptfoo-redteam-run",
+  "new": "promptfoo-redteam-run",
+  "changed": false,
+  "publisher": "promptfoo",
+  "source_type": "git",
+  "source_ref": "https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo/skills/promptfoo-redteam-run",
+  "source_subpath": "plugins/promptfoo/skills/promptfoo-redteam-run",
+  "identity": "https://github.com/promptfoo/promptfoo#plugins/promptfoo/skills/promptfoo-redteam-run"
+ },
+ {
+  "old": "promptfoo-redteam-setup",
+  "new": "promptfoo-redteam-setup",
+  "changed": false,
+  "publisher": "promptfoo",
+  "source_type": "git",
+  "source_ref": "https://github.com/promptfoo/promptfoo/tree/main/plugins/promptfoo/skills/promptfoo-redteam-setup",
+  "source_subpath": "plugins/promptfoo/skills/promptfoo-redteam-setup",
+  "identity": "https://github.com/promptfoo/promptfoo#plugins/promptfoo/skills/promptfoo-redteam-setup"
+ },
+ {
+  "old": "prototype",
+  "new": "emilkowalski-prototype",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/prototype",
+  "identity": "https://github.com/emilkowalski/skills#skills/prototype"
+ },
+ {
+  "old": "public-market-data-ingestion",
+  "new": "hengyangds-public-market-data-ingestion",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/public-market-data-ingestion",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/public-market-data-ingestion"
+ },
+ {
+  "old": "python-debugpy",
+  "new": "openclaw-python-debugpy",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/python-debugpy",
+  "identity": "https://github.com/openclaw/openclaw#skills/python-debugpy"
+ },
+ {
+  "old": "quant-experiment-admission",
+  "new": "hengyangds-quant-experiment-admission",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/quant-experiment-admission",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/quant-experiment-admission"
+ },
+ {
+  "old": "quant-research-writer",
+  "new": "hengyangds-quant-research-writer",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/quant-research-writer",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/quant-research-writer"
+ },
+ {
+  "old": "query",
+  "new": "duckdb-query",
+  "changed": true,
+  "publisher": "duckdb",
+  "source_type": "git",
+  "source_ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/query",
+  "source_subpath": "skills/query",
+  "identity": "https://github.com/duckdb/duckdb-skills#skills/query"
+ },
+ {
+  "old": "read-file",
+  "new": "duckdb-read-file",
+  "changed": true,
+  "publisher": "duckdb",
+  "source_type": "git",
+  "source_ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/read-file",
+  "source_subpath": "skills/read-file",
+  "identity": "https://github.com/duckdb/duckdb-skills#skills/read-file"
+ },
+ {
+  "old": "read-memories",
+  "new": "duckdb-read-memories",
+  "changed": true,
+  "publisher": "duckdb",
+  "source_type": "git",
+  "source_ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/read-memories",
+  "source_subpath": "skills/read-memories",
+  "identity": "https://github.com/duckdb/duckdb-skills#skills/read-memories"
+ },
+ {
+  "old": "refactor-plan",
+  "new": "github-refactor-plan",
+  "changed": true,
+  "publisher": "github",
+  "source_type": "git",
+  "source_ref": "https://github.com/github/awesome-copilot/tree/main/skills/refactor-plan",
+  "source_subpath": "skills/refactor-plan",
+  "identity": "https://github.com/github/awesome-copilot#skills/refactor-plan"
+ },
+ {
+  "old": "remotion-best-practices",
+  "new": "remotion-dev-remotion-best-practices",
+  "changed": true,
+  "publisher": "remotion-dev",
+  "source_type": "git",
+  "source_ref": "https://github.com/remotion-dev/skills.git",
+  "source_subpath": "skills/remotion-best-practices",
+  "identity": "https://github.com/remotion-dev/skills#skills/remotion-best-practices"
+ },
+ {
+  "old": "remotion-to-hyperframes",
+  "new": "heygen-com-remotion-to-hyperframes",
+  "changed": true,
+  "publisher": "heygen-com",
+  "source_type": "git",
+  "source_ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/remotion-to-hyperframes",
+  "source_subpath": "skills/remotion-to-hyperframes",
+  "identity": "https://github.com/heygen-com/hyperframes#skills/remotion-to-hyperframes"
+ },
+ {
+  "old": "repo-cartographer",
+  "new": "henrique-all-repo-cartographer",
+  "changed": true,
+  "publisher": "henrique-all",
+  "source_type": "git",
+  "source_ref": "https://github.com/Henrique-All/skills.git",
+  "source_subpath": "repo-cartographer",
+  "identity": "https://github.com/Henrique-All/skills#repo-cartographer"
+ },
+ {
+  "old": "research-synthesis",
+  "new": "andreaswasita-research-synthesis",
+  "changed": true,
+  "publisher": "andreaswasita",
+  "source_type": "git",
+  "source_ref": "https://github.com/andreaswasita/copilot-cowork-dojo/tree/main/skills/research-synthesis",
+  "source_subpath": "skills/research-synthesis",
+  "identity": "https://github.com/andreaswasita/copilot-cowork-dojo#skills/research-synthesis"
+ },
+ {
+  "old": "reverse-any-video",
+  "new": "heygen-com-reverse-any-video",
+  "changed": true,
+  "publisher": "heygen-com",
+  "source_type": "git",
+  "source_ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video",
+  "source_subpath": "skills/reverse-any-video",
+  "identity": "https://github.com/heygen-com/hyperframes#skills/reverse-any-video"
+ },
+ {
+  "old": "reverse-engineer-anything",
+  "new": "morluto-reverse-engineer-anything",
+  "changed": true,
+  "publisher": "morluto",
+  "source_type": "local",
+  "source_ref": "/opt/homebrew/lib/node_modules/rea-agents/skills/reverse-engineer-anything",
+  "source_subpath": null,
+  "identity": "local:/opt/homebrew/lib/node_modules/rea-agents/skills/reverse-engineer-anything"
+ },
+ {
+  "old": "review-animations",
+  "new": "emilkowalski-review-animations",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/review-animations",
+  "identity": "https://github.com/emilkowalski/skills#skills/review-animations"
+ },
+ {
+  "old": "review-router",
+  "new": "hengyangds-review-router",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/review-router",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/review-router"
+ },
+ {
+  "old": "risk-aging-review",
+  "new": "hengyangds-risk-aging-review",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/risk-aging-review",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/risk-aging-review"
+ },
+ {
+  "old": "risk-register",
+  "new": "mohitagw15856-risk-register",
+  "changed": true,
+  "publisher": "mohitagw15856",
+  "source_type": "git",
+  "source_ref": "https://github.com/mohitagw15856/pm-claude-skills.git",
+  "source_subpath": "plugins/pm-operations/skills/risk-register",
+  "identity": "https://github.com/mohitagw15856/pm-claude-skills#plugins/pm-operations/skills/risk-register"
+ },
+ {
+  "old": "run-provenance",
+  "new": "e-eight-run-provenance",
+  "changed": true,
+  "publisher": "e-eight",
+  "source_type": "git",
+  "source_ref": "https://github.com/e-eight/scicomp-skills/tree/main/skills/run-provenance",
+  "source_subpath": "skills/run-provenance",
+  "identity": "https://github.com/e-eight/scicomp-skills#skills/run-provenance"
+ },
+ {
+  "old": "rust-anything",
+  "new": "erkamyaman-rust-anything",
+  "changed": true,
+  "publisher": "erkamyaman",
+  "source_type": "git",
+  "source_ref": "https://github.com/erkamyaman/rust-anything.git",
+  "source_subpath": "skills/rust-anything",
+  "identity": "https://github.com/erkamyaman/rust-anything#skills/rust-anything"
+ },
+ {
+  "old": "s3-explore",
+  "new": "duckdb-s3-explore",
+  "changed": true,
+  "publisher": "duckdb",
+  "source_type": "git",
+  "source_ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/s3-explore",
+  "source_subpath": "skills/s3-explore",
+  "identity": "https://github.com/duckdb/duckdb-skills#skills/s3-explore"
+ },
+ {
+  "old": "screenshot",
+  "new": "openai-screenshot",
+  "changed": true,
+  "publisher": "openai",
+  "source_type": "git",
+  "source_ref": "https://github.com/openai/skills/tree/main/skills/.curated/screenshot",
+  "source_subpath": "skills/.curated/screenshot",
+  "identity": "https://github.com/openai/skills#skills/.curated/screenshot"
+ },
+ {
+  "old": "screenshot-qa",
+  "new": "hengyangds-screenshot-qa",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/screenshot-qa",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/screenshot-qa"
+ },
+ {
+  "old": "sdlc-review",
+  "new": "nousresearch-sdlc-review",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/devops/sdlc-review",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/devops/sdlc-review"
+ },
+ {
+  "old": "security-and-hardening",
+  "new": "addyosmani-security-and-hardening",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/security-and-hardening",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/security-and-hardening"
+ },
+ {
+  "old": "security-best-practices",
+  "new": "openai-security-best-practices",
+  "changed": true,
+  "publisher": "openai",
+  "source_type": "git",
+  "source_ref": "https://github.com/openai/skills.git",
+  "source_subpath": "skills/.curated/security-best-practices",
+  "identity": "https://github.com/openai/skills#skills/.curated/security-best-practices"
+ },
+ {
+  "old": "security-ownership-map",
+  "new": "openai-security-ownership-map",
+  "changed": true,
+  "publisher": "openai",
+  "source_type": "git",
+  "source_ref": "https://github.com/openai/skills.git",
+  "source_subpath": "skills/.curated/security-ownership-map",
+  "identity": "https://github.com/openai/skills#skills/.curated/security-ownership-map"
+ },
+ {
+  "old": "ship-checklist",
+  "new": "solvemotive-ship-checklist",
+  "changed": true,
+  "publisher": "solvemotive",
+  "source_type": "git",
+  "source_ref": "https://github.com/solvemotive/claude-project-kit.git",
+  "source_subpath": "skills/ship-checklist",
+  "identity": "https://github.com/solvemotive/claude-project-kit#skills/ship-checklist"
+ },
+ {
+  "old": "shipping-and-launch",
+  "new": "addyosmani-shipping-and-launch",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/shipping-and-launch",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/shipping-and-launch"
+ },
+ {
+  "old": "show-me",
+  "new": "humanlayer-show-me",
+  "changed": true,
+  "publisher": "humanlayer",
+  "source_type": "git",
+  "source_ref": "https://github.com/humanlayer/skills.git",
+  "source_subpath": "plugins/show-me/skills/show-me",
+  "identity": "https://github.com/humanlayer/skills#plugins/show-me/skills/show-me"
+ },
+ {
+  "old": "skill-stack-doctor",
+  "new": "hengyangds-skill-stack-doctor",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/skill-stack-doctor",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/skill-stack-doctor"
+ },
+ {
+  "old": "slideshow",
+  "new": "heygen-com-slideshow",
+  "changed": true,
+  "publisher": "heygen-com",
+  "source_type": "git",
+  "source_ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/slideshow",
+  "source_subpath": "skills/slideshow",
+  "identity": "https://github.com/heygen-com/hyperframes#skills/slideshow"
+ },
+ {
+  "old": "songsee",
+  "new": "openclaw-songsee",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/songsee",
+  "identity": "https://github.com/openclaw/openclaw#skills/songsee"
+ },
+ {
+  "old": "songwriting-and-ai-music",
+  "new": "nousresearch-songwriting-and-ai-music",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/creative/songwriting-and-ai-music",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/creative/songwriting-and-ai-music"
+ },
+ {
+  "old": "source-driven-development",
+  "new": "addyosmani-source-driven-development",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/source-driven-development",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/source-driven-development"
+ },
+ {
+  "old": "source-grounded-research",
+  "new": "egoistdeveloper-source-grounded-research",
+  "changed": true,
+  "publisher": "egoistdeveloper",
+  "source_type": "git",
+  "source_ref": "https://github.com/EgoistDeveloper/codex-skills-foundation.git",
+  "source_subpath": "plugins/engineering-foundation-core/skills/source-grounded-research",
+  "identity": "https://github.com/EgoistDeveloper/codex-skills-foundation#plugins/engineering-foundation-core/skills/source-grounded-research"
+ },
+ {
+  "old": "spatial",
+  "new": "duckdb-spatial",
+  "changed": true,
+  "publisher": "duckdb",
+  "source_type": "git",
+  "source_ref": "https://github.com/duckdb/duckdb-skills/tree/main/skills/spatial",
+  "source_subpath": "skills/spatial",
+  "identity": "https://github.com/duckdb/duckdb-skills#skills/spatial"
+ },
+ {
+  "old": "spec-aligner",
+  "new": "hengyangds-spec-aligner",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/spec-aligner",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/spec-aligner"
+ },
+ {
+  "old": "spec-driven-development",
+  "new": "addyosmani-spec-driven-development",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/spec-driven-development",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/spec-driven-development"
+ },
+ {
+  "old": "spike",
+  "new": "openclaw-spike",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/spike",
+  "identity": "https://github.com/openclaw/openclaw#skills/spike"
+ },
+ {
+  "old": "stride-analysis-patterns",
+  "new": "wshobson-stride-analysis-patterns",
+  "changed": true,
+  "publisher": "wshobson",
+  "source_type": "git",
+  "source_ref": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/stride-analysis-patterns",
+  "source_subpath": "plugins/security-scanning/skills/stride-analysis-patterns",
+  "identity": "https://github.com/wshobson/agents#plugins/security-scanning/skills/stride-analysis-patterns"
+ },
+ {
+  "old": "style-sampling",
+  "new": "heygen-com-style-sampling",
+  "changed": true,
+  "publisher": "heygen-com",
+  "source_type": "git",
+  "source_ref": "https://github.com/heygen-com/hyperframes/tree/main/skills/style-sampling",
+  "source_subpath": "skills/style-sampling",
+  "identity": "https://github.com/heygen-com/hyperframes#skills/style-sampling"
+ },
+ {
+  "old": "supply-chain-risk-auditor",
+  "new": "trailofbits-supply-chain-risk-auditor",
+  "changed": true,
+  "publisher": "trailofbits",
+  "source_type": "git",
+  "source_ref": "https://github.com/trailofbits/skills/tree/main/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor",
+  "source_subpath": "plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor",
+  "identity": "https://github.com/trailofbits/skills#plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor"
+ },
+ {
+  "old": "technical-writing",
+  "new": "riekelt-technical-writing",
+  "changed": true,
+  "publisher": "riekelt",
+  "source_type": "git",
+  "source_ref": "https://github.com/riekelt/technical-writer.git",
+  "source_subpath": "plugins/technical-writer/skills/technical-writing",
+  "identity": "https://github.com/riekelt/technical-writer#plugins/technical-writer/skills/technical-writing"
+ },
+ {
+  "old": "terminal-sense",
+  "new": "hengyangds-terminal-sense",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/terminal-sense",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/terminal-sense"
+ },
+ {
+  "old": "test-pilot",
+  "new": "hengyangds-test-pilot",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/test-pilot",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/test-pilot"
+ },
+ {
+  "old": "theme-factory",
+  "new": "anthropics-theme-factory",
+  "changed": true,
+  "publisher": "anthropics",
+  "source_type": "git",
+  "source_ref": "https://github.com/anthropics/skills.git",
+  "source_subpath": "skills/theme-factory",
+  "identity": "https://github.com/anthropics/skills#skills/theme-factory"
+ },
+ {
+  "old": "threat-mitigation-mapping",
+  "new": "wshobson-threat-mitigation-mapping",
+  "changed": true,
+  "publisher": "wshobson",
+  "source_type": "git",
+  "source_ref": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/threat-mitigation-mapping",
+  "source_subpath": "plugins/security-scanning/skills/threat-mitigation-mapping",
+  "identity": "https://github.com/wshobson/agents#plugins/security-scanning/skills/threat-mitigation-mapping"
+ },
+ {
+  "old": "ui-ux-pro-max",
+  "new": "nextlevelbuilder-ui-ux-pro-max",
+  "changed": true,
+  "publisher": "nextlevelbuilder",
+  "source_type": "git",
+  "source_ref": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+  "source_subpath": ".claude/skills/ui-ux-pro-max",
+  "identity": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#.claude/skills/ui-ux-pro-max"
+ },
+ {
+  "old": "using-agent-skills",
+  "new": "addyosmani-using-agent-skills",
+  "changed": true,
+  "publisher": "addyosmani",
+  "source_type": "git",
+  "source_ref": "https://github.com/addyosmani/agent-skills.git",
+  "source_subpath": "skills/using-agent-skills",
+  "identity": "https://github.com/addyosmani/agent-skills#skills/using-agent-skills"
+ },
+ {
+  "old": "wayfinder",
+  "new": "mattpocock-wayfinder",
+  "changed": true,
+  "publisher": "mattpocock",
+  "source_type": "git",
+  "source_ref": "https://github.com/mattpocock/skills.git",
+  "source_subpath": "skills/engineering/wayfinder",
+  "identity": "https://github.com/mattpocock/skills#skills/engineering/wayfinder"
+ },
+ {
+  "old": "web-design-reviewer",
+  "new": "github-web-design-reviewer",
+  "changed": true,
+  "publisher": "github",
+  "source_type": "git",
+  "source_ref": "https://github.com/github/awesome-copilot/tree/main/skills/web-design-reviewer",
+  "source_subpath": "skills/web-design-reviewer",
+  "identity": "https://github.com/github/awesome-copilot#skills/web-design-reviewer"
+ },
+ {
+  "old": "weekly-review-planning",
+  "new": "nousresearch-weekly-review-planning",
+  "changed": true,
+  "publisher": "nousresearch",
+  "source_type": "git",
+  "source_ref": "https://github.com/NousResearch/hermes-agent.git",
+  "source_subpath": "skills/productivity/weekly-review-planning",
+  "identity": "https://github.com/NousResearch/hermes-agent#skills/productivity/weekly-review-planning"
+ },
+ {
+  "old": "worktree-guardian",
+  "new": "hengyangds-worktree-guardian",
+  "changed": true,
+  "publisher": "hengyangds",
+  "source_type": "git",
+  "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+  "source_subpath": "skills/worktree-guardian",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/worktree-guardian"
+ },
+ {
+  "old": "write-pr-description",
+  "new": "warpdotdev-write-pr-description",
+  "changed": true,
+  "publisher": "warpdotdev",
+  "source_type": "git",
+  "source_ref": "https://github.com/warpdotdev/common-skills/tree/main/.agents/skills/write-pr-description",
+  "source_subpath": ".agents/skills/write-pr-description",
+  "identity": "https://github.com/warpdotdev/common-skills#.agents/skills/write-pr-description"
+ },
+ {
+  "old": "write-swift",
+  "new": "emilkowalski-write-swift",
+  "changed": true,
+  "publisher": "emilkowalski",
+  "source_type": "git",
+  "source_ref": "https://github.com/emilkowalski/skills.git",
+  "source_subpath": "skills/write-swift",
+  "identity": "https://github.com/emilkowalski/skills#skills/write-swift"
+ },
+ {
+  "old": "writing-changelogs",
+  "new": "riekelt-writing-changelogs",
+  "changed": true,
+  "publisher": "riekelt",
+  "source_type": "git",
+  "source_ref": "https://github.com/riekelt/technical-writer.git",
+  "source_subpath": "plugins/technical-writer/skills/writing-changelogs",
+  "identity": "https://github.com/riekelt/technical-writer#plugins/technical-writer/skills/writing-changelogs"
+ },
+ {
+  "old": "writing-clearly-and-concisely",
+  "new": "obra-writing-clearly-and-concisely",
+  "changed": true,
+  "publisher": "obra",
+  "source_type": "git",
+  "source_ref": "https://github.com/obra/the-elements-of-style/tree/main/skills/writing-clearly-and-concisely",
+  "source_subpath": "skills/writing-clearly-and-concisely",
+  "identity": "https://github.com/obra/the-elements-of-style#skills/writing-clearly-and-concisely"
+ },
+ {
+  "old": "writing-issues",
+  "new": "riekelt-writing-issues",
+  "changed": true,
+  "publisher": "riekelt",
+  "source_type": "git",
+  "source_ref": "https://github.com/riekelt/technical-writer.git",
+  "source_subpath": "plugins/technical-writer/skills/writing-issues",
+  "identity": "https://github.com/riekelt/technical-writer#plugins/technical-writer/skills/writing-issues"
+ },
+ {
+  "old": "writing-postmortems",
+  "new": "riekelt-writing-postmortems",
+  "changed": true,
+  "publisher": "riekelt",
+  "source_type": "git",
+  "source_ref": "https://github.com/riekelt/technical-writer.git",
+  "source_subpath": "plugins/technical-writer/skills/writing-postmortems",
+  "identity": "https://github.com/riekelt/technical-writer#plugins/technical-writer/skills/writing-postmortems"
+ },
+ {
+  "old": "writing-runbooks",
+  "new": "riekelt-writing-runbooks",
+  "changed": true,
+  "publisher": "riekelt",
+  "source_type": "git",
+  "source_ref": "https://github.com/riekelt/technical-writer.git",
+  "source_subpath": "plugins/technical-writer/skills/writing-runbooks",
+  "identity": "https://github.com/riekelt/technical-writer#plugins/technical-writer/skills/writing-runbooks"
+ },
+ {
+  "old": "xlsx",
+  "new": "anthropics-xlsx",
+  "changed": true,
+  "publisher": "anthropics",
+  "source_type": "git",
+  "source_ref": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+  "source_subpath": "skills/xlsx",
+  "identity": "https://github.com/anthropics/skills#skills/xlsx"
+ },
+ {
+  "old": "xurl",
+  "new": "openclaw-xurl",
+  "changed": true,
+  "publisher": "openclaw",
+  "source_type": "git",
+  "source_ref": "https://github.com/openclaw/openclaw",
+  "source_subpath": "skills/xurl",
+  "identity": "https://github.com/openclaw/openclaw#skills/xurl"
+ }
+]
