@@ -34,6 +34,18 @@ archive, remove `node_modules/` inside its `work/` folders and any `.git`
 folder a task created there. `skills-audit/backups/` and
 `skills-audit/rollback-*.tgz` stay out of Git.
 
+Each batch folder stays whole while any ledger row or record cites it: its
+`cases.json`, `results/`, `logs/` and per-run logs (`events.jsonl`, `err.txt`,
+`last.txt`, `out.txt`, `usage.json`). The `runs/<package>/<harness>/work`
+folders hold what the agents produced; after a retrospective has reviewed the
+batch and no row cites it any more, they may be emptied, leaving the logs.
+Older batches' `run.py` copies stay as the record of the command that produced
+their results; new batches use the single `skills-audit/l2_runner.py` with
+`L2_BASE` set to the batch directory. Nothing was removed under this rule on
+2026-12-25. The first candidate is `l2-20261219-backlog/runs/canvas-design`
+(about 48 MB of work output): no ledger row names this batch for
+`canvas-design`.
+
 Evidence binds to content, not to `source_revision`: the Manager advances
 `source_revision` on its checks and on repository commits even when this
 package's bytes stay the same (a provenance-only commit, a sibling folder in
