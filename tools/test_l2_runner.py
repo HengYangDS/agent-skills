@@ -69,5 +69,32 @@ class CaseKeyTest(unittest.TestCase):
         self.assertIsNone(self.mod.case_key("nobody--missing-case"))
 
 
+class PrefixAwareSkillTest(unittest.TestCase):
+    def setUp(self):
+        self.mod, self.tmp = load([{"package": "evaluation-methodology", "prompt": "x"}])
+
+    def tearDown(self):
+        self.tmp.cleanup()
+        os.environ.pop("L2_BASE", None)
+
+    def test_pattern_matches_prefixed_deployed_link(self):
+        pats = self.mod.skill_patterns("evaluation-methodology")
+        blob = 'cat /Users/yheng/.codex/skills/wshobson--evaluation-methodology/SKILL.md'
+        self.assertTrue(any(p.search(blob) for p in pats))
+
+    def test_pattern_does_not_match_longer_name(self):
+        pats = self.mod.skill_patterns("evaluation-methodology")
+        blob = 'skills/wshobson--evaluation-methodology-extra/SKILL.md'
+        self.assertFalse(any(p.search(blob) for p in pats))
+
+    def test_claude_skill_call_with_prefixed_name(self):
+        t = Path(self.tmp.name) / "transcript.jsonl"
+        t.write_text(json.dumps({"message": {"content": [
+            {"type": "tool_use", "name": "Skill", "input": {"skill": "wshobson--evaluation-methodology"}}]}}) + "\n")
+        loaded, hits = self.mod.claude_skill(str(t), "evaluation-methodology")
+        self.assertTrue(loaded)
+        self.assertEqual(hits, ["Skill(wshobson--evaluation-methodology)"])
+
+
 if __name__ == "__main__":
     unittest.main()

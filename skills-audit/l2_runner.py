@@ -148,10 +148,17 @@ def check_accept(pkg, harness):
     return ok, details
 
 
+def skill_names(pkg):
+    return {pkg, ALIAS.get(pkg, pkg), DIRS.get(pkg, pkg)}
+
+
 def skill_patterns(pkg):
-    names = {pkg, ALIAS.get(pkg, pkg), DIRS.get(pkg, pkg)}
-    return [re.compile(r'skills/' + re.escape(n) + r'(/|["\'\s]|$)') for n in names] + \
-           [re.compile(r'"name"\s*:\s*"' + re.escape(n) + r'"') for n in names]
+    # Deployed links carry the library name (`publisher--upstream`); cases and
+    # evidence use the upstream name, so patterns also accept one publisher prefix.
+    prefix = r'(?:[a-z0-9-]+--)?'
+    names = skill_names(pkg)
+    return [re.compile(r'skills/' + prefix + re.escape(n) + r'(/|["\'\s]|$)') for n in names] + \
+           [re.compile(r'"name"\s*:\s*"' + prefix + re.escape(n) + r'"') for n in names]
 
 
 def codex_skill(events_path, pkg):
@@ -217,7 +224,8 @@ def claude_skill(transcript, pkg):
                 inp = blk.get('input') or {}
                 if name == 'Skill':
                     sk = str(inp.get('skill', '')).replace('userSettings:', '')
-                    if sk in (pkg, ALIAS.get(pkg, pkg), DIRS.get(pkg, pkg)):
+                    names = skill_names(pkg)
+                    if sk in names or ('--' in sk and sk.split('--', 1)[1] in names):
                         hits.append(f"Skill({sk})")
                 else:
                     blob = json.dumps(inp, ensure_ascii=False)
