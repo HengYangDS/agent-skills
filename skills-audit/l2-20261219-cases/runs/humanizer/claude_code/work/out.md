@@ -1,1 +1,0 @@
-Keeping software reliable takes more than shipping code. Our team looked into how we handle incident response, and one number stood out: 47% of rollbacks happened on days when the on-call engineer had had fewer than 4 hours of uninterrupted sleep. That is a strong enough reason to treat sleep as part of reliability work.

@@ -1,2 +1,0 @@
-.menu { opacity: 0; transform: translateY(-8px); transition: opacity 200ms ease-in, transform 200ms ease-in; }
-.menu.open { opacity: 1; transform: translateY(0); }

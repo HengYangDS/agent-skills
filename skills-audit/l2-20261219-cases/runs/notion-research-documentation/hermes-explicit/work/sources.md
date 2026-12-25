@@ -1,1 +1,0 @@
-Source A (support ticket analysis, March): password reset emails reached 82% of users within 5 minutes; SMS reached 64% and cost $0.04 each. Source B (security review, January): SMS one-time codes are vulnerable to SIM swapping; email reset links expire after 15 minutes.

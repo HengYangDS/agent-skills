@@ -1,4 +1,0 @@
-order_id,customer,amount_cents,status,created_at
-1,acme,1250,paid,2026-12-01
-2,test_account,99999,paid,2026-12-01
-3,globex,-500,refund,2026-12-02

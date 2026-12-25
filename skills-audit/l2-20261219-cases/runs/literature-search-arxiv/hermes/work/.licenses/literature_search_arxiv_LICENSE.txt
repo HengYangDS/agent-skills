@@ -1,4 +1,0 @@
-2026-12-19: This search used the literature-search-arxiv skill, which queries the arXiv API.
-Please check arXiv's Terms of Use and API terms at https://info.arxiv.org/help/api/index.html
-and always check the license of each retrieved paper for any restrictions.
-2026-12-19 23:24:33 CST

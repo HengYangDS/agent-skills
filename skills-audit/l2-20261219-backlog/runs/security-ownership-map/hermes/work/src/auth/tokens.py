@@ -1,2 +1,0 @@
-def issue():
-    return "tt"

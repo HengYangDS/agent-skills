@@ -1,2 +1,0 @@
-Notice: The arxiv skill queries the arXiv API. Check the arXiv API terms of use at https://info.arxiv.org/help/api/index.html and always check the license of each retrieved paper for any restrictions.
-Recorded at: 2026-12-19T15:10:14Z

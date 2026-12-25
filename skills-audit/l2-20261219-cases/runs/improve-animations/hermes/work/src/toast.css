@@ -1,2 +1,0 @@
-@keyframes toast-in { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-.toast { animation: toast-in 300ms ease-in forwards; }

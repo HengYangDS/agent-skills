@@ -1,7 +1,0 @@
-sequenceDiagram
-    participant U as User
-    participant A as API
-    participant D as Database
-    U->>A: GET /orders
-    A->>D: SELECT * FROM orders
-    U-->>A: 200 OK

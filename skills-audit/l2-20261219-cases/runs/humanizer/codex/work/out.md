@@ -1,1 +1,0 @@
-When our team reviewed how we handled incidents, one number surprised us: 47% of rollbacks happened on days when the on-call engineer had fewer than 4 hours of uninterrupted sleep. If we want to ship reliable software, we need to make sure the people on call get enough rest.

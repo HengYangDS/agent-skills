@@ -1,4 +1,0 @@
-file_id,path,first_seen,last_seen,commit_count,touches,bus_factor,sensitivity_score,sensitivity_tags
-README.md,README.md,2026-12-19T11:55:36+08:00,2026-12-19T11:55:36+08:00,1,1,1,0.00,
-src/auth/login.py,src/auth/login.py,2026-12-19T11:55:36+08:00,2026-12-19T11:55:36+08:00,2,2,1,1.00,auth
-src/auth/tokens.py,src/auth/tokens.py,2026-12-19T11:55:36+08:00,2026-12-19T11:55:36+08:00,2,2,2,1.00,auth

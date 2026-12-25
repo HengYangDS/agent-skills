@@ -1,4 +1,0 @@
----
-tags: [project]
----
-# Project Alpha

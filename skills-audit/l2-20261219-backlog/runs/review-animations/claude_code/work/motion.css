@@ -1,4 +1,0 @@
-.menu { transition: all 1.2s ease-in; }
-.menu:hover { margin-top: 40px; width: 120%; }
-.modal { animation: bounce 3s infinite; }
-@keyframes bounce { from { top: 0; } to { top: 10px; } }

@@ -1,2 +1,0 @@
-- **Toasts: Sonner** — Mount `<Toaster />` once at the root of your React app, then call `toast('Saved')` from any component.
-- **Drag and drop: dnd kit** — Its React hooks let users reorder items with a mouse, touchscreen, or keyboard.

@@ -1,3 +1,0 @@
-# Shop
-
-Internal order helpers.
