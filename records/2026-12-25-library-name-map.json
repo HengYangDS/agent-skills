@@ -6,8 +6,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/accessibility-audit",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/accessibility-audit"
+  "source_subpath": "skills/hengyangds--accessibility-audit",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--accessibility-audit"
  },
  {
   "old": "agent-merge-conflict-arbiter",
@@ -26,8 +26,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/agent-reach",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/agent-reach"
+  "source_subpath": "skills/hengyangds--agent-reach",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--agent-reach"
  },
  {
   "old": "agent-swarm",
@@ -36,8 +36,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/agent-swarm",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/agent-swarm"
+  "source_subpath": "skills/hengyangds--agent-swarm",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--agent-swarm"
  },
  {
   "old": "agentic-actions-auditor",
@@ -255,7 +255,7 @@
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
-  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/backup-and-restore-verification",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/hengyangds--backup-and-restore-verification",
   "source_subpath": null,
   "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/backup-and-restore-verification"
  },
@@ -326,8 +326,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/capability-admission",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/capability-admission"
+  "source_subpath": "skills/hengyangds--capability-admission",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--capability-admission"
  },
  {
   "old": "ce-handoff",
@@ -456,8 +456,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/codex-thread-messaging",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/codex-thread-messaging"
+  "source_subpath": "skills/hengyangds--codex-thread-messaging",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--codex-thread-messaging"
  },
  {
   "old": "competitor-news-monitor",
@@ -476,8 +476,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/config-doctor",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/config-doctor"
+  "source_subpath": "skills/hengyangds--config-doctor",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--config-doctor"
  },
  {
   "old": "constraint-driven-development",
@@ -506,8 +506,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/convergence-engine",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/convergence-engine"
+  "source_subpath": "skills/hengyangds--convergence-engine",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--convergence-engine"
  },
  {
   "old": "convert-file",
@@ -845,7 +845,7 @@
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
-  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/git-history-backup",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/hengyangds--git-history-backup",
   "source_subpath": null,
   "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/git-history-backup"
  },
@@ -935,7 +935,7 @@
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
-  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/hermes-local-maintenance",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/hengyangds--hermes-local-maintenance",
   "source_subpath": null,
   "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/hermes-local-maintenance"
  },
@@ -985,7 +985,7 @@
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
-  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/hindsight-server-operations",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/hengyangds--hindsight-server-operations",
   "source_subpath": null,
   "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/hindsight-server-operations"
  },
@@ -1086,8 +1086,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/improve-skill",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/improve-skill"
+  "source_subpath": "skills/hengyangds--improve-skill",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--improve-skill"
  },
  {
   "old": "incremental-implementation",
@@ -1156,8 +1156,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/knowledge-base",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/knowledge-base"
+  "source_subpath": "skills/hengyangds--knowledge-base",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--knowledge-base"
  },
  {
   "old": "knowledge-distillation-writer",
@@ -1166,8 +1166,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/knowledge-distillation-writer",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/knowledge-distillation-writer"
+  "source_subpath": "skills/hengyangds--knowledge-distillation-writer",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--knowledge-distillation-writer"
  },
  {
   "old": "literature-search-arxiv",
@@ -1195,7 +1195,7 @@
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
-  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/local-model-ops",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/hengyangds--local-model-ops",
   "source_subpath": null,
   "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/local-model-ops"
  },
@@ -1216,8 +1216,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/market-data-contract-test",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/market-data-contract-test"
+  "source_subpath": "skills/hengyangds--market-data-contract-test",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--market-data-contract-test"
  },
  {
   "old": "marketplace-inventory-router",
@@ -1226,8 +1226,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/marketplace-inventory-router",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/marketplace-inventory-router"
+  "source_subpath": "skills/hengyangds--marketplace-inventory-router",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--marketplace-inventory-router"
  },
  {
   "old": "mcp-builder",
@@ -1286,8 +1286,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/mermaid-design-review",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/mermaid-design-review"
+  "source_subpath": "skills/hengyangds--mermaid-design-review",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--mermaid-design-review"
  },
  {
   "old": "migrate-to-codex",
@@ -1306,8 +1306,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/migration-buddy",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/migration-buddy"
+  "source_subpath": "skills/hengyangds--migration-buddy",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--migration-buddy"
  },
  {
   "old": "mobile-native",
@@ -1415,7 +1415,7 @@
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
-  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/omh-memory-curation",
+  "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/hengyangds--omh-memory-curation",
   "source_subpath": null,
   "identity": "local:/Users/yheng/projects/personal-agent-skills/skills/omh-memory-curation"
  },
@@ -1636,8 +1636,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/public-market-data-ingestion",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/public-market-data-ingestion"
+  "source_subpath": "skills/hengyangds--public-market-data-ingestion",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--public-market-data-ingestion"
  },
  {
   "old": "python-debugpy",
@@ -1656,8 +1656,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/quant-experiment-admission",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/quant-experiment-admission"
+  "source_subpath": "skills/hengyangds--quant-experiment-admission",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--quant-experiment-admission"
  },
  {
   "old": "quant-research-writer",
@@ -1666,8 +1666,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/quant-research-writer",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/quant-research-writer"
+  "source_subpath": "skills/hengyangds--quant-research-writer",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--quant-research-writer"
  },
  {
   "old": "query",
@@ -1786,8 +1786,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/review-router",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/review-router"
+  "source_subpath": "skills/hengyangds--review-router",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--review-router"
  },
  {
   "old": "risk-aging-review",
@@ -1796,8 +1796,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/risk-aging-review",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/risk-aging-review"
+  "source_subpath": "skills/hengyangds--risk-aging-review",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--risk-aging-review"
  },
  {
   "old": "risk-register",
@@ -1856,8 +1856,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/screenshot-qa",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/screenshot-qa"
+  "source_subpath": "skills/hengyangds--screenshot-qa",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--screenshot-qa"
  },
  {
   "old": "sdlc-review",
@@ -1936,8 +1936,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/skill-stack-doctor",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/skill-stack-doctor"
+  "source_subpath": "skills/hengyangds--skill-stack-doctor",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--skill-stack-doctor"
  },
  {
   "old": "slideshow",
@@ -2006,8 +2006,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/spec-aligner",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/spec-aligner"
+  "source_subpath": "skills/hengyangds--spec-aligner",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--spec-aligner"
  },
  {
   "old": "spec-driven-development",
@@ -2076,8 +2076,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/terminal-sense",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/terminal-sense"
+  "source_subpath": "skills/hengyangds--terminal-sense",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--terminal-sense"
  },
  {
   "old": "test-pilot",
@@ -2086,8 +2086,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/test-pilot",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/test-pilot"
+  "source_subpath": "skills/hengyangds--test-pilot",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--test-pilot"
  },
  {
   "old": "theme-factory",
@@ -2166,8 +2166,8 @@
   "publisher": "hengyangds",
   "source_type": "git",
   "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
-  "source_subpath": "skills/worktree-guardian",
-  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/worktree-guardian"
+  "source_subpath": "skills/hengyangds--worktree-guardian",
+  "identity": "https://github.com/HengYangDS/personal-agent-skills#skills/hengyangds--worktree-guardian"
  },
  {
   "old": "write-pr-description",
