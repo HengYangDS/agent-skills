@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-25T20:21:20+08:00",
+ "ended": "2026-12-25T20:23:26+08:00",
+ "seconds": 126.3,
+ "exit": 0,
+ "session_id": "local-13314d26974f83bde9f3843773bcf356a310f6415078df1bf47a6a82e45bb38d",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/mattpocock--wayfinder\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "assistant/None: ommand\\\": \\\"ls -la /Users/yheng/.hermes/skills/mattpocock--wayfinder/ && ls -R /Users/yheng/.hermes/skills/mattpocock--wayfinder/ | head -50; echo --",
+  "assistant/None:  | head -50 && cat /Users/yheng/.hermes/skills/mattpocock--wayfinder/openai.yaml\\\"}\"}}]"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.md: 1/13 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "mattpocock--wayfinder",
+ "harness": "hermes-explicit"
+}

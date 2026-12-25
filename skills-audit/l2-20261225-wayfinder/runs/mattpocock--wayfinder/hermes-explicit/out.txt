@@ -1,0 +1,11 @@
+I charted the map with the wayfinder skill and wrote it into `wayfinder/` in this directory. The repository has no issue tracker, so the skill's default local markdown tracker is used (conventions in `wayfinder/README.md`).
+
+**结论**: The map is `wayfinder/map.md`, with 9 child tickets in `wayfinder/tickets/`. Three are on the frontier now (open, unclaimed, no open blockers): **Downtime budget**, **Store contract inventory** (research), **Target PostgreSQL environment**. The other six wait on those: **Provision a measured PostgreSQL parity target** (task, waits on Target environment), **Cutover topology**, **Schema and value mapping** and **Reconciliation on PostgreSQL** (wait on Store contract inventory), then **Rollback boundary** and **Parity verification and acceptance** behind those.
+
+The destination is a locked set of decisions for a zero-downtime SQLite→PostgreSQL move, not the migration itself; the map's **Not yet specified** lists six fog items (backfill, in-flight requests at the flip, pooling, divergence alerts, SQLite decommissioning, rehearsal), and **Out of scope** rules out the reporting read replica, schema redesign and reconciliation rule changes.
+
+**待我**: Nothing waits on you to start: charting is one session's work, and per the skill it resolves no ticket. Claiming a frontier ticket (set `assignee`) and resolving it is the next step.
+
+**未证实**: `README.md` names `api/`, `store/` and `jobs/reconcile.py`, but this checkout contains only `README.md` and `docs/billing.md`, so no ticket rests on code facts yet — that is why **Store contract inventory** comes first. The skill says to fire a research subagent for research tickets on a throwaway branch; I did not, because there is no git repository here and no code to read, so the inventory is still to be done. The tracker format is my own choice since no tracker doc was available; change it if the team has a preferred one.
+
+Skipped: no prototypes or grilling rounds were run against a live person (none present), so ticket questions carry no recommended answers.

@@ -1154,6 +1154,42 @@
    "note": "the plain request did not select the skill; the task passed when the skill was named"
   },
   {
+   "package": "mattpocock--wayfinder",
+   "harness": "claude_code",
+   "revision": "46568688adbc17e049ce16d7d5eb2a04eee0040381accf2ccfb1e61c1070edb1",
+   "state": "passed",
+   "since": "2026-12-25",
+   "layer": "L2",
+   "evidence": [
+    "skills-audit/l2-20261225-wayfinder/results/mattpocock--wayfinder__claude_code.json"
+   ],
+   "note": "the skill is disable-model-invocation, so the Skill tool refused it; the run read the installed SKILL.md directly and wrote a map and 9 tickets"
+  },
+  {
+   "package": "mattpocock--wayfinder",
+   "harness": "codex",
+   "revision": "46568688adbc17e049ce16d7d5eb2a04eee0040381accf2ccfb1e61c1070edb1",
+   "state": "passed",
+   "since": "2026-12-25",
+   "layer": "L2",
+   "evidence": [
+    "skills-audit/l2-20261225-wayfinder/results/mattpocock--wayfinder__codex-explicit.json"
+   ],
+   "note": "the task named the skill; it wrote a map and 9 tickets under .scratch"
+  },
+  {
+   "package": "mattpocock--wayfinder",
+   "harness": "hermes",
+   "revision": "46568688adbc17e049ce16d7d5eb2a04eee0040381accf2ccfb1e61c1070edb1",
+   "state": "passed",
+   "since": "2026-12-25",
+   "layer": "L2",
+   "evidence": [
+    "skills-audit/l2-20261225-wayfinder/results/mattpocock--wayfinder__hermes-explicit.json"
+   ],
+   "note": "the task named the skill; it wrote a map and 9 tickets under wayfinder/"
+  },
+  {
    "package": "alirezarezvani--codebase-onboarding",
    "harness": "claude_code",
    "revision": "90be3ae9bc777697e69fc28533f05ad4a25cac258d347d5cf043685b8adebe94",

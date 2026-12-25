@@ -1,0 +1,7 @@
+已按 Wayfinder 的本地 Markdown 约定写入[迁移决策地图](.scratch/billing-postgresql/map.md)和 [9 张工单](.scratch/billing-postgresql/issues/)。
+
+**目前有 5 项可以开始，4 项等待前置决策。** 建议先讨论[什么算不停机](.scratch/billing-postgresql/issues/01-availability.md)，明确切换期间读写可用性和超时的验收标准。
+
+地图已纳入夜间对账、付款重试、数据一致性、切换与回退。所有工单均保留开放状态，链接和依赖关系已校验。
+
+**未证实**：仓库只有架构文档，没有源码或生产数据。迁移方案仍待确认，本轮未执行迁移。

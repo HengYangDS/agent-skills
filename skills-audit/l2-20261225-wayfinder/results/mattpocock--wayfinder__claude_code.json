@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-25T20:42:12+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Bash: {\"command\": \"/bin/ls -la /Users/yheng/.claude/skills/mattpocock--wayfinder; echo \\\"===\\\"; find /Users/yheng/.claude/skills/mattpocock--wayfinder -type f | head ",
+  "Bash: {\"command\": \"/bin/ls -la /Users/yheng/.claude/skills/mattpocock--wayfinder; echo \\\"===\\\"; find /Users/yheng/.claude/skills/mattpocock--wayfinder -type f | head ",
+  "Bash: {\"command\": \"cat /Users/yheng/.claude/skills/mattpocock--wayfinder/SKILL.md\", \"description\": \"Read wayfinder SKILL.md\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.md: 1/12 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/Users/yheng/.claude/projects/-Users-yheng/f6d3f7f0-8d45-47dd-912e-d53c61179bba/subagents/agent-a5eb783f8dea09d20.jsonl",
+ "package": "mattpocock--wayfinder",
+ "harness": "claude_code"
+}
