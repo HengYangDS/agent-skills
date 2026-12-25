@@ -73,7 +73,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 CONFIG = Path(__file__).resolve().with_name("skills-consistency.json")
-INTENT = Path(__file__).resolve().parent.parent / "intent.toml"
+INTENT = Path(__file__).resolve().parent.parent / "governance" / "intent.toml"
 EVIDENCE = Path(__file__).resolve().parent.parent / "evals" / "evidence.json"
 SM = "skills-manager-cli"
 TIMEOUT = 60

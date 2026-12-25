@@ -44,7 +44,7 @@ def with_exception(**fields):
 
 class Contract(unittest.TestCase):
     def test_repository_intent_is_valid(self):
-        self.assertEqual(intent.problems((HERE.parent / "intent.toml").read_text()), [])
+        self.assertEqual(intent.problems((HERE.parent / "governance" / "intent.toml").read_text()), [])
 
     def test_valid_exception_passes(self):
         self.assertEqual(intent.problems(BASE + GOOD), [])
@@ -108,7 +108,7 @@ class Pins(unittest.TestCase):
         self.assertTrue(any("duplicate pin" in p for p in intent.problems(text)))
 
     def test_repository_pins_are_valid(self):
-        self.assertEqual(intent.problems((HERE.parent / "intent.toml").read_text()), [])
+        self.assertEqual(intent.problems((HERE.parent / "governance" / "intent.toml").read_text()), [])
 
 
 THREE = """schema_version = 1

@@ -25,7 +25,7 @@ except ModuleNotFoundError:  # the daily audit's Python 3.9 imports evaluate() o
     tomllib = None
 
 HERE = Path(__file__).resolve().parent
-DEFAULT = HERE.parent / "intent.toml"
+DEFAULT = HERE.parent / "governance" / "intent.toml"
 KINDS = ("bound", "no_facility", "acceptance_failed", "withdrawn", "elsewhere")
 FIELDS = ("package", "harness", "kind", "reason", "since")
 PIN_FIELDS = ("package", "branch", "revision", "since")

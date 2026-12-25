@@ -8,9 +8,9 @@ and dated records. It owns no skill package and no live deployment state.
 
 ## What lives here
 
-- `STANDARD.md` — the source-and-sync standard; the only copy. The notes
+- `governance/standard.md` — the source-and-sync standard; the only copy. The notes
   repository's `skills.md` is a pointer here.
-- `intent.toml` — managed harnesses (the consistency check reads them from
+- `governance/intent.toml` — managed harnesses (the consistency check reads them from
   here), the symmetric default, and recorded exceptions. `tools/intent.py
 --evaluate` compares them with the live library and lineage scope.
 - `tools/` — `skills-consistency.py` with its config `skills-consistency.json`,
@@ -37,7 +37,7 @@ The daily audit runs `~/.local/libexec/agent/skills-consistency.py`, a link to
 `tools/skills-consistency.py` here, with `/usr/bin/python3` (3.9) until that
 scheduled step is updated to 3.14, so `skills-consistency.py` keeps its line
 reader for the `[[exception]]` blocks. It reads `skills-consistency.json` from
-the directory its resolved path is in and `intent.toml` from the repository root.
+the directory its resolved path is in and `governance/intent.toml` from the repository root.
 
 `roster.py` is read-only: it joins the Skills Manager library, lineage records
 and the evidence ledger and prints one row per package, or one package's

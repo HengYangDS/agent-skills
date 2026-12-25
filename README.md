@@ -6,9 +6,9 @@ and the managed harnesses. It owns no skill package and no live deployment state
 
 ## What lives here
 
-- [STANDARD.md](STANDARD.md): the source-and-sync standard. The notes repository's `skills.md`
+- [governance/standard.md](governance/standard.md): the source-and-sync standard. The notes repository's `skills.md`
   points here.
-- `intent.toml`: the managed harnesses, the symmetric default, the pins and the exceptions.
+- `governance/intent.toml`: the managed harnesses, the symmetric default, the pins and the exceptions.
 - `tools/`: `skills-consistency.py` and its config, `intent.py`, the derived `roster.py`, and their
   tests.
 - `records/` and `decisions/`: dated records and the decisions that change the standard or intent.
