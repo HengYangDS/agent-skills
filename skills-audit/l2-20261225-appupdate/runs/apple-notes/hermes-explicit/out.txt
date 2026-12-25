@@ -1,0 +1,9 @@
+我已读取 Apple Notes，并把前 10 条标题写入 out.md。
+
+```
+/private/tmp/l2-20261225-appupdate/runs/apple-notes/hermes-explicit/work/out.md
+```
+
+我用的是 `memo notes`（memo 0.7.0），它返回了标题和编号。为按「前 10」取数，我只截到第 10 条。
+
+我没有逐条核对标题是否与 Notes 中的实际内容一致，也没有检查这 10 条是否还包含其他信息；标题里的「Notes - 」前缀原样保留。我使用了 memo 的默认缓存，没有加 `-nc` 刷新。

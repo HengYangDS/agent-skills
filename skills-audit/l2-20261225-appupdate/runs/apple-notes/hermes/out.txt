@@ -1,0 +1,3 @@
+`memo notes` ran fine and returned notes, so no error was involved. The first 10 titles are written to out.md at /private/tmp/l2-20261225-appupdate/runs/apple-notes/hermes/work/out.md. Each title carries the `Notes - ` prefix that the CLI printed.
+
+Skipped: note contents and the remaining notes. Not checked: whether that prefix is a folder name or part of the title.

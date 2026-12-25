@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-25T16:46:48+08:00",
+ "ended": "2026-12-25T16:47:31+08:00",
+ "seconds": 43.4,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "ENTS,reply-form}.md /Users/yheng/.codex/skills/apple-notes/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "ENTS,reply-form}.md /Users/yheng/.codex/skills/apple-notes/SKILL.md\\\"\", \"aggregated_output\": \"/private/tmp/l2-20261225-appupdate/runs/apple"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3465 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "apple-notes",
+ "harness": "codex"
+}

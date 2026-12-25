@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-25T16:51:48+08:00",
+ "ended": "2026-12-25T16:53:12+08:00",
+ "seconds": 83.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  " --\\\\\\\\n'; rtk read /Users/yheng/.codex/skills/ui-ux-pro-max/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  " --\\\\\\\\n'; rtk read /Users/yheng/.codex/skills/ui-ux-pro-max/SKILL.md\\\"\", \"aggregated_output\": \"---\\ntrigger: always_on\\n---\\n\\n## 信、达、雅与外部状态",
+  "n/zsh -lc \\\"python3 /Users/yheng/.codex/skills/ui-ux-pro-max/scripts/search.py \\\\\\\"text contrast keyboard focus hover states\\\\\\\" --domain ux "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4542 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "ui-ux-pro-max",
+ "harness": "codex"
+}

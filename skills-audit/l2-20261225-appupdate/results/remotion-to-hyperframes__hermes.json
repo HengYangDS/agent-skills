@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-25T16:49:48+08:00",
+ "ended": "2026-12-25T16:52:04+08:00",
+ "seconds": 135.4,
+ "exit": 0,
+ "session_id": "local-3e8582bcc7c7a6125bb1e1081c252ce176f724b729e029e8f34a680f23c3e06e",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/remotion-to-hyperframes\", \"linked_files\": {\"references\": [\"references/parameters.md\", \"references/transi",
+  "assistant/None: which npx node; ls /Users/yheng/.hermes/skills/remotion-to-hyperframes/..; ls /Users/yheng/.hermes/skills/hyperframes/scripts 2>/dev/null | head\\\"}\"}}]",
+  "tool/terminal: lication Support/skills-manager/library/skills/remotion-to-hyperframes\"} "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1795 bytes)",
+  "out.md: ok (1795 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "remotion-to-hyperframes",
+ "harness": "hermes"
+}

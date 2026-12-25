@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-25T16:49:02+08:00",
+ "ended": "2026-12-25T16:51:48+08:00",
+ "seconds": 166.7,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "reply-form}.md; cat /Users/yheng/.codex/skills/remotion-to-hyperframes/SKILL.md; cat package.json src/Root.tsx\\\"\", \"aggregated_output\": \"\", \"exit_code\"",
+  "reply-form}.md; cat /Users/yheng/.codex/skills/remotion-to-hyperframes/SKILL.md; cat package.json src/Root.tsx\\\"\", \"aggregated_output\": \"---\\ntrigger: ",
+  "es/repository-layout.md; wc -l ~/.codex/skills/remotion-to-hyperframes/references/{parameters,sequencing,timing,api-map,eval}.md; cat ~/.codex/skills/h"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (532 bytes)",
+  "out.md: ok (532 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "remotion-to-hyperframes",
+ "harness": "codex"
+}

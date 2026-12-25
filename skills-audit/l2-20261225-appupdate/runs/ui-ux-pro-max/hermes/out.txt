@@ -1,0 +1,7 @@
+Review written to `/private/tmp/l2-20261225-appupdate/runs/ui-ux-pro-max/hermes/work/out.md`.
+
+Verdict: every text color on the page fails WCAG AA. Computed ratios on white: h1 `#c8c8c8` 1.67:1, body `#aaaaaa` 2.32:1, links `#b0b0b0` 2.17:1, button white on `#e0e0e0` 1.32:1. Sizes are inverted (11px copy, 13px h1, 16px button), there is no viewport meta, the primary CTA is a button that navigates nowhere, and no control has hover, focus or sub-24px padding.
+
+The file lists 13 prioritized fixes (P0–P2) with exact values and a drop-in corrected page; all replacement ratios were computed rather than estimated.
+
+Skipped: no live rendering or browser check, and no dark-mode pass — nothing was added there. Risk: the rewrite replaces the copy ("Get started" link removed, hero sentence replaced), so confirm the wording before shipping.

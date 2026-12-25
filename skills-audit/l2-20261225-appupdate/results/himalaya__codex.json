@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-25T16:47:31+08:00",
+ "ended": "2026-12-25T16:48:08+08:00",
+ "seconds": 36.9,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "TS.md; fi; rtk read /Users/yheng/.codex/skills/himalaya/SKILL.md; rtk ls -la'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"i",
+  "TS.md; fi; rtk read /Users/yheng/.codex/skills/himalaya/SKILL.md; rtk ls -la'\", \"aggregated_output\": \"/private/tmp/l2-20261225-appupdate"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (587 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "himalaya",
+ "harness": "codex"
+}

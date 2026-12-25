@@ -1,0 +1,9 @@
+已完成 **Native（原生）导入**，保留了标题、样式和淡入动画的可编辑性，原始 Remotion 文件未改动。
+
+- [index.html](index.html) — HyperFrames 入口，可在 Studio 修改标题。
+- [title-card.html](compositions/title-card.html) — 布局与动画。
+- [out.md](out.md) — 导入级别及新增文件清单。
+
+HyperFrames 静态检查零错误、零警告，150 帧透明度计算全部通过。
+
+**未证实**：缺少原始参考视频，尚未完成逐帧画面对比。已执行用量上报命令，未确认服务端是否收到。

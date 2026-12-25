@@ -1,0 +1,5 @@
+我已用 cua-driver 以只读方式查询，并把结果写入 `/private/tmp/l2-20261225-appupdate/runs/cua-driver/hermes/work/out.md`。
+
+当前屏幕上只有 Claude（pid 47950）有窗口：最前面的窗口 window_id 840，标题为空字符串；它下面是标题为 Claude 的主窗口（window_id 837）。没有点击或改动任何东西。
+
+跳过了：其他 Space 上的后台窗口未计入「当前打开的窗口」；未检查其他权限状态。风险：无。

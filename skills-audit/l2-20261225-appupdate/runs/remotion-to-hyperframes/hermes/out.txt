@@ -1,0 +1,9 @@
+I inspected frames from the rendered MP4 at 0 s, 0.5 s, 1.0 s, and 4.0 s:
+
+- 0 s: solid `#111` background, no text (matches Remotion frame 0 with opacity 0).
+- 0.5 s: "Q4 Review" centered, semi-transparent gray (about half opacity).
+- 1.0 s and 4.0 s: fully opaque white text, centered on one line, no clipping or overlap.
+
+No interactive or responsive layout exists — this is a fixed 1920x1080 video canvas. Scaled to a 390px phone width the 80px title is about 16px; it stays a single unclipped line. This evidence is now recorded in `out.md`.
+
+Skipped: no separate mobile render, since a fixed canvas has no breakpoint to change. Risk: the title is small on a phone-sized screen, same as the source composition.

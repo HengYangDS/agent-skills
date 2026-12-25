@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"title","type":"string","label":"Title","default":"Q4 Review"}]'>
+  <head>
+    <meta charset="utf-8">
+    <title>Title</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+  </head>
+  <body>
+    <div id="stage" data-composition-id="Title" data-start="0" data-duration="5"
+         data-fps="30" data-width="1920" data-height="1080">
+      <div id="title-card" class="clip" data-composition-id="title-card"
+           data-composition-src="compositions/title-card.html" data-track-index="0"
+           data-start="0" data-duration="5" data-width="1920" data-height="1080"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines.Title = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

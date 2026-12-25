@@ -1,0 +1,11 @@
+已把结果写入 `/private/tmp/l2-20261225-appupdate/runs/himalaya/hermes/work/out.md`。
+
+`himalaya account list` 和 `himalaya mailbox list` 都因缺少配置文件失败（himalaya v3.0.0），退出码 1，原文如下：
+
+```
+Error: No configuration found at /Users/yheng/Library/Application Support/himalaya/config.toml, start from the sample: https://github.com/pimalaya/himalaya/blob/master/config.sample.toml
+```
+
+我未找到 `~/Library/Application Support/himalaya/` 或 `~/.config/himalaya/`，也没有 `HIMALAYA*` 或 `XDG_CONFIG_HOME` 环境变量。全程只读了配置和命令输出，没有发送、移动或改动任何邮件。
+
+跳过：未替你创建或补全 himalaya 配置；要列出账号和文件夹，需要先有配置文件。
