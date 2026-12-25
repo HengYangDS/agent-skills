@@ -17,15 +17,15 @@
    "reason": "Same Orca link as orca-*."
   },
   {
-   "finding": "other_agent:grok:hindsight-coding-agent",
-   "reason": "A 09-30 link into the library; grok is outside the managed harnesses (intent.toml), disabled in the Manager on 12-17. The link stays as found."
+   "finding": "other_agent:grok:vectorize-io--hindsight-coding-agent",
+   "reason": "A 09-30 link into the library (retargeted after the 12-25 rename); grok is outside the managed harnesses (intent.toml), disabled in the Manager on 12-17. The link stays as found."
   },
   {
-   "finding": "other_agent:pi:hindsight-coding-agent",
-   "reason": "A link into the library like grok's; pi is outside the managed harnesses. The link stays as found."
+   "finding": "other_agent:pi:vectorize-io--hindsight-coding-agent",
+   "reason": "A link into the library like grok's (retargeted after the 12-25 rename); pi is outside the managed harnesses. The link stays as found."
   },
   {
-   "finding": "update:hindsight-coding-agent*@*",
+   "finding": "update:vectorize-io--hindsight-coding-agent*@*",
    "reason": "The Hindsight installer owns the deployed copies; the library entries are not followed."
   },
   {

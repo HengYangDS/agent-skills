@@ -234,7 +234,12 @@ def codex_catalog(run, root, entries):
 
 
 def hermes_catalog(run, root, entries):
-    """(Library packages `hermes skills list` shows, matched by the `name` in each SKILL.md)."""
+    """(Library packages `hermes skills list` shows, by front-matter name or by its directory name).
+
+    Hermes lists a skill by its front-matter name when that name is unique across its
+    roots, and by its path relative to the root (the directory name for a root-level
+    link) when the name is ambiguous or shadowed.
+    """
     text = ANSI.sub("", run(["hermes", "skills", "list", "--enabled-only"], env=PLAIN))
     rows = [[cell.strip() for cell in line.split("│")[1:-1]] for line in text.splitlines()]
     names = [cells[0] for cells in rows if len(cells) == 5 and cells[0] and cells[0] != "Name"]
@@ -244,7 +249,7 @@ def hermes_catalog(run, root, entries):
     if any("…" in name for name in names):
         raise RuntimeError("hermes skills list truncates names; raise COLUMNS")
     return {target for rel, kind, target in entries
-            if kind == "library" and skill_name(root / rel / "SKILL.md") in names}, set()
+            if kind == "library" and (skill_name(root / rel / "SKILL.md") in names or rel in names)}, set()
 
 
 def read_hub(run):

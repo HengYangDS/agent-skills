@@ -56,7 +56,7 @@ harness.
 
 1. Each package's library name is globally unique, and is the same value as its
    library directory name and the basename of every deployed link. The name is
-   `<publisher>-<upstream name>` (see
+   `<publisher>--<upstream name>`, with a double hyphen between the parts (see
    `decisions/2026-12-25-namespace-prefix-identity.md`); a name that already
    carries its publisher's prefix stays. Upstream `SKILL.md` frontmatter
    `name:` is upstream content and is not rewritten. Plugin namespaces never

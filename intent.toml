@@ -34,91 +34,91 @@ default = "symmetric"
 # four more were added on 2026-12-18 when the owner said 「按推荐补齐」.
 
 [[exception]]
-package = "github"
+package = "openclaw--github"
 harness = "hermes"
 kind = "elsewhere"
 reason = "Hermes bundles its own software-development/github skill; the library link on hermes collided with it and was withdrawn on 2026-12-15, and Hermes shows its builtin github (handover.md entry 43; skills-audit/remaining-gaps-20261216.md A1)"
 since = "2026-12-15"
 
 [[exception]]
-package = "hermes-agent"
+package = "nousresearch--hermes-agent"
 harness = "hermes"
 kind = "elsewhere"
 reason = "Hermes runs its own bundled hermes-agent 3.3.0; the library copy is deployed to claude_code and codex only (handover.md entry 57, 2026-12-16, owner「agent agnostic 然后部署给各个 agents」)"
 since = "2026-12-16"
 
 [[exception]]
-package = "hindsight-coding-agent"
+package = "vectorize-io--hindsight-coding-agent"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
 since = "2026-12-17"
 
 [[exception]]
-package = "hindsight-coding-agent"
+package = "vectorize-io--hindsight-coding-agent"
 harness = "codex"
 kind = "withdrawn"
 reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
 since = "2026-12-17"
 
 [[exception]]
-package = "hindsight-coding-agent"
+package = "vectorize-io--hindsight-coding-agent"
 harness = "hermes"
 kind = "withdrawn"
 reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
 since = "2026-12-17"
 
 [[exception]]
-package = "hindsight-coding-agent-setup"
+package = "vectorize-io--hindsight-coding-agent-setup"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
 since = "2026-12-17"
 
 [[exception]]
-package = "hindsight-coding-agent-setup"
+package = "vectorize-io--hindsight-coding-agent-setup"
 harness = "codex"
 kind = "withdrawn"
 reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
 since = "2026-12-17"
 
 [[exception]]
-package = "hindsight-coding-agent-setup"
+package = "vectorize-io--hindsight-coding-agent-setup"
 harness = "hermes"
 kind = "withdrawn"
 reason = "owner deliberately leaves both Hindsight packages undeployed in the library; the Hindsight installer owns them (skills-audit/remaining-gaps-20261216.md A3-A4; retro-20261217: 有意留的 2 条 Hindsight)"
 since = "2026-12-17"
 
 [[exception]]
-package = "improve-codebase-architecture"
+package = "mattpocock--improve-codebase-architecture"
 harness = "codex"
 kind = "no_facility"
 reason = "body calls the Skill tool in 3 places; Codex has none; the codex deployment was withdrawn on 2026-12-15 (skills-audit/review-per-spec-20261215.md L153; handover.md entry 85, D batch)"
 since = "2026-12-15"
 
 [[exception]]
-package = "improve-codebase-architecture"
+package = "mattpocock--improve-codebase-architecture"
 harness = "hermes"
 kind = "no_facility"
 reason = "body calls the Skill tool in 3 places; Hermes has no Skill tool (it uses skill_view); deployed only on claude_code (skills-audit/review-per-spec-20261215.md L315; installed copy L13, L64, L71)"
 since = "2026-12-18"
 
 [[exception]]
-package = "code-review-and-quality"
+package = "addyosmani--code-review-and-quality"
 harness = "claude_code"
 kind = "elsewhere"
 reason = "Claude Code already has four review routes: code-review (getsentry, library), the enabled ponytail-review plugin, superpowers:requesting-code-review, and the code-review command; the 12-15 duplicates review kept this skill on codex and hermes only (skills-audit/duplicates-tradeoff-20261215.md section 4)"
 since = "2026-12-18"
 
 [[exception]]
-package = "code-simplification"
+package = "addyosmani--code-simplification"
 harness = "claude_code"
 kind = "elsewhere"
 reason = "the enabled code-simplifier plugin on Claude Code provides the same job, and the skill itself is adapted from that plugin (skills/ code-simplification SKILL.md line 5; ~/.claude/settings.json enabledPlugins)"
 since = "2026-12-18"
 
 [[exception]]
-package = "using-agent-skills"
+package = "addyosmani--using-agent-skills"
 harness = "claude_code"
 kind = "elsewhere"
 reason = "superpowers:using-superpowers is the enabled Claude Code meta-skill that already governs skill discovery on every conversation (skills-audit/duplicates-tradeoff-20261215.md section 4; ~/.claude/settings.json enabledPlugins)"
@@ -128,112 +128,112 @@ since = "2026-12-18"
 # (records/2026-12-19-scope-backfill.md).
 
 [[exception]]
-package = "docx"
+package = "anthropics--docx"
 harness = "claude_code"
 kind = "elsewhere"
 reason = "Claude Code's bundled anthropic-skills plugin ships the anthropics/skills docx package as anthropic-skills:docx (this session's skill catalog, 2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
 since = "2026-12-19"
 
 [[exception]]
-package = "docx"
+package = "anthropics--docx"
 harness = "codex"
 kind = "elsewhere"
 reason = "Codex's enabled documents plugin (documents@openai-primary-runtime, ~/.codex/config.toml) lists documents:documents in `codex debug prompt-input` (2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
 since = "2026-12-19"
 
 [[exception]]
-package = "pptx"
+package = "anthropics--pptx"
 harness = "claude_code"
 kind = "elsewhere"
 reason = "Claude Code's bundled anthropic-skills plugin ships the anthropics/skills pptx package as anthropic-skills:pptx (this session's skill catalog, 2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
 since = "2026-12-19"
 
 [[exception]]
-package = "pptx"
+package = "anthropics--pptx"
 harness = "codex"
 kind = "elsewhere"
 reason = "Codex's enabled presentations plugin (presentations@openai-primary-runtime, ~/.codex/config.toml) lists presentations:Presentations in `codex debug prompt-input` (2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
 since = "2026-12-19"
 
 [[exception]]
-package = "xlsx"
+package = "anthropics--xlsx"
 harness = "claude_code"
 kind = "elsewhere"
 reason = "Claude Code's bundled anthropic-skills plugin ships the anthropics/skills xlsx package as anthropic-skills:xlsx (this session's skill catalog, 2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
 since = "2026-12-19"
 
 [[exception]]
-package = "xlsx"
+package = "anthropics--xlsx"
 harness = "codex"
 kind = "elsewhere"
 reason = "Codex's enabled spreadsheets plugin (spreadsheets@openai-primary-runtime, ~/.codex/config.toml) lists spreadsheets:Spreadsheets in `codex debug prompt-input` (2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
 since = "2026-12-19"
 
 [[exception]]
-package = "pdf"
+package = "nousresearch--pdf"
 harness = "claude_code"
 kind = "elsewhere"
 reason = "Claude Code's bundled anthropic-skills plugin ships the anthropics/skills pdf package as anthropic-skills:pdf (this session's skill catalog, 2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
 since = "2026-12-19"
 
 [[exception]]
-package = "pdf"
+package = "nousresearch--pdf"
 harness = "codex"
 kind = "elsewhere"
 reason = "Codex's enabled pdf plugin (pdf@openai-primary-runtime, ~/.codex/config.toml) lists pdf:pdf in `codex debug prompt-input` (2026-12-19); the library copy went to Hermes only on 2026-12-16 for that reason (handover.md entry 257)"
 since = "2026-12-19"
 
 [[exception]]
-package = "pptx-generator"
+package = "minimax-ai--pptx-generator"
 harness = "claude_code"
 kind = "elsewhere"
 reason = "the job, building a PowerPoint deck, is already served on Claude Code by the bundled anthropic-skills:pptx (this session's skill catalog, 2026-12-19); this MiniMax package stays on Hermes beside the library pptx"
 since = "2026-12-19"
 
 [[exception]]
-package = "pptx-generator"
+package = "minimax-ai--pptx-generator"
 harness = "codex"
 kind = "elsewhere"
 reason = "the job, building a PowerPoint deck, is already served on Codex by the enabled presentations plugin (presentations:Presentations in `codex debug prompt-input`, 2026-12-19)"
 since = "2026-12-19"
 
 [[exception]]
-package = "frontend-design"
+package = "anthropics--frontend-design"
 harness = "claude_code"
 kind = "elsewhere"
 reason = "Claude Code's bundled anthropic-skills plugin ships the same anthropics/skills frontend-design package as anthropic-skills:frontend-design (this session's skill catalog, 2026-12-19); the library copy went to Codex and Hermes on 2026-12-16 for that reason (handover.md entry 257)"
 since = "2026-12-19"
 
 [[exception]]
-package = "mcp-builder"
+package = "anthropics--mcp-builder"
 harness = "claude_code"
 kind = "elsewhere"
 reason = "Claude Code's enabled mcp-server-dev plugin (Anthropic) has build-mcp-server, build-mcpb and build-mcp-app for the same job (this session's skill catalog, 2026-12-19)"
 since = "2026-12-19"
 
 [[exception]]
-package = "i-have-adhd"
+package = "ayghri--i-have-adhd"
 harness = "hermes"
 kind = "no_facility"
 reason = "the body is manual-only (frontmatter `disable-model-invocation: true`, run by /i-have-adhd); Hermes has no such control: its source at ~/.hermes/hermes-agent has no reader for that field (rg, 2026-12-19), so the model could start it unasked and it stays on until 'stop adhd mode'"
 since = "2026-12-19"
 
 [[exception]]
-package = "show-me"
+package = "humanlayer--show-me"
 harness = "hermes"
 kind = "no_facility"
 reason = "the body is manual-only (frontmatter `disable-model-invocation: true`, run by /show-me); Hermes has no such control: its source at ~/.hermes/hermes-agent has no reader for that field (rg, 2026-12-19), so the model could start it unasked"
 since = "2026-12-19"
 
 [[exception]]
-package = "differential-review"
+package = "trailofbits--differential-review"
 harness = "codex"
 kind = "elsewhere"
 reason = "the enabled codex-security plugin (installed, enabled, b81fd9eb in `codex plugin list`, 2026-12-19) has security-diff-scan for the same job: a security review of a pull request, commit, branch diff or working-tree patch"
 since = "2026-12-19"
 
 [[exception]]
-package = "agentic-actions-auditor"
+package = "trailofbits--agentic-actions-auditor"
 harness = "codex"
 kind = "acceptance_failed"
 reason = "real-task acceptance failed on codex on 2026-12-19: the Codex model refused the audit on the plain request, with the skill named, and with repository ownership stated; the same task passed on claude_code and hermes (records/2026-12-19-l2-acceptance.md, ledger evidence skills-audit/l2-20261219/results/agentic-actions-auditor__codex.json); the pair was undeployed from codex the same day"
@@ -247,371 +247,371 @@ reason = "real-task acceptance failed on codex on 2026-12-19: the Codex model re
 since = "2026-12-19"
 
 [[exception]]
-package = "ai-sdk"
+package = "vercel--ai-sdk"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "ai-sdk"
+package = "vercel--ai-sdk"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "ai-sdk"
+package = "vercel--ai-sdk"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "animation-vocabulary"
+package = "emilkowalski--animation-vocabulary"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "animation-vocabulary"
+package = "emilkowalski--animation-vocabulary"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "animation-vocabulary"
+package = "emilkowalski--animation-vocabulary"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "ask-sonner"
+package = "emilkowalski--ask-sonner"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "ask-sonner"
+package = "emilkowalski--ask-sonner"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "ask-sonner"
+package = "emilkowalski--ask-sonner"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "browser-testing-with-devtools"
+package = "addyosmani--browser-testing-with-devtools"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "browser-testing-with-devtools"
+package = "addyosmani--browser-testing-with-devtools"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "browser-testing-with-devtools"
+package = "addyosmani--browser-testing-with-devtools"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "canvas-design"
+package = "anthropics--canvas-design"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "canvas-design"
+package = "anthropics--canvas-design"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "canvas-design"
+package = "anthropics--canvas-design"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "differential-review"
+package = "trailofbits--differential-review"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "differential-review"
+package = "trailofbits--differential-review"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "improve-animations"
+package = "emilkowalski--improve-animations"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "improve-animations"
+package = "emilkowalski--improve-animations"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "improve-animations"
+package = "emilkowalski--improve-animations"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "media-use"
+package = "heygen-com--media-use"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "media-use"
+package = "heygen-com--media-use"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "media-use"
+package = "heygen-com--media-use"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "notion-knowledge-capture"
+package = "makenotion--notion-knowledge-capture"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "notion-knowledge-capture"
+package = "makenotion--notion-knowledge-capture"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "notion-knowledge-capture"
+package = "makenotion--notion-knowledge-capture"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "notion-meeting-prep"
+package = "makenotion--notion-meeting-prep"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "notion-meeting-prep"
+package = "makenotion--notion-meeting-prep"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "notion-meeting-prep"
+package = "makenotion--notion-meeting-prep"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "pick-ui-library"
+package = "emilkowalski--pick-ui-library"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "pick-ui-library"
+package = "emilkowalski--pick-ui-library"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "pick-ui-library"
+package = "emilkowalski--pick-ui-library"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "prototype"
+package = "emilkowalski--prototype"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "prototype"
+package = "emilkowalski--prototype"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "prototype"
+package = "emilkowalski--prototype"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "source-driven-development"
+package = "addyosmani--source-driven-development"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "source-driven-development"
+package = "addyosmani--source-driven-development"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "source-driven-development"
+package = "addyosmani--source-driven-development"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "spatial"
+package = "duckdb--spatial"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "spatial"
+package = "duckdb--spatial"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "spatial"
+package = "duckdb--spatial"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "stride-analysis-patterns"
+package = "wshobson--stride-analysis-patterns"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "stride-analysis-patterns"
+package = "wshobson--stride-analysis-patterns"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "stride-analysis-patterns"
+package = "wshobson--stride-analysis-patterns"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "supply-chain-risk-auditor"
+package = "trailofbits--supply-chain-risk-auditor"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "supply-chain-risk-auditor"
+package = "trailofbits--supply-chain-risk-auditor"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "supply-chain-risk-auditor"
+package = "trailofbits--supply-chain-risk-auditor"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "threat-mitigation-mapping"
+package = "wshobson--threat-mitigation-mapping"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "threat-mitigation-mapping"
+package = "wshobson--threat-mitigation-mapping"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "threat-mitigation-mapping"
+package = "wshobson--threat-mitigation-mapping"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "write-swift"
+package = "emilkowalski--write-swift"
 harness = "claude_code"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "write-swift"
+package = "emilkowalski--write-swift"
 harness = "codex"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
 since = "2026-12-21"
 
 [[exception]]
-package = "write-swift"
+package = "emilkowalski--write-swift"
 harness = "hermes"
 kind = "withdrawn"
 reason = "Owner withdrew the library deployment across all managed harnesses (see decisions/2026-12-21-withdraw-library-links.md)"
@@ -624,241 +624,241 @@ since = "2026-12-21"
 # Manager record was last written.
 
 [[pin]]
-package = "ai-sdk"
+package = "vercel--ai-sdk"
 branch = "ai@7.1.10"
 revision = "478ce7f153a529dd656a92d732ae43407502bcef"
 since = "2026-12-17"
 
 [[pin]]
-package = "api-and-interface-design"
+package = "addyosmani--api-and-interface-design"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "baoyu-infographic"
+package = "jimliu--baoyu-infographic"
 branch = "v2.5.2"
 revision = "f490f7e5e347a356cbce30fee193766b7de792cf"
 since = "2026-12-17"
 
 [[pin]]
-package = "browser-testing-with-devtools"
+package = "addyosmani--browser-testing-with-devtools"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "ci-cd-and-automation"
+package = "addyosmani--ci-cd-and-automation"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "code-review-and-quality"
+package = "addyosmani--code-review-and-quality"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "code-simplification"
+package = "addyosmani--code-simplification"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "codebase-onboarding"
+package = "alirezarezvani--codebase-onboarding"
 branch = "v2.14.20"
 revision = "40b19f35dbeb989f87fae219f700cbc7af635a61"
 since = "2026-12-17"
 
 [[pin]]
-package = "constraint-driven-development"
+package = "addyosmani--constraint-driven-development"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "context-engineering"
+package = "addyosmani--context-engineering"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "data-department-work"
+package = "hengyangds--data-department-work"
 branch = "v11.0.0"
 revision = "0ca7994313b7998391b816b918f881bb1c3e3f84"
 since = "2026-12-12"
 
 [[pin]]
-package = "deprecation-and-migration"
+package = "addyosmani--deprecation-and-migration"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "documentation-and-adrs"
+package = "addyosmani--documentation-and-adrs"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "documenting-legacy-codebases"
+package = "riekelt--documenting-legacy-codebases"
 branch = "v1.9.0"
 revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
 since = "2026-12-17"
 
 [[pin]]
-package = "doubt-driven-development"
+package = "addyosmani--doubt-driven-development"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "find-skills"
+package = "vercel-labs--find-skills"
 branch = "v1.7.2"
 revision = "671e8c320810d36fed80fac5f1a2c1bf7e82d812"
 since = "2026-10-17"
 
 [[pin]]
-package = "fireworks-tech-graph"
+package = "yizhiyanhua-ai--fireworks-tech-graph"
 branch = "v1.2.0"
 revision = "ea534c2d2817d43e4c02fe0ea9f67dfced6dece3"
 since = "2026-11-20"
 
 [[pin]]
-package = "frontend-ui-engineering"
+package = "addyosmani--frontend-ui-engineering"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "gh"
+package = "cli--gh"
 branch = "v2.108.0"
 revision = "2f28d66fec4786d7e0fe6e549407932b73435b81"
 since = "2026-12-17"
 
 [[pin]]
-package = "git-workflow-and-versioning"
+package = "addyosmani--git-workflow-and-versioning"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "humanizer"
+package = "blader--humanizer"
 branch = "v4.0.0"
 revision = "b48c832f0f809c1b5658edbb838c2521b72f2413"
 since = "2026-11-13"
 
 [[pin]]
-package = "idea-refine"
+package = "addyosmani--idea-refine"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "incremental-implementation"
+package = "addyosmani--incremental-implementation"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "interview-me"
+package = "addyosmani--interview-me"
 branch = "0.6.13"
 revision = "aeac41d4d005999432bb7312f7ff06383a91d59d"
 since = "2026-10-17"
 
 [[pin]]
-package = "literature-search-arxiv"
+package = "google-deepmind--literature-search-arxiv"
 branch = "v1.4.0"
 revision = "370f8f33e5bb27dffe8289ea9bdec436686613ce"
 since = "2026-12-17"
 
 [[pin]]
-package = "manage-skills"
+package = "xingkongliang--manage-skills"
 branch = "v1.44.0"
 revision = "172ba80bf2fba235be32a5ee508c7e2556a1da8c"
 since = "2026-11-19"
 
 [[pin]]
-package = "observability-and-instrumentation"
+package = "addyosmani--observability-and-instrumentation"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "performance-optimization"
+package = "addyosmani--performance-optimization"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "planning-and-task-breakdown"
+package = "addyosmani--planning-and-task-breakdown"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "security-and-hardening"
+package = "addyosmani--security-and-hardening"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "shipping-and-launch"
+package = "addyosmani--shipping-and-launch"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "source-driven-development"
+package = "addyosmani--source-driven-development"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "source-grounded-research"
+package = "egoistdeveloper--source-grounded-research"
 branch = "v0.2.1"
 revision = "bc796e5dd87eeedcdf589f235c956bfe4c8ce215"
 since = "2026-10-17"
 
 [[pin]]
-package = "spec-driven-development"
+package = "addyosmani--spec-driven-development"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "technical-writing"
+package = "riekelt--technical-writing"
 branch = "v1.9.0"
 revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
 since = "2026-12-17"
 
 [[pin]]
-package = "using-agent-skills"
+package = "addyosmani--using-agent-skills"
 branch = "0.6.19"
 revision = "57d90c8b288b6d87787e6451f24af6e095ef4488"
 since = "2026-12-17"
 
 [[pin]]
-package = "writing-changelogs"
+package = "riekelt--writing-changelogs"
 branch = "v1.9.0"
 revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
 since = "2026-12-17"
 
 [[pin]]
-package = "writing-issues"
+package = "riekelt--writing-issues"
 branch = "v1.9.0"
 revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
 since = "2026-12-17"
 
 [[pin]]
-package = "writing-postmortems"
+package = "riekelt--writing-postmortems"
 branch = "v1.9.0"
 revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
 since = "2026-12-17"
 
 [[pin]]
-package = "writing-runbooks"
+package = "riekelt--writing-runbooks"
 branch = "v1.9.0"
 revision = "d6c17be81adad54ee9b0fc90af54e3817846011d"
 since = "2026-12-17"

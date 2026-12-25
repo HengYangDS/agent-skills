@@ -15,7 +15,14 @@
 1. Two identity layers. A package's stable identity is its source: for git,
    the repository URL plus the subpath inside it; for a local package, its
    source directory. Its name is a display alias derived from that identity.
-2. Name rule: `name = <publisher>-<upstream name>`. The publisher is the GitHub
+2. Name rule: `name = <publisher>--<upstream name>`, joined by a double hyphen
+   (the owner changed the single-hyphen form at 19:00 CST on 2026-12-25:
+   「huggingface-hf-cli 这种方式，无法区分前缀和后缀，换个形式」). Skill name
+   character sets allow only lowercase letters, digits and hyphens
+   (underscore, dot and other symbols are outside the set), and single hyphens
+   occur inside both parts, so `--` is the only separator inside the allowed
+   set; neither a publisher nor an upstream name contains `--`, so the split is
+   unambiguous. The publisher is the GitHub
    owner in lowercase, with characters outside `[a-z0-9-]` folded to `-` and
    repeated hyphens collapsed. Local sources use a fixed table:
 
@@ -26,9 +33,10 @@
    | `~/.local/share/openmontage/` | `calesthio` (github.com/calesthio/OpenMontage) |
    | `/opt/homebrew/lib/node_modules/rea-agents/` | `morluto` (github.com/morluto/rea) |
 
-   The rule is idempotent: a name that already starts with `<publisher>-`, or
-   equals it, stays. Names match `^[a-z0-9]+(-[a-z0-9]+)*$` and stay under the
-   Agent Skills spec's 64-character limit (longest result: 44).
+   The rule is idempotent: a name that already starts with `<publisher>--`, or
+   equals it, stays. Each side matches `^[a-z0-9]+(-[a-z0-9]+)*$`; the full
+   name stays under the Agent Skills spec's 64-character limit (longest
+   result: 45).
 3. One name everywhere in the library layer: the library name, the library
    directory basename and the basename of every deployed link are the same
    value. Ledger and intent keys use the same name.
@@ -37,7 +45,9 @@
    hash and every ledger row bound to it. Harness behaviour under this rule:
    Claude Code keys a skill by its deployed directory name; Codex and Hermes
    key by the frontmatter name (Hermes also accepts the directory name as an
-   alias).
+   alias, and lists a skill by its directory name when its frontmatter name is
+   ambiguous). Claude Code loaded all 221 `--` directories in this session's
+   skill list on 2026-12-25 after the rename.
 5. The old-name to new-name map is the dated record
    `records/2026-12-25-library-name-map.json` (226 rows: 221 changed, 5 kept).
 

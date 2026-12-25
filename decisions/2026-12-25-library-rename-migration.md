@@ -4,7 +4,11 @@
 - Decided by: the owner (option 3, 2026-12-25 17:56) and the expert committee
   (`records/2026-12-25-skills-committee.md`); rule in
   `decisions/2026-12-25-namespace-prefix-identity.md`.
-- Status: prepared, not yet executed (2026-12-25 18:50 CST).
+- Status: executed on 2026-12-25. The library was first renamed to the
+  single-hyphen form between 18:50 and 19:00 CST, then re-renamed to the
+  double-hyphen form at the owner's instruction (19:00 CST, 「换个形式」);
+  the map, ledger, intent keys and consistency config carry the final names.
+  The provenance directory rename in `personal-agent-skills` is not done yet.
 
 ## Scope
 

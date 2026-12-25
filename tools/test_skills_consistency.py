@@ -275,6 +275,9 @@ class NativeCatalog(unittest.TestCase):
                  "1 hub-installed, 1 builtin, 2 local — 4 enabled shown\n")
         run = lambda cmd, timeout=None, env=None: table
         self.assertEqual(check.hermes_catalog(run, self.root, self.entries), ({"gh", "renamed"}, set()))
+        by_dir = table.replace("│ other │", "│ renamed │")
+        run = lambda cmd, timeout=None, env=None: by_dir
+        self.assertEqual(check.hermes_catalog(run, self.root, self.entries), ({"gh", "renamed"}, set()))
         for broken in (table.replace("4 enabled shown", "7 enabled shown"), table.replace("other", "oth…")):
             with self.assertRaises(RuntimeError):
                 check.hermes_catalog(lambda cmd, timeout=None, env=None: broken, self.root, self.entries)

@@ -1,7 +1,7 @@
 [
  {
   "old": "accessibility-audit",
-  "new": "hengyangds-accessibility-audit",
+  "new": "hengyangds--accessibility-audit",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -11,7 +11,7 @@
  },
  {
   "old": "agent-merge-conflict-arbiter",
-  "new": "nousresearch-agent-merge-conflict-arbiter",
+  "new": "nousresearch--agent-merge-conflict-arbiter",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -21,7 +21,7 @@
  },
  {
   "old": "agent-reach",
-  "new": "hengyangds-agent-reach",
+  "new": "hengyangds--agent-reach",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -31,7 +31,7 @@
  },
  {
   "old": "agent-swarm",
-  "new": "hengyangds-agent-swarm",
+  "new": "hengyangds--agent-swarm",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -41,7 +41,7 @@
  },
  {
   "old": "agentic-actions-auditor",
-  "new": "trailofbits-agentic-actions-auditor",
+  "new": "trailofbits--agentic-actions-auditor",
   "changed": true,
   "publisher": "trailofbits",
   "source_type": "git",
@@ -51,7 +51,7 @@
  },
  {
   "old": "ai-sdk",
-  "new": "vercel-ai-sdk",
+  "new": "vercel--ai-sdk",
   "changed": true,
   "publisher": "vercel",
   "source_type": "git",
@@ -61,7 +61,7 @@
  },
  {
   "old": "analysis-memo-writer",
-  "new": "imtiazrayhan-analysis-memo-writer",
+  "new": "imtiazrayhan--analysis-memo-writer",
   "changed": true,
   "publisher": "imtiazrayhan",
   "source_type": "git",
@@ -71,7 +71,7 @@
  },
  {
   "old": "animate",
-  "new": "emilkowalski-animate",
+  "new": "emilkowalski--animate",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -81,7 +81,7 @@
  },
  {
   "old": "animate-expo",
-  "new": "emilkowalski-animate-expo",
+  "new": "emilkowalski--animate-expo",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -91,7 +91,7 @@
  },
  {
   "old": "animation-vocabulary",
-  "new": "emilkowalski-animation-vocabulary",
+  "new": "emilkowalski--animation-vocabulary",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -101,7 +101,7 @@
  },
  {
   "old": "answer-me-with-html",
-  "new": "qingyuna-answer-me-with-html",
+  "new": "qingyuna--answer-me-with-html",
   "changed": true,
   "publisher": "qingyuna",
   "source_type": "git",
@@ -111,7 +111,7 @@
  },
  {
   "old": "api-and-interface-design",
-  "new": "addyosmani-api-and-interface-design",
+  "new": "addyosmani--api-and-interface-design",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -121,7 +121,7 @@
  },
  {
   "old": "api-contract-guard",
-  "new": "soumyarauth-api-contract-guard",
+  "new": "soumyarauth--api-contract-guard",
   "changed": true,
   "publisher": "soumyarauth",
   "source_type": "git",
@@ -131,7 +131,7 @@
  },
  {
   "old": "api-integration-specialist",
-  "new": "davila7-api-integration-specialist",
+  "new": "davila7--api-integration-specialist",
   "changed": true,
   "publisher": "davila7",
   "source_type": "git",
@@ -141,7 +141,7 @@
  },
  {
   "old": "apple-design",
-  "new": "emilkowalski-apple-design",
+  "new": "emilkowalski--apple-design",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -151,7 +151,7 @@
  },
  {
   "old": "apple-notes",
-  "new": "openclaw-apple-notes",
+  "new": "openclaw--apple-notes",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
@@ -161,7 +161,7 @@
  },
  {
   "old": "apple-reminders",
-  "new": "openclaw-apple-reminders",
+  "new": "openclaw--apple-reminders",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
@@ -171,7 +171,7 @@
  },
  {
   "old": "archify",
-  "new": "tt-a1i-archify",
+  "new": "tt-a1i--archify",
   "changed": true,
   "publisher": "tt-a1i",
   "source_type": "git",
@@ -181,7 +181,7 @@
  },
  {
   "old": "archify-pr",
-  "new": "tt-a1i-archify-pr",
+  "new": "tt-a1i--archify-pr",
   "changed": true,
   "publisher": "tt-a1i",
   "source_type": "git",
@@ -191,7 +191,7 @@
  },
  {
   "old": "archify-review",
-  "new": "tt-a1i-archify-review",
+  "new": "tt-a1i--archify-review",
   "changed": true,
   "publisher": "tt-a1i",
   "source_type": "git",
@@ -201,7 +201,7 @@
  },
  {
   "old": "architecture-decision-records",
-  "new": "wshobson-architecture-decision-records",
+  "new": "wshobson--architecture-decision-records",
   "changed": true,
   "publisher": "wshobson",
   "source_type": "git",
@@ -211,7 +211,7 @@
  },
  {
   "old": "architecture-designer",
-  "new": "jeffallan-architecture-designer",
+  "new": "jeffallan--architecture-designer",
   "changed": true,
   "publisher": "jeffallan",
   "source_type": "git",
@@ -221,7 +221,7 @@
  },
  {
   "old": "ask-sonner",
-  "new": "emilkowalski-ask-sonner",
+  "new": "emilkowalski--ask-sonner",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -231,7 +231,7 @@
  },
  {
   "old": "attach-db",
-  "new": "duckdb-attach-db",
+  "new": "duckdb--attach-db",
   "changed": true,
   "publisher": "duckdb",
   "source_type": "git",
@@ -241,7 +241,7 @@
  },
  {
   "old": "automation-governance",
-  "new": "monoes-automation-governance",
+  "new": "monoes--automation-governance",
   "changed": true,
   "publisher": "monoes",
   "source_type": "git",
@@ -251,7 +251,7 @@
  },
  {
   "old": "backup-and-restore-verification",
-  "new": "hengyangds-backup-and-restore-verification",
+  "new": "hengyangds--backup-and-restore-verification",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
@@ -261,7 +261,7 @@
  },
  {
   "old": "baoyu-infographic",
-  "new": "jimliu-baoyu-infographic",
+  "new": "jimliu--baoyu-infographic",
   "changed": true,
   "publisher": "jimliu",
   "source_type": "git",
@@ -271,7 +271,7 @@
  },
  {
   "old": "birdview",
-  "new": "qiuner-birdview",
+  "new": "qiuner--birdview",
   "changed": true,
   "publisher": "qiuner",
   "source_type": "git",
@@ -281,7 +281,7 @@
  },
  {
   "old": "blocked-page-recovery",
-  "new": "nousresearch-blocked-page-recovery",
+  "new": "nousresearch--blocked-page-recovery",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -291,7 +291,7 @@
  },
  {
   "old": "blogwatcher",
-  "new": "openclaw-blogwatcher",
+  "new": "openclaw--blogwatcher",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
@@ -301,7 +301,7 @@
  },
  {
   "old": "browser-testing-with-devtools",
-  "new": "addyosmani-browser-testing-with-devtools",
+  "new": "addyosmani--browser-testing-with-devtools",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -311,7 +311,7 @@
  },
  {
   "old": "canvas-design",
-  "new": "anthropics-canvas-design",
+  "new": "anthropics--canvas-design",
   "changed": true,
   "publisher": "anthropics",
   "source_type": "git",
@@ -321,7 +321,7 @@
  },
  {
   "old": "capability-admission",
-  "new": "hengyangds-capability-admission",
+  "new": "hengyangds--capability-admission",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -331,7 +331,7 @@
  },
  {
   "old": "ce-handoff",
-  "new": "everyinc-ce-handoff",
+  "new": "everyinc--ce-handoff",
   "changed": true,
   "publisher": "everyinc",
   "source_type": "git",
@@ -341,7 +341,7 @@
  },
  {
   "old": "ci-cd-and-automation",
-  "new": "addyosmani-ci-cd-and-automation",
+  "new": "addyosmani--ci-cd-and-automation",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -351,7 +351,7 @@
  },
  {
   "old": "claude-design",
-  "new": "nousresearch-claude-design",
+  "new": "nousresearch--claude-design",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -361,7 +361,7 @@
  },
  {
   "old": "cli-anything",
-  "new": "hkuds-cli-anything",
+  "new": "hkuds--cli-anything",
   "changed": true,
   "publisher": "hkuds",
   "source_type": "git",
@@ -371,7 +371,7 @@
  },
  {
   "old": "cli-creator",
-  "new": "openai-cli-creator",
+  "new": "openai--cli-creator",
   "changed": true,
   "publisher": "openai",
   "source_type": "git",
@@ -381,7 +381,7 @@
  },
  {
   "old": "cli-hub-meta-skill",
-  "new": "hkuds-cli-hub-meta-skill",
+  "new": "hkuds--cli-hub-meta-skill",
   "changed": true,
   "publisher": "hkuds",
   "source_type": "git",
@@ -391,7 +391,7 @@
  },
  {
   "old": "code-review",
-  "new": "getsentry-code-review",
+  "new": "getsentry--code-review",
   "changed": true,
   "publisher": "getsentry",
   "source_type": "git",
@@ -401,7 +401,7 @@
  },
  {
   "old": "code-review-and-quality",
-  "new": "addyosmani-code-review-and-quality",
+  "new": "addyosmani--code-review-and-quality",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -411,7 +411,7 @@
  },
  {
   "old": "code-simplification",
-  "new": "addyosmani-code-simplification",
+  "new": "addyosmani--code-simplification",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -421,7 +421,7 @@
  },
  {
   "old": "codebase-design",
-  "new": "mattpocock-codebase-design",
+  "new": "mattpocock--codebase-design",
   "changed": true,
   "publisher": "mattpocock",
   "source_type": "git",
@@ -431,7 +431,7 @@
  },
  {
   "old": "codebase-onboarding",
-  "new": "alirezarezvani-codebase-onboarding",
+  "new": "alirezarezvani--codebase-onboarding",
   "changed": true,
   "publisher": "alirezarezvani",
   "source_type": "git",
@@ -441,7 +441,7 @@
  },
  {
   "old": "codex-memory-curator",
-  "new": "stark-ai-de-codex-memory-curator",
+  "new": "stark-ai-de--codex-memory-curator",
   "changed": true,
   "publisher": "stark-ai-de",
   "source_type": "git",
@@ -451,7 +451,7 @@
  },
  {
   "old": "codex-thread-messaging",
-  "new": "hengyangds-codex-thread-messaging",
+  "new": "hengyangds--codex-thread-messaging",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -461,7 +461,7 @@
  },
  {
   "old": "competitor-news-monitor",
-  "new": "nousresearch-competitor-news-monitor",
+  "new": "nousresearch--competitor-news-monitor",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -471,7 +471,7 @@
  },
  {
   "old": "config-doctor",
-  "new": "hengyangds-config-doctor",
+  "new": "hengyangds--config-doctor",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -481,7 +481,7 @@
  },
  {
   "old": "constraint-driven-development",
-  "new": "addyosmani-constraint-driven-development",
+  "new": "addyosmani--constraint-driven-development",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -491,7 +491,7 @@
  },
  {
   "old": "context-engineering",
-  "new": "addyosmani-context-engineering",
+  "new": "addyosmani--context-engineering",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -501,7 +501,7 @@
  },
  {
   "old": "convergence-engine",
-  "new": "hengyangds-convergence-engine",
+  "new": "hengyangds--convergence-engine",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -511,7 +511,7 @@
  },
  {
   "old": "convert-file",
-  "new": "duckdb-convert-file",
+  "new": "duckdb--convert-file",
   "changed": true,
   "publisher": "duckdb",
   "source_type": "git",
@@ -521,7 +521,7 @@
  },
  {
   "old": "creative-ideation",
-  "new": "nousresearch-creative-ideation",
+  "new": "nousresearch--creative-ideation",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -531,7 +531,7 @@
  },
  {
   "old": "cua-driver",
-  "new": "trycua-cua-driver",
+  "new": "trycua--cua-driver",
   "changed": true,
   "publisher": "trycua",
   "source_type": "git",
@@ -541,7 +541,7 @@
  },
  {
   "old": "data-cleaner",
-  "new": "xcrrr-data-cleaner",
+  "new": "xcrrr--data-cleaner",
   "changed": true,
   "publisher": "xcrrr",
   "source_type": "git",
@@ -551,7 +551,7 @@
  },
  {
   "old": "data-context-setup",
-  "new": "nimrodfisher-data-context-setup",
+  "new": "nimrodfisher--data-context-setup",
   "changed": true,
   "publisher": "nimrodfisher",
   "source_type": "git",
@@ -561,7 +561,7 @@
  },
  {
   "old": "data-department-work",
-  "new": "hengyangds-data-department-work",
+  "new": "hengyangds--data-department-work",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -571,7 +571,7 @@
  },
  {
   "old": "data-lineage",
-  "new": "j4flmao-data-lineage",
+  "new": "j4flmao--data-lineage",
   "changed": true,
   "publisher": "j4flmao",
   "source_type": "git",
@@ -581,7 +581,7 @@
  },
  {
   "old": "define-goal",
-  "new": "openai-define-goal",
+  "new": "openai--define-goal",
   "changed": true,
   "publisher": "openai",
   "source_type": "git",
@@ -591,7 +591,7 @@
  },
  {
   "old": "dependency-guard",
-  "new": "soumyarauth-dependency-guard",
+  "new": "soumyarauth--dependency-guard",
   "changed": true,
   "publisher": "soumyarauth",
   "source_type": "git",
@@ -601,7 +601,7 @@
  },
  {
   "old": "deprecation-and-migration",
-  "new": "addyosmani-deprecation-and-migration",
+  "new": "addyosmani--deprecation-and-migration",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -611,7 +611,7 @@
  },
  {
   "old": "diagnose-ci-failures",
-  "new": "warpdotdev-diagnose-ci-failures",
+  "new": "warpdotdev--diagnose-ci-failures",
   "changed": true,
   "publisher": "warpdotdev",
   "source_type": "git",
@@ -621,7 +621,7 @@
  },
  {
   "old": "diagram-design",
-  "new": "cathrynlavery-diagram-design",
+  "new": "cathrynlavery--diagram-design",
   "changed": true,
   "publisher": "cathrynlavery",
   "source_type": "git",
@@ -631,7 +631,7 @@
  },
  {
   "old": "differential-review",
-  "new": "trailofbits-differential-review",
+  "new": "trailofbits--differential-review",
   "changed": true,
   "publisher": "trailofbits",
   "source_type": "git",
@@ -641,7 +641,7 @@
  },
  {
   "old": "document-to-action-items",
-  "new": "nousresearch-document-to-action-items",
+  "new": "nousresearch--document-to-action-items",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -651,7 +651,7 @@
  },
  {
   "old": "documentation-and-adrs",
-  "new": "addyosmani-documentation-and-adrs",
+  "new": "addyosmani--documentation-and-adrs",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -661,7 +661,7 @@
  },
  {
   "old": "documenting-legacy-codebases",
-  "new": "riekelt-documenting-legacy-codebases",
+  "new": "riekelt--documenting-legacy-codebases",
   "changed": true,
   "publisher": "riekelt",
   "source_type": "git",
@@ -671,7 +671,7 @@
  },
  {
   "old": "docx",
-  "new": "anthropics-docx",
+  "new": "anthropics--docx",
   "changed": true,
   "publisher": "anthropics",
   "source_type": "git",
@@ -681,7 +681,7 @@
  },
  {
   "old": "dogfood",
-  "new": "nousresearch-dogfood",
+  "new": "nousresearch--dogfood",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -691,7 +691,7 @@
  },
  {
   "old": "domain-modeling",
-  "new": "mattpocock-domain-modeling",
+  "new": "mattpocock--domain-modeling",
   "changed": true,
   "publisher": "mattpocock",
   "source_type": "git",
@@ -701,7 +701,7 @@
  },
  {
   "old": "doubt-driven-development",
-  "new": "addyosmani-doubt-driven-development",
+  "new": "addyosmani--doubt-driven-development",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -721,7 +721,7 @@
  },
  {
   "old": "email-inbox-triage",
-  "new": "nousresearch-email-inbox-triage",
+  "new": "nousresearch--email-inbox-triage",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -731,7 +731,7 @@
  },
  {
   "old": "emil-design-eng",
-  "new": "emilkowalski-emil-design-eng",
+  "new": "emilkowalski--emil-design-eng",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -741,7 +741,7 @@
  },
  {
   "old": "evaluation-methodology",
-  "new": "wshobson-evaluation-methodology",
+  "new": "wshobson--evaluation-methodology",
   "changed": true,
   "publisher": "wshobson",
   "source_type": "git",
@@ -751,7 +751,7 @@
  },
  {
   "old": "figma",
-  "new": "heygen-com-figma",
+  "new": "heygen-com--figma",
   "changed": true,
   "publisher": "heygen-com",
   "source_type": "git",
@@ -761,7 +761,7 @@
  },
  {
   "old": "find-animation-opportunities",
-  "new": "emilkowalski-find-animation-opportunities",
+  "new": "emilkowalski--find-animation-opportunities",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -771,7 +771,7 @@
  },
  {
   "old": "find-skills",
-  "new": "vercel-labs-find-skills",
+  "new": "vercel-labs--find-skills",
   "changed": true,
   "publisher": "vercel-labs",
   "source_type": "git",
@@ -781,7 +781,7 @@
  },
  {
   "old": "fireworks-tech-graph",
-  "new": "yizhiyanhua-ai-fireworks-tech-graph",
+  "new": "yizhiyanhua-ai--fireworks-tech-graph",
   "changed": true,
   "publisher": "yizhiyanhua-ai",
   "source_type": "git",
@@ -791,7 +791,7 @@
  },
  {
   "old": "framework-builder",
-  "new": "framework-creator-framework-builder",
+  "new": "framework-creator--framework-builder",
   "changed": true,
   "publisher": "framework-creator",
   "source_type": "git",
@@ -801,7 +801,7 @@
  },
  {
   "old": "frontend-design",
-  "new": "anthropics-frontend-design",
+  "new": "anthropics--frontend-design",
   "changed": true,
   "publisher": "anthropics",
   "source_type": "git",
@@ -811,7 +811,7 @@
  },
  {
   "old": "frontend-ui-engineering",
-  "new": "addyosmani-frontend-ui-engineering",
+  "new": "addyosmani--frontend-ui-engineering",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -821,7 +821,7 @@
  },
  {
   "old": "gh",
-  "new": "cli-gh",
+  "new": "cli--gh",
   "changed": true,
   "publisher": "cli",
   "source_type": "git",
@@ -831,7 +831,7 @@
  },
  {
   "old": "gh-address-comments",
-  "new": "openai-gh-address-comments",
+  "new": "openai--gh-address-comments",
   "changed": true,
   "publisher": "openai",
   "source_type": "git",
@@ -841,7 +841,7 @@
  },
  {
   "old": "git-history-backup",
-  "new": "hengyangds-git-history-backup",
+  "new": "hengyangds--git-history-backup",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
@@ -851,7 +851,7 @@
  },
  {
   "old": "git-workflow-and-versioning",
-  "new": "addyosmani-git-workflow-and-versioning",
+  "new": "addyosmani--git-workflow-and-versioning",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -861,7 +861,7 @@
  },
  {
   "old": "github",
-  "new": "openclaw-github",
+  "new": "openclaw--github",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
@@ -871,7 +871,7 @@
  },
  {
   "old": "gpt-image-2-style-library",
-  "new": "freestylefly-gpt-image-2-style-library",
+  "new": "freestylefly--gpt-image-2-style-library",
   "changed": true,
   "publisher": "freestylefly",
   "source_type": "git",
@@ -881,7 +881,7 @@
  },
  {
   "old": "grilling",
-  "new": "mattpocock-grilling",
+  "new": "mattpocock--grilling",
   "changed": true,
   "publisher": "mattpocock",
   "source_type": "git",
@@ -891,7 +891,7 @@
  },
  {
   "old": "grounded-citations",
-  "new": "nousresearch-grounded-citations",
+  "new": "nousresearch--grounded-citations",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -901,7 +901,7 @@
  },
  {
   "old": "hallmark",
-  "new": "nutlope-hallmark",
+  "new": "nutlope--hallmark",
   "changed": true,
   "publisher": "nutlope",
   "source_type": "git",
@@ -911,7 +911,7 @@
  },
  {
   "old": "hermes-agent",
-  "new": "nousresearch-hermes-agent",
+  "new": "nousresearch--hermes-agent",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -921,7 +921,7 @@
  },
  {
   "old": "hermes-agent-skill-authoring",
-  "new": "nousresearch-hermes-agent-skill-authoring",
+  "new": "nousresearch--hermes-agent-skill-authoring",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -931,7 +931,7 @@
  },
  {
   "old": "hermes-local-maintenance",
-  "new": "hengyangds-hermes-local-maintenance",
+  "new": "hengyangds--hermes-local-maintenance",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
@@ -941,7 +941,7 @@
  },
  {
   "old": "hf-cli",
-  "new": "huggingface-hf-cli",
+  "new": "huggingface--hf-cli",
   "changed": true,
   "publisher": "huggingface",
   "source_type": "git",
@@ -951,7 +951,7 @@
  },
  {
   "old": "himalaya",
-  "new": "openclaw-himalaya",
+  "new": "openclaw--himalaya",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
@@ -961,7 +961,7 @@
  },
  {
   "old": "hindsight-coding-agent",
-  "new": "vectorize-io-hindsight-coding-agent",
+  "new": "vectorize-io--hindsight-coding-agent",
   "changed": true,
   "publisher": "vectorize-io",
   "source_type": "git",
@@ -971,7 +971,7 @@
  },
  {
   "old": "hindsight-coding-agent-setup",
-  "new": "vectorize-io-hindsight-coding-agent-setup",
+  "new": "vectorize-io--hindsight-coding-agent-setup",
   "changed": true,
   "publisher": "vectorize-io",
   "source_type": "git",
@@ -981,7 +981,7 @@
  },
  {
   "old": "hindsight-server-operations",
-  "new": "hengyangds-hindsight-server-operations",
+  "new": "hengyangds--hindsight-server-operations",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
@@ -991,7 +991,7 @@
  },
  {
   "old": "humanizer",
-  "new": "blader-humanizer",
+  "new": "blader--humanizer",
   "changed": true,
   "publisher": "blader",
   "source_type": "git",
@@ -1001,7 +1001,7 @@
  },
  {
   "old": "humanizer-zh",
-  "new": "op7418-humanizer-zh",
+  "new": "op7418--humanizer-zh",
   "changed": true,
   "publisher": "op7418",
   "source_type": "git",
@@ -1011,7 +1011,7 @@
  },
  {
   "old": "hyperframes",
-  "new": "heygen-com-hyperframes",
+  "new": "heygen-com--hyperframes",
   "changed": true,
   "publisher": "heygen-com",
   "source_type": "git",
@@ -1021,7 +1021,7 @@
  },
  {
   "old": "hyperframes-cli",
-  "new": "heygen-com-hyperframes-cli",
+  "new": "heygen-com--hyperframes-cli",
   "changed": true,
   "publisher": "heygen-com",
   "source_type": "git",
@@ -1031,7 +1031,7 @@
  },
  {
   "old": "hyperframes-registry",
-  "new": "heygen-com-hyperframes-registry",
+  "new": "heygen-com--hyperframes-registry",
   "changed": true,
   "publisher": "heygen-com",
   "source_type": "git",
@@ -1041,7 +1041,7 @@
  },
  {
   "old": "i-have-adhd",
-  "new": "ayghri-i-have-adhd",
+  "new": "ayghri--i-have-adhd",
   "changed": true,
   "publisher": "ayghri",
   "source_type": "git",
@@ -1051,7 +1051,7 @@
  },
  {
   "old": "idea-refine",
-  "new": "addyosmani-idea-refine",
+  "new": "addyosmani--idea-refine",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -1061,7 +1061,7 @@
  },
  {
   "old": "improve-animations",
-  "new": "emilkowalski-improve-animations",
+  "new": "emilkowalski--improve-animations",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -1071,7 +1071,7 @@
  },
  {
   "old": "improve-codebase-architecture",
-  "new": "mattpocock-improve-codebase-architecture",
+  "new": "mattpocock--improve-codebase-architecture",
   "changed": true,
   "publisher": "mattpocock",
   "source_type": "git",
@@ -1081,7 +1081,7 @@
  },
  {
   "old": "improve-skill",
-  "new": "hengyangds-improve-skill",
+  "new": "hengyangds--improve-skill",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1091,7 +1091,7 @@
  },
  {
   "old": "incremental-implementation",
-  "new": "addyosmani-incremental-implementation",
+  "new": "addyosmani--incremental-implementation",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -1101,7 +1101,7 @@
  },
  {
   "old": "inspecting-hermes-desktop-dom",
-  "new": "nousresearch-inspecting-hermes-desktop-dom",
+  "new": "nousresearch--inspecting-hermes-desktop-dom",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -1111,7 +1111,7 @@
  },
  {
   "old": "install-duckdb",
-  "new": "duckdb-install-duckdb",
+  "new": "duckdb--install-duckdb",
   "changed": true,
   "publisher": "duckdb",
   "source_type": "git",
@@ -1121,7 +1121,7 @@
  },
  {
   "old": "internal-comms",
-  "new": "anthropics-internal-comms",
+  "new": "anthropics--internal-comms",
   "changed": true,
   "publisher": "anthropics",
   "source_type": "git",
@@ -1131,7 +1131,7 @@
  },
  {
   "old": "interview-me",
-  "new": "addyosmani-interview-me",
+  "new": "addyosmani--interview-me",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -1141,7 +1141,7 @@
  },
  {
   "old": "jupyter-notebook",
-  "new": "openai-jupyter-notebook",
+  "new": "openai--jupyter-notebook",
   "changed": true,
   "publisher": "openai",
   "source_type": "git",
@@ -1151,7 +1151,7 @@
  },
  {
   "old": "knowledge-base",
-  "new": "hengyangds-knowledge-base",
+  "new": "hengyangds--knowledge-base",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1161,7 +1161,7 @@
  },
  {
   "old": "knowledge-distillation-writer",
-  "new": "hengyangds-knowledge-distillation-writer",
+  "new": "hengyangds--knowledge-distillation-writer",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1171,7 +1171,7 @@
  },
  {
   "old": "literature-search-arxiv",
-  "new": "google-deepmind-literature-search-arxiv",
+  "new": "google-deepmind--literature-search-arxiv",
   "changed": true,
   "publisher": "google-deepmind",
   "source_type": "git",
@@ -1181,7 +1181,7 @@
  },
  {
   "old": "llm-wiki",
-  "new": "nousresearch-llm-wiki",
+  "new": "nousresearch--llm-wiki",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -1191,7 +1191,7 @@
  },
  {
   "old": "local-model-ops",
-  "new": "hengyangds-local-model-ops",
+  "new": "hengyangds--local-model-ops",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
@@ -1201,7 +1201,7 @@
  },
  {
   "old": "manage-skills",
-  "new": "xingkongliang-manage-skills",
+  "new": "xingkongliang--manage-skills",
   "changed": true,
   "publisher": "xingkongliang",
   "source_type": "git",
@@ -1211,7 +1211,7 @@
  },
  {
   "old": "market-data-contract-test",
-  "new": "hengyangds-market-data-contract-test",
+  "new": "hengyangds--market-data-contract-test",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1221,7 +1221,7 @@
  },
  {
   "old": "marketplace-inventory-router",
-  "new": "hengyangds-marketplace-inventory-router",
+  "new": "hengyangds--marketplace-inventory-router",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1231,7 +1231,7 @@
  },
  {
   "old": "mcp-builder",
-  "new": "anthropics-mcp-builder",
+  "new": "anthropics--mcp-builder",
   "changed": true,
   "publisher": "anthropics",
   "source_type": "git",
@@ -1241,7 +1241,7 @@
  },
  {
   "old": "mcporter",
-  "new": "openclaw-mcporter",
+  "new": "openclaw--mcporter",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
@@ -1251,7 +1251,7 @@
  },
  {
   "old": "media-use",
-  "new": "heygen-com-media-use",
+  "new": "heygen-com--media-use",
   "changed": true,
   "publisher": "heygen-com",
   "source_type": "git",
@@ -1261,7 +1261,7 @@
  },
  {
   "old": "meeting-action-items",
-  "new": "nousresearch-meeting-action-items",
+  "new": "nousresearch--meeting-action-items",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -1271,7 +1271,7 @@
  },
  {
   "old": "meeting-recap",
-  "new": "andreaswasita-meeting-recap",
+  "new": "andreaswasita--meeting-recap",
   "changed": true,
   "publisher": "andreaswasita",
   "source_type": "git",
@@ -1281,7 +1281,7 @@
  },
  {
   "old": "mermaid-design-review",
-  "new": "hengyangds-mermaid-design-review",
+  "new": "hengyangds--mermaid-design-review",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1291,7 +1291,7 @@
  },
  {
   "old": "migrate-to-codex",
-  "new": "openai-migrate-to-codex",
+  "new": "openai--migrate-to-codex",
   "changed": true,
   "publisher": "openai",
   "source_type": "git",
@@ -1301,7 +1301,7 @@
  },
  {
   "old": "migration-buddy",
-  "new": "hengyangds-migration-buddy",
+  "new": "hengyangds--migration-buddy",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1311,7 +1311,7 @@
  },
  {
   "old": "mobile-native",
-  "new": "emilkowalski-mobile-native",
+  "new": "emilkowalski--mobile-native",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -1321,7 +1321,7 @@
  },
  {
   "old": "node-inspect-debugger",
-  "new": "openclaw-node-inspect-debugger",
+  "new": "openclaw--node-inspect-debugger",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
@@ -1331,7 +1331,7 @@
  },
  {
   "old": "notion-knowledge-capture",
-  "new": "makenotion-notion-knowledge-capture",
+  "new": "makenotion--notion-knowledge-capture",
   "changed": true,
   "publisher": "makenotion",
   "source_type": "git",
@@ -1341,7 +1341,7 @@
  },
  {
   "old": "notion-meeting-prep",
-  "new": "makenotion-notion-meeting-prep",
+  "new": "makenotion--notion-meeting-prep",
   "changed": true,
   "publisher": "makenotion",
   "source_type": "git",
@@ -1351,7 +1351,7 @@
  },
  {
   "old": "notion-research-documentation",
-  "new": "makenotion-notion-research-documentation",
+  "new": "makenotion--notion-research-documentation",
   "changed": true,
   "publisher": "makenotion",
   "source_type": "git",
@@ -1361,7 +1361,7 @@
  },
  {
   "old": "notion-spec-to-implementation",
-  "new": "makenotion-notion-spec-to-implementation",
+  "new": "makenotion--notion-spec-to-implementation",
   "changed": true,
   "publisher": "makenotion",
   "source_type": "git",
@@ -1371,7 +1371,7 @@
  },
  {
   "old": "observability-and-instrumentation",
-  "new": "addyosmani-observability-and-instrumentation",
+  "new": "addyosmani--observability-and-instrumentation",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -1381,7 +1381,7 @@
  },
  {
   "old": "obsidian-bases",
-  "new": "obsidianmd-obsidian-bases",
+  "new": "obsidianmd--obsidian-bases",
   "changed": true,
   "publisher": "obsidianmd",
   "source_type": "git",
@@ -1391,7 +1391,7 @@
  },
  {
   "old": "obsidian-cli",
-  "new": "obsidianmd-obsidian-cli",
+  "new": "obsidianmd--obsidian-cli",
   "changed": true,
   "publisher": "obsidianmd",
   "source_type": "git",
@@ -1401,7 +1401,7 @@
  },
  {
   "old": "obsidian-markdown",
-  "new": "obsidianmd-obsidian-markdown",
+  "new": "obsidianmd--obsidian-markdown",
   "changed": true,
   "publisher": "obsidianmd",
   "source_type": "git",
@@ -1411,7 +1411,7 @@
  },
  {
   "old": "omh-memory-curation",
-  "new": "hengyangds-omh-memory-curation",
+  "new": "hengyangds--omh-memory-curation",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
@@ -1421,7 +1421,7 @@
  },
  {
   "old": "open-code-review",
-  "new": "alibaba-open-code-review",
+  "new": "alibaba--open-code-review",
   "changed": true,
   "publisher": "alibaba",
   "source_type": "git",
@@ -1431,7 +1431,7 @@
  },
  {
   "old": "open-code-review-delegate",
-  "new": "alibaba-open-code-review-delegate",
+  "new": "alibaba--open-code-review-delegate",
   "changed": true,
   "publisher": "alibaba",
   "source_type": "git",
@@ -1441,7 +1441,7 @@
  },
  {
   "old": "opencode",
-  "new": "nousresearch-opencode",
+  "new": "nousresearch--opencode",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -1451,7 +1451,7 @@
  },
  {
   "old": "openhue",
-  "new": "openclaw-openhue",
+  "new": "openclaw--openhue",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
@@ -1461,7 +1461,7 @@
  },
  {
   "old": "openmontage",
-  "new": "calesthio-openmontage",
+  "new": "calesthio--openmontage",
   "changed": true,
   "publisher": "calesthio",
   "source_type": "local",
@@ -1471,7 +1471,7 @@
  },
  {
   "old": "owner-intent",
-  "new": "hengyangds-owner-intent",
+  "new": "hengyangds--owner-intent",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "local",
@@ -1481,7 +1481,7 @@
  },
  {
   "old": "pdf",
-  "new": "nousresearch-pdf",
+  "new": "nousresearch--pdf",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -1491,7 +1491,7 @@
  },
  {
   "old": "performance-optimization",
-  "new": "addyosmani-performance-optimization",
+  "new": "addyosmani--performance-optimization",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -1501,7 +1501,7 @@
  },
  {
   "old": "pick-ui-library",
-  "new": "emilkowalski-pick-ui-library",
+  "new": "emilkowalski--pick-ui-library",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -1511,7 +1511,7 @@
  },
  {
   "old": "planning-and-task-breakdown",
-  "new": "addyosmani-planning-and-task-breakdown",
+  "new": "addyosmani--planning-and-task-breakdown",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -1521,7 +1521,7 @@
  },
  {
   "old": "planning-with-files",
-  "new": "othmanadi-planning-with-files",
+  "new": "othmanadi--planning-with-files",
   "changed": true,
   "publisher": "othmanadi",
   "source_type": "git",
@@ -1531,7 +1531,7 @@
  },
  {
   "old": "playwright-cli",
-  "new": "microsoft-playwright-cli",
+  "new": "microsoft--playwright-cli",
   "changed": true,
   "publisher": "microsoft",
   "source_type": "git",
@@ -1541,7 +1541,7 @@
  },
  {
   "old": "popular-web-designs",
-  "new": "nousresearch-popular-web-designs",
+  "new": "nousresearch--popular-web-designs",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -1551,7 +1551,7 @@
  },
  {
   "old": "pptx",
-  "new": "anthropics-pptx",
+  "new": "anthropics--pptx",
   "changed": true,
   "publisher": "anthropics",
   "source_type": "git",
@@ -1561,7 +1561,7 @@
  },
  {
   "old": "pptx-generator",
-  "new": "minimax-ai-pptx-generator",
+  "new": "minimax-ai--pptx-generator",
   "changed": true,
   "publisher": "minimax-ai",
   "source_type": "git",
@@ -1571,7 +1571,7 @@
  },
  {
   "old": "product-price-monitor",
-  "new": "nousresearch-product-price-monitor",
+  "new": "nousresearch--product-price-monitor",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -1621,7 +1621,7 @@
  },
  {
   "old": "prototype",
-  "new": "emilkowalski-prototype",
+  "new": "emilkowalski--prototype",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -1631,7 +1631,7 @@
  },
  {
   "old": "public-market-data-ingestion",
-  "new": "hengyangds-public-market-data-ingestion",
+  "new": "hengyangds--public-market-data-ingestion",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1641,7 +1641,7 @@
  },
  {
   "old": "python-debugpy",
-  "new": "openclaw-python-debugpy",
+  "new": "openclaw--python-debugpy",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
@@ -1651,7 +1651,7 @@
  },
  {
   "old": "quant-experiment-admission",
-  "new": "hengyangds-quant-experiment-admission",
+  "new": "hengyangds--quant-experiment-admission",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1661,7 +1661,7 @@
  },
  {
   "old": "quant-research-writer",
-  "new": "hengyangds-quant-research-writer",
+  "new": "hengyangds--quant-research-writer",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1671,7 +1671,7 @@
  },
  {
   "old": "query",
-  "new": "duckdb-query",
+  "new": "duckdb--query",
   "changed": true,
   "publisher": "duckdb",
   "source_type": "git",
@@ -1681,7 +1681,7 @@
  },
  {
   "old": "read-file",
-  "new": "duckdb-read-file",
+  "new": "duckdb--read-file",
   "changed": true,
   "publisher": "duckdb",
   "source_type": "git",
@@ -1691,7 +1691,7 @@
  },
  {
   "old": "read-memories",
-  "new": "duckdb-read-memories",
+  "new": "duckdb--read-memories",
   "changed": true,
   "publisher": "duckdb",
   "source_type": "git",
@@ -1701,7 +1701,7 @@
  },
  {
   "old": "refactor-plan",
-  "new": "github-refactor-plan",
+  "new": "github--refactor-plan",
   "changed": true,
   "publisher": "github",
   "source_type": "git",
@@ -1711,7 +1711,7 @@
  },
  {
   "old": "remotion-best-practices",
-  "new": "remotion-dev-remotion-best-practices",
+  "new": "remotion-dev--remotion-best-practices",
   "changed": true,
   "publisher": "remotion-dev",
   "source_type": "git",
@@ -1721,7 +1721,7 @@
  },
  {
   "old": "remotion-to-hyperframes",
-  "new": "heygen-com-remotion-to-hyperframes",
+  "new": "heygen-com--remotion-to-hyperframes",
   "changed": true,
   "publisher": "heygen-com",
   "source_type": "git",
@@ -1731,7 +1731,7 @@
  },
  {
   "old": "repo-cartographer",
-  "new": "henrique-all-repo-cartographer",
+  "new": "henrique-all--repo-cartographer",
   "changed": true,
   "publisher": "henrique-all",
   "source_type": "git",
@@ -1741,7 +1741,7 @@
  },
  {
   "old": "research-synthesis",
-  "new": "andreaswasita-research-synthesis",
+  "new": "andreaswasita--research-synthesis",
   "changed": true,
   "publisher": "andreaswasita",
   "source_type": "git",
@@ -1751,7 +1751,7 @@
  },
  {
   "old": "reverse-any-video",
-  "new": "heygen-com-reverse-any-video",
+  "new": "heygen-com--reverse-any-video",
   "changed": true,
   "publisher": "heygen-com",
   "source_type": "git",
@@ -1761,7 +1761,7 @@
  },
  {
   "old": "reverse-engineer-anything",
-  "new": "morluto-reverse-engineer-anything",
+  "new": "morluto--reverse-engineer-anything",
   "changed": true,
   "publisher": "morluto",
   "source_type": "local",
@@ -1771,7 +1771,7 @@
  },
  {
   "old": "review-animations",
-  "new": "emilkowalski-review-animations",
+  "new": "emilkowalski--review-animations",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -1781,7 +1781,7 @@
  },
  {
   "old": "review-router",
-  "new": "hengyangds-review-router",
+  "new": "hengyangds--review-router",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1791,7 +1791,7 @@
  },
  {
   "old": "risk-aging-review",
-  "new": "hengyangds-risk-aging-review",
+  "new": "hengyangds--risk-aging-review",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1801,7 +1801,7 @@
  },
  {
   "old": "risk-register",
-  "new": "mohitagw15856-risk-register",
+  "new": "mohitagw15856--risk-register",
   "changed": true,
   "publisher": "mohitagw15856",
   "source_type": "git",
@@ -1811,7 +1811,7 @@
  },
  {
   "old": "run-provenance",
-  "new": "e-eight-run-provenance",
+  "new": "e-eight--run-provenance",
   "changed": true,
   "publisher": "e-eight",
   "source_type": "git",
@@ -1821,7 +1821,7 @@
  },
  {
   "old": "rust-anything",
-  "new": "erkamyaman-rust-anything",
+  "new": "erkamyaman--rust-anything",
   "changed": true,
   "publisher": "erkamyaman",
   "source_type": "git",
@@ -1831,7 +1831,7 @@
  },
  {
   "old": "s3-explore",
-  "new": "duckdb-s3-explore",
+  "new": "duckdb--s3-explore",
   "changed": true,
   "publisher": "duckdb",
   "source_type": "git",
@@ -1841,7 +1841,7 @@
  },
  {
   "old": "screenshot",
-  "new": "openai-screenshot",
+  "new": "openai--screenshot",
   "changed": true,
   "publisher": "openai",
   "source_type": "git",
@@ -1851,7 +1851,7 @@
  },
  {
   "old": "screenshot-qa",
-  "new": "hengyangds-screenshot-qa",
+  "new": "hengyangds--screenshot-qa",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1861,7 +1861,7 @@
  },
  {
   "old": "sdlc-review",
-  "new": "nousresearch-sdlc-review",
+  "new": "nousresearch--sdlc-review",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -1871,7 +1871,7 @@
  },
  {
   "old": "security-and-hardening",
-  "new": "addyosmani-security-and-hardening",
+  "new": "addyosmani--security-and-hardening",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -1881,7 +1881,7 @@
  },
  {
   "old": "security-best-practices",
-  "new": "openai-security-best-practices",
+  "new": "openai--security-best-practices",
   "changed": true,
   "publisher": "openai",
   "source_type": "git",
@@ -1891,7 +1891,7 @@
  },
  {
   "old": "security-ownership-map",
-  "new": "openai-security-ownership-map",
+  "new": "openai--security-ownership-map",
   "changed": true,
   "publisher": "openai",
   "source_type": "git",
@@ -1901,7 +1901,7 @@
  },
  {
   "old": "ship-checklist",
-  "new": "solvemotive-ship-checklist",
+  "new": "solvemotive--ship-checklist",
   "changed": true,
   "publisher": "solvemotive",
   "source_type": "git",
@@ -1911,7 +1911,7 @@
  },
  {
   "old": "shipping-and-launch",
-  "new": "addyosmani-shipping-and-launch",
+  "new": "addyosmani--shipping-and-launch",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -1921,7 +1921,7 @@
  },
  {
   "old": "show-me",
-  "new": "humanlayer-show-me",
+  "new": "humanlayer--show-me",
   "changed": true,
   "publisher": "humanlayer",
   "source_type": "git",
@@ -1931,7 +1931,7 @@
  },
  {
   "old": "skill-stack-doctor",
-  "new": "hengyangds-skill-stack-doctor",
+  "new": "hengyangds--skill-stack-doctor",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -1941,7 +1941,7 @@
  },
  {
   "old": "slideshow",
-  "new": "heygen-com-slideshow",
+  "new": "heygen-com--slideshow",
   "changed": true,
   "publisher": "heygen-com",
   "source_type": "git",
@@ -1951,7 +1951,7 @@
  },
  {
   "old": "songsee",
-  "new": "openclaw-songsee",
+  "new": "openclaw--songsee",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
@@ -1961,7 +1961,7 @@
  },
  {
   "old": "songwriting-and-ai-music",
-  "new": "nousresearch-songwriting-and-ai-music",
+  "new": "nousresearch--songwriting-and-ai-music",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -1971,7 +1971,7 @@
  },
  {
   "old": "source-driven-development",
-  "new": "addyosmani-source-driven-development",
+  "new": "addyosmani--source-driven-development",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -1981,7 +1981,7 @@
  },
  {
   "old": "source-grounded-research",
-  "new": "egoistdeveloper-source-grounded-research",
+  "new": "egoistdeveloper--source-grounded-research",
   "changed": true,
   "publisher": "egoistdeveloper",
   "source_type": "git",
@@ -1991,7 +1991,7 @@
  },
  {
   "old": "spatial",
-  "new": "duckdb-spatial",
+  "new": "duckdb--spatial",
   "changed": true,
   "publisher": "duckdb",
   "source_type": "git",
@@ -2001,7 +2001,7 @@
  },
  {
   "old": "spec-aligner",
-  "new": "hengyangds-spec-aligner",
+  "new": "hengyangds--spec-aligner",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -2011,7 +2011,7 @@
  },
  {
   "old": "spec-driven-development",
-  "new": "addyosmani-spec-driven-development",
+  "new": "addyosmani--spec-driven-development",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -2021,7 +2021,7 @@
  },
  {
   "old": "spike",
-  "new": "openclaw-spike",
+  "new": "openclaw--spike",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
@@ -2031,7 +2031,7 @@
  },
  {
   "old": "stride-analysis-patterns",
-  "new": "wshobson-stride-analysis-patterns",
+  "new": "wshobson--stride-analysis-patterns",
   "changed": true,
   "publisher": "wshobson",
   "source_type": "git",
@@ -2041,7 +2041,7 @@
  },
  {
   "old": "style-sampling",
-  "new": "heygen-com-style-sampling",
+  "new": "heygen-com--style-sampling",
   "changed": true,
   "publisher": "heygen-com",
   "source_type": "git",
@@ -2051,7 +2051,7 @@
  },
  {
   "old": "supply-chain-risk-auditor",
-  "new": "trailofbits-supply-chain-risk-auditor",
+  "new": "trailofbits--supply-chain-risk-auditor",
   "changed": true,
   "publisher": "trailofbits",
   "source_type": "git",
@@ -2061,7 +2061,7 @@
  },
  {
   "old": "technical-writing",
-  "new": "riekelt-technical-writing",
+  "new": "riekelt--technical-writing",
   "changed": true,
   "publisher": "riekelt",
   "source_type": "git",
@@ -2071,7 +2071,7 @@
  },
  {
   "old": "terminal-sense",
-  "new": "hengyangds-terminal-sense",
+  "new": "hengyangds--terminal-sense",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -2081,7 +2081,7 @@
  },
  {
   "old": "test-pilot",
-  "new": "hengyangds-test-pilot",
+  "new": "hengyangds--test-pilot",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -2091,7 +2091,7 @@
  },
  {
   "old": "theme-factory",
-  "new": "anthropics-theme-factory",
+  "new": "anthropics--theme-factory",
   "changed": true,
   "publisher": "anthropics",
   "source_type": "git",
@@ -2101,7 +2101,7 @@
  },
  {
   "old": "threat-mitigation-mapping",
-  "new": "wshobson-threat-mitigation-mapping",
+  "new": "wshobson--threat-mitigation-mapping",
   "changed": true,
   "publisher": "wshobson",
   "source_type": "git",
@@ -2111,7 +2111,7 @@
  },
  {
   "old": "ui-ux-pro-max",
-  "new": "nextlevelbuilder-ui-ux-pro-max",
+  "new": "nextlevelbuilder--ui-ux-pro-max",
   "changed": true,
   "publisher": "nextlevelbuilder",
   "source_type": "git",
@@ -2121,7 +2121,7 @@
  },
  {
   "old": "using-agent-skills",
-  "new": "addyosmani-using-agent-skills",
+  "new": "addyosmani--using-agent-skills",
   "changed": true,
   "publisher": "addyosmani",
   "source_type": "git",
@@ -2131,7 +2131,7 @@
  },
  {
   "old": "wayfinder",
-  "new": "mattpocock-wayfinder",
+  "new": "mattpocock--wayfinder",
   "changed": true,
   "publisher": "mattpocock",
   "source_type": "git",
@@ -2141,7 +2141,7 @@
  },
  {
   "old": "web-design-reviewer",
-  "new": "github-web-design-reviewer",
+  "new": "github--web-design-reviewer",
   "changed": true,
   "publisher": "github",
   "source_type": "git",
@@ -2151,7 +2151,7 @@
  },
  {
   "old": "weekly-review-planning",
-  "new": "nousresearch-weekly-review-planning",
+  "new": "nousresearch--weekly-review-planning",
   "changed": true,
   "publisher": "nousresearch",
   "source_type": "git",
@@ -2161,7 +2161,7 @@
  },
  {
   "old": "worktree-guardian",
-  "new": "hengyangds-worktree-guardian",
+  "new": "hengyangds--worktree-guardian",
   "changed": true,
   "publisher": "hengyangds",
   "source_type": "git",
@@ -2171,7 +2171,7 @@
  },
  {
   "old": "write-pr-description",
-  "new": "warpdotdev-write-pr-description",
+  "new": "warpdotdev--write-pr-description",
   "changed": true,
   "publisher": "warpdotdev",
   "source_type": "git",
@@ -2181,7 +2181,7 @@
  },
  {
   "old": "write-swift",
-  "new": "emilkowalski-write-swift",
+  "new": "emilkowalski--write-swift",
   "changed": true,
   "publisher": "emilkowalski",
   "source_type": "git",
@@ -2191,7 +2191,7 @@
  },
  {
   "old": "writing-changelogs",
-  "new": "riekelt-writing-changelogs",
+  "new": "riekelt--writing-changelogs",
   "changed": true,
   "publisher": "riekelt",
   "source_type": "git",
@@ -2201,7 +2201,7 @@
  },
  {
   "old": "writing-clearly-and-concisely",
-  "new": "obra-writing-clearly-and-concisely",
+  "new": "obra--writing-clearly-and-concisely",
   "changed": true,
   "publisher": "obra",
   "source_type": "git",
@@ -2211,7 +2211,7 @@
  },
  {
   "old": "writing-issues",
-  "new": "riekelt-writing-issues",
+  "new": "riekelt--writing-issues",
   "changed": true,
   "publisher": "riekelt",
   "source_type": "git",
@@ -2221,7 +2221,7 @@
  },
  {
   "old": "writing-postmortems",
-  "new": "riekelt-writing-postmortems",
+  "new": "riekelt--writing-postmortems",
   "changed": true,
   "publisher": "riekelt",
   "source_type": "git",
@@ -2231,7 +2231,7 @@
  },
  {
   "old": "writing-runbooks",
-  "new": "riekelt-writing-runbooks",
+  "new": "riekelt--writing-runbooks",
   "changed": true,
   "publisher": "riekelt",
   "source_type": "git",
@@ -2241,7 +2241,7 @@
  },
  {
   "old": "xlsx",
-  "new": "anthropics-xlsx",
+  "new": "anthropics--xlsx",
   "changed": true,
   "publisher": "anthropics",
   "source_type": "git",
@@ -2251,7 +2251,7 @@
  },
  {
   "old": "xurl",
-  "new": "openclaw-xurl",
+  "new": "openclaw--xurl",
   "changed": true,
   "publisher": "openclaw",
   "source_type": "git",
