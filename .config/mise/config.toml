@@ -1,0 +1,31 @@
+[tools]
+python = "3.14.11"
+uv = "0.14.0"
+"github:HengYangDS/ethos" = "0.2.0"
+
+[settings]
+locked = true
+minimum_release_age = "24h"
+not_found_system_fallback = false
+idiomatic_version_file_enable_tools = []
+lockfile_platforms = ["macos-arm64"]
+locked_verify_provenance = true
+
+[tasks.bootstrap]
+description = "Install the locked tools"
+run = "mise install --locked"
+
+[tasks.check]
+description = "Run the formatting check, then the unit suite"
+run = [
+  "ethos lane format --check --json",
+  "python3.14 -I -B -m unittest discover -s tools -p 'test_*.py'",
+]
+
+[tasks.test]
+description = "Run the unit suite"
+run = "python3.14 -I -B -m unittest discover -s tools -p 'test_*.py'"
+
+[tasks.fix]
+description = "Apply the formatting in a Work Lane; pass --expect-head with the lane head"
+run = "ethos lane format --apply --authorize --json"

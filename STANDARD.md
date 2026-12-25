@@ -108,7 +108,7 @@ executing this standard.
 
 ## Registry
 
-The current state is read from its owners (`just roster`,
+The current state is read from its owners (`mise run roster`,
 `skills-consistency.py`, `intent.py --evaluate`), not from a record.
 `records/` holds dated snapshots; registry text from 2026-12-15 to 2026-12-17
 is in `records/standard-registry-history.md`.

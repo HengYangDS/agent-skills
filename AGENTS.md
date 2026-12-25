@@ -1,5 +1,7 @@
 # agent-skills
 
+Use the installed ETHOS product. Run `ethos status --json` in the target worktree and follow its current result; the version-matched guidance it reports under `governance_context.agent_guidance.path` is the operating contract. OpenSpec owns accepted Change intent and its task progress. Before changing tracked files, obtain a passing current `ethos lane prewrite` decision for the exact root and paths. This file grants no mutation authority, and no host state, projection or visible Work Lane does.
+
 This repository owns the workstation's agent-Skills governance: the standard,
 the deployment intent, the checks that compare them with the managed harnesses,
 and dated records. It owns no skill package and no live deployment state.
@@ -26,23 +28,25 @@ is its own. Do not copy a fact another owner holds.
 
 ## Checks
 
-Run with Python 3.11 or later (`python3` on PATH):
+Python 3.14 is the declared runtime (`requires-python = ">=3.14,<3.15"` in
+`pyproject.toml`). Run the unit suite with `mise run test`:
 
-    python3 -I -B -m unittest discover -s tools -p 'test_*.py'
+    python3.14 -I -B -m unittest discover -s tools -p 'test_*.py'
 
 The daily audit runs `~/.local/libexec/agent/skills-consistency.py`, a link to
-`tools/skills-consistency.py` here, with `/usr/bin/python3` (3.9), so keep that
-script compatible with Python 3.9. It reads `skills-consistency.json` from the
-directory its resolved path is in and `intent.toml` from the repository root.
+`tools/skills-consistency.py` here, with `/usr/bin/python3` (3.9) until that
+scheduled step is updated to 3.14, so `skills-consistency.py` keeps its line
+reader for the `[[exception]]` blocks. It reads `skills-consistency.json` from
+the directory its resolved path is in and `intent.toml` from the repository root.
 
 `roster.py` is read-only: it joins the Skills Manager library, lineage records
 and the evidence ledger and prints one row per package, or one package's
 details (`roster.py <name>`, `--harness`, `--search TERM...` over name,
-description and tags, `--json`, or `just roster *args`).
+description and tags, `--json`, or `mise run roster -- *args`; `python3 -I -B tools/roster.py <args>` works too.
 The ledger's `revision` is the package's `content_hash`, not `source_revision`;
 a Manager check advances `source_revision` without changing content.
 
-`intent.py --evaluate` is read-only (`just intent --evaluate`, `--json`,
+`intent.py --evaluate` is read-only (`mise run intent -- --evaluate`, `--json`,
 `--provenance DIR`). It expects each library package with a lineage scope on
 every managed harness, or only on its `scope_harness` when the scope is bound,
 less each recorded exception, and reports missing deployments, deployments the

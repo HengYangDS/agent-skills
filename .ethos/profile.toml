@@ -1,0 +1,6 @@
+profile_id = "agent-skills"
+
+[openspec]
+material_paths = [
+  "**",
+]

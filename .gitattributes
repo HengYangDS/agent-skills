@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Raw L2 run output, logs and captures: generated material, not authored input.
+skills-audit/** linguist-generated
