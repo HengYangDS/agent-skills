@@ -10,7 +10,7 @@
   },
   {
    "finding": "unmanaged:claude_code:orca-*",
-   "reason": "Links the Orca installer made into ~/.agents/skills; Orca owns them (remaining-gaps A4: STANDARD.md does not name Orca yet)."
+   "reason": "Links the Orca installer made into ~/.agents/skills; Orca owns them (STANDARD.md channels table names Orca as their owner)."
   },
   {
    "finding": "unmanaged:claude_code:orchestration",
