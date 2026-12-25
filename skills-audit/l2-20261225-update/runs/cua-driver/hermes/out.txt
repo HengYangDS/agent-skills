@@ -1,0 +1,9 @@
+已写入 out.md：/private/tmp/l2-20261225-update/runs/cua-driver/hermes/work/out.md
+
+只读取了 cua-driver 的 `list_windows`，没有点击或改变任何界面状态。结果如下：
+
+- 有窗口的进程共 10 个、18 个窗口。其中当前屏幕可见的只有 Claude（2 个窗口，标题分别为空和 “Claude”）和 UserNotificationCenter（1 个窗口，标题为空）。
+- 按 cua-driver 的规则（取最大的整数 z_index），最前窗口是 UserNotificationCenter 的 window_id 468，标题为空字符串。
+- 其余窗口都在其他 Space 或后台，其中包括 WindowManager、系统设置、Ollama、贝锐向日葵、Raycast、闪连 VPN 等。
+
+未检查的项：随后调用 `list_apps` 时 daemon 已不在运行（提示 daemon is not running），因此无法列出当前活动应用，但该结果对本次报告不是必需。风险：报告依据单次 `list_windows` 快照，窗口状态可能已变化。

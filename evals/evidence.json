@@ -261,35 +261,41 @@
     {
       "package": "answer-me-with-html",
       "harness": "claude_code",
-      "revision": "98529ff7bb174422c3f17716b1df78dca8a805a23bc8b5ef1be4d9e070e29345",
+      "revision": "71b5b6147a1a78cba289a6114c9c5157cb792788956ecad5e7e066033b364b46",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-25",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-backlog/results/answer-me-with-html__claude_code.json"
-      ]
+        "skills-audit/l2-20261219-backlog/results/answer-me-with-html__claude_code.json",
+        "skills-audit/l2-20261225-update/results/answer-me-with-html__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the 10:02 update on 2026-12-25 (claude_code run by a subagent)"
     },
     {
       "package": "answer-me-with-html",
       "harness": "codex",
-      "revision": "98529ff7bb174422c3f17716b1df78dca8a805a23bc8b5ef1be4d9e070e29345",
+      "revision": "71b5b6147a1a78cba289a6114c9c5157cb792788956ecad5e7e066033b364b46",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-25",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219-backlog/results/answer-me-with-html__codex.json"
-      ]
+        "skills-audit/l2-20261219-backlog/results/answer-me-with-html__codex.json",
+        "skills-audit/l2-20261225-update/results/answer-me-with-html__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the 10:02 update on 2026-12-25"
     },
     {
       "package": "answer-me-with-html",
       "harness": "hermes",
-      "revision": "98529ff7bb174422c3f17716b1df78dca8a805a23bc8b5ef1be4d9e070e29345",
+      "revision": "71b5b6147a1a78cba289a6114c9c5157cb792788956ecad5e7e066033b364b46",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-25",
       "layer": "L2",
       "evidence": [
-        "skills-audit/l2-20261219/results/answer-me-with-html__hermes.json"
-      ]
+        "skills-audit/l2-20261219/results/answer-me-with-html__hermes.json",
+        "skills-audit/l2-20261225-update/results/answer-me-with-html__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the 10:02 update on 2026-12-25"
     },
     {
       "package": "api-and-interface-design",
@@ -1408,43 +1414,46 @@
     {
       "package": "cua-driver",
       "harness": "claude_code",
-      "revision": "861775a4d0aacd6b4000794a021071904f315e2e0dc7ed3ff7c78e5110ebd8c9",
+      "revision": "b9c1e88f3e2cd8d4f57da1a6c40bde08614bca820777bf40ebd9272d686d1832",
       "state": "passed",
-      "since": "2026-12-23",
+      "since": "2026-12-25",
       "layer": "L2",
-      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23 (claude_code run by a subagent)",
+      "note": "passed at the earlier contents and again after the 10:02 update on 2026-12-25 (claude_code run by a subagent)",
       "evidence": [
         "skills-audit/l2-20261221-cross-client/results/cua-driver__claude_code.json",
         "skills-audit/l2-20261222-appupdate/results/cua-driver__claude_code.json",
-        "skills-audit/l2-20261223-update/results/cua-driver__claude_code.json"
+        "skills-audit/l2-20261223-update/results/cua-driver__claude_code.json",
+        "skills-audit/l2-20261225-update/results/cua-driver__claude_code.json"
       ]
     },
     {
       "package": "cua-driver",
       "harness": "codex",
-      "revision": "861775a4d0aacd6b4000794a021071904f315e2e0dc7ed3ff7c78e5110ebd8c9",
+      "revision": "b9c1e88f3e2cd8d4f57da1a6c40bde08614bca820777bf40ebd9272d686d1832",
       "state": "passed",
-      "since": "2026-12-23",
+      "since": "2026-12-25",
       "layer": "L2",
-      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23",
+      "note": "passed at the earlier contents and again after the 10:02 update on 2026-12-25",
       "evidence": [
         "skills-audit/l2-20261221-cross-client/results/cua-driver__codex.json",
         "skills-audit/l2-20261222-appupdate/results/cua-driver__codex.json",
-        "skills-audit/l2-20261223-update/results/cua-driver__codex.json"
+        "skills-audit/l2-20261223-update/results/cua-driver__codex.json",
+        "skills-audit/l2-20261225-update/results/cua-driver__codex.json"
       ]
     },
     {
       "package": "cua-driver",
       "harness": "hermes",
-      "revision": "861775a4d0aacd6b4000794a021071904f315e2e0dc7ed3ff7c78e5110ebd8c9",
+      "revision": "b9c1e88f3e2cd8d4f57da1a6c40bde08614bca820777bf40ebd9272d686d1832",
       "state": "passed",
-      "since": "2026-12-23",
+      "since": "2026-12-25",
       "layer": "L2",
-      "note": "passed at the earlier contents and again after the 10:13 update on 2026-12-23",
+      "note": "passed at the earlier contents and again after the 10:02 update on 2026-12-25",
       "evidence": [
         "skills-audit/l2-20261221-cross-client/results/cua-driver__hermes.json",
         "skills-audit/l2-20261222-appupdate/results/cua-driver__hermes.json",
-        "skills-audit/l2-20261223-update/results/cua-driver__hermes.json"
+        "skills-audit/l2-20261223-update/results/cua-driver__hermes.json",
+        "skills-audit/l2-20261225-update/results/cua-driver__hermes.json"
       ]
     },
     {

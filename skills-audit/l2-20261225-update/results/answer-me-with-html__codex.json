@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-25T10:06:24+08:00",
+ "ended": "2026-12-25T10:08:24+08:00",
+ "seconds": 119.8,
+ "exit": 0,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "S.md,reply-form.md} /Users/yheng/.codex/skills/answer-me-with-html/SKILL.md; if test -f AGENTS.md; then cat AGENTS.md; fi'\", \"aggregated_output\": \"",
+  "S.md,reply-form.md} /Users/yheng/.codex/skills/answer-me-with-html/SKILL.md; if test -f AGENTS.md; then cat AGENTS.md; fi'\", \"aggregated_output\": \"",
+  "epository-layout}.md; rtk read ~/.codex/skills/answer-me-with-html/SKILL.md --head-lines 45; which node am chromium; python3 -c 'import playwright'"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob *.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "answer-me-with-html",
+ "harness": "codex"
+}

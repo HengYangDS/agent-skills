@@ -73,10 +73,11 @@ INTENT = Path(__file__).resolve().parent.parent / "intent.toml"
 EVIDENCE = Path(__file__).resolve().parent.parent / "evals" / "evidence.json"
 SM = "skills-manager-cli"
 TIMEOUT = 60
-# The daily audit wraps this script in `timeout 1200`; a cold `skills check --all`
-# took ~897 s on 2026-12-18 (195 packages), so 900 s had no margin. The other
-# reads take ~6 s, leaving ~70 s before the outer bound.
-UPDATE_TIMEOUT = 1120
+# The daily audit wraps this script in `timeout 2400` (raised from 1200 on
+# 2026-12-25); a cold `skills check --all` took ~897 s on 2026-12-18 (195
+# packages) and passed 1120 s on 2026-12-25. The other reads take ~6 s, leaving
+# ~80 s before the outer bound.
+UPDATE_TIMEOUT = 2320
 DEPTH = 3  # Hermes keeps skills in category folders, e.g. mlops/inference/llama-cpp
 PLAIN = {"TERM": "dumb", "NO_COLOR": "1", "COLUMNS": "200"}
 ANSI = re.compile(r"\x1b\[[0-9;]*m")

@@ -1,0 +1,4 @@
+Saved as `why-board-back-to-front.html` in the current directory:
+`/private/tmp/l2-20261225-update/runs/answer-me-with-html/hermes/work/why-board-back-to-front.html`
+
+It covers the seat-interference logic, the aisle-jam trade-off, and why airlines keep the method despite slower timings. Limitation: the cited times are one trial per method in a 72-passenger mock cabin.

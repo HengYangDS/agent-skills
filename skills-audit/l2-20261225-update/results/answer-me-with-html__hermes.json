@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-25T10:06:25+08:00",
+ "ended": "2026-12-25T10:12:51+08:00",
+ "seconds": 386.2,
+ "exit": 0,
+ "session_id": "local-3a24aba062d161382cf5387dbbfb8c583d19f82a30959b34d598f78bae5788ec",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/answer-me-with-html\", \"linked_files\": {\"references\": [\"references/settings.md\", \"references/video.md",
+  "assistant/None: version && test -f /Users/yheng/.hermes/skills/answer-me-with-html/scripts/am.mjs && echo am-ok\\\"}\"}}]",
+  "assistant/None: \"command\\\": \\\"node /Users/yheng/.hermes/skills/answer-me-with-html/scripts/am.mjs help annot && printf '\\\\\\\\n---CHART---\\\\\\\\n' && node /Users/yheng"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob *.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "answer-me-with-html",
+ "harness": "hermes"
+}

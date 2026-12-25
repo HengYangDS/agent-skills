@@ -31,6 +31,18 @@
   {
    "finding": "hermes_hub:creative-ideation",
    "reason": "The hub lock names creative/creative-ideation, which is the Manager's link to the library entry ideation, identical to upstream; left as is on 12-16. Do not run hermes skills uninstall on it: it may delete through the link."
+  },
+  {
+   "finding": "unmanaged:claude_code:symphron-*",
+   "reason": "Product-bundled Skill folder written by the symphron installer (symphron install --apply) into each harness root; symphron owns it and the library neither duplicates nor deploys it (STANDARD.md channels). Accepted 2026-12-25."
+  },
+  {
+   "finding": "unmanaged:codex:symphron-*",
+   "reason": "Product-bundled Skill folder written by the symphron installer (symphron install --apply) into each harness root; symphron owns it and the library neither duplicates nor deploys it (STANDARD.md channels). Accepted 2026-12-25."
+  },
+  {
+   "finding": "unmanaged:hermes:symphron-*",
+   "reason": "Product-bundled Skill folder written by the symphron installer (symphron install --apply) into each harness root; symphron owns it and the library neither duplicates nor deploys it (STANDARD.md channels). Accepted 2026-12-25."
   }
  ]
 }
