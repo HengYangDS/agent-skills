@@ -359,12 +359,28 @@ def done(pkg, harness):
     return r.get('verdict') in ('passed', 'failed') and not r.get('rerun')
 
 
+def case_key(package):
+    # Ledger rows carry the library name (`publisher--upstream`); cases and
+    # results use the upstream name from the batch's cases.json.
+    if package in CASES:
+        return package
+    if '--' in package and package.split('--', 1)[1] in CASES:
+        return package.split('--', 1)[1]
+    for k in CASES:
+        if ALIAS.get(k, k) == package or DIRS.get(k, k) == package:
+            return k
+    return None
+
+
 def rows_for(harness):
-    d = json.load(open('/Users/yheng/projects/agent-skills/evals/evidence.json'))
+    ledger = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'evals', 'evidence.json')
+    d = json.load(open(ledger))
     seen, out = set(), []
     for r in d['rows']:
-        if r.get('layer') == 'L2' and r['harness'] == harness and r['package'] not in seen:
-            seen.add(r['package']); out.append(r['package'])
+        if r.get('layer') == 'L2' and r['harness'] == harness:
+            k = case_key(r['package'])
+            if k and k not in seen:
+                seen.add(k); out.append(k)
     return sorted(out)
 
 

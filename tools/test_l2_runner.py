@@ -8,9 +8,9 @@ from pathlib import Path
 RUNNER = Path(__file__).resolve().parent.parent / "skills-audit" / "l2_runner.py"
 
 
-def load():
+def load(cases=()):
     tmp = tempfile.TemporaryDirectory()
-    (Path(tmp.name) / "cases.json").write_text("{}")
+    (Path(tmp.name) / "cases.json").write_text(json.dumps(list(cases)))
     os.environ["L2_BASE"] = tmp.name
     spec = importlib.util.spec_from_file_location("l2_runner", RUNNER)
     mod = importlib.util.module_from_spec(spec)
@@ -49,6 +49,24 @@ class RateLimitedTest(unittest.TestCase):
 
     def test_no_files(self):
         self.assertFalse(self.mod.rate_limited("", self.events))
+
+
+class CaseKeyTest(unittest.TestCase):
+    def setUp(self):
+        self.mod, self.tmp = load([{"package": "answer-me-with-html", "prompt": "x"}])
+
+    def tearDown(self):
+        self.tmp.cleanup()
+        os.environ.pop("L2_BASE", None)
+
+    def test_prefixed_ledger_name_maps_to_case(self):
+        self.assertEqual(self.mod.case_key("qingyuna--answer-me-with-html"), "answer-me-with-html")
+
+    def test_case_name_maps_to_itself(self):
+        self.assertEqual(self.mod.case_key("answer-me-with-html"), "answer-me-with-html")
+
+    def test_unknown_name_is_none(self):
+        self.assertIsNone(self.mod.case_key("nobody--missing-case"))
 
 
 if __name__ == "__main__":
