@@ -58,7 +58,9 @@ harness.
    library directory name and the basename of every deployed link. The name is
    `<publisher>--<upstream name>`, with a double hyphen between the parts (see
    `decisions/2026-12-25-namespace-prefix-identity.md`); a name that already
-   carries its publisher's prefix stays. Upstream `SKILL.md` frontmatter
+   carries its publisher's prefix stays, and the prefix is never applied twice
+   (the consistency check reports `doubled_prefix`, owner 2026-12-25 20:26
+   「hengyangds 的 skills 应该避免循环加前缀的情况」). Upstream `SKILL.md` frontmatter
    `name:` is upstream content and is not rewritten. Plugin namespaces never
    compete with the library name.
 2. Deployment state has one source of record: the Manager library database

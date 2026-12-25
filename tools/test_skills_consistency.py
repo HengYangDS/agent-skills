@@ -649,3 +649,19 @@ class IntentEvaluation(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DoubledPrefixTest(unittest.TestCase):
+    def test_prefix_applied_twice_is_a_finding(self):
+        state = {"errors": [], "skills": [], "roots": {}, "library": {
+            "hengyangds--x": {"content_hash": "h"},
+            "hengyangds--hengyangds--x": {"content_hash": "h"},
+            "duckdb--duckdb-docs": {"content_hash": "h"},
+            "duckdb-docs": {"content_hash": "h"},
+            "a--b--c": {"content_hash": "h"},
+        }}
+        self.assertEqual(check.findings(state, {"agents": [], "plugins": []}), [
+            ("doubled_prefix", "a--b--c", "publisher prefix applied more than once"),
+            ("doubled_prefix", "duckdb--duckdb-docs", "publisher prefix applied more than once"),
+            ("doubled_prefix", "hengyangds--hengyangds--x", "publisher prefix applied more than once"),
+        ])

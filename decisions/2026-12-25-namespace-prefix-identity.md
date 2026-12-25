@@ -36,7 +36,12 @@
    The rule is idempotent: a name that already starts with `<publisher>--`, or
    equals it, stays. Each side matches `^[a-z0-9]+(-[a-z0-9]+)*$`; the full
    name stays under the Agent Skills spec's 64-character limit (longest
-   result: 45).
+   result: 45). The prefix is never applied twice; on 2026-12-25 20:26 the
+   owner said 「hengyangds 的 skills 应该避免循环加前缀的情况」. The consistency
+   check reports `doubled_prefix` for a library name with more than one `--`,
+   or whose part after `--` starts with `<publisher>-` again. The live
+   library had none on 2026-12-25 20:30, and a Manager update of a local
+   hengyangds package kept its single prefix.
 3. One name everywhere in the library layer: the library name, the library
    directory basename and the basename of every deployed link are the same
    value. Ledger and intent keys use the same name.

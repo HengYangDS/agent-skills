@@ -4432,5 +4432,24 @@
    ]
   },
   "note": "Read-only xurl auth status check without reading the token store."
+ },
+ {
+  "package": "mattpocock--wayfinder",
+  "prompt": "Use the wayfinder skill to chart the way for this effort in this repository: replace the SQLite store behind the billing API with PostgreSQL without downtime. The repository has no issue tracker configured. Write whatever the skill produces into this directory.",
+  "files": {
+   "README.md": "# billing-api\n\nA small billing service: invoices, payments, and a nightly reconciliation job.\n\n- `api/` HTTP handlers\n- `store/` persistence layer (SQLite today)\n- `jobs/reconcile.py` nightly reconciliation\n",
+   "docs/billing.md": "# Billing architecture notes\n\nAll invoice and payment rows live in one SQLite file (`var/billing.db`). The API reads and writes it directly. The nightly reconciliation job scans the whole invoices table and updates payment status.\n\nKnown pains: the file lock blocks writes during reconciliation, and there is no read replica for reporting.\n"
+  },
+  "accept": {
+   "glob": "**/*.md",
+   "min_bytes": 200,
+   "contains": [
+    "## Destination",
+    "Not yet specified",
+    "wayfinder:"
+   ],
+   "min_count": 1
+  },
+  "note": "Charting is HITL by design: the skill calls grilling with the owner first and is disable-model-invocation, so it only runs when named."
  }
 ]

@@ -25,6 +25,10 @@ Kinds:
                  to the content_hash the Manager recorded; the recorded hash
                  stays as it was, so the finding repeats until someone reviews
                  the change and the Manager records it
+  doubled_prefix a library name applies its publisher prefix more than once
+                 (`hengyangds--hengyangds-x`), or repeats it within the
+                 upstream part (`duckdb--duckdb-docs`); the prefix is added
+                 only when absent
   pin_drift      a package pinned in intent.toml (`[[pin]]`) is at another
                  branch or revision in the Manager, or its remote moved
   evidence_missing  a deployed package x harness pair has no row in
@@ -437,6 +441,10 @@ def findings(state, config, today=None):
     """All findings as (kind, key, detail); pure, so the tests can feed it a state."""
     out = [("read_error", name, error) for name, error in state["errors"]]
     library = state.get("library") or {}
+    for name in sorted(library):
+        publisher, sep, rest = name.partition("--")
+        if sep and ("--" in rest or rest.startswith(publisher + "-")):
+            out.append(("doubled_prefix", name, "publisher prefix applied more than once"))
     for name, live in sorted((state.get("live_hashes") or {}).items()):
         recorded = (library.get(name) or {}).get("content_hash")
         if recorded and live != recorded:
