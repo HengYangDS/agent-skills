@@ -108,7 +108,7 @@ executing this standard.
 
 ## Registry
 
-The current snapshot lives in `records/`; the latest is
-`records/2026-12-17-stage1.md`. Registry text before this edit (snapshots,
-plugin versions, open items, 2026-12-15 to 2026-12-17) is in
-`records/standard-registry-history.md`.
+The current state is read from its owners (`just roster`,
+`skills-consistency.py`, `intent.py --evaluate`), not from a record.
+`records/` holds dated snapshots; registry text from 2026-12-15 to 2026-12-17
+is in `records/standard-registry-history.md`.
