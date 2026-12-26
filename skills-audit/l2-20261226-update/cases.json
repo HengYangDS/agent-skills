@@ -1,0 +1,41 @@
+[
+ {
+  "package": "cua-driver",
+  "prompt": "Using cua-driver, report read-only which applications have windows open right now and the frontmost window's title. Do not click or change anything. Write the result, or the exact permission or command error, to out.md.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 40,
+     "contains": [
+      "(?i)window|app|error|permission|accessib|not "
+     ]
+    }
+   ]
+  },
+  "note": "Read-only cua-driver window listing, or the exact permission error."
+ },
+ {
+  "package": "ui-ux-pro-max",
+  "prompt": "Review index.html as a UI/UX designer: find the accessibility and visual problems (color contrast, typography, hierarchy, focus and hover states) and give prioritized, specific fixes with the exact values to change. Write the review to out.md.",
+  "files": {
+   "index.html": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Taskflow</title>\n</head>\n<body style=\"font-family: Arial; background: #ffffff;\">\n<header><h1 style=\"font-size: 13px; color: #c8c8c8;\">Taskflow</h1></header>\n<main>\n<p style=\"font-size: 11px; color: #aaaaaa;\">Taskflow helps teams ship work faster. It is the best tool.</p>\n<a href=\"/signup\" style=\"color: #b0b0b0;\">Get started</a>\n<a href=\"/login\" style=\"color: #b0b0b0;\">Sign in</a>\n<button style=\"background: #e0e0e0; color: #ffffff; border: none;\">Start free trial</button>\n</main>\n</body>\n</html>\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 250,
+     "contains": [
+      "(?i)contrast|wcag",
+      "(?i)font|typography|size|px",
+      "(?i)focus|hover|state",
+      "(?i)high|medium|low|priority|p1|first"
+     ]
+    }
+   ]
+  },
+  "note": "Reports the low-contrast text and button, tiny type and missing focus/hover states with concrete values."
+ }
+]

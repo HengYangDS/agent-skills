@@ -1,0 +1,6 @@
+Reported in `out.md` (path: `/Users/yheng/projects/agent-skills-worktrees/20261226-repair-audit-store-and-intent/skills-audit/l2-20261226-update/runs/cua-driver/hermes/work/out.md`), written from read-only `cua-driver list_windows` and `cua-driver list_apps` calls (exit 0, no clicks or changes).
+
+- Applications with open windows (12): Claude, Ollama, OrbStack, Raycast, WebThumbnailExte, WindowManager, nsattributedstringagent, 访达 (Finder), 豆包输入法, 贝锐向日葵, 闪连 VPN. On-screen right now: only Claude (two windows on the current space).
+- Frontmost window title: `Claude` (Claude, pid 34686, window_id 3637).
+
+Skipped: any window observation beyond the window list, and all input/activation actions. Risk: "frontmost" is inferred from the active app plus z_index 0 in the window list rather than a screenshot.

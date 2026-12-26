@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-26T13:26:49+08:00",
+ "ended": "2026-12-26T13:27:31+08:00",
+ "seconds": 42.0,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "reply-form}.md; cat /Users/yheng/.codex/skills/trycua--cua-driver/SKILL.md; ls -la; ethos status --json | head -c 800'\", \"aggregated_output\": \"\", ",
+  "reply-form}.md; cat /Users/yheng/.codex/skills/trycua--cua-driver/SKILL.md; ls -la; ethos status --json | head -c 800'\", \"aggregated_output\": \"/Us",
+  "/usr/local/bin/cua-driver; cat ~/.codex/skills/trycua--cua-driver/RUNTIME.md | head -35'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (176 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cua-driver",
+ "harness": "codex"
+}

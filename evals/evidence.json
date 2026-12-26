@@ -1455,49 +1455,52 @@
   {
    "package": "trycua--cua-driver",
    "harness": "claude_code",
-   "revision": "61ce1befb8444bd7819f37bb82433554860777d3ae6791d019a402023bcc4e16",
+   "revision": "828a5fa6f3e51f6bbe8182def2bdd634d0339f66111c30dd1ef48f1ba565cf55",
    "state": "passed",
-   "since": "2026-12-25",
+   "since": "2026-12-26",
    "layer": "L2",
-   "note": "passed at the earlier contents and again after the 16:31 app update on 2026-12-25 (claude_code run by a subagent)",
+   "note": "passed at the earlier contents and again after the 12:33 update on 2026-12-26 (claude_code run by a subagent)",
    "evidence": [
     "skills-audit/l2-20261221-cross-client/results/cua-driver__claude_code.json",
     "skills-audit/l2-20261222-appupdate/results/cua-driver__claude_code.json",
     "skills-audit/l2-20261223-update/results/cua-driver__claude_code.json",
     "skills-audit/l2-20261225-update/results/cua-driver__claude_code.json",
-    "skills-audit/l2-20261225-appupdate/results/cua-driver__claude_code.json"
+    "skills-audit/l2-20261225-appupdate/results/cua-driver__claude_code.json",
+    "skills-audit/l2-20261226-update/results/cua-driver__claude_code.json"
    ]
   },
   {
    "package": "trycua--cua-driver",
    "harness": "codex",
-   "revision": "61ce1befb8444bd7819f37bb82433554860777d3ae6791d019a402023bcc4e16",
+   "revision": "828a5fa6f3e51f6bbe8182def2bdd634d0339f66111c30dd1ef48f1ba565cf55",
    "state": "passed",
-   "since": "2026-12-25",
+   "since": "2026-12-26",
    "layer": "L2",
-   "note": "passed at the earlier contents and again after the 16:31 app update on 2026-12-25",
+   "note": "passed at the earlier contents and again after the 12:33 update on 2026-12-26 (claude_code run by a subagent)",
    "evidence": [
     "skills-audit/l2-20261221-cross-client/results/cua-driver__codex.json",
     "skills-audit/l2-20261222-appupdate/results/cua-driver__codex.json",
     "skills-audit/l2-20261223-update/results/cua-driver__codex.json",
     "skills-audit/l2-20261225-update/results/cua-driver__codex.json",
-    "skills-audit/l2-20261225-appupdate/results/cua-driver__codex.json"
+    "skills-audit/l2-20261225-appupdate/results/cua-driver__codex.json",
+    "skills-audit/l2-20261226-update/results/cua-driver__codex.json"
    ]
   },
   {
    "package": "trycua--cua-driver",
    "harness": "hermes",
-   "revision": "61ce1befb8444bd7819f37bb82433554860777d3ae6791d019a402023bcc4e16",
+   "revision": "828a5fa6f3e51f6bbe8182def2bdd634d0339f66111c30dd1ef48f1ba565cf55",
    "state": "passed",
-   "since": "2026-12-25",
+   "since": "2026-12-26",
    "layer": "L2",
-   "note": "passed at the earlier contents and again after the 16:31 app update on 2026-12-25",
+   "note": "passed at the earlier contents and again after the 12:33 update on 2026-12-26 (claude_code run by a subagent)",
    "evidence": [
     "skills-audit/l2-20261221-cross-client/results/cua-driver__hermes.json",
     "skills-audit/l2-20261222-appupdate/results/cua-driver__hermes.json",
     "skills-audit/l2-20261223-update/results/cua-driver__hermes.json",
     "skills-audit/l2-20261225-update/results/cua-driver__hermes.json",
-    "skills-audit/l2-20261225-appupdate/results/cua-driver__hermes.json"
+    "skills-audit/l2-20261225-appupdate/results/cua-driver__hermes.json",
+    "skills-audit/l2-20261226-update/results/cua-driver__hermes.json"
    ]
   },
   {
@@ -5641,43 +5644,46 @@
   {
    "package": "nextlevelbuilder--ui-ux-pro-max",
    "harness": "claude_code",
-   "revision": "223827c1df6ba0b1e60d3cafe41304a969b3c78c5da3f1e8c5e38e2ab3056918",
+   "revision": "56577ad4c8fd3544ae1108b70a5e38f058390a49ae5218237f087fa3afec4728",
    "state": "passed",
-   "since": "2026-12-25",
+   "since": "2026-12-26",
    "layer": "L2",
-   "note": "passed at the earlier contents and again after the 16:31 app update on 2026-12-25 (claude_code run by a subagent)",
+   "note": "passed at the earlier contents and again after the 12:21 update on 2026-12-26 (claude_code run by a subagent)",
    "evidence": [
     "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__claude_code.json",
     "skills-audit/l2-20261222-appupdate/results/ui-ux-pro-max__claude_code.json",
-    "skills-audit/l2-20261225-appupdate/results/ui-ux-pro-max__claude_code.json"
+    "skills-audit/l2-20261225-appupdate/results/ui-ux-pro-max__claude_code.json",
+    "skills-audit/l2-20261226-update/results/ui-ux-pro-max__claude_code.json"
    ]
   },
   {
    "package": "nextlevelbuilder--ui-ux-pro-max",
    "harness": "codex",
-   "revision": "223827c1df6ba0b1e60d3cafe41304a969b3c78c5da3f1e8c5e38e2ab3056918",
+   "revision": "56577ad4c8fd3544ae1108b70a5e38f058390a49ae5218237f087fa3afec4728",
    "state": "passed",
-   "since": "2026-12-25",
+   "since": "2026-12-26",
    "layer": "L2",
-   "note": "passed at the earlier contents and again after the 16:31 app update on 2026-12-25",
+   "note": "passed at the earlier contents and again after the 12:21 update on 2026-12-26 (claude_code run by a subagent)",
    "evidence": [
     "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__codex.json",
     "skills-audit/l2-20261222-appupdate/results/ui-ux-pro-max__codex.json",
-    "skills-audit/l2-20261225-appupdate/results/ui-ux-pro-max__codex.json"
+    "skills-audit/l2-20261225-appupdate/results/ui-ux-pro-max__codex.json",
+    "skills-audit/l2-20261226-update/results/ui-ux-pro-max__codex.json"
    ]
   },
   {
    "package": "nextlevelbuilder--ui-ux-pro-max",
    "harness": "hermes",
-   "revision": "223827c1df6ba0b1e60d3cafe41304a969b3c78c5da3f1e8c5e38e2ab3056918",
+   "revision": "56577ad4c8fd3544ae1108b70a5e38f058390a49ae5218237f087fa3afec4728",
    "state": "passed",
-   "since": "2026-12-25",
+   "since": "2026-12-26",
    "layer": "L2",
-   "note": "passed at the earlier contents and again after the 16:31 app update on 2026-12-25; the plain run did not load the skill; a run that named the skill explicitly passed",
+   "note": "passed at the earlier contents and again after the 12:21 update on 2026-12-26 (claude_code run by a subagent)",
    "evidence": [
     "skills-audit/l2-20261221-cross-client/results/ui-ux-pro-max__hermes.json",
     "skills-audit/l2-20261222-appupdate/results/ui-ux-pro-max__hermes.json",
-    "skills-audit/l2-20261225-appupdate/results/ui-ux-pro-max__hermes.json"
+    "skills-audit/l2-20261225-appupdate/results/ui-ux-pro-max__hermes.json",
+    "skills-audit/l2-20261226-update/results/ui-ux-pro-max__hermes.json"
    ]
   },
   {
