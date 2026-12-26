@@ -39,3 +39,5 @@
       consistency native-list and drift tests into sibling modules. The 115 tests pass.
 - [x] 4.7 Declare `skills-audit/**` as the data carrier role in `.gitattributes` so the
       behavior gate covers only `tools/`; the static gate still checks every tracked `.py`.
+- [x] 4.8 Delete the three `wt-lane-a/README.md` files whose only sibling was a deleted run
+      output (`app.py`); an orphan README fails the docs-registry gate.
