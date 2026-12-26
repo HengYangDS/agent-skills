@@ -22,7 +22,8 @@ import zipfile
 BASE = os.environ.get("L2_BASE")
 if not BASE:
     sys.exit("set L2_BASE to the batch directory (the one holding cases.json)")
-CASES = {c["package"]: c for c in json.load(open(f"{BASE}/cases.json"))}
+with open(f"{BASE}/cases.json", encoding="utf-8") as handle:
+    CASES = {c["package"]: c for c in json.load(handle)}
 ALIAS = {
     "mattpocock--wayfinder": "wayfinder",
     "agent-merge-conflict-arbiter": "merge-reconciler",
@@ -39,6 +40,21 @@ RESULTS = f"{BASE}/results"
 os.makedirs(RESULTS, exist_ok=True)
 RATE_LIMIT = re.compile(r"(?i)(?<!\d)429(?!\d)|too many requests|rate[ _-]?limit")
 RETRY_WAIT = 60
+
+
+def read_json(path):
+    with open(path, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def read_text(path):
+    with open(path, encoding="utf-8", errors="replace") as handle:
+        return handle.read()
+
+
+def read_lines(path):
+    with open(path, encoding="utf-8", errors="replace") as handle:
+        yield from handle
 
 
 def now():
@@ -92,7 +108,8 @@ def check_file(w, spec):
     p = os.path.join(w, spec["file"])
     if not os.path.isfile(p):
         return False, f"{spec['file']}: missing"
-    data = open(p, "rb").read()
+    with open(p, "rb") as handle:
+        data = handle.read()
     text = data.decode("utf-8", errors="replace")
     if len(data) < spec.get("min_bytes", 0):
         return False, f"{spec['file']}: {len(data)} bytes < {spec.get('min_bytes')}"
@@ -140,7 +157,8 @@ def check_accept(pkg, harness):
             ]
         good_files = []
         for f in files:
-            data = open(f, "rb").read()
+            with open(f, "rb") as handle:
+                data = handle.read()
             text = data.decode("utf-8", errors="replace")
             if len(data) >= spec.get("min_bytes", 0) and all(
                 re.search(p, text) for p in spec.get("contains", [])
@@ -225,7 +243,7 @@ def codex_skill(events_path, pkg):
     pats = skill_patterns(pkg)
     hits = []
     try:
-        for line in open(events_path, encoding="utf-8", errors="replace"):
+        for line in read_lines(events_path):
             try:
                 e = json.loads(line)
             except Exception:
@@ -277,7 +295,7 @@ def claude_skill(transcript, pkg):
     pats = skill_patterns(pkg)
     hits = []
     try:
-        for line in open(transcript, encoding="utf-8", errors="replace"):
+        for line in read_lines(transcript):
             try:
                 e = json.loads(line)
             except Exception:
@@ -312,12 +330,13 @@ def write_result(pkg, harness, **kw):
     old = {}
     if os.path.exists(path):
         try:
-            old = json.load(open(path))
+            old = read_json(path)
         except Exception:
             old = {}
     old.update(kw)
     old.update(package=pkg, harness=harness)
-    json.dump(old, open(path, "w"), ensure_ascii=False, indent=1)
+    with open(path, "w", encoding="utf-8") as handle:
+        json.dump(old, handle, ensure_ascii=False, indent=1)
     return old
 
 
@@ -332,7 +351,7 @@ def rate_limited(err_text, events_path):
     if RATE_LIMIT.search(err_text or ""):
         return True
     try:
-        for line in open(events_path, encoding="utf-8", errors="replace"):
+        for line in read_lines(events_path):
             try:
                 e = json.loads(line)
             except Exception:
@@ -383,11 +402,7 @@ def run_codex(pkg, timeout=900, explicit=False):
                 rc = r.returncode
             except subprocess.TimeoutExpired:
                 rc = "timeout"
-        if (
-            rc != "timeout"
-            and attempts < 3
-            and rate_limited(open(err, encoding="utf-8", errors="replace").read(), events)
-        ):
+        if rc != "timeout" and attempts < 3 and rate_limited(read_text(err), events):
             time.sleep(RETRY_WAIT)
             continue
         break
@@ -449,7 +464,7 @@ def run_hermes(pkg, timeout=1500, explicit=False, max_turns=None, budget=None):
     secs = round(time.time() - t0, 1)
     sid = None
     try:
-        sid = json.load(open(usage)).get("session_id")
+        sid = read_json(usage).get("session_id")
     except Exception:
         pass
     if not sid:
@@ -494,7 +509,7 @@ def done(pkg, harness):
     p = f"{RESULTS}/{pkg}__{harness}.json"
     if not os.path.exists(p):
         return False
-    r = json.load(open(p))
+    r = read_json(p)
     return r.get("verdict") in ("passed", "failed") and not r.get("rerun")
 
 
@@ -515,7 +530,7 @@ def rows_for(harness):
     ledger = os.path.join(
         os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "evals", "evidence.json"
     )
-    d = json.load(open(ledger))
+    d = read_json(ledger)
     seen, out = set(), []
     for r in d["rows"]:
         if r.get("layer") == "L2" and r["harness"] == harness:
@@ -528,7 +543,7 @@ def rows_for(harness):
 
 def rejudge(pkg, h):
     path = f"{RESULTS}/{pkg}__{h}.json"
-    r = json.load(open(path))
+    r = read_json(path)
     ok, details = check_accept(pkg, h)
     verdict = "passed" if (ok and r.get("skill_loaded")) else "failed"
     return write_result(
@@ -600,7 +615,7 @@ if __name__ == "__main__":
     elif cmd == "summary":
         res = {}
         for f in glob.glob(f"{RESULTS}/*.json"):
-            r = json.load(open(f))
+            r = read_json(f)
             res[(r["package"], r["harness"])] = r
         print("results", len(res))
         for h in ("claude_code", "codex", "hermes"):
