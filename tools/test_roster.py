@@ -462,28 +462,6 @@ class Search(Fixture):
         self.assertIn("pending 1 passed 1 failed 1", text)
 
 
-class Sources(unittest.TestCase):
-    def test_bad_lineage_json_is_an_error(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            folder = Path(tmp) / "broken"
-            folder.mkdir()
-            (folder / "lineage.json").write_text("{not json")
-            with self.assertRaises(RuntimeError):
-                roster.read_lineage(tmp)
-
-    def test_missing_provenance_folder_means_no_records(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            self.assertEqual(roster.read_lineage(Path(tmp) / "absent"), {})
-
-    def test_non_object_lineage_record_is_an_error(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            folder = Path(tmp) / "bad"
-            folder.mkdir()
-            (folder / "lineage.json").write_text('["x"]')
-            with self.assertRaises(RuntimeError):
-                roster.read_lineage(tmp)
-
-
 class Command(Fixture):
     def run_main(self, argv):
         fake = mock.Mock()

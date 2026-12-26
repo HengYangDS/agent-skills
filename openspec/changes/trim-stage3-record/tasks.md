@@ -32,3 +32,7 @@
 - [ ] 4.5 Make the remaining 93 archived scripts under `skills-audit/` pass the static
       gate. Blocked on the owner's decision: delete them or rewrite them. Readiness at
       4bae944: 8 of 9 gates pass, behavior not run, static reports 2062 findings.
+- [x] 4.6 Bring `tools/` back under the 500-effective-line ceiling that the canonical
+      formatting crossed: move the native catalogue readers to
+      `tools/consistency_native.py`, and split the roster lineage tests and the
+      consistency native-list and drift tests into sibling modules. The 115 tests pass.
