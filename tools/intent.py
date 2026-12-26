@@ -9,7 +9,8 @@ when it ran, whether or not it found discrepancies, and 1 when the contract or
 a source cannot be read. With --check it also exits 1 when any missing,
 unexpected, unmanaged or unused exception remains.
 
-Run with any Python 3.11 or later (tomllib): python3 -I tools/intent.py [FILE] [--evaluate] [--check] [--json] [--provenance DIR]
+Run with any Python 3.11 or later (tomllib):
+    python3 -I tools/intent.py [FILE] [--evaluate] [--check] [--json] [--provenance DIR]
 """
 
 import argparse
@@ -241,7 +242,8 @@ def report(result):
     """Human-readable evaluation output."""
     excluded = result["excluded"]
     lines = [
-        f"managed: {', '.join(result['managed'])} (default symmetric); exceptions recorded: {result['exceptions']}",
+        f"managed: {', '.join(result['managed'])} (default symmetric); "
+        f"exceptions recorded: {result['exceptions']}",
         f"evaluated: {result['evaluated']} packages (portable {result['by_scope']['portable']}, "
         f"bound {result['by_scope']['bound']}); conform {len(result['conform'])}; "
         f"missing {len(result['missing'])} pairs; unexpected {len(result['unexpected'])} pairs; "

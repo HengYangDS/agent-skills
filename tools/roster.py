@@ -252,32 +252,11 @@ def aligned(header, body):
     ]
 
     def line(row):
-        return "  ".join(str(cell).ljust(width) for cell, width in zip(row, widths)).rstrip()
+        return "  ".join(
+            str(cell).ljust(width) for cell, width in zip(row, widths, strict=False)
+        ).rstrip()
 
     return "\n".join([line(header)] + [line(row) for row in body])
-
-
-def search_table(items):
-    """Search hits: the roster columns a choice needs, plus the description that matched."""
-    header = ("PACKAGE", "STATE", "SCOPE", "LICENCE", "DEPLOYED", "EVIDENCE", "DESCRIPTION")
-    body = []
-    for item in items:
-        description = " ".join((item.get("description") or "").split())
-        if len(description) > 100:
-            description = description[:97].rstrip() + "..."
-        body.append(
-            (
-                item["package"],
-                item["state"] or "-",
-                item["scope"] or "-",
-                item["license"] or "-",
-                ",".join(HARNESS_CODES.get(harness, harness) for harness in item["deployed"])
-                or "-",
-                evidence_brief(item),
-                description or "-",
-            )
-        )
-    return aligned(header, body)
 
 
 def table(items):
@@ -345,16 +324,19 @@ def counts_text(counts):
     legend = ", ".join(f"{HARNESS_CODES.get(h, h)}={h}" for h in counts["deployed_by_harness"])
     return "\n".join(
         [
-            f"packages: {counts['packages']} (library {counts['library']}, lineage {counts['lineage']}, "
+            f"packages: {counts['packages']} (library {counts['library']}, "
+            f"lineage {counts['lineage']}, "
             f"legacy records without state {counts['legacy_records']}, "
             f"library without lineage {counts['library_without_lineage']}, "
             f"lineage outside library {counts['lineage_outside_library']})",
             f"states: {joined(counts['states'])}",
             f"scopes: {joined(counts['scopes'])}",
             f"licences: {joined(counts['licenses'])}",
-            f"deployed pairs: {counts['pairs']}; by harness: {joined(counts['deployed_by_harness'])}",
+            f"deployed pairs: {counts['pairs']}; "
+            f"by harness: {joined(counts['deployed_by_harness'])}",
             f"evidence rows: {joined(counts['evidence'])}",
-            f"content changed: {counts['content_changed']}; upstream moved: {counts['upstream_moved']}",
+            f"content changed: {counts['content_changed']}; "
+            f"upstream moved: {counts['upstream_moved']}",
             f"harnesses: {legend}",
         ]
     )
@@ -481,7 +463,9 @@ def detail(item):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(
-        description="Derived roster of skill packages and their lineage, pins, evidence and upstream state."
+        description=(
+            "Derived roster of skill packages and their lineage, pins, evidence and upstream state."
+        )
     )
     parser.add_argument("package", nargs="?", help="answer for one package in full")
     parser.add_argument("--harness", help="only packages deployed to this harness")

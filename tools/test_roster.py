@@ -135,9 +135,10 @@ class Fixture(unittest.TestCase):
                 "deployed_to": [],
             },
         ]
-        fake = lambda cmd, timeout=None, env=None: json.dumps(
-            repo_status if cmd[2] == "repo" else listed
-        )
+
+        def fake(cmd, timeout=None, env=None):
+            return json.dumps(repo_status if cmd[2] == "repo" else listed)
+
         self.library_rows = roster.read_library(self.consistency, fake)
         self.provenance = base / "provenance"
         self.write_lineage(
@@ -431,7 +432,9 @@ class Rendering(Fixture):
 
 class Search(Fixture):
     def test_search_matches_name_description_and_tags_ignoring_case(self):
-        names = lambda terms: [i["package"] for i in roster.search(self.items, terms)]
+        def names(terms):
+            return [i["package"] for i in roster.search(self.items, terms)]
+
         self.assertEqual(names(["accessib"]), ["a-upstream"])
         self.assertEqual(names(["EMAIL"]), ["e-none"])
         self.assertEqual(names(["testing-review"]), ["a-upstream"])

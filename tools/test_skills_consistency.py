@@ -175,9 +175,10 @@ class Reading(unittest.TestCase):
             ],
             "agents": [{"key": "claude_code", "skills_dir": str(tmp / "absent")}],
         }
-        fake = lambda cmd, timeout=None, env=None: (
-            json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]"
-        )
+
+        def fake(cmd, timeout=None, env=None):
+            return json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]"
+
         state = check.read_state(
             {"agents": ["claude_code"], "plugins": []},
             run=fake,
@@ -189,7 +190,8 @@ class Reading(unittest.TestCase):
     def test_hub_table_with_colour_and_wrong_count(self):
         table = (
             "│ Name │ Source │ Status │\n│ \x1b[1;36mexcalidraw\x1b[0m │ official │ up_to_date │\n"
-            "│ creative-ideation │ official │ invalid_install │\n0 update(s) available across {} checked skill(s)\n"
+            "│ creative-ideation │ official │ invalid_install │\n"
+            "0 update(s) available across {} checked skill(s)\n"
         )
         self.assertEqual(
             check.read_hub(lambda cmd, timeout=None, env=None: table.format(2)),
@@ -225,9 +227,10 @@ class Reading(unittest.TestCase):
                 "skills": [],
                 "agents": [{"key": "claude_code", "skills_dir": str(base / "claude")}],
             }
-            fake = lambda cmd, timeout=None, env=None: (
-                json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]"
-            )
+
+            def fake(cmd, timeout=None, env=None):
+                return json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]"
+
             try:
                 state = check.read_state(
                     {"agents": ["claude_code"], "plugins": []},
@@ -272,7 +275,10 @@ class Parsers(unittest.TestCase):
             "codex": {"installed": [{"name": "superpowers", "version": "7.1.0", "enabled": True}]},
             "hermes": [{"name": "superpowers", "version": "7.1.0", "status": "enabled"}],
         }
-        run = lambda cmd, timeout=None, env=None: json.dumps(outputs[cmd[0]])
+
+        def run(cmd, timeout=None, env=None):
+            return json.dumps(outputs[cmd[0]])
+
         self.assertEqual(
             check.read_plugins("claude_code", run),
             {"superpowers": ("7.1.0", True), "ponytail": ("5.4.0", False)},
@@ -307,7 +313,10 @@ class Parsers(unittest.TestCase):
                 {"name": "new", "update_status": "update_available", "source_type": "git"},
                 {"name": "x", "update_status": "up_to_date", "skipped": True},
             ]
-            run = lambda cmd, timeout=None, env=None: json.dumps(rows)
+
+            def run(cmd, timeout=None, env=None):
+                return json.dumps(rows)
+
             self.assertEqual(
                 check.read_updates(run, str(db)),
                 [
@@ -341,8 +350,10 @@ class NativeCatalog(unittest.TestCase):
     def test_codex_lists_by_path_and_excuses_manual_only_packages(self):
         block = (
             "<skills_instructions>\n### Skill roots\n- `r0` = `{root}`\n- `r1` = `/elsewhere`\n"
-            "### Available skills\n- gh: (file: r0/gh/SKILL.md)\n- other: (file: r0/renamed/SKILL.md)\n"
-            "- bird: (file: r0/bird/nested/SKILL.md)\n- far: (file: r1/far/SKILL.md)\n</skills_instructions>"
+            "### Available skills\n- gh: (file: r0/gh/SKILL.md)\n"
+            "- other: (file: r0/renamed/SKILL.md)\n"
+            "- bird: (file: r0/bird/nested/SKILL.md)\n- far: (file: r1/far/SKILL.md)\n"
+            "</skills_instructions>"
         )
         items = [
             {
@@ -350,7 +361,10 @@ class NativeCatalog(unittest.TestCase):
                 "content": [{"type": "input_text", "text": block.format(root=self.root)}],
             }
         ]
-        run = lambda cmd, timeout=None, env=None: json.dumps(items)
+
+        def run(cmd, timeout=None, env=None):
+            return json.dumps(items)
+
         self.assertEqual(
             check.codex_catalog(run, self.root, self.entries), ({"gh", "renamed"}, {"hidden"})
         )
@@ -368,16 +382,23 @@ class NativeCatalog(unittest.TestCase):
                 "content": [{"type": "input_text", "text": block.format(root=self.root)}],
             }
         ]
-        run = lambda cmd, timeout=None, env=None: json.dumps(items)
+
+        def run(cmd, timeout=None, env=None):
+            return json.dumps(items)
+
         entries = [("renamed", "library", "pdf-2")]
         self.assertEqual(check.codex_catalog(run, self.root, entries), ({"pdf-2"}, set()))
-        empty = "<skills_instructions>\n- `r0` = `{root}`\n</skills_instructions>".format(
-            root=self.root
-        )
-        run = lambda cmd, timeout=None, env=None: json.dumps([{"content": [{"text": empty}]}])
+        empty = f"<skills_instructions>\n- `r0` = `{self.root}`\n</skills_instructions>"
+
+        def run(cmd, timeout=None, env=None):
+            return json.dumps([{"content": [{"text": empty}]}])
+
         self.assertEqual(check.codex_catalog(run, self.root, entries), (set(), set()))
         odd = "<skills_instructions>\n- `r0` = `/x`\n- gh (file: r0/gh.md)\n</skills_instructions>"
-        run = lambda cmd, timeout=None, env=None: json.dumps([{"content": [{"text": odd}]}])
+
+        def run(cmd, timeout=None, env=None):
+            return json.dumps([{"content": [{"text": odd}]}])
+
         with self.assertRaises(RuntimeError):
             check.codex_catalog(run, self.root, entries)
 
@@ -390,12 +411,18 @@ class NativeCatalog(unittest.TestCase):
             "│ far │ │ external │ local │ enabled │\n"
             "1 hub-installed, 1 builtin, 2 local — 4 enabled shown\n"
         )
-        run = lambda cmd, timeout=None, env=None: table
+
+        def run(cmd, timeout=None, env=None):
+            return table
+
         self.assertEqual(
             check.hermes_catalog(run, self.root, self.entries), ({"gh", "renamed"}, set())
         )
         by_dir = table.replace("│ other │", "│ renamed │")
-        run = lambda cmd, timeout=None, env=None: by_dir
+
+        def run(cmd, timeout=None, env=None):
+            return by_dir
+
         self.assertEqual(
             check.hermes_catalog(run, self.root, self.entries), ({"gh", "renamed"}, set())
         )
@@ -405,7 +432,9 @@ class NativeCatalog(unittest.TestCase):
         ):
             with self.assertRaises(RuntimeError):
                 check.hermes_catalog(
-                    lambda cmd, timeout=None, env=None: broken, self.root, self.entries
+                    lambda cmd, timeout=None, env=None, value=broken: value,
+                    self.root,
+                    self.entries,
                 )
 
     def test_deployed_but_not_listed_is_a_finding(self):

@@ -126,7 +126,7 @@ def managed_harnesses(intent_path=INTENT):
 
 
 def load_config(path=CONFIG):
-    """The check's config; without its own agent list, the managed harnesses come from intent.toml."""
+    """The check's config; a config with no agent list takes the managed harnesses from intent."""
     config = json.loads(Path(path).read_text())
     if "agents" not in config:
         config["agents"] = managed_harnesses()
@@ -134,7 +134,7 @@ def load_config(path=CONFIG):
 
 
 def scan(root, library):
-    """(Each skill entry under root as (relative path, kind, library folder or target), folders not listed)."""
+    """Each skill entry under root as (relative path, kind, library folder or target)."""
     entries, errors = [], []
 
     def walk(folder, level):
@@ -181,7 +181,7 @@ def hermes_native(root):
 
 
 def read_plugins(agent, run):
-    """{plugin: (version, enabled)} from each agent's own plugin list; an enabled copy wins a duplicate name."""
+    """{plugin: (version, enabled)} from an agent's plugin list; an enabled copy wins duplicates."""
     if agent == "claude_code":
         rows = [
             (p["id"].split("@")[0], p.get("version"), bool(p.get("enabled")))
@@ -339,7 +339,10 @@ def tree_hash(root):
 def read_db_skills(db_path):
     """name -> the Manager's record of each skill. Older SQLite refuses mode=ro on a WAL file
     with no -shm beside it; retry as immutable."""
-    columns = "name, central_path, content_hash, source_branch, source_revision, remote_revision, update_status"
+    columns = (
+        "name, central_path, content_hash, source_branch, source_revision, "
+        "remote_revision, update_status"
+    )
     for query in ("mode=ro", "mode=ro&immutable=1"):
         try:
             db = sqlite3.connect(f"file:{db_path}?{query}", uri=True)
@@ -356,7 +359,7 @@ def read_db_skills(db_path):
                 "remote_revision",
                 "update_status",
             )
-            return {row[0]: dict(zip(keys, row)) for row in rows}
+            return {row[0]: dict(zip(keys, row, strict=False)) for row in rows}
         except sqlite3.OperationalError:
             wal = Path(f"{db_path}-wal")
             if query.endswith("immutable=1") or (wal.is_file() and wal.stat().st_size):
@@ -537,7 +540,8 @@ def findings(state, config, today=None):
                 (
                     "pin_drift",
                     pin["package"],
-                    f"at {row['source_branch'] or 'default branch'} {(row['source_revision'] or '')[:12]}, "
+                    f"at {row['source_branch'] or 'default branch'} "
+                    f"{(row['source_revision'] or '')[:12]}, "
                     f"pinned {pin['branch']} {pin['revision'][:12]}",
                 )
             )
@@ -670,15 +674,20 @@ def judge(found, accepted, library=()):
     so on a day with no update it is idle, not gone; it is unseen only when no library name matches.
     """
     keys = [f"{kind}:{key}" for kind, key, _ in found]
-    matched = lambda pattern: [k for k in keys if fnmatch.fnmatchcase(k, pattern)]
-    standing = lambda pattern: (
-        pattern.startswith("update:")
-        and pattern.endswith("@*")
-        and any(fnmatch.fnmatchcase(name, pattern[len("update:") : -2]) for name in library)
-    )
+
+    def matched(pattern):
+        return [k for k in keys if fnmatch.fnmatchcase(k, pattern)]
+
+    def standing(pattern):
+        return (
+            pattern.startswith("update:")
+            and pattern.endswith("@*")
+            and any(fnmatch.fnmatchcase(name, pattern[len("update:") : -2]) for name in library)
+        )
+
     accepted_keys = {k for entry in accepted for k in matched(entry["finding"])}
-    new = [f for f, k in zip(found, keys) if k not in accepted_keys]
-    old = [f for f, k in zip(found, keys) if k in accepted_keys]
+    new = [f for f, k in zip(found, keys, strict=False) if k not in accepted_keys]
+    old = [f for f, k in zip(found, keys, strict=False) if k in accepted_keys]
     unseen = [
         entry["finding"]
         for entry in accepted
@@ -718,7 +727,10 @@ def main(argv):
     elif args.no_updates:
         unseen = [u for u in unseen if not u.startswith(("update:", "check_error:"))]
     if args.json:
-        rows = lambda items: [dict(zip(("kind", "key", "detail"), f)) for f in items]
+
+        def rows(items):
+            return [dict(zip(("kind", "key", "detail"), f, strict=False)) for f in items]
+
         print(
             json.dumps(
                 {"new": rows(new), "accepted": rows(old), "unseen": unseen},

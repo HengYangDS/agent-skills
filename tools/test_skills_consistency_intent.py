@@ -92,9 +92,10 @@ class IntentEvaluation(unittest.TestCase):
             "skills": [{"name": "q", "path": str(library / "q"), "deployed_to": ["claude_code"]}],
             "agents": [],
         }
-        fake = lambda cmd, timeout=None, env=None: (
-            json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]"
-        )
+
+        def fake(cmd, timeout=None, env=None):
+            return json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]"
+
         original = check.INTENT
         check.read_intent.__defaults__ = (self.intent, None)
         self.addCleanup(setattr, check.read_intent, "__defaults__", (original, None))
