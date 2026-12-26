@@ -14,6 +14,8 @@
 
 ## 3. Verify
 
-- [ ] 3.1 `ethos prove --readiness --execute` for the lane head names the gates and
-  reports which quality obligations, if any, their evidence leaves unproven.
-- [ ] 3.2 `mise run test` passes.
+- [x] 3.1 `ethos prove --readiness --execute --expect-head 1dfa4d8` ran 9 gates:
+  behavior not run; static, config-quality, markdown-lint, prose and source-format
+  failed with pre-existing repository findings (see design Risks).
+- [x] 3.2 The unit suite passes: 115 tests, `python3.14 -I -B -m unittest discover
+  -s tools -p 'test_*.py'`.
