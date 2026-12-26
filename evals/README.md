@@ -40,9 +40,11 @@ Each batch folder keeps these while any ledger row or record cites it: its
 folders hold what the agents produced. A ledger row cites a batch through a
 file in `results/` (no row cites a file under `work/`), so a batch that a
 retrospective has reviewed may have its `work/` folders emptied, leaving the
-logs. Older batches' `run.py` copies stay as the record of the command that
-produced their results; new batches use the single `skills-audit/l2_runner.py`
-with `L2_BASE` set to the batch directory. Applied on 2026-12-26: 779 `work`
+logs. The single `skills-audit/l2_runner.py` runs every new batch with
+`L2_BASE` set to the batch directory. The 96 per-batch scripts the older
+batches used were deleted on 2026-12-26 under the owner's decision and stay in
+git history; the batch folders keep the records named above. Applied on
+2026-12-26: 779 `work`
 folders in 27 batches were emptied, 160 MB in all (2,742 tracked files and 37
 untracked ignored files). The batch created after the 2026-12-25
 retrospective, `l2-20261225-evaluation-methodology`, keeps its `work/` folders

@@ -2,9 +2,8 @@
 """L2 real-task batch runner: prepare fixtures, run codex/hermes, judge outcomes.
 
 One copy for every batch. Set L2_BASE to the batch directory that holds
-cases.json; results/ and runs/ are written under it. The per-batch run.py
-copies kept in the older skills-audit/l2-* folders stay as the record of the
-command that produced their results.
+cases.json; results/ and runs/ are written under it. The per-batch scripts
+older batches used were deleted on 2026-12-26 and stay in git history.
 """
 
 import datetime

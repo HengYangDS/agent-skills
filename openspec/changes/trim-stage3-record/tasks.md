@@ -29,9 +29,10 @@
       tests still pass.
 - [x] 4.4 Make `skills-audit/l2_runner.py` pass the same Ruff selection; the 115 tests
       still pass.
-- [ ] 4.5 Make the remaining 93 archived scripts under `skills-audit/` pass the static
-      gate. Blocked on the owner's decision: delete them or rewrite them. Readiness at
-      4bae944: 8 of 9 gates pass, behavior not run, static reports 2062 findings.
+- [x] 4.5 Delete the 96 archived scripts under `skills-audit/` that the static gate
+      flagged (owner decision on 2026-12-26); the single `l2_runner.py` stays and the
+      deleted files remain in git history. `evals/README.md` and the runner docstring
+      say so.
 - [x] 4.6 Bring `tools/` back under the 500-effective-line ceiling that the canonical
       formatting crossed: move the native catalogue readers to
       `tools/consistency_native.py`, and split the roster lineage tests and the
