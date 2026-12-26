@@ -26,7 +26,7 @@ ascii-video	10	10	full_head	https://github.com/HengYangDS/personal-agent-skills.
 ask-sonner	2	0	none		
 audiocraft-audio-generation	4	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
 automation-governance	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/automation-governance
-axolotl	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/axolotl/primary-original
+axolotl	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/retired/axolotl/primary-original
 baoyu-infographic	52	44	partial	https://github.com/HengYangDS/personal-agent-skills.git	
 birdview	220	220	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/birdview
 blocked-page-recovery	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/blocked-page-recovery
@@ -87,7 +87,7 @@ excalidraw	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git
 find-animation-opportunities	1	0	none		
 find-skills	2	2	full_anywhere_not_same_layout	https://github.com/HengYangDS/personal-agent-skills.git	
 findmy	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/findmy
-fine-tuning-with-trl	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/fine-tuning-with-trl/primary-original
+fine-tuning-with-trl	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/retired/fine-tuning-with-trl/primary-original
 fireworks-tech-graph	122	0	none		
 framework-designer	34	34	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/framework-designer
 frontend-ui-engineering	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/frontend-ui-engineering
@@ -151,7 +151,7 @@ migration-buddy	23	23	full_head	https://github.com/HengYangDS/personal-agent-ski
 minecraft-modpack-server	1	1	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/minecraft-modpack-server
 mobile-native	1	0	none		
 modal-serverless-gpu	4	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
-nano-pdf	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/nano-pdf/fixture-final/nano-pdf
+nano-pdf	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/retired/nano-pdf/fixture-final/nano-pdf
 nightly-runner	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/nightly-runner
 node-inspect-debugger	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/node-inspect-debugger
 notion-knowledge-capture	18	18	full_head	https://github.com/openai/skills.git	skills/.curated/notion-knowledge-capture
@@ -187,9 +187,9 @@ p5js	18	18	full_head	https://github.com/HengYangDS/personal-agent-skills.git	ski
 pdf	4	4	full_head	https://github.com/openai/skills.git	skills/.curated/pdf
 peft-fine-tuning	4	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
 performance-optimization	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/performance-optimization
-petdex	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/petdex/publisher-original
+petdex	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/retired/petdex/publisher-original
 pick-ui-library	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/pick-ui-library
-plan	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/plan/publisher-original
+plan	3	3	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/retired/plan/publisher-original
 planning-and-task-breakdown	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/planning-and-task-breakdown
 planning-with-files	28	28	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/planning-with-files
 playwright	9	9	full_head	https://github.com/openai/skills.git	skills/.curated/playwright
@@ -234,7 +234,7 @@ security-ownership-map	8	8	full_head	https://github.com/openai/skills.git	skills
 security-threat-model	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/security-threat-model
 segment-anything-model	4	3	partial	https://github.com/HengYangDS/personal-agent-skills.git	
 serving-llms-vllm	7	7	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/serving-llms-vllm
-session-librarian	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/session-librarian/publisher-original
+session-librarian	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/retired/session-librarian/publisher-original
 shared-resources	22	6	partial	https://github.com/HengYangDS/personal-agent-skills.git	
 ship-checklist	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/ship-checklist
 shipping-and-launch	5	5	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/shipping-and-launch
@@ -257,7 +257,7 @@ test-driven-development	2	2	full_head	https://github.com/HengYangDS/personal-age
 test-pilot	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/test-pilot
 theme-factory	13	13	full_head	https://github.com/anthropics/skills.git	skills/theme-factory
 ui-ux-pro-max	71	71	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/ui-ux-pro-max
-unsloth	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/unsloth/primary-original
+unsloth	6	6	full_head	https://github.com/HengYangDS/personal-agent-skills.git	provenance/retired/unsloth/primary-original
 using-agent-skills	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/using-agent-skills
 weekly-local-ops-sweep	4	4	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/weekly-local-ops-sweep
 weekly-review-planning	2	2	full_head	https://github.com/HengYangDS/personal-agent-skills.git	skills/weekly-review-planning
