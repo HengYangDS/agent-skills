@@ -26,12 +26,12 @@
    owner in lowercase, with characters outside `[a-z0-9-]` folded to `-` and
    repeated hyphens collapsed. Local sources use a fixed table:
 
-   | Source                                                   | Publisher                                      |
-   | -------------------------------------------------------- | ---------------------------------------------- |
-   | `~/projects/personal-agent-skills/`                      | `hengyangds`                                   |
-   | `~/projects/agentic-workstation-notes/` (`owner-intent`) | `hengyangds`                                   |
-   | `~/.local/share/openmontage/`                            | `calesthio` (github.com/calesthio/OpenMontage) |
-   | `/opt/homebrew/lib/node_modules/rea-agents/`             | `morluto` (github.com/morluto/rea)             |
+   | Source                                                   | Publisher                                        |
+   | -------------------------------------------------------- | ------------------------------------------------ |
+   | `~/projects/personal-agent-skills/`                      | `hengyangds`                                     |
+   | `~/projects/agentic-workstation-notes/` (`owner-intent`) | `hengyangds`                                     |
+   | `~/.local/share/openmontage/`                            | `calesthio` (`github.com/calesthio/OpenMontage`) |
+   | `/opt/homebrew/lib/node_modules/rea-agents/`             | `morluto` (`github.com/morluto/rea`)             |
 
    The rule is idempotent: a name that already starts with `<publisher>--`, or
    equals it, stays. Each side matches `^[a-z0-9]+(-[a-z0-9]+)*$`; the full

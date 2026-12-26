@@ -117,7 +117,7 @@ Ties are ordered by listing chars, then name. Columns: C = claude_code Skill cal
 |  90 | docx                              |     1 |   0 |   0 |   0 |   1 | 2026-12-16 | 2026-12-16 | office        | hm       |    64 |
 |  91 | xlsx                              |     1 |   0 |   0 |   0 |   1 | 2026-12-16 | 2026-12-16 | office        | hm       |    64 |
 |  92 | pdf                               |     1 |   0 |   0 |   0 |   1 | 2026-12-16 | 2026-10-12 | office        | hm       |    56 |
-|   - | ai-sdk                            |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | development   | cc cx hm |  1098 |
+|   - | `ai-sdk`                          |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | development   | cc cx hm |  1098 |
 |   - | constraint-driven-development     |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | development   | cc cx hm |  1084 |
 |   - | mobile-native                     |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | design        | cc cx hm |   894 |
 |   - | security-and-hardening            |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | development   | cc cx hm |   783 |
@@ -125,7 +125,7 @@ Ties are ordered by listing chars, then name. Columns: C = claude_code Skill cal
 |   - | fireworks-tech-graph              |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-17 | visualization | cc cx hm |   768 |
 |   - | spec-driven-development           |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | planning      | cc cx hm |   764 |
 |   - | run-provenance                    |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-15 | data          | cc cx hm |   751 |
-|   - | api-contract-guard                |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-15 | development   | cc cx hm |   749 |
+|   - | `api-contract-guard`              |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-15 | development   | cc cx hm |   749 |
 |   - | meeting-recap                     |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-15 | writing       | cc cx hm |   677 |
 |   - | animate-expo                      |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | design        | cc cx hm |   676 |
 |   - | doubt-driven-development          |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | review        | cc cx hm |   676 |
@@ -158,7 +158,7 @@ Ties are ordered by listing chars, then name. Columns: C = claude_code Skill cal
 |   - | observability-and-instrumentation |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | development   | cc cx hm |   523 |
 |   - | archify-pr                        |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-14 | visualization | cc cx hm |   508 |
 |   - | birdview                          |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | visualization | cc cx hm |   508 |
-|   - | api-integration-specialist        |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-15 | development   | cc cx hm |   506 |
+|   - | `api-integration-specialist`      |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-15 | development   | cc cx hm |   506 |
 |   - | remotion-to-hyperframes           |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-17 | media         | cc cx hm |   505 |
 |   - | gpt-image-2-style-library         |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | design        | cc cx hm |   502 |
 |   - | source-driven-development         |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | development   | cc cx hm |   500 |
@@ -179,7 +179,7 @@ Ties are ordered by listing chars, then name. Columns: C = claude_code Skill cal
 |   - | canvas-design                     |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-01 | design        | cc cx hm |   445 |
 |   - | shipping-and-launch               |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | operations    | cc cx hm |   445 |
 |   - | style-sampling                    |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-17 | media         | cc cx hm |   445 |
-|   - | api-and-interface-design          |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | development   | cc cx hm |   440 |
+|   - | `api-and-interface-design`        |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | development   | cc cx hm |   440 |
 |   - | hyperframes                       |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-17 | media         | cc cx hm |   438 |
 |   - | obsidian-bases                    |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-16 | knowledge     | cc cx hm |   430 |
 |   - | obsidian-markdown                 |     0 |   0 |   0 |   0 |   0 | -          | 2026-12-10 | knowledge     | cc cx hm |   430 |
@@ -224,7 +224,7 @@ Ties are ordered by listing chars, then name. Columns: C = claude_code Skill cal
 |   - | creative-ideation                 |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-12 | planning      | cc cx hm |   220 |
 |   - | show-me                           |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-01 | visualization | cc cx    |   194 |
 |   - | remotion-best-practices           |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-01 | media         | cc cx hm |   186 |
-|   - | github                            |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-12 | operations    | cc cx    |   167 |
+|   - | `github`                          |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-12 | operations    | cc cx    |   167 |
 |   - | code-review-and-quality           |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | review        | cx hm    |   161 |
 |   - | code-simplification               |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | development   | cx hm    |   153 |
 |   - | using-agent-skills                |     0 |   0 |   0 |   0 |   0 | -          | 2026-10-02 | agent-ops     | cx hm    |   151 |

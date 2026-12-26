@@ -1,7 +1,7 @@
 # 2026-12-26: expert committee on the positioning and repair of agent-skills and personal-agent-skills
 
 The owner asked at 06:18 CST: 「针对 agent-skills 和 personal-agent-skills，做全面深度修复优化，从定位开始，
-从底层本质上为设计推导，允许召开专家委员会讨论，并思考是否应该 ethos 纳管」.
+从底层本质上为设计推导，允许召开专家委员会讨论，并思考是否应该 `ethos` 纳管」.
 
 Five members worked read-only in parallel: A, governance positioning of
 `agent-skills`; B, source and provenance positioning of

@@ -40,7 +40,7 @@ ponytail` brought the clone under Hermes's own plugin tracking (revision
   obsidian-markdown deployed to all four; `idea-refine` withdrawn from codex,
   hermes and opencode (Claude-only body); 12 openclaw/openclaw official
   same-name packages re-pointed from Hermes lineage (apple-notes,
-  apple-reminders, blogwatcher, github, himalaya, mcporter,
+  apple-reminders, blogwatcher, `github`, himalaya, mcporter,
   node-inspect-debugger, openhue, python-debugpy, songsee, spike, xurl), plus
   arxiv → google-deepmind/science-skills (now named literature-search-arxiv)
   and polymarket → Polymarket/agent-skills (now named web3-polymarket).
@@ -101,7 +101,7 @@ ponytail` brought the clone under Hermes's own plugin tracking (revision
   subagent-driven-development, were archived too; on Hermes those two names
   now resolve only under the `superpowers:` prefix. Hermes is left with 12
   real skill directories: 6 bundled (hermes-agent, computer-use, claude-code,
-  codex, github, microsoft-office) and 6 from the shop (rss-feeds,
+  codex, `github`, microsoft-office) and 6 from the shop (rss-feeds,
   reddit-reading, research-paper-writing, excalidraw, sketch, llama-cpp).
   Library snapshot of 2026-12-17 03:2x: 265 entries, 501 deployments
   (claude_code 103, codex 158, hermes 163, opencode 77). At 03:31 the SKILLS

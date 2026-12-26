@@ -71,7 +71,7 @@ Each batch was dry-run first; all links resolve into the library.
   risk-aging-review, risk-register, security-and-hardening, ship-checklist,
   spec-driven-development), 4 Owned on codex only (agent-swarm,
   convergence-engine, knowledge-base, planning-with-files), migration-buddy,
-  and 12 upstream (api-and-interface-design, browser-testing-with-devtools,
+  and 12 upstream (`api-and-interface-design`, browser-testing-with-devtools,
   context-engineering, deprecation-and-migration, git-workflow-and-versioning,
   incremental-implementation, observability-and-instrumentation,
   shipping-and-launch, source-driven-development, birdview, open-code-review,

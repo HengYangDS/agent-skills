@@ -42,23 +42,23 @@ repository URL each registry entry named. Fifteen had `content_changed: false`
 and were applied between 16:34:18 and 16:35:34; their content hashes did not
 change.
 
-| Package                 | Official repository URL                                                                           | revision       |
-| ----------------------- | ------------------------------------------------------------------------------------------------- | -------------- |
-| archify                 | https://github.com/tt-a1i/archify/tree/main/archify                                               | `7b8bf79125ce` |
-| archify-pr              | https://github.com/tt-a1i/archify/tree/main/archify-pr                                            | `7b8bf79125ce` |
-| archify-review          | https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-review                         | `7b8bf79125ce` |
-| architecture-designer   | https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/architecture-designer          | `3ec73623cbee` |
-| figma                   | https://github.com/heygen-com/hyperframes/tree/main/skills/figma                                  | `c28af4456f7b` |
-| hyperframes             | https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes                            | `c28af4456f7b` |
-| hyperframes-registry    | https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-registry                   | `c28af4456f7b` |
-| media-use               | https://github.com/heygen-com/hyperframes/tree/main/skills/media-use                              | `c28af4456f7b` |
-| obsidian-bases          | https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-bases    | `43d0e1faa2c6` |
-| obsidian-cli            | https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-cli      | `43d0e1faa2c6` |
-| obsidian-markdown       | https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-markdown | `43d0e1faa2c6` |
-| remotion-to-hyperframes | https://github.com/heygen-com/hyperframes/tree/main/skills/remotion-to-hyperframes                | `c28af4456f7b` |
-| reverse-any-video       | https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video                      | `c28af4456f7b` |
-| slideshow               | https://github.com/heygen-com/hyperframes/tree/main/skills/slideshow                              | `c28af4456f7b` |
-| style-sampling          | https://github.com/heygen-com/hyperframes/tree/main/skills/style-sampling                         | `c28af4456f7b` |
+| Package                 | Official repository URL                                                                             | revision       |
+| ----------------------- | --------------------------------------------------------------------------------------------------- | -------------- |
+| archify                 | <https://github.com/tt-a1i/archify/tree/main/archify>                                               | `7b8bf79125ce` |
+| archify-pr              | <https://github.com/tt-a1i/archify/tree/main/archify-pr>                                            | `7b8bf79125ce` |
+| archify-review          | <https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-review>                         | `7b8bf79125ce` |
+| architecture-designer   | <https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/architecture-designer>          | `3ec73623cbee` |
+| figma                   | <https://github.com/heygen-com/hyperframes/tree/main/skills/figma>                                  | `c28af4456f7b` |
+| hyperframes             | <https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes>                            | `c28af4456f7b` |
+| hyperframes-registry    | <https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-registry>                   | `c28af4456f7b` |
+| media-use               | <https://github.com/heygen-com/hyperframes/tree/main/skills/media-use>                              | `c28af4456f7b` |
+| obsidian-bases          | <https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-bases>    | `43d0e1faa2c6` |
+| obsidian-cli            | <https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-cli>      | `43d0e1faa2c6` |
+| obsidian-markdown       | <https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-markdown> | `43d0e1faa2c6` |
+| remotion-to-hyperframes | <https://github.com/heygen-com/hyperframes/tree/main/skills/remotion-to-hyperframes>                | `c28af4456f7b` |
+| reverse-any-video       | <https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video>                      | `c28af4456f7b` |
+| slideshow               | <https://github.com/heygen-com/hyperframes/tree/main/skills/slideshow>                              | `c28af4456f7b` |
+| style-sampling          | <https://github.com/heygen-com/hyperframes/tree/main/skills/style-sampling>                         | `c28af4456f7b` |
 
 `hyperframes-cli` was not re-pointed. Its installed copy is
 `14c2fe8afdcc`, the upstream head `c28af4456f7b` differs (commit of

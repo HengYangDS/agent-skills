@@ -269,7 +269,7 @@ Read from each harness's own counters, not converted to one unit:
 - The `hermes-local-maintenance` rerun on Hermes made the install's partial
   clone fetch 1.35 GB of blobs (eight packs under
   `~/.hermes/hermes-agent/.git/objects/pack/`, 13:03:34–13:03:39). The work
-  tree and `HEAD` are unchanged; the packs are git's own cache of upstream
+  tree and `HEAD` are unchanged; the packs are Git's own cache of upstream
   objects and are left in place. The run also ran `pkill` against a stray
   `git log -S` of its own.
 - The `frontend-ui-engineering` subagent closed the whole Playwright MCP
@@ -294,7 +294,7 @@ Read from each harness's own counters, not converted to one unit:
 - Several checks are content patterns: they prove the deliverable exists and
   covers the asked points, not that it is right. A sample of outputs was read
   (query, attach-db, grilling, duckdb-docs, backup-and-restore-verification,
-  ai-sdk, docx, pptx, prototype, mcp-builder, internal-comms) and was right.
+  `ai-sdk`, docx, pptx, prototype, mcp-builder, internal-comms) and was right.
 - Network-dependent tasks (`s3-explore`, `public-market-data-ingestion`, `gh`,
   `source-driven-development`) passed against today's services.
 - `gh-address-comments` passed on claude_code by reporting that the fixture
