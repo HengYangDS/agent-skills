@@ -1,0 +1,7 @@
+# Publication peer for `ethos publish`; the GitHub remote is the repository's only remote.
+[[publication.peers]]
+id = "github"
+provider = "github"
+role = "public_distribution"
+git_remote = "origin"
+capabilities = ["repository", "publication"]
