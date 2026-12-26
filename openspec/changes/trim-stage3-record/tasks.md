@@ -19,3 +19,16 @@
       failed with pre-existing repository findings (see design Risks).
 - [x] 3.2 The unit suite passes: 115 tests, `python3.14 -I -B -m unittest discover
 -s tools -p 'test_*.py'`.
+
+## 4. Clear the readiness lint gates
+
+- [x] 4.1 Apply the ETHOS canonical formatting to the 22 drifted tracked files
+      (`ethos lane format --apply --authorize --expect-head 1a8f53b`).
+- [x] 4.2 Fix the codespell, Vale and markdown-lint findings in the historic records.
+- [x] 4.3 Make every file under `tools/` pass the Ruff selection E,F,B,I,UP; the 115
+      tests still pass.
+- [x] 4.4 Make `skills-audit/l2_runner.py` pass the same Ruff selection; the 115 tests
+      still pass.
+- [ ] 4.5 Make the remaining 93 archived scripts under `skills-audit/` pass the static
+      gate. Blocked on the owner's decision: delete them or rewrite them. Readiness at
+      4bae944: 8 of 9 gates pass, behavior not run, static reports 2062 findings.
