@@ -2,3 +2,5 @@
 
 # Raw L2 run output, logs and captures: generated material, not authored input.
 skills-audit/** linguist-generated
+# The L2 run records are data carriers: the static gate checks them, the behavior gate does not.
+skills-audit/** ethos-role=data

@@ -36,3 +36,5 @@
       formatting crossed: move the native catalogue readers to
       `tools/consistency_native.py`, and split the roster lineage tests and the
       consistency native-list and drift tests into sibling modules. The 115 tests pass.
+- [x] 4.7 Declare `skills-audit/**` as the data carrier role in `.gitattributes` so the
+      behavior gate covers only `tools/`; the static gate still checks every tracked `.py`.
