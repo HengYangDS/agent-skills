@@ -14,7 +14,9 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-SPEC = importlib.util.spec_from_file_location("roster", Path(__file__).resolve().with_name("roster.py"))
+SPEC = importlib.util.spec_from_file_location(
+    "roster", Path(__file__).resolve().with_name("roster.py")
+)
 roster = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(roster)
 
@@ -35,81 +37,218 @@ class Fixture(unittest.TestCase):
         for name in ("a-upstream", "b-owned", "c-legacy", "e-none"):
             write_skill(self.library / name, name)
         self.consistency = roster.load()
-        hashes = {n: self.consistency.tree_hash(self.library / n)
-                  for n in ("a-upstream", "b-owned", "e-none")}
+        hashes = {
+            n: self.consistency.tree_hash(self.library / n)
+            for n in ("a-upstream", "b-owned", "e-none")
+        }
         self.hashes = hashes
         self.rev1, self.rev2, self.rev3 = "1" * 40, "2" * 40, "3" * 40
         db_path = base / "skills-manager.db"
         db = sqlite3.connect(db_path)
-        db.execute("create table skills(name, central_path, content_hash, source_branch,"
-                   " source_revision, remote_revision, update_status)")
-        db.executemany("insert into skills values (?,?,?,?,?,?,?)", [
-            ("a-upstream", str(self.library / "a-upstream"), hashes["a-upstream"], "v1.0.0",
-             self.rev1, self.rev1, "up_to_date"),
-            ("b-owned", str(self.library / "b-owned"), hashes["b-owned"], None,
-             self.rev2, self.rev3, "update_available"),
-            ("c-legacy", str(self.library / "c-legacy"), "0" * 64, None, None, None, "up_to_date"),
-            ("e-none", str(self.library / "e-none"), hashes["e-none"], None, None, None, "up_to_date"),
-        ])
+        db.execute(
+            "create table skills(name, central_path, content_hash, source_branch,"
+            " source_revision, remote_revision, update_status)"
+        )
+        db.executemany(
+            "insert into skills values (?,?,?,?,?,?,?)",
+            [
+                (
+                    "a-upstream",
+                    str(self.library / "a-upstream"),
+                    hashes["a-upstream"],
+                    "v1.0.0",
+                    self.rev1,
+                    self.rev1,
+                    "up_to_date",
+                ),
+                (
+                    "b-owned",
+                    str(self.library / "b-owned"),
+                    hashes["b-owned"],
+                    None,
+                    self.rev2,
+                    self.rev3,
+                    "update_available",
+                ),
+                (
+                    "c-legacy",
+                    str(self.library / "c-legacy"),
+                    "0" * 64,
+                    None,
+                    None,
+                    None,
+                    "up_to_date",
+                ),
+                (
+                    "e-none",
+                    str(self.library / "e-none"),
+                    hashes["e-none"],
+                    None,
+                    None,
+                    None,
+                    "up_to_date",
+                ),
+            ],
+        )
         db.commit()
         db.close()
         repo_status = {"skills_dir": str(self.library), "db_path": str(db_path)}
         listed = [
-            {"name": "a-upstream", "path": str(self.library / "a-upstream"), "enabled": True,
-             "source_type": "git", "source_ref": "https://example.test/up",
-             "description": "Audit user interfaces for accessibility", "tags": ["testing-review"],
-             "deployed_to": ["claude_code", "codex", "hermes"]},
-            {"name": "b-owned", "path": str(self.library / "b-owned"), "enabled": True,
-             "source_type": "git", "source_ref": "https://example.test/personal",
-             "description": "Maintain a project", "tags": [],
-             "deployed_to": ["claude_code", "codex"]},
-            {"name": "c-legacy", "path": str(self.library / "c-legacy"), "enabled": True,
-             "source_type": "local", "source_ref": "/src/c",
-             "description": "Legacy helper", "tags": ["legacy"],
-             "deployed_to": []},
-            {"name": "e-none", "path": str(self.library / "e-none"), "enabled": True,
-             "source_type": "local", "source_ref": "/src/e",
-             "description": "Email triage for the inbox", "tags": [],
-             "deployed_to": []},
+            {
+                "name": "a-upstream",
+                "path": str(self.library / "a-upstream"),
+                "enabled": True,
+                "source_type": "git",
+                "source_ref": "https://example.test/up",
+                "description": "Audit user interfaces for accessibility",
+                "tags": ["testing-review"],
+                "deployed_to": ["claude_code", "codex", "hermes"],
+            },
+            {
+                "name": "b-owned",
+                "path": str(self.library / "b-owned"),
+                "enabled": True,
+                "source_type": "git",
+                "source_ref": "https://example.test/personal",
+                "description": "Maintain a project",
+                "tags": [],
+                "deployed_to": ["claude_code", "codex"],
+            },
+            {
+                "name": "c-legacy",
+                "path": str(self.library / "c-legacy"),
+                "enabled": True,
+                "source_type": "local",
+                "source_ref": "/src/c",
+                "description": "Legacy helper",
+                "tags": ["legacy"],
+                "deployed_to": [],
+            },
+            {
+                "name": "e-none",
+                "path": str(self.library / "e-none"),
+                "enabled": True,
+                "source_type": "local",
+                "source_ref": "/src/e",
+                "description": "Email triage for the inbox",
+                "tags": [],
+                "deployed_to": [],
+            },
         ]
         fake = lambda cmd, timeout=None, env=None: json.dumps(
-            repo_status if cmd[2] == "repo" else listed)
+            repo_status if cmd[2] == "repo" else listed
+        )
         self.library_rows = roster.read_library(self.consistency, fake)
         self.provenance = base / "provenance"
-        self.write_lineage("a-upstream", {
-            "package": "a-upstream", "state": "Upstream", "scope": "portable", "license_spdx": "MIT",
-            "observed_at_utc": "2026-12-17T00:00:00Z", "publisher_url": "https://example.test/up",
-            "publisher_subpath": "skills/a-upstream", "publisher_pin": "v1.0.0"})
-        self.write_lineage("b-owned", {
-            "package": "b-owned", "state": "Owned", "scope": "bound", "license_spdx": "unknown",
-            "observed_at_utc": "2026-12-17T00:00:00Z", "owned_reason": "Upstream unusable here",
-            "no_upstream_evidence": "Requires a CLI absent on this host"})
-        self.write_lineage("c-legacy", {"package_name": "c-legacy", "publisher": {"repository": "x/y"}})
-        self.write_lineage("d-outside", {
-            "package": "d-outside", "state": "Upstream", "scope": "portable", "license_spdx": "Apache-2.0",
-            "publisher_url": "https://example.test/d", "publisher_subpath": "", "publisher_pin": "v2"})
+        self.write_lineage(
+            "a-upstream",
+            {
+                "package": "a-upstream",
+                "state": "Upstream",
+                "scope": "portable",
+                "license_spdx": "MIT",
+                "observed_at_utc": "2026-12-17T00:00:00Z",
+                "publisher_url": "https://example.test/up",
+                "publisher_subpath": "skills/a-upstream",
+                "publisher_pin": "v1.0.0",
+            },
+        )
+        self.write_lineage(
+            "b-owned",
+            {
+                "package": "b-owned",
+                "state": "Owned",
+                "scope": "bound",
+                "license_spdx": "unknown",
+                "observed_at_utc": "2026-12-17T00:00:00Z",
+                "owned_reason": "Upstream unusable here",
+                "no_upstream_evidence": "Requires a CLI absent on this host",
+            },
+        )
+        self.write_lineage(
+            "c-legacy", {"package_name": "c-legacy", "publisher": {"repository": "x/y"}}
+        )
+        self.write_lineage(
+            "d-outside",
+            {
+                "package": "d-outside",
+                "state": "Upstream",
+                "scope": "portable",
+                "license_spdx": "Apache-2.0",
+                "publisher_url": "https://example.test/d",
+                "publisher_subpath": "",
+                "publisher_pin": "v2",
+            },
+        )
         self.lineage = roster.read_lineage(self.provenance)
         self.pins = [
-            {"package": "a-upstream", "branch": "v1.0.0", "revision": self.rev1, "since": "2026-12-17"},
+            {
+                "package": "a-upstream",
+                "branch": "v1.0.0",
+                "revision": self.rev1,
+                "since": "2026-12-17",
+            },
             {"package": "b-owned", "branch": "v0", "revision": "9" * 40, "since": "2026-12-17"},
         ]
         self.evidence = [
-            {"package": "a-upstream", "harness": "claude_code", "revision": hashes["a-upstream"],
-             "state": "pending", "since": "2026-12-18", "layer": "L2", "due": "2026-12-24"},
-            {"package": "a-upstream", "harness": "codex", "revision": hashes["a-upstream"], "state": "passed",
-             "since": "2026-12-10"},
-            {"package": "a-upstream", "harness": "hermes", "revision": hashes["a-upstream"], "state": "failed",
-             "since": "2026-12-12", "reason": "trigger misses"},
-            {"package": "b-owned", "harness": "claude_code", "revision": "0" * 64, "state": "pending",
-             "since": "2026-12-01"},
-            {"package": "b-owned", "harness": "claude_code", "revision": hashes["b-owned"], "state": "pending",
-             "since": "2026-12-15"},
-            {"package": "b-owned", "harness": "codex", "revision": hashes["b-owned"], "state": "failed",
-             "since": "2026-12-16", "reason": "requires plugin-eval"},
+            {
+                "package": "a-upstream",
+                "harness": "claude_code",
+                "revision": hashes["a-upstream"],
+                "state": "pending",
+                "since": "2026-12-18",
+                "layer": "L2",
+                "due": "2026-12-24",
+            },
+            {
+                "package": "a-upstream",
+                "harness": "codex",
+                "revision": hashes["a-upstream"],
+                "state": "passed",
+                "since": "2026-12-10",
+            },
+            {
+                "package": "a-upstream",
+                "harness": "hermes",
+                "revision": hashes["a-upstream"],
+                "state": "failed",
+                "since": "2026-12-12",
+                "reason": "trigger misses",
+            },
+            {
+                "package": "b-owned",
+                "harness": "claude_code",
+                "revision": "0" * 64,
+                "state": "pending",
+                "since": "2026-12-01",
+            },
+            {
+                "package": "b-owned",
+                "harness": "claude_code",
+                "revision": hashes["b-owned"],
+                "state": "pending",
+                "since": "2026-12-15",
+            },
+            {
+                "package": "b-owned",
+                "harness": "codex",
+                "revision": hashes["b-owned"],
+                "state": "failed",
+                "since": "2026-12-16",
+                "reason": "requires plugin-eval",
+            },
         ]
         self.candidates = [
-            {"package": "d-outside", "by": "2027-01-17", "conclusion": None, "note": "kept for later"}]
-        self.items = roster.rows(self.library_rows, self.lineage, self.pins, self.evidence, self.candidates)
+            {
+                "package": "d-outside",
+                "by": "2027-01-17",
+                "conclusion": None,
+                "note": "kept for later",
+            }
+        ]
+        self.items = roster.rows(
+            self.library_rows, self.lineage, self.pins, self.evidence, self.candidates
+        )
         self.by_name = {item["package"]: item for item in self.items}
 
     def write_lineage(self, name, record):
@@ -120,8 +259,10 @@ class Fixture(unittest.TestCase):
 
 class Rows(Fixture):
     def test_union_of_library_and_lineage(self):
-        self.assertEqual([i["package"] for i in self.items],
-                         ["a-upstream", "b-owned", "c-legacy", "d-outside", "e-none"])
+        self.assertEqual(
+            [i["package"] for i in self.items],
+            ["a-upstream", "b-owned", "c-legacy", "d-outside", "e-none"],
+        )
         self.assertTrue(self.by_name["a-upstream"]["in_library"])
         self.assertTrue(self.by_name["d-outside"]["lineage"])
         self.assertFalse(self.by_name["d-outside"]["in_library"])
@@ -144,14 +285,25 @@ class Rows(Fixture):
         self.assertIs(self.by_name["b-owned"]["pin_matches"], False)
         self.assertIsNone(self.by_name["e-none"]["pin_matches"])
         same_commit_other_branch = dict(self.library_rows)
-        same_commit_other_branch["a-upstream"] = dict(self.library_rows["a-upstream"], source_branch="main")
-        moved = roster.rows(same_commit_other_branch, self.lineage, self.pins, self.evidence, self.candidates)
+        same_commit_other_branch["a-upstream"] = dict(
+            self.library_rows["a-upstream"], source_branch="main"
+        )
+        moved = roster.rows(
+            same_commit_other_branch, self.lineage, self.pins, self.evidence, self.candidates
+        )
         self.assertIs({i["package"]: i for i in moved}["a-upstream"]["pin_matches"], False)
 
     def test_evidence_row_for_missing_package_stays_visible(self):
-        gone = {"package": "z-gone", "harness": "codex", "revision": "f" * 64,
-                "state": "pending", "since": "2026-12-01"}
-        items = roster.rows(self.library_rows, self.lineage, self.pins, self.evidence + [gone], self.candidates)
+        gone = {
+            "package": "z-gone",
+            "harness": "codex",
+            "revision": "f" * 64,
+            "state": "pending",
+            "since": "2026-12-01",
+        }
+        items = roster.rows(
+            self.library_rows, self.lineage, self.pins, self.evidence + [gone], self.candidates
+        )
         item = {i["package"]: i for i in items}["z-gone"]
         self.assertFalse(item["in_library"])
         self.assertTrue(item["evidence"][0]["stale"])
@@ -161,11 +313,17 @@ class Rows(Fixture):
 
     def test_stale_evidence_follows_content_hash(self):
         rows = self.by_name["b-owned"]["evidence"]
-        self.assertEqual([(r["harness"], r["stale"], r["since"]) for r in rows],
-                         [("claude_code", True, "2026-12-01"), ("claude_code", False, "2026-12-15"),
-                          ("codex", False, "2026-12-16")])
-        self.assertEqual([r["stale"] for r in self.by_name["a-upstream"]["evidence"]],
-                         [False, False, False])
+        self.assertEqual(
+            [(r["harness"], r["stale"], r["since"]) for r in rows],
+            [
+                ("claude_code", True, "2026-12-01"),
+                ("claude_code", False, "2026-12-15"),
+                ("codex", False, "2026-12-16"),
+            ],
+        )
+        self.assertEqual(
+            [r["stale"] for r in self.by_name["a-upstream"]["evidence"]], [False, False, False]
+        )
 
     def test_summary_counts(self):
         summary = roster.summary(self.items)
@@ -178,8 +336,9 @@ class Rows(Fixture):
         self.assertEqual(summary["states"], {"Upstream": 2, "Owned": 1, "none": 2})
         self.assertEqual(summary["scopes"], {"bound": 1, "none": 2, "portable": 2})
         self.assertEqual(summary["licenses"], {"Apache-2.0": 1, "MIT": 1, "none": 2, "unknown": 1})
-        self.assertEqual(summary["deployed_by_harness"],
-                         {"claude_code": 2, "codex": 2, "hermes": 1})
+        self.assertEqual(
+            summary["deployed_by_harness"], {"claude_code": 2, "codex": 2, "hermes": 1}
+        )
         self.assertEqual(summary["pairs"], 5)
         self.assertEqual(summary["evidence"], {"pending": 3, "passed": 1, "failed": 2})
         self.assertEqual(summary["content_changed"], 1)
@@ -189,23 +348,34 @@ class Rows(Fixture):
 class Rendering(Fixture):
     def test_detail_answers_the_six_questions(self):
         text = roster.detail(self.by_name["a-upstream"])
-        for expected in ("https://example.test/up (subpath skills/a-upstream)",
-                         "Upstream", "unchanged (live tree hash equals the recorded content_hash)",
-                         "installed " + self.rev1, "v1.0.0 at " + self.rev1 + " since 2026-12-17 (matches installed)",
-                         "codex: passed since 2026-12-10",
-                         "claude_code: pending since 2026-12-18 [L2 due 2026-12-24]",
-                         "hermes (2026-12-12): trigger misses",
-                         "unchanged: remote_revision equals source_revision"):
+        for expected in (
+            "https://example.test/up (subpath skills/a-upstream)",
+            "Upstream",
+            "unchanged (live tree hash equals the recorded content_hash)",
+            "installed " + self.rev1,
+            "v1.0.0 at " + self.rev1 + " since 2026-12-17 (matches installed)",
+            "codex: passed since 2026-12-10",
+            "claude_code: pending since 2026-12-18 [L2 due 2026-12-24]",
+            "hermes (2026-12-12): trigger misses",
+            "unchanged: remote_revision equals source_revision",
+        ):
             self.assertIn(expected, text)
         self.assertNotIn("STALE", text)
 
     def test_detail_shows_owned_moved_stale_and_failure(self):
         text = roster.detail(self.by_name["b-owned"])
-        for expected in ("Owned: Upstream unusable here", "no upstream: Requires a CLI absent on this host",
-                         "no (Owned", "DIFFERS from installed " + self.rev2,
-                         "STALE: recorded at " + "0" * 12 + ", content hash now " + self.hashes["b-owned"][:12],
-                         "codex (2026-12-16): requires plugin-eval",
-                         "MOVED since install: source_revision " + self.rev2 + " -> remote_revision " + self.rev3):
+        for expected in (
+            "Owned: Upstream unusable here",
+            "no upstream: Requires a CLI absent on this host",
+            "no (Owned",
+            "DIFFERS from installed " + self.rev2,
+            "STALE: recorded at " + "0" * 12 + ", content hash now " + self.hashes["b-owned"][:12],
+            "codex (2026-12-16): requires plugin-eval",
+            "MOVED since install: source_revision "
+            + self.rev2
+            + " -> remote_revision "
+            + self.rev3,
+        ):
             self.assertIn(expected, text)
 
     def test_detail_unknown_lineage_state(self):
@@ -232,13 +402,27 @@ class Rendering(Fixture):
     def test_table_and_harness_filter(self):
         text = roster.table(self.items)
         header = text.splitlines()[0]
-        for column in ("PACKAGE", "STATE", "SCOPE", "LICENCE", "PIN", "DEPLOYED", "EVIDENCE", "CONTENT", "UPSTREAM"):
+        for column in (
+            "PACKAGE",
+            "STATE",
+            "SCOPE",
+            "LICENCE",
+            "PIN",
+            "DEPLOYED",
+            "EVIDENCE",
+            "CONTENT",
+            "UPSTREAM",
+        ):
             self.assertIn(column, header)
         self.assertIn("CHANGED", text)
         self.assertIn("MOVED", text)
         self.assertIn("1 stale", text)
-        self.assertEqual([i["package"] for i in roster.select(self.items, "hermes")], ["a-upstream"])
-        self.assertEqual([i["package"] for i in roster.select(self.items, "codex")], ["a-upstream", "b-owned"])
+        self.assertEqual(
+            [i["package"] for i in roster.select(self.items, "hermes")], ["a-upstream"]
+        )
+        self.assertEqual(
+            [i["package"] for i in roster.select(self.items, "codex")], ["a-upstream", "b-owned"]
+        )
         counts = roster.counts_text(roster.summary(self.items))
         self.assertIn("legacy records without state 1", counts)
         self.assertIn("library without lineage 2", counts)
@@ -260,7 +444,15 @@ class Search(Fixture):
         long_item = dict(self.by_name["e-none"], description="word " * 40)
         text = roster.search_table([self.by_name["a-upstream"], long_item])
         header = text.splitlines()[0]
-        for column in ("PACKAGE", "STATE", "SCOPE", "LICENCE", "DEPLOYED", "EVIDENCE", "DESCRIPTION"):
+        for column in (
+            "PACKAGE",
+            "STATE",
+            "SCOPE",
+            "LICENCE",
+            "DEPLOYED",
+            "EVIDENCE",
+            "DESCRIPTION",
+        ):
             self.assertIn(column, header)
         self.assertIn("Audit user interfaces for accessibility", text)
         self.assertIn("...", text)
@@ -295,9 +487,12 @@ class Command(Fixture):
         fake.read_pins.return_value = self.pins
         fake.read_evidence.return_value = (self.evidence, self.candidates)
         out, err = io.StringIO(), io.StringIO()
-        with mock.patch.object(roster, "load", lambda: fake), \
-                mock.patch.object(roster, "read_library", lambda c, run: self.library_rows), \
-                contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+        with (
+            mock.patch.object(roster, "load", lambda: fake),
+            mock.patch.object(roster, "read_library", lambda c, run: self.library_rows),
+            contextlib.redirect_stdout(out),
+            contextlib.redirect_stderr(err),
+        ):
             code = roster.main(argv)
         return code, out.getvalue(), err.getvalue()
 
@@ -316,7 +511,8 @@ class Command(Fixture):
         self.assertEqual(len(data["rows"]), 5)
         self.assertEqual(data["summary"]["packages"], 5)
         code, out, _ = self.run_main(
-            ["--json", "--harness", "hermes", "--provenance", str(self.provenance)])
+            ["--json", "--harness", "hermes", "--provenance", str(self.provenance)]
+        )
         self.assertEqual([r["package"] for r in json.loads(out)["rows"]], ["a-upstream"])
 
     def test_search_option(self):
@@ -325,10 +521,14 @@ class Command(Fixture):
         self.assertIn("e-none", out)
         self.assertIn("Email triage for the inbox", out)
         self.assertIn("1 of 5 packages match: EMAIL", out)
-        code, out, _ = self.run_main(["--search", "nothing-here", "--provenance", str(self.provenance)])
+        code, out, _ = self.run_main(
+            ["--search", "nothing-here", "--provenance", str(self.provenance)]
+        )
         self.assertEqual(code, 0)
         self.assertIn("no package matches: nothing-here", out)
-        code, out, _ = self.run_main(["--search", "audit", "--json", "--provenance", str(self.provenance)])
+        code, out, _ = self.run_main(
+            ["--search", "audit", "--json", "--provenance", str(self.provenance)]
+        )
         self.assertEqual(code, 0)
         self.assertEqual([r["package"] for r in json.loads(out)["rows"]], ["a-upstream"])
 

@@ -65,14 +65,14 @@ Both packages were rerun at the new content across the three harnesses with the
 same cases and runner as before, archived in
 `skills-audit/l2-20261224-update/`.
 
-| Row                                  | Result | Notes                                                       |
-| ------------------------------------ | ------ | ----------------------------------------------------------- |
-| `open-code-review` / claude_code     | passed | out.md (5,616 bytes); subagent also wrote `ocr_out.json`    |
-| `open-code-review` / codex           | passed | 94.0 s, out.md (3,654 bytes)                                |
-| `open-code-review` / hermes          | passed | 72.2 s, out.md (4,546 bytes)                                |
-| `open-code-review-delegate` / claude_code | passed | out.md (1,469 bytes)                                    |
-| `open-code-review-delegate` / codex  | passed | 39.1 s, out.md (1,045 bytes)                                |
-| `open-code-review-delegate` / hermes | passed | 26.2 s, out.md (911 bytes)                                  |
+| Row                                       | Result | Notes                                                    |
+| ----------------------------------------- | ------ | -------------------------------------------------------- |
+| `open-code-review` / claude_code          | passed | out.md (5,616 bytes); subagent also wrote `ocr_out.json` |
+| `open-code-review` / codex                | passed | 94.0 s, out.md (3,654 bytes)                             |
+| `open-code-review` / hermes               | passed | 72.2 s, out.md (4,546 bytes)                             |
+| `open-code-review-delegate` / claude_code | passed | out.md (1,469 bytes)                                     |
+| `open-code-review-delegate` / codex       | passed | 39.1 s, out.md (1,045 bytes)                             |
+| `open-code-review-delegate` / hermes      | passed | 26.2 s, out.md (911 bytes)                               |
 
 ## Ledger at 15:38 CST
 

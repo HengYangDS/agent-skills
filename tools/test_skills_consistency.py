@@ -16,14 +16,17 @@ import unittest
 from pathlib import Path
 
 SPEC = importlib.util.spec_from_file_location(
-    "skills_consistency", Path(__file__).resolve().with_name("skills-consistency.py"))
+    "skills_consistency", Path(__file__).resolve().with_name("skills-consistency.py")
+)
 check = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(check)
 
 CONFIG = {"agents": ["claude_code", "hermes"], "plugins": ["superpowers"]}
 
 
-EMPTY_PROVENANCE = tempfile.mkdtemp(prefix="provenance-")  # read_state never reads the real home's lineage
+EMPTY_PROVENANCE = tempfile.mkdtemp(
+    prefix="provenance-"
+)  # read_state never reads the real home's lineage
 
 
 def write_skill(folder, name):
@@ -38,13 +41,22 @@ class Journey(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         base = Path(os.path.realpath(self.tmp.name))
         self.library = base / "library"
-        for folder, name in (("gh", "gh"), ("ideation", "creative-ideation"), ("pdf-2", "pdf"),
-                             ("notion-meeting-intelligence", "notion-meeting-prep"), ("old", "old")):
+        for folder, name in (
+            ("gh", "gh"),
+            ("ideation", "creative-ideation"),
+            ("pdf-2", "pdf"),
+            ("notion-meeting-intelligence", "notion-meeting-prep"),
+            ("old", "old"),
+        ):
             write_skill(self.library / folder, name)
         claude, hermes, other = base / "claude", base / "hermes", base / "grok"
-        claude.mkdir(); hermes.mkdir(); other.mkdir()
+        claude.mkdir()
+        hermes.mkdir()
+        other.mkdir()
         os.symlink(self.library / "gh", claude / "gh")
-        os.symlink(self.library / "pdf-2", claude / "pdf")  # deployed under another name: still pdf-2
+        os.symlink(
+            self.library / "pdf-2", claude / "pdf"
+        )  # deployed under another name: still pdf-2
         os.symlink(self.library / "old", claude / "old")
         os.symlink(base / "gone", claude / "dead")
         write_skill(claude / "hand-made", "hand-made")
@@ -53,23 +65,40 @@ class Journey(unittest.TestCase):
         write_skill(hermes / "devops" / "seeded", "seeded")
         write_skill(hermes / "research" / "from-hub", "from-hub")
         write_skill(hermes / "research" / "stray", "stray")
-        os.symlink(base / "elsewhere", hermes / "seeded")  # a bundled name excuses folders, not links
+        os.symlink(
+            base / "elsewhere", hermes / "seeded"
+        )  # a bundled name excuses folders, not links
         (base / "elsewhere").mkdir()
         os.symlink(self.library / "gh", other / "gh")
         plugin = base / "superpowers"
         write_skill(plugin / "skills" / "brainstorming", "brainstorming")
         self.state = {
             "errors": [],
-            "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["claude_code"]},
-                       {"name": "creative-ideation", "dir": "ideation", "deployed_to": ["hermes", "claude_code"]},
-                       {"name": "pdf", "dir": "pdf-2", "deployed_to": ["claude_code"]}],
-            "roots": {"claude_code": check.scan(claude, self.library)[0], "hermes": check.scan(hermes, self.library)[0],
-                      "grok": check.scan(other, self.library)[0]},
+            "skills": [
+                {"name": "gh", "dir": "gh", "deployed_to": ["claude_code"]},
+                {
+                    "name": "creative-ideation",
+                    "dir": "ideation",
+                    "deployed_to": ["hermes", "claude_code"],
+                },
+                {"name": "pdf", "dir": "pdf-2", "deployed_to": ["claude_code"]},
+            ],
+            "roots": {
+                "claude_code": check.scan(claude, self.library)[0],
+                "hermes": check.scan(hermes, self.library)[0],
+                "grok": check.scan(other, self.library)[0],
+            },
             "hermes_native": ({"seeded"}, {"research/from-hub"}),
-            "plugins": {"claude_code": {"superpowers": ("7.1.0", True)}, "hermes": {"superpowers": ("7.0.0", True)}},
+            "plugins": {
+                "claude_code": {"superpowers": ("7.1.0", True)},
+                "hermes": {"superpowers": ("7.0.0", True)},
+            },
             "hub": [("from-hub", "up_to_date"), ("creative-ideation", "invalid_install")],
-            "updates": [("gh", "update_available", "2f28d66fec4786d7", None), ("pdf", "up_to_date", "x", None),
-                        ("box", "error", None, "clone failed")],
+            "updates": [
+                ("gh", "update_available", "2f28d66fec4786d7", None),
+                ("pdf", "up_to_date", "x", None),
+                ("box", "error", None, "clone failed"),
+            ],
         }
 
     def tearDown(self):
@@ -78,42 +107,58 @@ class Journey(unittest.TestCase):
     def test_every_kind_once(self):
         self.state["errors"] = [("codex root", "not found")]
         got = {(kind, key) for kind, key, _ in check.findings(self.state, CONFIG)}
-        self.assertEqual(got, {
-            ("read_error", "codex root"),
-            ("missing_link", "claude_code:ideation"),
-            ("extra_link", "claude_code:old"),
-            ("broken_link", "claude_code:dead"),
-            ("unmanaged", "claude_code:hand-made"),
-            ("unmanaged", "hermes:research/stray"),
-            ("unmanaged", "hermes:seeded"),
-            ("other_agent", "grok:gh"),
-            ("plugin", "superpowers"),
-            ("hermes_hub", "creative-ideation"),
-            ("update", "gh@2f28d66fec47"),
-            ("check_error", "box"),
-        })
+        self.assertEqual(
+            got,
+            {
+                ("read_error", "codex root"),
+                ("missing_link", "claude_code:ideation"),
+                ("extra_link", "claude_code:old"),
+                ("broken_link", "claude_code:dead"),
+                ("unmanaged", "claude_code:hand-made"),
+                ("unmanaged", "hermes:research/stray"),
+                ("unmanaged", "hermes:seeded"),
+                ("other_agent", "grok:gh"),
+                ("plugin", "superpowers"),
+                ("hermes_hub", "creative-ideation"),
+                ("update", "gh@2f28d66fec47"),
+                ("check_error", "box"),
+            },
+        )
 
     def test_clean_host_has_no_finding(self):
         gh = [entry for entry in self.state["roots"]["claude_code"] if entry[0] == "gh"]
-        state = {"errors": [], "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["claude_code"]}],
-                 "roots": {"claude_code": gh}}
+        state = {
+            "errors": [],
+            "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["claude_code"]}],
+            "roots": {"claude_code": gh},
+        }
         self.assertEqual(check.findings(state, CONFIG), [])
 
     def test_baseline_silences_and_reports_unseen(self):
         found = check.findings(self.state, CONFIG)
-        accepted = [{"finding": "update:gh@*", "reason": "r"}, {"finding": "extra_link:codex:x", "reason": "r"}]
+        accepted = [
+            {"finding": "update:gh@*", "reason": "r"},
+            {"finding": "extra_link:codex:x", "reason": "r"},
+        ]
         new, old, unseen = check.judge(found, accepted)
         self.assertEqual([k for _, k, _ in old], ["gh@2f28d66fec47"])
         self.assertNotIn("gh@2f28d66fec47", [k for _, k, _ in new])
         self.assertEqual(unseen, ["extra_link:codex:x"])
 
     def test_standing_update_entry_is_idle_while_its_package_is_in_the_library(self):
-        accepted = [{"finding": "update:hindsight-*@*", "reason": "r"}, {"finding": "update:gh@2f28d66fec47", "reason": "r"},
-                    {"finding": "extra_link:*@*", "reason": "r"}]
-        self.assertEqual(check.judge([], accepted, {"hindsight-setup": {}, "gh": {}})[2],
-                         ["update:gh@2f28d66fec47", "extra_link:*@*"])
-        self.assertEqual(check.judge([], accepted, {"gh": {}})[2],
-                         ["update:hindsight-*@*", "update:gh@2f28d66fec47", "extra_link:*@*"])
+        accepted = [
+            {"finding": "update:hindsight-*@*", "reason": "r"},
+            {"finding": "update:gh@2f28d66fec47", "reason": "r"},
+            {"finding": "extra_link:*@*", "reason": "r"},
+        ]
+        self.assertEqual(
+            check.judge([], accepted, {"hindsight-setup": {}, "gh": {}})[2],
+            ["update:gh@2f28d66fec47", "extra_link:*@*"],
+        )
+        self.assertEqual(
+            check.judge([], accepted, {"gh": {}})[2],
+            ["update:hindsight-*@*", "update:gh@2f28d66fec47", "extra_link:*@*"],
+        )
 
 
 class Reading(unittest.TestCase):
@@ -123,18 +168,33 @@ class Reading(unittest.TestCase):
         tmp = Path(os.path.realpath(tempfile.mkdtemp()))
         self.addCleanup(lambda: [p.rmdir() for p in (tmp / "lib", tmp)])
         (tmp / "lib").mkdir()
-        canned = {"repo": {"skills_dir": str(tmp / "lib"), "db_path": "-"},
-                  "skills": [{"name": "gh", "path": str(tmp / "lib" / "gh"), "deployed_to": ["claude_code"]}],
-                  "agents": [{"key": "claude_code", "skills_dir": str(tmp / "absent")}]}
-        fake = lambda cmd, timeout=None, env=None: (json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]")
-        state = check.read_state({"agents": ["claude_code"], "plugins": []}, run=fake, updates=False, provenance=EMPTY_PROVENANCE)
+        canned = {
+            "repo": {"skills_dir": str(tmp / "lib"), "db_path": "-"},
+            "skills": [
+                {"name": "gh", "path": str(tmp / "lib" / "gh"), "deployed_to": ["claude_code"]}
+            ],
+            "agents": [{"key": "claude_code", "skills_dir": str(tmp / "absent")}],
+        }
+        fake = lambda cmd, timeout=None, env=None: (
+            json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]"
+        )
+        state = check.read_state(
+            {"agents": ["claude_code"], "plugins": []},
+            run=fake,
+            updates=False,
+            provenance=EMPTY_PROVENANCE,
+        )
         self.assertIn(("claude_code root", "not found"), state["errors"])
 
     def test_hub_table_with_colour_and_wrong_count(self):
-        table = ("│ Name │ Source │ Status │\n│ \x1b[1;36mexcalidraw\x1b[0m │ official │ up_to_date │\n"
-                 "│ creative-ideation │ official │ invalid_install │\n0 update(s) available across {} checked skill(s)\n")
-        self.assertEqual(check.read_hub(lambda cmd, timeout=None, env=None: table.format(2)),
-                         [("excalidraw", "up_to_date"), ("creative-ideation", "invalid_install")])
+        table = (
+            "│ Name │ Source │ Status │\n│ \x1b[1;36mexcalidraw\x1b[0m │ official │ up_to_date │\n"
+            "│ creative-ideation │ official │ invalid_install │\n0 update(s) available across {} checked skill(s)\n"
+        )
+        self.assertEqual(
+            check.read_hub(lambda cmd, timeout=None, env=None: table.format(2)),
+            [("excalidraw", "up_to_date"), ("creative-ideation", "invalid_install")],
+        )
         with self.assertRaises(RuntimeError):
             check.read_hub(lambda cmd, timeout=None, env=None: table.format(7))
 
@@ -160,11 +220,21 @@ class Reading(unittest.TestCase):
             locked = base / "claude" / "locked"
             locked.mkdir(parents=True)
             os.chmod(locked, 0)
-            canned = {"repo": {"skills_dir": str(base / "lib"), "db_path": "-"},
-                      "skills": [], "agents": [{"key": "claude_code", "skills_dir": str(base / "claude")}]}
-            fake = lambda cmd, timeout=None, env=None: (json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]")
+            canned = {
+                "repo": {"skills_dir": str(base / "lib"), "db_path": "-"},
+                "skills": [],
+                "agents": [{"key": "claude_code", "skills_dir": str(base / "claude")}],
+            }
+            fake = lambda cmd, timeout=None, env=None: (
+                json.dumps(canned[cmd[2]]) if cmd[0] == check.SM else "[]"
+            )
             try:
-                state = check.read_state({"agents": ["claude_code"], "plugins": []}, run=fake, updates=False, provenance=EMPTY_PROVENANCE)
+                state = check.read_state(
+                    {"agents": ["claude_code"], "plugins": []},
+                    run=fake,
+                    updates=False,
+                    provenance=EMPTY_PROVENANCE,
+                )
             finally:
                 os.chmod(locked, 0o755)
             self.assertTrue(any(name == "claude_code scan" for name, _ in state["errors"]))
@@ -182,7 +252,9 @@ class Reading(unittest.TestCase):
             json.dump(CONFIG, handle)
         self.addCleanup(os.unlink, handle.name)
         original = check.read_state
-        check.read_state = lambda config, updates=True: (_ for _ in ()).throw(RuntimeError("no manager"))
+        check.read_state = lambda config, updates=True: (_ for _ in ()).throw(
+            RuntimeError("no manager")
+        )
         self.addCleanup(setattr, check, "read_state", original)
         with contextlib.redirect_stderr(io.StringIO()):
             self.assertEqual(check.main(["--config", handle.name, "--no-updates"]), 1)
@@ -193,14 +265,18 @@ class Parsers(unittest.TestCase):
 
     def test_read_plugins_per_agent(self):
         outputs = {
-            "claude": [{"id": "superpowers@market", "version": "7.1.0", "enabled": True},
-                       {"id": "ponytail@market", "version": "5.4.0", "enabled": False}],
+            "claude": [
+                {"id": "superpowers@market", "version": "7.1.0", "enabled": True},
+                {"id": "ponytail@market", "version": "5.4.0", "enabled": False},
+            ],
             "codex": {"installed": [{"name": "superpowers", "version": "7.1.0", "enabled": True}]},
             "hermes": [{"name": "superpowers", "version": "7.1.0", "status": "enabled"}],
         }
         run = lambda cmd, timeout=None, env=None: json.dumps(outputs[cmd[0]])
-        self.assertEqual(check.read_plugins("claude_code", run),
-                         {"superpowers": ("7.1.0", True), "ponytail": ("5.4.0", False)})
+        self.assertEqual(
+            check.read_plugins("claude_code", run),
+            {"superpowers": ("7.1.0", True), "ponytail": ("5.4.0", False)},
+        )
         self.assertEqual(check.read_plugins("codex", run), {"superpowers": ("7.1.0", True)})
         self.assertEqual(check.read_plugins("hermes", run), {"superpowers": ("7.1.0", True)})
         with self.assertRaises(RuntimeError):
@@ -210,21 +286,36 @@ class Parsers(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             db = Path(tmp) / "skills-manager.db"
             conn = sqlite3.connect(db)
-            conn.execute("create table skills(name, central_path, content_hash, source_branch,"
-                         " source_revision, remote_revision, update_status)")
-            conn.execute("insert into skills values ('gh', '/x/gh', 'h', null, 'r1', 'r1', 'up_to_date')")
-            conn.execute("insert into skills values ('rea', '/x/rea', 'h', null, null, null, 'up_to_date')")
-            conn.execute("insert into skills values ('new', '/x/new', 'h', null, null, null, 'up_to_date')")
+            conn.execute(
+                "create table skills(name, central_path, content_hash, source_branch,"
+                " source_revision, remote_revision, update_status)"
+            )
+            conn.execute(
+                "insert into skills values ('gh', '/x/gh', 'h', null, 'r1', 'r1', 'up_to_date')"
+            )
+            conn.execute(
+                "insert into skills values ('rea', '/x/rea', 'h', null, null, null, 'up_to_date')"
+            )
+            conn.execute(
+                "insert into skills values ('new', '/x/new', 'h', null, null, null, 'up_to_date')"
+            )
             conn.commit()
             conn.close()
-            rows = [{"name": "gh", "update_status": "update_available"},
-                    {"name": "rea", "update_status": "update_available", "source_type": "local"},
-                    {"name": "new", "update_status": "update_available", "source_type": "git"},
-                    {"name": "x", "update_status": "up_to_date", "skipped": True}]
+            rows = [
+                {"name": "gh", "update_status": "update_available"},
+                {"name": "rea", "update_status": "update_available", "source_type": "local"},
+                {"name": "new", "update_status": "update_available", "source_type": "git"},
+                {"name": "x", "update_status": "up_to_date", "skipped": True},
+            ]
             run = lambda cmd, timeout=None, env=None: json.dumps(rows)
-            self.assertEqual(check.read_updates(run, str(db)), [("gh", "update_available", "r1", None),
-                                                                ("rea", "update_available", "local", None),
-                                                                ("new", "update_available", None, None)])
+            self.assertEqual(
+                check.read_updates(run, str(db)),
+                [
+                    ("gh", "update_available", "r1", None),
+                    ("rea", "update_available", "local", None),
+                    ("new", "update_available", None, None),
+                ],
+            )
 
 
 class NativeCatalog(unittest.TestCase):
@@ -237,28 +328,52 @@ class NativeCatalog(unittest.TestCase):
         for folder, name in (("gh", "gh"), ("hidden", "hidden"), ("renamed", "other")):
             write_skill(self.root / folder, name)
         (self.root / "hidden" / "agents").mkdir()
-        (self.root / "hidden" / "agents" / "openai.yaml").write_text("policy:\n  allow_implicit_invocation: false\n")
-        self.entries = [("gh", "library", "gh"), ("hidden", "library", "hidden"), ("renamed", "library", "renamed"),
-                        ("cats/seeded", "folder", None)]
+        (self.root / "hidden" / "agents" / "openai.yaml").write_text(
+            "policy:\n  allow_implicit_invocation: false\n"
+        )
+        self.entries = [
+            ("gh", "library", "gh"),
+            ("hidden", "library", "hidden"),
+            ("renamed", "library", "renamed"),
+            ("cats/seeded", "folder", None),
+        ]
 
     def test_codex_lists_by_path_and_excuses_manual_only_packages(self):
-        block = ("<skills_instructions>\n### Skill roots\n- `r0` = `{root}`\n- `r1` = `/elsewhere`\n"
-                 "### Available skills\n- gh: (file: r0/gh/SKILL.md)\n- other: (file: r0/renamed/SKILL.md)\n"
-                 "- bird: (file: r0/bird/nested/SKILL.md)\n- far: (file: r1/far/SKILL.md)\n</skills_instructions>")
-        items = [{"role": "developer", "content": [{"type": "input_text", "text": block.format(root=self.root)}]}]
+        block = (
+            "<skills_instructions>\n### Skill roots\n- `r0` = `{root}`\n- `r1` = `/elsewhere`\n"
+            "### Available skills\n- gh: (file: r0/gh/SKILL.md)\n- other: (file: r0/renamed/SKILL.md)\n"
+            "- bird: (file: r0/bird/nested/SKILL.md)\n- far: (file: r1/far/SKILL.md)\n</skills_instructions>"
+        )
+        items = [
+            {
+                "role": "developer",
+                "content": [{"type": "input_text", "text": block.format(root=self.root)}],
+            }
+        ]
         run = lambda cmd, timeout=None, env=None: json.dumps(items)
-        self.assertEqual(check.codex_catalog(run, self.root, self.entries), ({"gh", "renamed"}, {"hidden"}))
+        self.assertEqual(
+            check.codex_catalog(run, self.root, self.entries), ({"gh", "renamed"}, {"hidden"})
+        )
         with self.assertRaises(RuntimeError):
             check.codex_catalog(lambda cmd, timeout=None, env=None: "[]", self.root, self.entries)
 
     def test_codex_maps_renamed_links_and_allows_zero_skills(self):
-        block = ("<skills_instructions>\n- `r0` = `{root}`\n"
-                 "- other: (file: r0/renamed/SKILL.md)\n</skills_instructions>")
-        items = [{"role": "developer", "content": [{"type": "input_text", "text": block.format(root=self.root)}]}]
+        block = (
+            "<skills_instructions>\n- `r0` = `{root}`\n"
+            "- other: (file: r0/renamed/SKILL.md)\n</skills_instructions>"
+        )
+        items = [
+            {
+                "role": "developer",
+                "content": [{"type": "input_text", "text": block.format(root=self.root)}],
+            }
+        ]
         run = lambda cmd, timeout=None, env=None: json.dumps(items)
         entries = [("renamed", "library", "pdf-2")]
         self.assertEqual(check.codex_catalog(run, self.root, entries), ({"pdf-2"}, set()))
-        empty = "<skills_instructions>\n- `r0` = `{root}`\n</skills_instructions>".format(root=self.root)
+        empty = "<skills_instructions>\n- `r0` = `{root}`\n</skills_instructions>".format(
+            root=self.root
+        )
         run = lambda cmd, timeout=None, env=None: json.dumps([{"content": [{"text": empty}]}])
         self.assertEqual(check.codex_catalog(run, self.root, entries), (set(), set()))
         odd = "<skills_instructions>\n- `r0` = `/x`\n- gh (file: r0/gh.md)\n</skills_instructions>"
@@ -267,29 +382,48 @@ class NativeCatalog(unittest.TestCase):
             check.codex_catalog(run, self.root, entries)
 
     def test_hermes_lists_by_front_matter_name_and_checks_its_own_count(self):
-        table = ("┃ Name ┃ Category ┃ Source ┃ Trust ┃ Status ┃\n"
-                 "│ gh │ │ local │ local │ enabled │\n"
-                 "│ other │ │ local │ local │ enabled │\n"
-                 "│ seeded │ │ builtin │ local │ enabled │\n"
-                 "│ far │ │ external │ local │ enabled │\n"
-                 "1 hub-installed, 1 builtin, 2 local — 4 enabled shown\n")
+        table = (
+            "┃ Name ┃ Category ┃ Source ┃ Trust ┃ Status ┃\n"
+            "│ gh │ │ local │ local │ enabled │\n"
+            "│ other │ │ local │ local │ enabled │\n"
+            "│ seeded │ │ builtin │ local │ enabled │\n"
+            "│ far │ │ external │ local │ enabled │\n"
+            "1 hub-installed, 1 builtin, 2 local — 4 enabled shown\n"
+        )
         run = lambda cmd, timeout=None, env=None: table
-        self.assertEqual(check.hermes_catalog(run, self.root, self.entries), ({"gh", "renamed"}, set()))
+        self.assertEqual(
+            check.hermes_catalog(run, self.root, self.entries), ({"gh", "renamed"}, set())
+        )
         by_dir = table.replace("│ other │", "│ renamed │")
         run = lambda cmd, timeout=None, env=None: by_dir
-        self.assertEqual(check.hermes_catalog(run, self.root, self.entries), ({"gh", "renamed"}, set()))
-        for broken in (table.replace("4 enabled shown", "7 enabled shown"), table.replace("other", "oth…")):
+        self.assertEqual(
+            check.hermes_catalog(run, self.root, self.entries), ({"gh", "renamed"}, set())
+        )
+        for broken in (
+            table.replace("4 enabled shown", "7 enabled shown"),
+            table.replace("other", "oth…"),
+        ):
             with self.assertRaises(RuntimeError):
-                check.hermes_catalog(lambda cmd, timeout=None, env=None: broken, self.root, self.entries)
+                check.hermes_catalog(
+                    lambda cmd, timeout=None, env=None: broken, self.root, self.entries
+                )
 
     def test_deployed_but_not_listed_is_a_finding(self):
-        state = {"errors": [], "roots": {}, "native": {"codex": ({"gh"}, {"hidden"})},
-                 "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["codex"]},
-                            {"name": "hidden", "dir": "hidden", "deployed_to": ["codex"]},
-                            {"name": "gone", "dir": "gone", "deployed_to": ["codex"]},
-                            {"name": "pdf", "dir": "pdf-2", "deployed_to": ["hermes"]}]}
-        self.assertEqual(check.findings(state, {"agents": ["codex"], "plugins": []}),
-                         [("native_missing", "codex:gone", "deployed, not in the harness's own skill list")])
+        state = {
+            "errors": [],
+            "roots": {},
+            "native": {"codex": ({"gh"}, {"hidden"})},
+            "skills": [
+                {"name": "gh", "dir": "gh", "deployed_to": ["codex"]},
+                {"name": "hidden", "dir": "hidden", "deployed_to": ["codex"]},
+                {"name": "gone", "dir": "gone", "deployed_to": ["codex"]},
+                {"name": "pdf", "dir": "pdf-2", "deployed_to": ["hermes"]},
+            ],
+        }
+        self.assertEqual(
+            check.findings(state, {"agents": ["codex"], "plugins": []}),
+            [("native_missing", "codex:gone", "deployed, not in the harness's own skill list")],
+        )
 
 
 class NativeWiring(unittest.TestCase):
@@ -305,8 +439,10 @@ class NativeWiring(unittest.TestCase):
                 path.mkdir()
             db = base / "skills-manager.db"
             conn = sqlite3.connect(db)
-            conn.execute("create table skills(name, central_path, content_hash, source_branch,"
-                         " source_revision, remote_revision, update_status)")
+            conn.execute(
+                "create table skills(name, central_path, content_hash, source_branch,"
+                " source_revision, remote_revision, update_status)"
+            )
             conn.commit()
             conn.close()
             canned = {
@@ -325,14 +461,23 @@ class NativeWiring(unittest.TestCase):
                     return "[]"
                 raise RuntimeError("undeclared harness was queried: " + " ".join(cmd))
 
-            state = check.read_state({"agents": ["claude_code"], "plugins": []}, run=fake, updates=False, provenance=EMPTY_PROVENANCE)
+            state = check.read_state(
+                {"agents": ["claude_code"], "plugins": []},
+                run=fake,
+                updates=False,
+                provenance=EMPTY_PROVENANCE,
+            )
             self.assertEqual(state["native"], {})
             self.assertEqual(state["errors"], [])
             self.assertFalse([cmd for cmd in called if cmd[0] in ("codex", "hermes")])
 
     def test_findings_skip_native_lists_of_undeclared_harnesses(self):
-        state = {"errors": [], "roots": {}, "native": {"codex": (set(), set())},
-                 "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["codex"]}]}
+        state = {
+            "errors": [],
+            "roots": {},
+            "native": {"codex": (set(), set())},
+            "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["codex"]}],
+        }
         self.assertEqual(check.findings(state, {"agents": ["claude_code"], "plugins": []}), [])
 
 
@@ -352,7 +497,12 @@ class ExitCodes(unittest.TestCase):
         return code, out.getvalue()
 
     def test_new_finding_exits_two_with_json_shape(self):
-        state = {"errors": [], "skills": [], "roots": {"claude_code": [("hand", "folder", None)]}, "plugins": {}}
+        state = {
+            "errors": [],
+            "skills": [],
+            "roots": {"claude_code": [("hand", "folder", None)]},
+            "plugins": {},
+        }
         code, out = self.run_main(state, "--json")
         self.assertEqual(code, 2)
         data = json.loads(out)
@@ -362,7 +512,6 @@ class ExitCodes(unittest.TestCase):
     def test_clean_state_exits_zero(self):
         state = {"errors": [], "skills": [], "roots": {"claude_code": []}, "plugins": {}}
         self.assertEqual(self.run_main(state)[0], 0)
-
 
 
 class FailingExecute:
@@ -384,15 +533,31 @@ class Revisions(unittest.TestCase):
         self.addCleanup(shutil.rmtree, self.folder)
         self.db_path = self.folder / "skills-manager.db"
         db = sqlite3.connect(self.db_path)
-        db.execute("create table skills(name, central_path, content_hash, source_branch,"
-                   " source_revision, remote_revision, update_status)")
-        db.execute("insert into skills values ('gh', '/x/gh', 'h1', 'v1.0.0', 'c1', 'c1', 'up_to_date')")
-        db.commit(); db.close()
+        db.execute(
+            "create table skills(name, central_path, content_hash, source_branch,"
+            " source_revision, remote_revision, update_status)"
+        )
+        db.execute(
+            "insert into skills values ('gh', '/x/gh', 'h1', 'v1.0.0', 'c1', 'c1', 'up_to_date')"
+        )
+        db.commit()
+        db.close()
 
     def test_reads_skill_rows(self):
-        self.assertEqual(check.read_db_skills(str(self.db_path)), {"gh": {
-            "name": "gh", "central_path": "/x/gh", "content_hash": "h1", "source_branch": "v1.0.0",
-            "source_revision": "c1", "remote_revision": "c1", "update_status": "up_to_date"}})
+        self.assertEqual(
+            check.read_db_skills(str(self.db_path)),
+            {
+                "gh": {
+                    "name": "gh",
+                    "central_path": "/x/gh",
+                    "content_hash": "h1",
+                    "source_branch": "v1.0.0",
+                    "source_revision": "c1",
+                    "remote_revision": "c1",
+                    "update_status": "up_to_date",
+                }
+            },
+        )
         with self.assertRaises(sqlite3.OperationalError):
             check.read_db_skills(str(self.folder / "absent.db"))
 
@@ -453,42 +618,87 @@ class Hashes(unittest.TestCase):
 
     def test_hash_matches_the_manager_stream(self):
         import struct as pack
+
         stream = b""
-        for rel, data, bits in (("SKILL.md", b"body\n", 0), ("references/a.md", b"ref\n", 0),
-                                ("scripts/run.sh", b"#!/bin/sh\n", 0o111)):
+        for rel, data, bits in (
+            ("SKILL.md", b"body\n", 0),
+            ("references/a.md", b"ref\n", 0),
+            ("scripts/run.sh", b"#!/bin/sh\n", 0o111),
+        ):
             stream += rel.encode() + data + pack.pack("<I", bits)
         self.assertEqual(check.tree_hash(self.root), check.hashlib.sha256(stream).hexdigest())
 
     def test_hash_orders_paths_by_component_like_rust(self):
         import struct as pack
+
         # PathBuf order: references/a.md before references.md, and x/y.md before x.md.
         (self.root / "references.md").write_text("sibling\n")
         (self.root / "x").mkdir()
         (self.root / "x.md").write_text("dot\n")
         (self.root / "x" / "y.md").write_text("nested\n")
         order = ("SKILL.md", "references/a.md", "references.md", "scripts/run.sh", "x/y.md", "x.md")
-        data = {"SKILL.md": (b"body\n", 0), "references/a.md": (b"ref\n", 0), "references.md": (b"sibling\n", 0),
-                "scripts/run.sh": (b"#!/bin/sh\n", 0o111), "x/y.md": (b"nested\n", 0), "x.md": (b"dot\n", 0)}
-        stream = b"".join(rel.encode() + data[rel][0] + pack.pack("<I", data[rel][1]) for rel in order)
+        data = {
+            "SKILL.md": (b"body\n", 0),
+            "references/a.md": (b"ref\n", 0),
+            "references.md": (b"sibling\n", 0),
+            "scripts/run.sh": (b"#!/bin/sh\n", 0o111),
+            "x/y.md": (b"nested\n", 0),
+            "x.md": (b"dot\n", 0),
+        }
+        stream = b"".join(
+            rel.encode() + data[rel][0] + pack.pack("<I", data[rel][1]) for rel in order
+        )
         self.assertEqual(check.tree_hash(self.root), check.hashlib.sha256(stream).hexdigest())
 
 
 class Drift(unittest.TestCase):
     """Content, pin, evidence and candidate checks."""
 
-    LIB = {"gh": {"name": "gh", "central_path": "/x/gh", "content_hash": "a" * 64, "source_branch": "v1.0.0",
-                  "source_revision": "1" * 40, "remote_revision": "1" * 40, "update_status": "up_to_date"},
-           "pdf": {"name": "pdf", "central_path": "/x/pdf", "content_hash": "b" * 64, "source_branch": None,
-                   "source_revision": "2" * 40, "remote_revision": "2" * 40, "update_status": "up_to_date"}}
+    LIB = {
+        "gh": {
+            "name": "gh",
+            "central_path": "/x/gh",
+            "content_hash": "a" * 64,
+            "source_branch": "v1.0.0",
+            "source_revision": "1" * 40,
+            "remote_revision": "1" * 40,
+            "update_status": "up_to_date",
+        },
+        "pdf": {
+            "name": "pdf",
+            "central_path": "/x/pdf",
+            "content_hash": "b" * 64,
+            "source_branch": None,
+            "source_revision": "2" * 40,
+            "remote_revision": "2" * 40,
+            "update_status": "up_to_date",
+        },
+    }
     CONFIG = {"agents": [], "plugins": []}
 
     def state(self, **over):
-        base = {"errors": [], "skills": [{"name": "gh", "dir": "gh", "deployed_to": ["claude_code"]},
-                                         {"name": "pdf", "dir": "pdf-2", "deployed_to": []}],
-                "roots": {}, "library": self.LIB, "live_hashes": {"gh": "a" * 64, "pdf": "b" * 64},
-                "pins": [{"package": "gh", "branch": "v1.0.0", "revision": "1" * 40}],
-                "evidence": ([{"package": "gh", "harness": "claude_code", "revision": "a" * 64,
-                               "state": "pending"}], [])}
+        base = {
+            "errors": [],
+            "skills": [
+                {"name": "gh", "dir": "gh", "deployed_to": ["claude_code"]},
+                {"name": "pdf", "dir": "pdf-2", "deployed_to": []},
+            ],
+            "roots": {},
+            "library": self.LIB,
+            "live_hashes": {"gh": "a" * 64, "pdf": "b" * 64},
+            "pins": [{"package": "gh", "branch": "v1.0.0", "revision": "1" * 40}],
+            "evidence": (
+                [
+                    {
+                        "package": "gh",
+                        "harness": "claude_code",
+                        "revision": "a" * 64,
+                        "state": "pending",
+                    }
+                ],
+                [],
+            ),
+        }
         base.update(over)
         return base
 
@@ -504,43 +714,115 @@ class Drift(unittest.TestCase):
 
     def test_pin_drift_on_revision_branch_or_moved_remote(self):
         moved = dict(self.LIB["gh"], source_revision="9" * 40)
-        self.assertIn(("pin_drift", "gh"), self.kinds(self.state(library={"gh": moved, "pdf": self.LIB["pdf"]})))
+        self.assertIn(
+            ("pin_drift", "gh"),
+            self.kinds(self.state(library={"gh": moved, "pdf": self.LIB["pdf"]})),
+        )
         branch = dict(self.LIB["gh"], source_branch="main")
-        self.assertIn(("pin_drift", "gh"), self.kinds(self.state(library={"gh": branch, "pdf": self.LIB["pdf"]})))
+        self.assertIn(
+            ("pin_drift", "gh"),
+            self.kinds(self.state(library={"gh": branch, "pdf": self.LIB["pdf"]})),
+        )
         remote = dict(self.LIB["gh"], remote_revision="8" * 40)
-        self.assertIn(("pin_drift", "gh"), self.kinds(self.state(library={"gh": remote, "pdf": self.LIB["pdf"]})))
+        self.assertIn(
+            ("pin_drift", "gh"),
+            self.kinds(self.state(library={"gh": remote, "pdf": self.LIB["pdf"]})),
+        )
         gone = self.kinds(self.state(library={"pdf": self.LIB["pdf"]}))
         self.assertIn(("pin_drift", "gh"), gone)
 
     def test_evidence_missing_and_expired(self):
         got = self.kinds(self.state(evidence=([], [])))
         self.assertEqual(got, {("evidence_missing", "gh:claude_code")})
-        got = self.kinds(self.state(evidence=([{"package": "gh", "harness": "claude_code",
-                                                "revision": "0" * 40, "state": "pending"}], [])))
+        got = self.kinds(
+            self.state(
+                evidence=(
+                    [
+                        {
+                            "package": "gh",
+                            "harness": "claude_code",
+                            "revision": "0" * 40,
+                            "state": "pending",
+                        }
+                    ],
+                    [],
+                )
+            )
+        )
         self.assertIn(("evidence_expired", "gh:claude_code"), got)
-        got = self.kinds(self.state(evidence=([{"package": "old", "harness": "claude_code",
-                                                "revision": "0" * 64, "state": "pending"}], [])))
+        got = self.kinds(
+            self.state(
+                evidence=(
+                    [
+                        {
+                            "package": "old",
+                            "harness": "claude_code",
+                            "revision": "0" * 64,
+                            "state": "pending",
+                        }
+                    ],
+                    [],
+                )
+            )
+        )
         self.assertIn(("evidence_expired", "old:claude_code"), got)
 
     def test_evidence_follows_content_hash_not_source_revision(self):
         moved = dict(self.LIB["gh"], source_revision="9" * 40, remote_revision="9" * 40)
-        state = self.state(library={"gh": moved, "pdf": self.LIB["pdf"]},
-                           pins=[{"package": "gh", "branch": "v1.0.0", "revision": "9" * 40}])
+        state = self.state(
+            library={"gh": moved, "pdf": self.LIB["pdf"]},
+            pins=[{"package": "gh", "branch": "v1.0.0", "revision": "9" * 40}],
+        )
         self.assertEqual(self.kinds(state), set())
         content = dict(moved, content_hash="c" * 64)
-        got = self.kinds(self.state(library={"gh": content, "pdf": self.LIB["pdf"]},
-                                    pins=[{"package": "gh", "branch": "v1.0.0", "revision": "9" * 40}]))
+        got = self.kinds(
+            self.state(
+                library={"gh": content, "pdf": self.LIB["pdf"]},
+                pins=[{"package": "gh", "branch": "v1.0.0", "revision": "9" * 40}],
+            )
+        )
         self.assertIn(("evidence_expired", "gh:claude_code"), got)
 
     def test_candidate_is_overdue_only_without_conclusion_past_its_date(self):
-        cand = [{"package": "idea-refine", "conclusion": None, "by": "2026-12-20"},
-                {"package": "baoyu-infographic", "conclusion": "kept", "by": "2026-12-20"}]
-        self.assertEqual(self.kinds(self.state(evidence=([{"package": "gh", "harness": "claude_code",
-                                                           "revision": "a" * 64, "state": "pending"}], cand)),
-                                    today="2026-12-18"), set())
-        got = self.kinds(self.state(evidence=([{"package": "gh", "harness": "claude_code",
-                                                "revision": "a" * 64, "state": "pending"}], cand)),
-                         today="2026-12-21")
+        cand = [
+            {"package": "idea-refine", "conclusion": None, "by": "2026-12-20"},
+            {"package": "baoyu-infographic", "conclusion": "kept", "by": "2026-12-20"},
+        ]
+        self.assertEqual(
+            self.kinds(
+                self.state(
+                    evidence=(
+                        [
+                            {
+                                "package": "gh",
+                                "harness": "claude_code",
+                                "revision": "a" * 64,
+                                "state": "pending",
+                            }
+                        ],
+                        cand,
+                    )
+                ),
+                today="2026-12-18",
+            ),
+            set(),
+        )
+        got = self.kinds(
+            self.state(
+                evidence=(
+                    [
+                        {
+                            "package": "gh",
+                            "harness": "claude_code",
+                            "revision": "a" * 64,
+                            "state": "pending",
+                        }
+                    ],
+                    cand,
+                )
+            ),
+            today="2026-12-21",
+        )
         self.assertEqual(got, {("candidate_overdue", "idea-refine")})
 
 

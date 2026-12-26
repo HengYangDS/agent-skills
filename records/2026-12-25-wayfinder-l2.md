@@ -24,11 +24,11 @@ request with the skill named, and the check accepts a map written to disk.
 
 ## Results
 
-| Harness     | Result | What it wrote | Notes |
-| ----------- | ------ | ------------- | ----- |
-| claude_code | passed | `.scratch/sqlite-to-postgres/map.md` + 9 tickets | subagent; the Skill tool refused `disable-model-invocation`, so it read the installed `SKILL.md` directly with `cat` and followed it |
-| codex       | passed | `.scratch/billing-postgresql/map.md` + 9 tickets (`issues/01..09-*.md`, `Label: wayfinder:<type>`) | `codex exec`, 197.2 s |
-| hermes      | passed | `wayfinder/map.md` + 9 tickets (`wayfinder/tickets/*.md`, frontmatter `labels: [wayfinder:map]`) | `hermes -z`, 126.3 s |
+| Harness     | Result | What it wrote                                                                                      | Notes                                                                                                                                |
+| ----------- | ------ | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| claude_code | passed | `.scratch/sqlite-to-postgres/map.md` + 9 tickets                                                   | subagent; the Skill tool refused `disable-model-invocation`, so it read the installed `SKILL.md` directly with `cat` and followed it |
+| codex       | passed | `.scratch/billing-postgresql/map.md` + 9 tickets (`issues/01..09-*.md`, `Label: wayfinder:<type>`) | `codex exec`, 197.2 s                                                                                                                |
+| hermes      | passed | `wayfinder/map.md` + 9 tickets (`wayfinder/tickets/*.md`, frontmatter `labels: [wayfinder:map]`)   | `hermes -z`, 126.3 s                                                                                                                 |
 
 Each map has the five sections (`Destination`, `Notes`, `Decisions so far`,
 `Not yet specified`, `Out of scope`) and each harness stopped at charting

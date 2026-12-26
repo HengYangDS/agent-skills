@@ -113,10 +113,17 @@ def evaluate(data, packages, deployed, candidates):
     """
     harnesses = list(data["managed"]["harnesses"])
     managed = set(harnesses)
-    exceptions = {(str(entry["package"]).strip(), entry["harness"]): entry["kind"]
-                  for entry in data.get("exception", [])}
-    excluded = {"candidate": 0, "no_scope": 0, "outside_library": 0, "bound_without_harness": 0,
-                "bound_harness_unmanaged": 0}
+    exceptions = {
+        (str(entry["package"]).strip(), entry["harness"]): entry["kind"]
+        for entry in data.get("exception", [])
+    }
+    excluded = {
+        "candidate": 0,
+        "no_scope": 0,
+        "outside_library": 0,
+        "bound_without_harness": 0,
+        "bound_harness_unmanaged": 0,
+    }
     missing, unexpected, unmanaged = [], [], []
     conform, used = [], set()
     evaluated = {"portable": 0, "bound": 0}
@@ -141,28 +148,40 @@ def evaluate(data, packages, deployed, candidates):
             continue
         evaluated[scope] += 1
         baseline = managed if scope == "portable" else {target}
-        shrink = {harness for (package, harness) in exceptions
-                  if package == name and harness in baseline}
+        shrink = {
+            harness for (package, harness) in exceptions if package == name and harness in baseline
+        }
         used.update((name, harness) for harness in shrink)
         expected = baseline - shrink
         actual = set(deployed[name] or [])
         here = actual & managed
-        pkg_missing = [harness for harness in harnesses if harness in expected and harness not in here]
-        pkg_unexpected = [harness for harness in harnesses if harness in here and harness not in expected]
+        pkg_missing = [
+            harness for harness in harnesses if harness in expected and harness not in here
+        ]
+        pkg_unexpected = [
+            harness for harness in harnesses if harness in here and harness not in expected
+        ]
         pkg_unmanaged = sorted(actual - managed)
         missing += [{"package": name, "harness": harness} for harness in pkg_missing]
         for harness in pkg_unexpected:
             if harness in shrink:
-                reason, detail = "exception", f"exception removes it (kind {exceptions[(name, harness)]})"
+                reason, detail = (
+                    "exception",
+                    f"exception removes it (kind {exceptions[(name, harness)]})",
+                )
             else:
                 reason, detail = "bound", f"bound to {target}"
-            unexpected.append({"package": name, "harness": harness, "reason": reason, "detail": detail})
+            unexpected.append(
+                {"package": name, "harness": harness, "reason": reason, "detail": detail}
+            )
         unmanaged += [{"package": name, "harness": harness} for harness in pkg_unmanaged]
         if not (pkg_missing or pkg_unexpected or pkg_unmanaged):
             conform.append(name)
-    unused = [{"package": package, "harness": harness, "kind": kind}
-              for (package, harness), kind in sorted(exceptions.items())
-              if (package, harness) not in used]
+    unused = [
+        {"package": package, "harness": harness, "kind": kind}
+        for (package, harness), kind in sorted(exceptions.items())
+        if (package, harness) not in used
+    ]
     return {
         "managed": harnesses,
         "exceptions": len(exceptions),
@@ -197,9 +216,13 @@ def live(data, provenance=None):
 
 def scopes(lineage):
     """Lineage records -> the scope input of evaluate(); a record without a state has no scope."""
-    return {name: {"scope": record.get("scope") if record.get("state") else None,
-                   "scope_harness": record.get("scope_harness")}
-            for name, record in lineage.items()}
+    return {
+        name: {
+            "scope": record.get("scope") if record.get("state") else None,
+            "scope_harness": record.get("scope_harness"),
+        }
+        for name, record in lineage.items()
+    }
 
 
 def open_candidates(candidates):
@@ -230,8 +253,10 @@ def report(result):
     ]
     if result["missing"]:
         lines += ["", "missing (expected, not deployed):"]
-        lines += [f"  {package}: {', '.join(harnesses)}"
-                  for package, harnesses in grouped(result["missing"], lambda i: i["harness"]).items()]
+        lines += [
+            f"  {package}: {', '.join(harnesses)}"
+            for package, harnesses in grouped(result["missing"], lambda i: i["harness"]).items()
+        ]
     if result["unexpected"]:
         lines += ["", "unexpected (deployed where the intent does not expect it):"]
         by_package = grouped(result["unexpected"], lambda i: f"{i['harness']} ({i['detail']})")
@@ -241,22 +266,32 @@ def report(result):
         lines += [f"  {item['package']}: {item['harness']}" for item in result["unmanaged"]]
     if result["unused_exceptions"]:
         lines += ["", "exceptions that remove nothing:"]
-        lines += [f"  {item['package']}: {item['harness']} (kind {item['kind']})"
-                  for item in result["unused_exceptions"]]
+        lines += [
+            f"  {item['package']}: {item['harness']} (kind {item['kind']})"
+            for item in result["unused_exceptions"]
+        ]
     return "\n".join(lines)
 
 
 def main(argv):
     parser = argparse.ArgumentParser(
-        description="Validate intent.toml and evaluate it against live deployments.")
-    parser.add_argument("path", nargs="?", type=Path, default=DEFAULT, help="intent file (default: intent.toml)")
-    parser.add_argument("--evaluate", action="store_true",
-                        help="compare the intent with the live Skills Manager library and lineage scope")
+        description="Validate intent.toml and evaluate it against live deployments."
+    )
+    parser.add_argument(
+        "path", nargs="?", type=Path, default=DEFAULT, help="intent file (default: intent.toml)"
+    )
+    parser.add_argument(
+        "--evaluate",
+        action="store_true",
+        help="compare the intent with the live Skills Manager library and lineage scope",
+    )
     parser.add_argument("--json", action="store_true", help="machine-readable evaluation output")
-    parser.add_argument("--check", action="store_true",
-                        help="with --evaluate, exit 1 when any finding remains")
-    parser.add_argument("--provenance", type=Path, default=None,
-                        help="personal-agent-skills provenance folder")
+    parser.add_argument(
+        "--check", action="store_true", help="with --evaluate, exit 1 when any finding remains"
+    )
+    parser.add_argument(
+        "--provenance", type=Path, default=None, help="personal-agent-skills provenance folder"
+    )
     args = parser.parse_args(argv)
     if args.json and not args.evaluate:
         parser.error("--json requires --evaluate")
@@ -276,7 +311,9 @@ def main(argv):
         print(f"intent: {error}", file=sys.stderr)
         return 1
     print(json.dumps(result, ensure_ascii=False, indent=1) if args.json else report(result))
-    if args.check and any(result[key] for key in ("missing", "unexpected", "unmanaged", "unused_exceptions")):
+    if args.check and any(
+        result[key] for key in ("missing", "unexpected", "unmanaged", "unused_exceptions")
+    ):
         return 1
     return 0
 

@@ -1,48 +1,45 @@
 {
- "plugins": [
-  "superpowers",
-  "ponytail"
- ],
- "accepted": [
-  {
-   "finding": "unmanaged:claude_code:hindsight-coding-agent*",
-   "reason": "The Hindsight installer writes these two folders; STANDARD.md names it as their owner."
-  },
-  {
-   "finding": "unmanaged:claude_code:orca-*",
-   "reason": "Links the Orca installer made into ~/.agents/skills; Orca owns them (STANDARD.md channels table names Orca as their owner)."
-  },
-  {
-   "finding": "unmanaged:claude_code:orchestration",
-   "reason": "Same Orca link as orca-*."
-  },
-  {
-   "finding": "other_agent:grok:vectorize-io--hindsight-coding-agent",
-   "reason": "A 09-30 link into the library (retargeted after the 12-25 rename); grok is outside the managed harnesses (intent.toml), disabled in the Manager on 12-17. The link stays as found."
-  },
-  {
-   "finding": "other_agent:pi:vectorize-io--hindsight-coding-agent",
-   "reason": "A link into the library like grok's (retargeted after the 12-25 rename); pi is outside the managed harnesses. The link stays as found."
-  },
-  {
-   "finding": "update:vectorize-io--hindsight-coding-agent*@*",
-   "reason": "The Hindsight installer owns the deployed copies; the library entries are not followed."
-  },
-  {
-   "finding": "hermes_hub:creative-ideation",
-   "reason": "The hub lock names creative/creative-ideation, which is the Manager's link to the library entry ideation, identical to upstream; left as is on 12-16. Do not run hermes skills uninstall on it: it may delete through the link."
-  },
-  {
-   "finding": "unmanaged:claude_code:symphron-*",
-   "reason": "Product-bundled Skill folder written by the symphron installer (symphron install --apply) into each harness root; symphron owns it and the library neither duplicates nor deploys it (STANDARD.md channels). Accepted 2026-12-25."
-  },
-  {
-   "finding": "unmanaged:codex:symphron-*",
-   "reason": "Product-bundled Skill folder written by the symphron installer (symphron install --apply) into each harness root; symphron owns it and the library neither duplicates nor deploys it (STANDARD.md channels). Accepted 2026-12-25."
-  },
-  {
-   "finding": "unmanaged:hermes:symphron-*",
-   "reason": "Product-bundled Skill folder written by the symphron installer (symphron install --apply) into each harness root; symphron owns it and the library neither duplicates nor deploys it (STANDARD.md channels). Accepted 2026-12-25."
-  }
- ]
+  "plugins": ["superpowers", "ponytail"],
+  "accepted": [
+    {
+      "finding": "unmanaged:claude_code:hindsight-coding-agent*",
+      "reason": "The Hindsight installer writes these two folders; STANDARD.md names it as their owner."
+    },
+    {
+      "finding": "unmanaged:claude_code:orca-*",
+      "reason": "Links the Orca installer made into ~/.agents/skills; Orca owns them (STANDARD.md channels table names Orca as their owner)."
+    },
+    {
+      "finding": "unmanaged:claude_code:orchestration",
+      "reason": "Same Orca link as orca-*."
+    },
+    {
+      "finding": "other_agent:grok:vectorize-io--hindsight-coding-agent",
+      "reason": "A 09-30 link into the library (retargeted after the 12-25 rename); grok is outside the managed harnesses (intent.toml), disabled in the Manager on 12-17. The link stays as found."
+    },
+    {
+      "finding": "other_agent:pi:vectorize-io--hindsight-coding-agent",
+      "reason": "A link into the library like grok's (retargeted after the 12-25 rename); pi is outside the managed harnesses. The link stays as found."
+    },
+    {
+      "finding": "update:vectorize-io--hindsight-coding-agent*@*",
+      "reason": "The Hindsight installer owns the deployed copies; the library entries are not followed."
+    },
+    {
+      "finding": "hermes_hub:creative-ideation",
+      "reason": "The hub lock names creative/creative-ideation, which is the Manager's link to the library entry ideation, identical to upstream; left as is on 12-16. Do not run hermes skills uninstall on it: it may delete through the link."
+    },
+    {
+      "finding": "unmanaged:claude_code:symphron-*",
+      "reason": "Product-bundled Skill folder written by the symphron installer (symphron install --apply) into each harness root; symphron owns it and the library neither duplicates nor deploys it (STANDARD.md channels). Accepted 2026-12-25."
+    },
+    {
+      "finding": "unmanaged:codex:symphron-*",
+      "reason": "Product-bundled Skill folder written by the symphron installer (symphron install --apply) into each harness root; symphron owns it and the library neither duplicates nor deploys it (STANDARD.md channels). Accepted 2026-12-25."
+    },
+    {
+      "finding": "unmanaged:hermes:symphron-*",
+      "reason": "Product-bundled Skill folder written by the symphron installer (symphron install --apply) into each harness root; symphron owns it and the library neither duplicates nor deploys it (STANDARD.md channels). Accepted 2026-12-25."
+    }
+  ]
 }

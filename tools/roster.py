@@ -22,7 +22,9 @@ EVIDENCE_ORDER = ("pending", "passed", "failed")
 
 def load():
     """skills-consistency.py under its hyphenated name; its readers are shared, not copied."""
-    spec = importlib.util.spec_from_file_location("skills_consistency", HERE / "skills-consistency.py")
+    spec = importlib.util.spec_from_file_location(
+        "skills_consistency", HERE / "skills-consistency.py"
+    )
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -94,26 +96,41 @@ def rows(library, lineage, pins, evidence_rows, candidates):
         lin = record if record and record.get("state") else {}
         manager = None
         if lib:
-            manager = {key: lib[key] for key in (
-                "source_type", "source_ref", "source_branch", "source_revision",
-                "remote_revision", "content_hash", "update_status")}
+            manager = {
+                key: lib[key]
+                for key in (
+                    "source_type",
+                    "source_ref",
+                    "source_branch",
+                    "source_revision",
+                    "remote_revision",
+                    "content_hash",
+                    "update_status",
+                )
+            }
         # Acceptance is bound to the content digest, not to the repository HEAD,
         # which the Manager advances on checks even when this package's bytes stay the same.
         current = manager["content_hash"] if manager else None
         evidence = []
-        for row in sorted(evidence_of.get(name, []),
-                          key=lambda r: (r.get("harness", ""), r.get("since", ""), r.get("revision", ""))):
+        for row in sorted(
+            evidence_of.get(name, []),
+            key=lambda r: (r.get("harness", ""), r.get("since", ""), r.get("revision", "")),
+        ):
             entry = dict(row)
             entry["stale"] = True if current is None else row.get("revision") != current
             evidence.append(entry)
         pin = pin_of.get(name)
         if pin and manager and manager["source_revision"]:
-            pin_matches = (pin["revision"] == manager["source_revision"]
-                           and pin["branch"] == manager["source_branch"])
+            pin_matches = (
+                pin["revision"] == manager["source_revision"]
+                and pin["branch"] == manager["source_branch"]
+            )
         else:
             pin_matches = None
         if manager and manager["remote_revision"] and manager["source_revision"]:
-            upstream = "moved" if manager["remote_revision"] != manager["source_revision"] else "current"
+            upstream = (
+                "moved" if manager["remote_revision"] != manager["source_revision"] else "current"
+            )
         elif manager and manager["update_status"] == "update_available":
             upstream = "moved"
         else:
@@ -122,34 +139,36 @@ def rows(library, lineage, pins, evidence_rows, candidates):
             content_ok = None
         else:
             content_ok = lib["live_hash"] == lib["content_hash"]
-        out.append({
-            "package": name,
-            "in_library": lib is not None,
-            "lineage": bool(lin),
-            "lineage_record": record is not None,
-            "legacy_record": record is not None and not lin,
-            "state": lin.get("state"),
-            "scope": lin.get("scope"),
-            "license": lin.get("license_spdx"),
-            "publisher_url": lin.get("publisher_url"),
-            "publisher_subpath": lin.get("publisher_subpath"),
-            "publisher_pin": lin.get("publisher_pin"),
-            "owned_reason": lin.get("owned_reason"),
-            "no_upstream_evidence": lin.get("no_upstream_evidence"),
-            "observed_at_utc": lin.get("observed_at_utc"),
-            "manager": manager,
-            "content_ok": content_ok,
-            "hash_error": lib["hash_error"] if lib else None,
-            "evidence_revision": current,
-            "pin": pin,
-            "pin_matches": pin_matches,
-            "deployed": lib["deployed_to"] if lib else [],
-            "description": lib["description"] if lib else "",
-            "tags": lib["tags"] if lib else [],
-            "candidate": candidate_of.get(name),
-            "evidence": evidence,
-            "upstream_state": upstream,
-        })
+        out.append(
+            {
+                "package": name,
+                "in_library": lib is not None,
+                "lineage": bool(lin),
+                "lineage_record": record is not None,
+                "legacy_record": record is not None and not lin,
+                "state": lin.get("state"),
+                "scope": lin.get("scope"),
+                "license": lin.get("license_spdx"),
+                "publisher_url": lin.get("publisher_url"),
+                "publisher_subpath": lin.get("publisher_subpath"),
+                "publisher_pin": lin.get("publisher_pin"),
+                "owned_reason": lin.get("owned_reason"),
+                "no_upstream_evidence": lin.get("no_upstream_evidence"),
+                "observed_at_utc": lin.get("observed_at_utc"),
+                "manager": manager,
+                "content_ok": content_ok,
+                "hash_error": lib["hash_error"] if lib else None,
+                "evidence_revision": current,
+                "pin": pin,
+                "pin_matches": pin_matches,
+                "deployed": lib["deployed_to"] if lib else [],
+                "description": lib["description"] if lib else "",
+                "tags": lib["tags"] if lib else [],
+                "candidate": candidate_of.get(name),
+                "evidence": evidence,
+                "upstream_state": upstream,
+            }
+        )
     return out
 
 
@@ -161,13 +180,22 @@ def select(items, harness):
 def search(items, terms):
     """Rows whose name, description or tags contain every term, ignoring case."""
     words = [term.lower() for term in terms]
-    return [item for item in items
-            if all(word in " ".join((item["package"], item.get("description") or "",
-                                     " ".join(item.get("tags") or []))).lower() for word in words)]
+    return [
+        item
+        for item in items
+        if all(
+            word
+            in " ".join(
+                (item["package"], item.get("description") or "", " ".join(item.get("tags") or []))
+            ).lower()
+            for word in words
+        )
+    ]
 
 
 def summary(items):
     """Derived counts over the given rows; nothing is stored."""
+
     def count(test):
         return sum(1 for item in items if test(item))
 
@@ -177,8 +205,13 @@ def summary(items):
     licenses = Counter(item["license"] or "none" for item in items)
     evidence = Counter(row["state"] for item in items for row in item["evidence"])
     ordered_evidence = {state: evidence[state] for state in EVIDENCE_ORDER if evidence.get(state)}
-    ordered_evidence.update({state: number for state, number in sorted(evidence.items())
-                             if state not in ordered_evidence})
+    ordered_evidence.update(
+        {
+            state: number
+            for state, number in sorted(evidence.items())
+            if state not in ordered_evidence
+        }
+    )
     return {
         "packages": len(items),
         "library": count(lambda item: item["in_library"]),
@@ -202,7 +235,11 @@ def evidence_brief(item):
         return "-"
     counts = Counter(row["state"] for row in item["evidence"])
     parts = [f"{state} {counts[state]}" for state in EVIDENCE_ORDER if counts.get(state)]
-    parts += [f"{state} {number}" for state, number in sorted(counts.items()) if state not in EVIDENCE_ORDER]
+    parts += [
+        f"{state} {number}"
+        for state, number in sorted(counts.items())
+        if state not in EVIDENCE_ORDER
+    ]
     stale = sum(1 for row in item["evidence"] if row.get("stale"))
     if stale:
         parts.append(f"{stale} stale")
@@ -210,7 +247,9 @@ def evidence_brief(item):
 
 
 def aligned(header, body):
-    widths = [max(len(str(row[column])) for row in [header] + body) for column in range(len(header))]
+    widths = [
+        max(len(str(row[column])) for row in [header] + body) for column in range(len(header))
+    ]
 
     def line(row):
         return "  ".join(str(cell).ljust(width) for cell, width in zip(row, widths)).rstrip()
@@ -226,37 +265,53 @@ def search_table(items):
         description = " ".join((item.get("description") or "").split())
         if len(description) > 100:
             description = description[:97].rstrip() + "..."
-        body.append((
-            item["package"],
-            item["state"] or "-",
-            item["scope"] or "-",
-            item["license"] or "-",
-            ",".join(HARNESS_CODES.get(harness, harness) for harness in item["deployed"]) or "-",
-            evidence_brief(item),
-            description or "-",
-        ))
+        body.append(
+            (
+                item["package"],
+                item["state"] or "-",
+                item["scope"] or "-",
+                item["license"] or "-",
+                ",".join(HARNESS_CODES.get(harness, harness) for harness in item["deployed"])
+                or "-",
+                evidence_brief(item),
+                description or "-",
+            )
+        )
     return aligned(header, body)
 
 
 def table(items):
     """The roster as aligned text: one line per package."""
-    header = ("PACKAGE", "STATE", "SCOPE", "LICENCE", "PIN", "DEPLOYED", "EVIDENCE", "CONTENT", "UPSTREAM")
+    header = (
+        "PACKAGE",
+        "STATE",
+        "SCOPE",
+        "LICENCE",
+        "PIN",
+        "DEPLOYED",
+        "EVIDENCE",
+        "CONTENT",
+        "UPSTREAM",
+    )
     body = []
     for item in items:
         pin = item["pin"]
         content = {True: "ok", False: "CHANGED", None: "-"}[item["content_ok"]]
         upstream = {"moved": "MOVED", "current": "current"}.get(item["upstream_state"], "-")
-        body.append((
-            item["package"],
-            item["state"] or "-",
-            item["scope"] or "-",
-            item["license"] or "-",
-            f"{pin['branch']}@{pin['revision'][:10]}" if pin else "-",
-            ",".join(HARNESS_CODES.get(harness, harness) for harness in item["deployed"]) or "-",
-            evidence_brief(item),
-            content,
-            upstream,
-        ))
+        body.append(
+            (
+                item["package"],
+                item["state"] or "-",
+                item["scope"] or "-",
+                item["license"] or "-",
+                f"{pin['branch']}@{pin['revision'][:10]}" if pin else "-",
+                ",".join(HARNESS_CODES.get(harness, harness) for harness in item["deployed"])
+                or "-",
+                evidence_brief(item),
+                content,
+                upstream,
+            )
+        )
     return aligned(header, body)
 
 
@@ -268,15 +323,18 @@ def search_table(items):
         description = " ".join((item.get("description") or "").split())
         if len(description) > 100:
             description = description[:97].rstrip() + "..."
-        body.append((
-            item["package"],
-            item["state"] or "-",
-            item["scope"] or "-",
-            item["license"] or "-",
-            ",".join(HARNESS_CODES.get(harness, harness) for harness in item["deployed"]) or "-",
-            evidence_brief(item),
-            description or "-",
-        ))
+        body.append(
+            (
+                item["package"],
+                item["state"] or "-",
+                item["scope"] or "-",
+                item["license"] or "-",
+                ",".join(HARNESS_CODES.get(harness, harness) for harness in item["deployed"])
+                or "-",
+                evidence_brief(item),
+                description or "-",
+            )
+        )
     return aligned(header, body)
 
 
@@ -285,19 +343,21 @@ def counts_text(counts):
         return ", ".join(f"{key} {value}" for key, value in values.items()) or "none"
 
     legend = ", ".join(f"{HARNESS_CODES.get(h, h)}={h}" for h in counts["deployed_by_harness"])
-    return "\n".join([
-        f"packages: {counts['packages']} (library {counts['library']}, lineage {counts['lineage']}, "
-        f"legacy records without state {counts['legacy_records']}, "
-        f"library without lineage {counts['library_without_lineage']}, "
-        f"lineage outside library {counts['lineage_outside_library']})",
-        f"states: {joined(counts['states'])}",
-        f"scopes: {joined(counts['scopes'])}",
-        f"licences: {joined(counts['licenses'])}",
-        f"deployed pairs: {counts['pairs']}; by harness: {joined(counts['deployed_by_harness'])}",
-        f"evidence rows: {joined(counts['evidence'])}",
-        f"content changed: {counts['content_changed']}; upstream moved: {counts['upstream_moved']}",
-        f"harnesses: {legend}",
-    ])
+    return "\n".join(
+        [
+            f"packages: {counts['packages']} (library {counts['library']}, lineage {counts['lineage']}, "
+            f"legacy records without state {counts['legacy_records']}, "
+            f"library without lineage {counts['library_without_lineage']}, "
+            f"lineage outside library {counts['lineage_outside_library']})",
+            f"states: {joined(counts['states'])}",
+            f"scopes: {joined(counts['scopes'])}",
+            f"licences: {joined(counts['licenses'])}",
+            f"deployed pairs: {counts['pairs']}; by harness: {joined(counts['deployed_by_harness'])}",
+            f"evidence rows: {joined(counts['evidence'])}",
+            f"content changed: {counts['content_changed']}; upstream moved: {counts['upstream_moved']}",
+            f"harnesses: {legend}",
+        ]
+    )
 
 
 def detail(item):
@@ -334,8 +394,11 @@ def detail(item):
             "Owned": "no (Owned: maintained in personal-agent-skills)",
         }.get(item["state"])
         if original is None:
-            original = (f"unknown (lineage state {item['state']!r})" if item["state"]
-                        else "unknown (no lineage record)")
+            original = (
+                f"unknown (lineage state {item['state']!r})"
+                if item["state"]
+                else "unknown (no lineage record)"
+            )
     add("original", original)
     if item["content_ok"] is True:
         content = "unchanged (live tree hash equals the recorded content_hash)"
@@ -347,8 +410,11 @@ def detail(item):
         content = "not in the library"
     add("content", content)
     if m:
-        add("revision", f"installed {m['source_revision'] or 'local (no source revision)'}; "
-                        f"branch {m['source_branch'] or '-'}; status {m['update_status'] or '-'}")
+        add(
+            "revision",
+            f"installed {m['source_revision'] or 'local (no source revision)'}; "
+            f"branch {m['source_branch'] or '-'}; status {m['update_status'] or '-'}",
+        )
         if m["remote_revision"]:
             add("", f"remote_revision {m['remote_revision']}")
     else:
@@ -373,8 +439,11 @@ def detail(item):
                 line += f" [{row['layer']}" + (f" due {row['due']}]" if row.get("due") else "]")
             if row.get("stale"):
                 now = item["evidence_revision"]
-                line += (f" (STALE: recorded at {row['revision'][:12]}, content hash now {now[:12]})" if now
-                         else f" (STALE: recorded at {row['revision'][:12]}, package not in the library)")
+                line += (
+                    f" (STALE: recorded at {row['revision'][:12]}, content hash now {now[:12]})"
+                    if now
+                    else f" (STALE: recorded at {row['revision'][:12]}, package not in the library)"
+                )
             add("acceptance" if index == 0 else "", line)
     else:
         add("acceptance", "none (no evidence row)")
@@ -386,16 +455,25 @@ def detail(item):
     else:
         add("failed on", "none")
     if item["upstream_state"] == "moved":
-        add("upstream", f"MOVED since install: source_revision {m['source_revision'] or '-'} -> "
-                        f"remote_revision {m['remote_revision'] or '-'} (status {m['update_status'] or '-'})")
+        add(
+            "upstream",
+            f"MOVED since install: source_revision {m['source_revision'] or '-'} -> "
+            f"remote_revision {m['remote_revision'] or '-'} (status {m['update_status'] or '-'})",
+        )
     elif item["upstream_state"] == "current":
-        add("upstream", f"unchanged: remote_revision equals source_revision ({m['source_revision']})")
+        add(
+            "upstream",
+            f"unchanged: remote_revision equals source_revision ({m['source_revision']})",
+        )
     else:
         add("upstream", "unknown (no remote check recorded)")
     if item["candidate"]:
         candidate = item["candidate"]
         note = f": {candidate['note']}" if candidate.get("note") else ""
-        add("candidate", f"by {candidate['by']}, conclusion {candidate['conclusion'] or 'open'}{note}")
+        add(
+            "candidate",
+            f"by {candidate['by']}, conclusion {candidate['conclusion'] or 'open'}{note}",
+        )
     if item["lineage"]:
         add("observed", f"lineage observed at {item['observed_at_utc'] or '-'}")
     return "\n".join(out)
@@ -403,13 +481,22 @@ def detail(item):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(
-        description="Derived roster of skill packages and their lineage, pins, evidence and upstream state.")
+        description="Derived roster of skill packages and their lineage, pins, evidence and upstream state."
+    )
     parser.add_argument("package", nargs="?", help="answer for one package in full")
     parser.add_argument("--harness", help="only packages deployed to this harness")
-    parser.add_argument("--search", nargs="+", metavar="TERM",
-                        help="only packages whose name, description or tags contain every term")
-    parser.add_argument("--provenance", type=Path, default=PROVENANCE,
-                        help="personal-agent-skills provenance folder")
+    parser.add_argument(
+        "--search",
+        nargs="+",
+        metavar="TERM",
+        help="only packages whose name, description or tags contain every term",
+    )
+    parser.add_argument(
+        "--provenance",
+        type=Path,
+        default=PROVENANCE,
+        help="personal-agent-skills provenance folder",
+    )
     parser.add_argument("--json", action="store_true", help="machine-readable output")
     args = parser.parse_args(argv)
     try:
@@ -435,7 +522,9 @@ def main(argv=None):
         total = len(items)
         items = search(items, args.search)
         if args.json:
-            print(json.dumps({"rows": items, "summary": summary(items)}, ensure_ascii=False, indent=1))
+            print(
+                json.dumps({"rows": items, "summary": summary(items)}, ensure_ascii=False, indent=1)
+            )
         elif items:
             print(search_table(items))
             print()

@@ -71,7 +71,7 @@ Dry-run first for each harness; no name collided on any harness.
 - Links: 64 of 64 resolve to a library `SKILL.md` (two Claude and two Codex
   links are named by folder: `merge-reconciler`, `ideation`).
 - Native catalogs: `codex debug prompt-input` lists all 23; `hermes skills
-  list --enabled-only` lists all 6; this Claude Code session's skill list
+list --enabled-only` lists all 6; this Claude Code session's skill list
   update shows all 35.
 - Evidence ledger: 64 `pending` rows (`layer` L2, `due` 2026-12-24), bound to
   each package's current `content_hash`.
