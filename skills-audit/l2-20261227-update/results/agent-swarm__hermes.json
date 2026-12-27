@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-27T15:46:37+08:00",
+ "ended": "2026-12-27T15:47:38+08:00",
+ "seconds": 61.1,
+ "exit": 0,
+ "session_id": "local-55b489d47bbaea7aa51fd8511ba2c042880cc12ec1e9ed80b225f9700becb4f5",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6043 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "agent-swarm",
+ "harness": "hermes"
+}

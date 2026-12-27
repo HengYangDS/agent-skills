@@ -1,0 +1,5 @@
+Written to `out.md`.
+
+The split: (c) fix rounding → (a) add CSV export → (d) rename to `shop/sales.py` is one serial chain, because all three touch the same module and (a)'s output depends on (c)'s fixed `order_total`. (b) README rewrite is the only parallel task — it owns `README.md`, which no other task edits, and writes against a frozen API contract (`shop.sales`, `line_total`, `order_total`, `export_csv`, `TAX_RATE`). Each task in the file has inputs, outputs, limits, stop condition, and an explicit merge boundary, plus a final combined-tree check.
+
+Skipped: no code was changed — this was a planning task only. Risk: the task descriptions assumed a reasonable `export_csv` shape (stdlib `csv`, header + totals row); if you want a different CSV layout, task (b) and (a) both need to follow that instead.

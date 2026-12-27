@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-27T15:49:27+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(hengyangds--agent-swarm)",
+  "Skill(hengyangds--agent-swarm)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5336 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/f6d3f7f0-8d45-47dd-912e-d53c61179bba/tasks/a0f74536d199b6a94.output",
+ "package": "agent-swarm",
+ "harness": "claude_code-explicit"
+}

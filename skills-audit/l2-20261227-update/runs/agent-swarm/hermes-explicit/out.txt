@@ -1,0 +1,5 @@
+Wrote the split to out.md (in the current work directory).
+
+Main call: none of the four tasks qualifies as an independent parallel subagent — (a), (c) and (d) all mutate the same module and (b) documents their final result, so the plan orders them in one primary lane: (c) fix → (a) CSV export → (d) rename to shop/sales.py → (b) README. Each task lists inputs, outputs, limits, stop condition and merge boundary, plus the three read-only subagent surveys that can safely run in parallel.
+
+Skipped: no code was changed and no tests run — this is the split document only. Risk: the rounding bug's exact expected value isn't pinned down in the plan since I didn't reproduce it (no test suite in this scaffold).

@@ -1,0 +1,14 @@
+{
+ "started": null,
+ "ended": "2026-12-27T15:46:58+08:00",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5336 bytes)"
+ ],
+ "verdict": "failed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/f6d3f7f0-8d45-47dd-912e-d53c61179bba/tasks/a482266a588ce80dd.output",
+ "package": "agent-swarm",
+ "harness": "claude_code"
+}

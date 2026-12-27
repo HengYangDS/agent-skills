@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-27T15:45:36+08:00",
+ "ended": "2026-12-27T15:46:37+08:00",
+ "seconds": 61.7,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "es/{AGENTS,reply-form}.md; cat ~/.codex/skills/hengyangds--agent-swarm/SKILL.md; ethos status --json | head -c 1200; git status --short -- .'\", \"aggreg",
+  "es/{AGENTS,reply-form}.md; cat ~/.codex/skills/hengyangds--agent-swarm/SKILL.md; ethos status --json | head -c 1200; git status --short -- .'\", \"aggreg"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3633 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "agent-swarm",
+ "harness": "codex"
+}

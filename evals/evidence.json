@@ -89,33 +89,44 @@
     {
       "package": "hengyangds--agent-swarm",
       "harness": "claude_code",
-      "revision": "25922035d023674c7024b952a1aecf447658161b8ba975c2ae8e847df7503c6f",
+      "revision": "0afb8f067b74459b59138190332479ac1f8bad701403aecbc22f5fb2a81186c4",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-27",
       "layer": "L2",
-      "evidence": ["skills-audit/l2-20261219/results/agent-swarm__claude_code.json"]
+      "evidence": [
+        "skills-audit/l2-20261219/results/agent-swarm__claude_code.json",
+        "skills-audit/l2-20261227-update/results/agent-swarm__claude_code.json",
+        "skills-audit/l2-20261227-update/results/agent-swarm__claude_code-explicit.json"
+      ],
+      "note": "passed at the earlier contents and again after the library copy changed on 2026-12-27 (claude_code run by a subagent); the plain request did not select the skill because the new description covers only read-only subagent work items; the task passed when the skill was named"
     },
     {
       "package": "hengyangds--agent-swarm",
       "harness": "codex",
-      "revision": "25922035d023674c7024b952a1aecf447658161b8ba975c2ae8e847df7503c6f",
+      "revision": "0afb8f067b74459b59138190332479ac1f8bad701403aecbc22f5fb2a81186c4",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-27",
       "layer": "L2",
-      "evidence": ["skills-audit/l2-20261219-backlog/results/agent-swarm__codex.json"]
+      "evidence": [
+        "skills-audit/l2-20261219-backlog/results/agent-swarm__codex.json",
+        "skills-audit/l2-20261227-update/results/agent-swarm__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the library copy changed on 2026-12-27"
     },
     {
       "package": "hengyangds--agent-swarm",
       "harness": "hermes",
-      "revision": "25922035d023674c7024b952a1aecf447658161b8ba975c2ae8e847df7503c6f",
+      "revision": "0afb8f067b74459b59138190332479ac1f8bad701403aecbc22f5fb2a81186c4",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-27",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219/results/agent-swarm__hermes.json",
-        "skills-audit/l2-20261219/results/agent-swarm__hermes-explicit.json"
+        "skills-audit/l2-20261219/results/agent-swarm__hermes-explicit.json",
+        "skills-audit/l2-20261227-update/results/agent-swarm__hermes.json",
+        "skills-audit/l2-20261227-update/results/agent-swarm__hermes-explicit.json"
       ],
-      "note": "the plain request did not select the skill; the task passed when the skill was named"
+      "note": "the plain request did not select the skill; the task passed when the skill was named; passed at the earlier contents and again after the library copy changed on 2026-12-27"
     },
     {
       "package": "trailofbits--agentic-actions-auditor",

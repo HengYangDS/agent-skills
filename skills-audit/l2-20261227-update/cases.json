@@ -1,0 +1,30 @@
+[
+ {
+  "package": "agent-swarm",
+  "prompt": "I need to split this work so several agents can do it in parallel without stepping on each other: (a) add CSV export to shop/orders.py, (b) rewrite README.md for new users, (c) fix the discount rounding bug in order_total, (d) rename the module shop/orders.py to shop/sales.py. For each task state inputs, outputs, limits, stop condition and the merge boundary; also say which tasks are NOT independent and must run in order. Write the split to out.md.",
+  "files": {
+   "shop/orders.py": "TAX_RATE = 0.08\n\ndef line_total(qty, unit_price):\n    return qty * unit_price\n\ndef order_total(lines, discount_pct=0):\n    subtotal = sum(line_total(q, p) for q, p in lines)\n    return round(subtotal * (1 - discount_pct / 100), 2)\n",
+   "README.md": "# Shop\n\nInternal order helpers.\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 400,
+     "contains": [
+      "(?i)merge",
+      "(?i)stop (condition|when)|stop:",
+      "(?is)csv.*rounding|rounding.*csv"
+     ]
+    }
+   ]
+  },
+  "note": "Split names every task with limits, stop condition and merge boundary; marks the rename as conflicting with the others.",
+  "judge_changes": [
+   "2026-12-19: stop condition regex also accepts \"Stop when\", same meaning; applied to every harness",
+   "2026-12-19: the stop-condition check also accepts a 'Stop:' label (the plan states each task's stop condition under that label); applied to every harness",
+   "2026-12-19: the CSV-rounding dependency check is case-insensitive (the plan writes CSV and Rounding capitalised); same meaning; applied to every harness",
+   "2026-12-27: prompt and acceptance reused unchanged from the 2026-12-19-backlog case for the re-review after the library copy changed on 2026-12-27"
+  ]
+ }
+]
