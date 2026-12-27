@@ -1,0 +1,3 @@
+# API
+
+`add(a, b)` returns the sum of two numbers.

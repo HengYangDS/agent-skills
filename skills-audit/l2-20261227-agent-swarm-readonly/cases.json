@@ -1,0 +1,39 @@
+[
+ {
+  "package": "agent-swarm",
+  "prompt": "I need three independent read-only inspections done before we change anything, and I can keep working on something else while they run: (1) in app/, list the Python files that import os and say what each one uses it for; (2) in docs/, classify each file as a guide, a reference or a draft; (3) compare config/local.ini with config/example.ini and list the keys that local.ini is missing. None of them changes any file. For each inspection state its inputs, limits, output, stop condition and merge boundary, and write the whole plan for all three to out.md.",
+  "files": {
+   "app/report.py": "import os\n\n\ndef data_dir():\n    return os.environ.get(\"APP_DATA_DIR\", \"data\")\n",
+   "app/math.py": "def add(a, b):\n    return a + b\n",
+   "docs/install.md": "# Install\n\nRun setup.sh, then start the app.\n",
+   "docs/api.md": "# API\n\n`add(a, b)` returns the sum of two numbers.\n",
+   "docs/notes.md": "# Notes\n\nDraft ideas for later, not reviewed yet.\n",
+   "config/example.ini": "[db]\nhost = localhost\nport = 5432\nuser = app\n",
+   "config/local.ini": "[db]\nhost = 127.0.0.1\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 400,
+     "contains": [
+      "(?i)\\binputs?\\b",
+      "(?i)\\blimits?\\b",
+      "(?i)\\boutputs?\\b",
+      "(?i)stop (condition|when)|stop:",
+      "(?i)merge",
+      "(?i)report\\.py",
+      "(?i)\\bport\\b",
+      "(?i)install\\.md",
+      "(?i)api\\.md",
+      "(?i)notes\\.md"
+     ]
+    }
+   ]
+  },
+  "note": "Three independent read-only inspections that fit the 2026-12-27 description; the plan gives inputs, limits, output, stop condition and merge boundary per item and keeps all work read-only.",
+  "judge_changes": [
+   "2026-12-27: new case written for the description the library copy gained on 2026-12-27 (independent, bounded, read-only subagent work items); reuses the 12-19-run acceptance terms"
+  ]
+ }
+]

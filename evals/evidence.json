@@ -96,9 +96,10 @@
       "evidence": [
         "skills-audit/l2-20261219/results/agent-swarm__claude_code.json",
         "skills-audit/l2-20261227-update/results/agent-swarm__claude_code.json",
-        "skills-audit/l2-20261227-update/results/agent-swarm__claude_code-explicit.json"
+        "skills-audit/l2-20261227-update/results/agent-swarm__claude_code-explicit.json",
+        "skills-audit/l2-20261227-agent-swarm-readonly/results/agent-swarm__claude_code.json"
       ],
-      "note": "passed at the earlier contents and again after the library copy changed on 2026-12-27 (claude_code run by a subagent); the plain request did not select the skill because the new description covers only read-only subagent work items; the task passed when the skill was named"
+      "note": "passed at the earlier contents and again after the library copy changed on 2026-12-27 (claude_code run by a subagent); the plain request of the splitting case did not select the skill because the new description covers only read-only subagent work items, and that task passed when the skill was named; a read-only split case written for the new description was selected on the plain request and passed"
     },
     {
       "package": "hengyangds--agent-swarm",
@@ -109,9 +110,10 @@
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-backlog/results/agent-swarm__codex.json",
-        "skills-audit/l2-20261227-update/results/agent-swarm__codex.json"
+        "skills-audit/l2-20261227-update/results/agent-swarm__codex.json",
+        "skills-audit/l2-20261227-agent-swarm-readonly/results/agent-swarm__codex.json"
       ],
-      "note": "passed at the earlier contents and again after the library copy changed on 2026-12-27"
+      "note": "passed at the earlier contents and again after the library copy changed on 2026-12-27; a read-only split case written for the new description was selected on the plain request and passed"
     },
     {
       "package": "hengyangds--agent-swarm",
@@ -124,9 +126,10 @@
         "skills-audit/l2-20261219/results/agent-swarm__hermes.json",
         "skills-audit/l2-20261219/results/agent-swarm__hermes-explicit.json",
         "skills-audit/l2-20261227-update/results/agent-swarm__hermes.json",
-        "skills-audit/l2-20261227-update/results/agent-swarm__hermes-explicit.json"
+        "skills-audit/l2-20261227-update/results/agent-swarm__hermes-explicit.json",
+        "skills-audit/l2-20261227-agent-swarm-readonly/results/agent-swarm__hermes.json"
       ],
-      "note": "the plain request did not select the skill; the task passed when the skill was named; passed at the earlier contents and again after the library copy changed on 2026-12-27"
+      "note": "the plain request of the splitting case did not select the skill; that task passed when the skill was named; passed at the earlier contents and again after the library copy changed on 2026-12-27; a read-only split case written for the new description was selected on the plain request and passed"
     },
     {
       "package": "trailofbits--agentic-actions-auditor",
