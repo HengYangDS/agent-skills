@@ -1,7 +1,7 @@
 [tools]
 python = "3.14.11"
 uv = "0.14.0"
-"github:HengYangDS/ethos" = "0.3.0-beta.2"
+"github:HengYangDS/ethos" = "0.3.0-beta.3"
 
 [settings]
 locked = true
