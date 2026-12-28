@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "kind": "pr-pack",
+  "title": "Async billing: charge requests move to a queue worker",
+  "summary": "src/api.py handle() no longer calls billing.charge() inline; it publishes a \"charge\" message to a queue and returns {\"status\": \"accepted\"}. A new src/worker.py consume() reads the message and calls gateway.charge(message.order.total) directly. src/billing.py is unchanged but is no longer called by the API handler.",
+  "baseRef": "main",
+  "headRef": "feature/async-billing",
+  "baseSha": "239db775a6d9bfa261062821c52b4596386d6196",
+  "headSha": "c851c0195cb6a62faa08d0570ce050e07329eaa9",
+  "stats": {
+    "filesChanged": 2,
+    "additions": 6,
+    "deletions": 1
+  },
+  "views": [
+    {
+      "id": "topology",
+      "title": "Charging topology",
+      "caption": "API publishes to the queue instead of calling billing synchronously; the new worker consumes and charges the gateway. The api -> billing call is removed in place.",
+      "type": "architecture",
+      "input": "topology.architecture.json"
+    },
+    {
+      "id": "charge",
+      "title": "Charge request sequence",
+      "caption": "Before: API calls billing.charge() synchronously. After: API publishes \"charge\" and returns accepted; the worker consumes the message and calls gateway.charge().",
+      "type": "sequence",
+      "input": "charge.sequence.json",
+      "collapsed": true
+    }
+  ],
+  "changes": [
+    { "subject": "handle(request) in src/api.py", "kind": "function", "change": "modified", "detail": "publishes \"charge\" with request.order and returns {\"status\": \"accepted\"}", "view": "topology", "path": "src/api.py", "line": 4 },
+    { "subject": "consume(message) in src/worker.py", "kind": "function", "change": "added", "detail": "calls gateway.charge(message.order.total)", "view": "topology", "path": "src/worker.py", "line": 2 },
+    { "subject": "Queue publish/consume hop", "kind": "queue", "change": "added", "detail": "new async boundary between API and charging", "view": "charge" },
+    { "subject": "api -> billing.charge call", "kind": "call", "change": "removed", "detail": "replaced by queue publish", "view": "topology", "path": "src/api.py", "baseLine": 2 }
+  ]
+}

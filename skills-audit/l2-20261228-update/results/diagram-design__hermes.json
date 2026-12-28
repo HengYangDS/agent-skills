@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-28T23:41:37+08:00",
+ "ended": "2026-12-28T23:50:40+08:00",
+ "seconds": 543.5,
+ "exit": 0,
+ "session_id": "local-bf788f7712930221984de7e658aafe41e113f4c02c9b75c69938b153389093f8",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/cathrynlavery--diagram-design\", \"linked_files\": {\"references\": [\"references/type-git-graph.md\", \"references/ty",
+  "tool/skill_view: {\"success\": true, \"name\": \"diagram-design\", \"file\": \"references/drawing-checklist.md\", \"content\": \"## 4. Universal Anti-pa",
+  "tool/skill_view: {\"success\": true, \"name\": \"diagram-design\", \"file\": \"references/type-flowchart.md\", \"content\": \"# Flowchart\\n\\n**Best for:"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "diagram-design",
+ "harness": "hermes"
+}

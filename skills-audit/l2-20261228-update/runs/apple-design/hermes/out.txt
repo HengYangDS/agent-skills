@@ -1,0 +1,3 @@
+Wrote the revised CSS and rationale to `/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/apple-design/hermes/work/out.md`. It replaces the fixed 0.3s transition with a JS-driven `--sheet-y` transform (interruptible spring drag), unclamped edges for rubber-banding, a blurred translucent surface with grabber and safe-area padding in `dvh`, plus reduced-motion, reduced-transparency and high-contrast fallbacks, and notes which parts (velocity handoff, momentum projection, rubber-band math, reduced-motion check) must live in JS.
+
+Skipped: live browser/interaction testing and dark-mode styling (original was light-only); risk: the JS handler the notes describe still needs to be written and matched to this contract.

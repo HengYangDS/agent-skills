@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-28T23:50:40+08:00",
+ "ended": "2026-12-28T23:52:13+08:00",
+ "seconds": 92.9,
+ "exit": 0,
+ "session_id": "local-559fb201a93d9133f4ece4bd254abda07a80e22175fc52919b0ba45497f51d62",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/emilkowalski--emil-design-eng\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "tool/skill_view: {\"success\": true, \"name\": \"emil-design-eng\", \"file\": \"RECIPES.md\", \"content\": \"# Animation Recipes\\n\\nReady-to-build implem"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3491 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "emil-design-eng",
+ "harness": "hermes"
+}

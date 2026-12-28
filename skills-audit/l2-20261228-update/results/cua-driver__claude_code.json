@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-28T23:40:10+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(trycua--cua-driver)",
+  "Bash: {\"command\": \"sed -n 1,200p /Users/yheng/.claude/skills/trycua--cua-driver/RUNTIME.md\", \"description\": \"Read cua-driver runtime reference for CLI call usage\"}",
+  "Bash: {\"command\": \"sed -n 1,200p /Users/yheng/.claude/skills/trycua--cua-driver/RUNTIME.md\", \"description\": \"Read cua-driver runtime reference for CLI call usage\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3113 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/c80a4c67-8c3b-415c-949b-2a9f076e4c52/tasks/ae466c72942d5a7e6.output",
+ "package": "cua-driver",
+ "harness": "claude_code"
+}

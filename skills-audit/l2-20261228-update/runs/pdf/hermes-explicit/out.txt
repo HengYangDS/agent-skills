@@ -1,0 +1,7 @@
+Did the job with the `pdf` skill:
+
+- Built `report.pdf` from a JSON spec via `scripts/pdf_create.py` — one page, title "Invoice 1042", Acme Ltd, table rows Design 1200 / Hosting 300 / Total 1500.
+- Verified with `pdf_read.py --meta` (1 page, Title set) and `--text`.
+- Wrote panel text to `extracted.txt` and the procedure to `out.md`.
+
+Skipped visual render check (layout is a plain table, text extraction confirmed all strings). Risk: the reportlab default table layout is left-aligned; if you need currency formatting or right-aligned amounts, tell me.

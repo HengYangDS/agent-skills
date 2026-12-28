@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-28T23:34:26+08:00",
+ "ended": "2026-12-28T23:35:10+08:00",
+ "seconds": 44.4,
+ "exit": 0,
+ "session_id": "local-5f459a2c9be96c1b88be930eb30e41bddc80234a0096f768caa9b162f3502b5b",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/emilkowalski--apple-design\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6351 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "apple-design",
+ "harness": "hermes"
+}

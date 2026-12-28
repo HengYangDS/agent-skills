@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-28T23:33:37+08:00",
+ "ended": "2026-12-28T23:34:26+08:00",
+ "seconds": 48.8,
+ "exit": 0,
+ "session_id": "local-88d2763227abad8b408d6c7147fa0d96961f476c484e59867fadd14b8e1a3016",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "app/index.tsx: ok (843 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "animate-expo",
+ "harness": "hermes"
+}

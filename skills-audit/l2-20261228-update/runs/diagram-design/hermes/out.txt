@@ -1,0 +1,8 @@
+我按 OMH 的核验提示实测了这一页面（文件未改动，仍为 `request-flow.html`）：
+
+- 桌面 1440×1080：页面 `documentElement.scrollWidth` 为 1440（无横向溢出）；容器宽 1360、SVG 宽 1360，不需要内部滚动；截图中节点、五个箭头标签与图例均无重叠、无截断。
+- 手机 390×844：页面宽 390（无整页横向溢出）；`.diagram-container` 可视宽 326、内容宽 1280，`scrollLeft` 实际可设为 600，能在容器内平移；已将容器分别滚到起点和中间（scrollLeft=477）截图检查，节点文字清晰、无要素重叠。
+- 移动端在任一滚动位置只显示 1280 宽画布的约四分之一，两侧自然在容器边缘被裁切，需要横向滑动才能看全图。这是技能 output-spec 对 `min-width = viewBox 宽` 加局部 `overflow-x:auto` 的规定行为，不是布局错误；页面为纯静态、无 JS 交互。
+- 截图：`/Users/yheng/.hermes/cache/scratch/request-flow-desktop.png`、`/Users/yheng/.hermes/cache/scratch/request-flow-mobile.png`，以及居中滚动时的 `/Users/yheng/.config/browser-harness/tmp/p-20c709e4c4fc/shot.png`。
+
+跳过：未加边缘渐隐/滚动提示（规定外的装饰，不加）；若希望手机上整图缩放可见，需改技能约定的最小宽度策略，可再说。

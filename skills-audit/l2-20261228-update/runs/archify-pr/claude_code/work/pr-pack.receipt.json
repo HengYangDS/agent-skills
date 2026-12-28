@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "pr build",
+  "kind": "pr-pack-receipt",
+  "manifest": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/.archify/pr-async-billing-20261228-234103/pr-pack.json",
+  "outDir": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work",
+  "platform": "github",
+  "title": "Async billing: charge moved from handle() to a queue worker",
+  "repository": null,
+  "baseRef": "main",
+  "headRef": "feature/async-billing",
+  "revisions": {
+    "repoRoot": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work",
+    "baseSha": "041fe2127dbcefd2d8221151af08aea941409f2f",
+    "headSha": "aea9a285261dadec46c45205d84846cfe033ced0",
+    "mergeBase": "041fe2127dbcefd2d8221151af08aea941409f2f",
+    "verified": true
+  },
+  "animateFlow": false,
+  "story": {
+    "id": "walkthrough",
+    "title": "Async billing walkthrough",
+    "duration": 24,
+    "loop": true,
+    "steps": 7,
+    "theme": "both",
+    "preset": "classic",
+    "svgs": {
+      "light": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/walkthrough-light.svg",
+      "dark": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/walkthrough-dark.svg"
+    }
+  },
+  "markdown": {
+    "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/pr-pack.md",
+    "sha256": "7709bf843891d4cc1d69a6092351dabad370efe23b81197128af1c6f7d01fc8f",
+    "anchors": {
+      "start": "<!-- archify-pr-pack:start -->",
+      "end": "<!-- archify-pr-pack:end -->"
+    }
+  },
+  "assets": [
+    {
+      "id": "walkthrough-light",
+      "story": "walkthrough",
+      "theme": "light",
+      "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/walkthrough-light.svg",
+      "bytes": 318278,
+      "sha256": "b88e206eb5ee4630651be43ce42964f87efd75360f2f174287593f7fc3cf9bd4",
+      "animated": true,
+      "placeholder": "{{archify:asset:walkthrough-light}}"
+    },
+    {
+      "id": "walkthrough-dark",
+      "story": "walkthrough",
+      "theme": "dark",
+      "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/walkthrough-dark.svg",
+      "bytes": 318820,
+      "sha256": "431fe9fef22acd6238b5e6942ed79b36d1424b0aee8237f1e797a04b5575188d",
+      "animated": true,
+      "placeholder": "{{archify:asset:walkthrough-dark}}"
+    },
+    {
+      "id": "topology-light",
+      "view": "topology",
+      "theme": "light",
+      "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/topology-light.svg",
+      "bytes": 205717,
+      "sha256": "b8bf73db78182fb45eecff436bfe490e88c5ed38cb00497fa57287c1eb8aceac",
+      "animated": false,
+      "placeholder": "{{archify:asset:topology-light}}"
+    },
+    {
+      "id": "topology-dark",
+      "view": "topology",
+      "theme": "dark",
+      "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/topology-dark.svg",
+      "bytes": 205954,
+      "sha256": "9f23099f01c188babb436ea0723be4195a8b93ea085cad04f183e4aa59a3321d",
+      "animated": false,
+      "placeholder": "{{archify:asset:topology-dark}}"
+    },
+    {
+      "id": "flow-light",
+      "view": "flow",
+      "theme": "light",
+      "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/flow-light.svg",
+      "bytes": 206541,
+      "sha256": "fa0492ae5f743df0057c5260879212e10ae055a0763e29db009d8a171a2c8e88",
+      "animated": false,
+      "placeholder": "{{archify:asset:flow-light}}"
+    },
+    {
+      "id": "flow-dark",
+      "view": "flow",
+      "theme": "dark",
+      "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/flow-dark.svg",
+      "bytes": 206777,
+      "sha256": "ae51c70e66e04312ce885087b491f5c51b99aff2936ea6cd963400ca31387e39",
+      "animated": false,
+      "placeholder": "{{archify:asset:flow-dark}}"
+    }
+  ],
+  "views": [
+    {
+      "id": "topology",
+      "title": "Service topology — charge call behind the queue",
+      "caption": "api no longer calls billing; it publishes to the added charge queue, which feeds the added worker. Billing and gateway remain in place.",
+      "type": "architecture",
+      "collapsed": false,
+      "storyOnly": false,
+      "input": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/.archify/pr-async-billing-20261228-234103/topology.architecture.json",
+      "snapshot": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/topology.json",
+      "html": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/topology.html",
+      "payloads": false,
+      "evidence": {
+        "declared": false,
+        "verified": false
+      },
+      "theme": "both",
+      "preset": "classic",
+      "svgs": {
+        "light": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/topology-light.svg",
+        "dark": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/topology-dark.svg"
+      }
+    },
+    {
+      "id": "flow",
+      "title": "Charge sequence — before and after",
+      "caption": "The synchronous api -> billing -> gateway chain (removed) is replaced by api -> queue -> worker -> gateway (added); the reply to the caller changes from the charge result to {\"status\": \"accepted\"}.",
+      "type": "sequence",
+      "collapsed": false,
+      "storyOnly": false,
+      "input": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/.archify/pr-async-billing-20261228-234103/flow.sequence.json",
+      "snapshot": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/flow.json",
+      "html": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/flow.html",
+      "payloads": false,
+      "evidence": {
+        "declared": false,
+        "verified": false
+      },
+      "theme": "both",
+      "preset": "classic",
+      "svgs": {
+        "light": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/flow-light.svg",
+        "dark": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work/views/flow-dark.svg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+Rendered the page in headless Chrome at 1280x800 and 390x844 (mobile emulation) and inspected computed styles plus a screenshot:
+
+- No horizontal overflow at either size (document scrollWidth = viewport width: 1280 / 390).
+- `.bar` height equals the visible viewport at both sizes (800px / 844px), so `100dvh` resolves to the visible area.
+- `.search` computes to `16px` at both sizes.
+- `-webkit-tap-highlight-color` computes to `rgba(0, 0, 0, 0)` on `html` and `.card`.
+- This browser reports `(hover: none)` and `(pointer: coarse)` even at desktop width, so `.card:hover` did not apply — correct for touch, but mouse hover could not be observed here.
+- The stub header fills the viewport by original design, so the button and input sit below the fold (y≈852/861 on the phone viewport). I left that layout alone since it predates these fixes.
+
+Evidence appended to `out.md`. Skipped: real-device check and mouse-hover render — both need hardware/a hover-capable browser. No risk beyond the noted below-the-fold placement.

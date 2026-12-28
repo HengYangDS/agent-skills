@@ -1,0 +1,6 @@
+已更新 `app/index.tsx`：按下时按钮在 120ms 内缩到 0.97，松手后以 `withSpring` 弹回 1；动画由共享值驱动 `useAnimatedStyle`，在 UI 线程运行。启用「减弱动态效果」时去掉缩放，只保留轻微变暗。
+
+- 门槛判断：按压反馈属于每天数十次的操作，按 skill 的要求做得很轻微（120ms、3%）。
+- 做法：用 `Pressable` + `useSharedValue` + `useAnimatedStyle`；松手时用 `withSpring({ duration: 400, dampingRatio: 1 })`，无过冲。
+- 未验证：没有安装依赖，也没有在设备上运行。请用真机 release build 检查按下松手、以及手指按住后滑出按钮再松开时的反馈手感。
+- 跳过的内容：没有加触觉反馈，没有改布局和点击目标，也没有换成 CSS transition，因为 CSS transition 做不出松手回弹的弹簧效果。

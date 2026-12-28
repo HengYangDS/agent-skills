@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-29T00:00:17+08:00",
+ "ended": "2026-12-29T00:01:44+08:00",
+ "seconds": 86.6,
+ "exit": 0,
+ "session_id": "local-7b3a2543fded9f640e0c11c88ea9401ba4ea7353b6a44697a8ab22d333ccaa92",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/emilkowalski--mobile-native\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "style.css: ok (265 bytes)",
+  "out.md: ok (2735 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "mobile-native",
+ "harness": "hermes-explicit"
+}

@@ -1,0 +1,45 @@
+{
+  "current_space_id": 22,
+  "windows": [
+    {
+      "app_name": "Claude",
+      "bounds": {
+        "height": 32.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 22,
+      "is_on_screen": true,
+      "layer": 0,
+      "on_current_space": true,
+      "pid": 1776,
+      "space_ids": [
+        22
+      ],
+      "title": "",
+      "window_id": 117,
+      "z_index": 1
+    },
+    {
+      "app_name": "Claude",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 22,
+      "is_on_screen": true,
+      "layer": 0,
+      "on_current_space": true,
+      "pid": 1776,
+      "space_ids": [
+        22
+      ],
+      "title": "Claude",
+      "window_id": 115,
+      "z_index": 0
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+已把修订后的组件和逐项理由写到 `/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/emil-design-eng/hermes/work/out.md`。
+
+核心改动：把 `transition: all 0.5s` 换成只过渡 `background-color`（140ms `ease`）和 `transform`（160ms `cubic-bezier(0.23, 1, 0.32, 1)`）；增加 `:active` 的 `scale(0.97)` 按压反馈、限定在精细指针设备上的 `:hover`、`:focus-visible` 外环、`cursor: pointer`，并在 `prefers-reduced-motion` 下保留颜色变化、去掉缩放；组件改为 CSS Module 并补了 `type="button"`。
+
+未验证：工作区里没有构建配置，代码没有实际编译或在浏览器里跑过；悬停与按压的手感仍需在真实浏览器和触屏设备上确认。记忆整理已把一条已覆盖的 Hermes 记忆移入 OMH 并从 Hermes 记忆中移除（占用降到 93%）。

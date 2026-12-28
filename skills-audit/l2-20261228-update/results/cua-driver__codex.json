@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-28T23:47:01+08:00",
+ "ended": "2026-12-28T23:47:54+08:00",
+ "seconds": 53.6,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "ENTS,reply-form}.md /Users/yheng/.codex/skills/trycua--cua-driver/SKILL.md; ls -la; ethos status --json | head -c 1500'\", \"aggregated_output\": \"\",",
+  "ENTS,reply-form}.md /Users/yheng/.codex/skills/trycua--cua-driver/SKILL.md; ls -la; ethos status --json | head -c 1500'\", \"aggregated_output\": \"/U",
+  "ommand -v cua-driver; rtk read ~/.codex/skills/trycua--cua-driver/RUNTIME.md --head-lines 35; cua-driver --version'\", \"aggregated_output\": \"\", \"ex"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (614 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cua-driver",
+ "harness": "codex"
+}

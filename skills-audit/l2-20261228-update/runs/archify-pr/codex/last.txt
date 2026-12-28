@@ -1,0 +1,7 @@
+已生成 [HTML 变更导览](./billing.html) 和 [简短摘要 out.md](./out.md)。
+
+`feature/async-billing` 将同步扣款改为异步处理。API 发布订单后返回 `accepted`，新增的 Worker 负责调用支付网关。原有 `billing.py` 保持不变。
+
+已核对 Git 差异，涉及 2 个文件，新增 6 行、删除 1 行。HTML 结构检查通过。
+
+**未证实**：仓库缺少队列投递与订阅实现，无法确认端到端扣款。沙箱限制也使浏览器视觉检查未能完成。

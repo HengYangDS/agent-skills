@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Charging path — async billing",
+    "output": "topology.html",
+    "visual_preset": "classic",
+    "quality_profile": "showcase"
+  },
+  "components": [
+    {
+      "id": "client",
+      "type": "external",
+      "label": "Client",
+      "sublabel": "handle(request)",
+      "pos": [
+        40,
+        240
+      ],
+      "size": [
+        140,
+        60
+      ]
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "API",
+      "sublabel": "src/api.py handle()",
+      "pos": [
+        260,
+        240
+      ],
+      "size": [
+        150,
+        60
+      ],
+      "change": "modified"
+    },
+    {
+      "id": "billing",
+      "type": "backend",
+      "label": "Billing",
+      "sublabel": "src/billing.py charge()",
+      "pos": [
+        500,
+        360
+      ],
+      "size": [
+        150,
+        60
+      ]
+    },
+    {
+      "id": "queue",
+      "type": "messagebus",
+      "label": "Queue",
+      "sublabel": "src/api.py import queue",
+      "pos": [
+        500,
+        120
+      ],
+      "size": [
+        150,
+        60
+      ],
+      "change": "added"
+    },
+    {
+      "id": "worker",
+      "type": "backend",
+      "label": "Worker",
+      "sublabel": "src/worker.py consume()",
+      "pos": [
+        740,
+        120
+      ],
+      "size": [
+        150,
+        60
+      ],
+      "change": "added"
+    },
+    {
+      "id": "gateway",
+      "type": "external",
+      "label": "Payment gateway",
+      "sublabel": "gateway.charge(total)",
+      "pos": [
+        980,
+        120
+      ],
+      "size": [
+        160,
+        60
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "client-api",
+      "from": "client",
+      "to": "api",
+      "label": "request"
+    },
+    {
+      "id": "api-billing",
+      "from": "api",
+      "to": "billing",
+      "label": "charge(order)",
+      "fromSide": "bottom",
+      "toSide": "left",
+      "change": "removed"
+    },
+    {
+      "id": "billing-gateway",
+      "from": "billing",
+      "to": "gateway",
+      "label": "charge(total)",
+      "fromSide": "right",
+      "toSide": "bottom"
+    },
+    {
+      "id": "api-queue",
+      "from": "api",
+      "to": "queue",
+      "label": "publish(\"charge\", order)",
+      "fromSide": "top",
+      "toSide": "left",
+      "change": "added",
+      "variant": "emphasis"
+    },
+    {
+      "id": "queue-worker",
+      "from": "queue",
+      "to": "worker",
+      "label": "consume(message)",
+      "change": "added"
+    },
+    {
+      "id": "worker-gateway",
+      "from": "worker",
+      "to": "gateway",
+      "label": "charge(message.order.total)",
+      "change": "added"
+    }
+  ]
+}

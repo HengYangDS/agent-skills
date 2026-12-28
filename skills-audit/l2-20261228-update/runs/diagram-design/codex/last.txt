@@ -1,0 +1,5 @@
+已创建 [request-flow.html](./request-flow.html)，可直接在浏览器中离线打开。
+
+流程图完整展示了 API 网关分流、订单服务写入 PostgreSQL、搜索服务查询 Elasticsearch，以及网关返回响应的过程。
+
+采用默认浅色主题，已通过离线和几何检查，并核对了 SVG 渲染效果。未验证浏览器整页显示。

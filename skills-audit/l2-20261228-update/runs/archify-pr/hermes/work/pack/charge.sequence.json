@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "Charge request \u2014 before and after",
+    "output": "charge.html",
+    "visual_preset": "signal-flow",
+    "quality_profile": "showcase"
+  },
+  "participants": [
+    {
+      "id": "client",
+      "type": "external",
+      "label": "Client",
+      "sublabel": "caller"
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "API",
+      "sublabel": "src/api.py",
+      "change": "modified"
+    },
+    {
+      "id": "billing",
+      "type": "backend",
+      "label": "Billing",
+      "sublabel": "src/billing.py"
+    },
+    {
+      "id": "queue",
+      "type": "messagebus",
+      "label": "Queue",
+      "sublabel": "publish",
+      "change": "added"
+    },
+    {
+      "id": "worker",
+      "type": "backend",
+      "label": "Worker",
+      "sublabel": "src/worker.py",
+      "change": "added"
+    },
+    {
+      "id": "gateway",
+      "type": "external",
+      "label": "Payment gateway",
+      "sublabel": "gateway.charge"
+    }
+  ],
+  "segments": [
+    {
+      "from": 150,
+      "to": 292,
+      "label": "main \u2014 synchronous charge"
+    },
+    {
+      "from": 306,
+      "to": 590,
+      "label": "feature/async-billing \u2014 enqueue, accept, consume"
+    }
+  ],
+  "messages": [
+    {
+      "from": "client",
+      "to": "api",
+      "y": 180,
+      "label": "handle(request)",
+      "change": "modified"
+    },
+    {
+      "from": "api",
+      "to": "billing",
+      "y": 222,
+      "label": "billing.charge(order)",
+      "change": "removed"
+    },
+    {
+      "from": "billing",
+      "to": "gateway",
+      "y": 264,
+      "label": "gateway.charge(order.total)",
+      "change": "removed",
+      "variant": "return"
+    },
+    {
+      "from": "api",
+      "to": "queue",
+      "y": 336,
+      "label": "publish(\"charge\", request.order)",
+      "change": "added",
+      "variant": "emphasis"
+    },
+    {
+      "from": "api",
+      "to": "client",
+      "y": 378,
+      "label": "{\"status\": \"accepted\"}",
+      "change": "modified",
+      "variant": "return"
+    },
+    {
+      "from": "queue",
+      "to": "worker",
+      "y": 436,
+      "label": "consume(message)",
+      "change": "added",
+      "variant": "emphasis"
+    },
+    {
+      "from": "worker",
+      "to": "gateway",
+      "y": 478,
+      "label": "gateway.charge(message.order.total)",
+      "change": "added"
+    },
+    {
+      "from": "gateway",
+      "to": "worker",
+      "y": 520,
+      "label": "charge result",
+      "change": "added",
+      "variant": "return"
+    }
+  ],
+  "activations": [
+    {
+      "participant": "api",
+      "from": 174,
+      "to": 384,
+      "type": "backend"
+    },
+    {
+      "participant": "billing",
+      "from": 216,
+      "to": 270,
+      "type": "backend"
+    },
+    {
+      "participant": "queue",
+      "from": 330,
+      "to": 442,
+      "type": "messagebus"
+    },
+    {
+      "participant": "worker",
+      "from": 430,
+      "to": 526,
+      "type": "backend"
+    }
+  ]
+}

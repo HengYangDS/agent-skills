@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-28T23:52:13+08:00",
+ "ended": "2026-12-28T23:56:57+08:00",
+ "seconds": 284.4,
+ "exit": 0,
+ "session_id": "local-2b50c90722cc312a3dd806ed7dbb12d5dc19ee1cd11e2d0dc167d1e4e5da50df",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "style.css: ok (270 bytes)",
+  "out.md: ok (2351 bytes)"
+ ],
+ "verdict": "failed",
+ "package": "mobile-native",
+ "harness": "hermes"
+}

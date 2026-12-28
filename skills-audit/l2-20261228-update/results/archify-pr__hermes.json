@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-28T23:35:12+08:00",
+ "ended": "2026-12-28T23:40:05+08:00",
+ "seconds": 293.6,
+ "exit": 0,
+ "session_id": "local-fb8be66ce62ed75a274bd958d4b70656de993e9b50be8b3c83723613014daba6",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/tt-a1i--archify-pr\", \"linked_files\": {\"references\": [\"references/pr-workflow.md\"]}, \"usage_hint\": \"",
+  "tool/skill_view: {\"success\": true, \"name\": \"archify-pr\", \"file\": \"references/pr-workflow.md\", \"content\": \"# PR workflow\\n\\nRead the gui",
+  "assistant/None: async-billing; echo ===; node ~/.hermes/skills/tt-a1i--archify-pr/bin/archify-pr.mjs --review-guide\\\"}\"}}]"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1150 bytes)",
+  "glob **/*.html: 3/3 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "archify-pr",
+ "harness": "hermes"
+}

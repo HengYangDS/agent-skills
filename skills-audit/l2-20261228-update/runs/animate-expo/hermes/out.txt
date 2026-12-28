@@ -1,0 +1,3 @@
+已完成：app/index.tsx 中的 Continue 按钮现在由 Animated.View 包住，按下时 `scale` 用 `withSpring(0.95)` 缩小，松手用 `withSpring(1)` 弹回；动画全部在 Reanimated 的 UI 线程上跑，没有用 JS 驱动。
+
+没做的：没有在模拟器里实际跑过，也没加 withSpring 参数调校（用的是默认弹簧）；accepted withSpring config 需要真机手感再调。

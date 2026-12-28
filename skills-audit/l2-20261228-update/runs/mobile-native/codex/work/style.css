@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+}
+
+.bar {
+  min-height: 100svh;
+  background: #eee;
+}
+
+.card,
+.search {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.card {
+  padding: 12px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card:hover {
+    background: #ddd;
+  }
+}
+
+.card:active {
+  background: #ccc;
+}
+
+.search {
+  font-size: 16px;
+}

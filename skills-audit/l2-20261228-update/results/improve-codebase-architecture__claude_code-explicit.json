@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-28T23:49:45+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Bash: {\"command\": \"rtk bypass ls -laR ~/.claude/skills/mattpocock--improve-codebase-architecture/ 2>&1 | head -40; echo ---; rtk bypass cat ~/.claude/skills/mattpococ",
+  "Bash: {\"command\": \"rtk bypass ls -laR ~/.claude/skills/mattpocock--improve-codebase-architecture/ 2>&1 | head -40; echo ---; rtk bypass cat ~/.claude/skills/mattpococ",
+  "Bash: {\"command\": \"rtk bypass cat ~/.claude/skills/mattpocock--improve-codebase-architecture/HTML-REPORT.md; echo ====; rtk bypass cat ~/.claude/skills/mattpocock--im"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/c80a4c67-8c3b-415c-949b-2a9f076e4c52/tasks/af8eb76344d74317b.output",
+ "package": "improve-codebase-architecture",
+ "harness": "claude_code-explicit"
+}

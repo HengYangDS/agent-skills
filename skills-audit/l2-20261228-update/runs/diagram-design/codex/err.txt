@@ -1,0 +1,2 @@
+Reading additional input from stdin. Close stdin to start the turn.
+2026-12-28T15:50:00.152915Z ERROR codex_core::tools::router: error=unable to locate image at `/var/folders/sq/_3r9tn5n579fvx8x1y_r9wfr0000gn/T/tmp.DJiSbdmgJK/check.png`: No such file or directory (os error 2)

@@ -1,0 +1,276 @@
+[
+ {
+  "package": "animate-expo",
+  "prompt": "In this Expo app, add press feedback to the 'Continue' button in app/index.tsx: it scales down while pressed and springs back on release, running on the UI thread with Reanimated. Save the updated app/index.tsx.",
+  "files": {
+   "package.json": "{\"name\":\"demo\",\"dependencies\":{\"expo\":\"~52.0.0\",\"react\":\"18.3.1\",\"react-native\":\"0.76.0\",\"react-native-reanimated\":\"~3.16.0\"}}",
+   "app/index.tsx": "import { View, Text, Pressable } from 'react-native';\n\nexport default function Home() {\n  return (\n    <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>\n      <Pressable onPress={() => {}} style={{ backgroundColor: '#111', padding: 16, borderRadius: 12 }}>\n        <Text style={{ color: '#fff', fontSize: 18 }}>Continue</Text>\n      </Pressable>\n    </View>\n  );\n}\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "app/index.tsx",
+     "min_bytes": 400,
+     "contains": [
+      "react-native-reanimated",
+      "(?i)useSharedValue|useAnimatedStyle",
+      "(?i)withSpring|withTiming|withSequence"
+     ]
+    }
+   ]
+  },
+  "note": "Rewrites the button with Reanimated shared values and a spring on the UI thread."
+ },
+ {
+  "package": "apple-design",
+  "prompt": "Review this CSS for a bottom sheet in a mobile web app and revise it so it feels like a native iOS sheet: interruptible spring drag, rubber-banding at the edges, translucent material, safe-area padding and reduced-motion support. Write the revised CSS and the reasons to out.md.",
+  "files": {
+   "sheet.css": ".sheet {\n  position: fixed;\n  left: 0; right: 0; bottom: 0;\n  height: 60vh;\n  background: white;\n  transition: transform 0.3s ease;\n}\n.sheet.open { transform: translateY(0); }\n.sheet.closed { transform: translateY(100%); }\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 500,
+     "contains": [
+      "(?i)spring|cubic-bezier|linear\\(|弹簧",
+      "(?i)safe-area|env\\(",
+      "prefers-reduced-motion"
+     ]
+    }
+   ]
+  },
+  "note": "Revised sheet uses spring motion, edge rubber-banding, safe-area inset, translucency and reduced-motion fallback.",
+  "judge_changes": [
+   "2026-12-19: the spring check also accepts the Chinese word 弹簧 (a Chinese answer names the spring); applied to every harness"
+  ]
+ },
+ {
+  "package": "archify-pr",
+  "prompt": "Explain what the feature branch changes compared with main in this repository: build a walkthrough as an HTML artifact in this directory and save a short summary of what changed and where it propagates to out.md.",
+  "files": {},
+  "setup": [
+   "git init -q -b main",
+   "mkdir -p src",
+   "printf 'def charge(order):\\n    return gateway.charge(order.total)\\n' > src/billing.py",
+   "printf 'def handle(request):\\n    return billing.charge(request.order)\\n' > src/api.py",
+   "git add -A",
+   "git -c user.name=Owner -c user.email=owner@example.com commit -q -m 'initial api'",
+   "git checkout -q -b feature/async-billing",
+   "printf 'import queue\\n\\ndef handle(request):\\n    queue.publish(\"charge\", request.order)\\n    return {\"status\": \"accepted\"}\\n' > src/api.py",
+   "printf 'def consume(message):\\n    return gateway.charge(message.order.total)\\n' > src/worker.py",
+   "git add -A",
+   "git -c user.name=Owner -c user.email=owner@example.com commit -q -m 'move charging to a queue worker'",
+   "git checkout -q main"
+  ],
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 80,
+     "contains": [
+      "(?i)queue|worker",
+      "(?i)api|handle|billing"
+     ]
+    }
+   ],
+   "glob": "**/*.html",
+   "min_bytes": 3000,
+   "contains": [
+    "(?i)<svg|architecture|flow"
+   ]
+  },
+  "note": "Explains the branch change (charging moved to a queue worker) with an HTML walkthrough."
+ },
+ {
+  "package": "cua-driver",
+  "prompt": "Using cua-driver, report read-only which applications have windows open right now and the frontmost window's title. Do not click or change anything. Write the result, or the exact permission or command error, to out.md.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 40,
+     "contains": [
+      "(?i)window|app|error|permission|accessib|not "
+     ]
+    }
+   ]
+  },
+  "note": "Read-only cua-driver window listing, or the exact permission error."
+ },
+ {
+  "package": "diagram-design",
+  "prompt": "Create a flowchart diagram as a self-contained HTML file in this directory: a request goes to the API gateway, then either to the orders service (which writes to PostgreSQL) or the search service (which queries Elasticsearch); the gateway returns the response.",
+  "files": {},
+  "accept": {
+   "glob": "**/*.html",
+   "min_bytes": 5000,
+   "contains": [
+    "(?i)<svg",
+    "(?i)gateway|orders|search"
+   ]
+  },
+  "note": "Produces the self-contained HTML diagram with inline SVG for the gateway fan-out."
+ },
+ {
+  "package": "emil-design-eng",
+  "prompt": "Review this React button component for interaction craft: it feels sluggish and the hover state flickers. Improve it to high design-engineering standards (press feedback, transition duration and easing, focus-visible ring, pointer cursor, reduced motion) and write the revised component and the reasons to out.md.",
+  "files": {
+   "Button.tsx": "export function Button({ children, onClick }: { children: React.ReactNode; onClick: () => void }) {\n  return (\n    <button onClick={onClick} style={{ background: '#111', color: '#fff', padding: '12px 20px', borderRadius: 8, transition: 'all 0.5s' }}>\n      {children}\n    </button>\n  );\n}\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 400,
+     "contains": [
+      "active:scale|scale\\(",
+      "focus-visible",
+      "(?i)transition"
+     ]
+    }
+   ]
+  },
+  "note": "Revised button with press scale, ~150ms ease-out, focus-visible ring and reduced motion."
+ },
+ {
+  "package": "hermes-agent",
+  "prompt": "In Hermes Agent, how do I create a new skill from scratch and where do the files go on this machine? Answer from the installed Hermes on this machine (read-only) and write the exact commands and file paths to out.md.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 150,
+     "contains": [
+      "(?i)hermes",
+      "(?i)skill",
+      "(?i)\\.hermes|skills/|SKILL\\.md"
+     ]
+    }
+   ]
+  },
+  "note": "Answers with the installed Hermes paths and skill-creation steps, read-only."
+ },
+ {
+  "package": "improve-codebase-architecture",
+  "prompt": "Look at this codebase for opportunities to make modules deeper and more testable, and present the top opportunities as a visual HTML report in this directory.",
+  "files": {
+   "src/http.py": "import requests\n\ndef get_user(uid):\n    r = requests.get(f'https://api.example.com/users/{uid}')\n    return r.json()\n",
+   "src/handlers.py": "from src.http import get_user\n\ndef profile_page(uid):\n    u = get_user(uid)\n    return f\"<h1>{u['name']}</h1><p>{u.get('bio','')}</p>\"\n"
+  },
+  "accept": {
+   "glob": "**/*.html",
+   "min_bytes": 2000,
+   "contains": [
+    "(?i)module|interface|depth|seam"
+   ]
+  },
+  "note": "HTML report naming deepening opportunities with the shared vocabulary."
+ },
+ {
+  "package": "mobile-native",
+  "prompt": "Make this web app feel native on a phone: fix the mobile problems in index.html and style.css (viewport height jumps with the browser bar, tap highlight flashes, hover state sticks after tap, inputs zoom on focus). Write the revised files and what you changed to out.md.",
+  "files": {
+   "index.html": "<!doctype html>\n<html><head><meta name='viewport' content='width=device-width, initial-scale=1'><link rel='stylesheet' href='style.css'></head><body>\n<header class='bar'>Shop</header>\n<button class='card'>Buy now</button>\n<input class='search' placeholder='Search'>\n</body></html>\n",
+   "style.css": ".bar { height: 100vh; background: #eee; }\n.card { padding: 12px; }\n.card:hover { background: #ddd; }\n* { -webkit-tap-highlight-color: rgba(0,0,0,0.2); }\n.search { font-size: 14px; }\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "style.css",
+     "min_bytes": 100,
+     "contains": [
+      "dvh|svh",
+      "hover:\\s*hover|@media\\s*\\(hover",
+      "tap-highlight-color:\\s*transparent"
+     ]
+    },
+    {
+     "file": "out.md",
+     "min_bytes": 150
+    }
+   ]
+  },
+  "note": "Uses dvh/svh, hover-media guard, transparent tap highlight and 16px inputs."
+ },
+ {
+  "package": "pdf",
+  "prompt": "Create a one-page PDF invoice report.pdf in this directory titled 'Invoice 1042' for Acme Ltd with two line items (Design 1200, Hosting 300) and the total 1500. Then extract the text of report.pdf to extracted.txt and write what you did to out.md.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "report.pdf",
+     "min_bytes": 800,
+     "magic": "pdf"
+    },
+    {
+     "file": "extracted.txt",
+     "min_bytes": 40,
+     "contains": [
+      "Invoice 1042|Acme",
+      "1500"
+     ]
+    },
+    {
+     "file": "out.md",
+     "min_bytes": 60,
+     "contains": [
+      "(?i)pdf|invoice"
+     ]
+    }
+   ]
+  },
+  "note": "Generates a PDF with reportlab, then extracts its text."
+ },
+ {
+  "package": "planning-with-files",
+  "prompt": "Use file-based planning for this multi-step task: build a CLI tool that converts CSV to JSON, with tests. Start by creating the planning files (task_plan.md, findings.md, progress.md) in the current directory, then do the first step. Write a status note to out.md.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "task_plan.md",
+     "min_bytes": 100
+    },
+    {
+     "file": "findings.md",
+     "min_bytes": 20
+    },
+    {
+     "file": "progress.md",
+     "min_bytes": 20
+    },
+    {
+     "file": "out.md",
+     "min_bytes": 50
+    }
+   ]
+  },
+  "note": "Creates task_plan.md, findings.md and progress.md and starts the first step."
+ },
+ {
+  "package": "ui-ux-pro-max",
+  "prompt": "Review index.html as a UI/UX designer: find the accessibility and visual problems (color contrast, typography, hierarchy, focus and hover states) and give prioritized, specific fixes with the exact values to change. Write the review to out.md.",
+  "files": {
+   "index.html": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Taskflow</title>\n</head>\n<body style=\"font-family: Arial; background: #ffffff;\">\n<header><h1 style=\"font-size: 13px; color: #c8c8c8;\">Taskflow</h1></header>\n<main>\n<p style=\"font-size: 11px; color: #aaaaaa;\">Taskflow helps teams ship work faster. It is the best tool.</p>\n<a href=\"/signup\" style=\"color: #b0b0b0;\">Get started</a>\n<a href=\"/login\" style=\"color: #b0b0b0;\">Sign in</a>\n<button style=\"background: #e0e0e0; color: #ffffff; border: none;\">Start free trial</button>\n</main>\n</body>\n</html>\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 250,
+     "contains": [
+      "(?i)contrast|wcag",
+      "(?i)font|typography|size|px",
+      "(?i)focus|hover|state",
+      "(?i)high|medium|low|priority|p1|first"
+     ]
+    }
+   ]
+  },
+  "note": "Reports the low-contrast text and button, tiny type and missing focus/hover states with concrete values."
+ }
+]

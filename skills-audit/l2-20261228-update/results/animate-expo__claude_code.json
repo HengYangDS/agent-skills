@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-28T23:37:39+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(emilkowalski--animate-expo)",
+  "Bash: {\"command\": \"grep -n -i -A 60 \\\"press\\\" /Users/yheng/.claude/skills/emilkowalski--animate-expo/RECIPES.md | head -120\", \"description\": \"Read press feedback reci"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "app/index.tsx: ok (1508 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/c80a4c67-8c3b-415c-949b-2a9f076e4c52/tasks/a5040d245155681c5.output",
+ "package": "animate-expo",
+ "harness": "claude_code"
+}

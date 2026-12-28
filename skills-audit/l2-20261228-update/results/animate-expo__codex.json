@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-28T23:33:35+08:00",
+ "ended": "2026-12-28T23:36:28+08:00",
+ "seconds": 172.9,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "reply-form}.md; cat /Users/yheng/.codex/skills/emilkowalski--animate-expo/SKILL.md; ethos status --json | head -c 1500; ls -a; git ls-files app/index.tsx;",
+  "reply-form}.md; cat /Users/yheng/.codex/skills/emilkowalski--animate-expo/SKILL.md; ethos status --json | head -c 1500; ls -a; git ls-files app/index.tsx;",
+  "which node tsc; sed -n '1,52p' ~/.codex/skills/emilkowalski--animate-expo/RECIPES.md; rtk ls ~/.local/bin/ethos\\\"\", \"aggregated_output\": \"\", \"exit_code\": "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "app/index.tsx: ok (1211 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "animate-expo",
+ "harness": "codex"
+}

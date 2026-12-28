@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-28T23:49:45+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(tt-a1i--archify-pr)",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/tt-a1i--archify-pr/references/pr-workflow.md\"}",
+  "Bash: {\"command\": \"cd /Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/claude_code/work && node "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1861 bytes)",
+  "glob **/*.html: 3/3 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/c80a4c67-8c3b-415c-949b-2a9f076e4c52/tasks/a19043727aab184e3.output",
+ "package": "archify-pr",
+ "harness": "claude_code"
+}

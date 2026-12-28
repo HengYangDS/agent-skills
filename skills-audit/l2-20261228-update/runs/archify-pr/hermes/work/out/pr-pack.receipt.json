@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "pr build",
+  "kind": "pr-pack-receipt",
+  "manifest": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/pack/pr-pack.json",
+  "outDir": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out",
+  "platform": "github",
+  "title": "Async billing: charge requests move to a queue worker",
+  "repository": null,
+  "baseRef": "main",
+  "headRef": "feature/async-billing",
+  "revisions": {
+    "repoRoot": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work",
+    "baseSha": "239db775a6d9bfa261062821c52b4596386d6196",
+    "headSha": "c851c0195cb6a62faa08d0570ce050e07329eaa9",
+    "mergeBase": "239db775a6d9bfa261062821c52b4596386d6196",
+    "verified": true
+  },
+  "animateFlow": false,
+  "story": null,
+  "markdown": {
+    "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/pr-pack.md",
+    "sha256": "58cf6e21af86dbceef526ba9f7e85ea6b0ff6ac0364882fd35c9ae02e1b503b7",
+    "anchors": {
+      "start": "<!-- archify-pr-pack:start -->",
+      "end": "<!-- archify-pr-pack:end -->"
+    }
+  },
+  "assets": [
+    {
+      "id": "topology-light",
+      "view": "topology",
+      "theme": "light",
+      "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/topology-light.svg",
+      "bytes": 208514,
+      "sha256": "82e35288a50f185fd5b7bf26237992aadfa3df72c818d435472f29033608c48d",
+      "animated": false,
+      "placeholder": "{{archify:asset:topology-light}}"
+    },
+    {
+      "id": "topology-dark",
+      "view": "topology",
+      "theme": "dark",
+      "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/topology-dark.svg",
+      "bytes": 208751,
+      "sha256": "f1f613171ac13b5766ee1fe16ec8bee2f89e58e90850fcbd59542673f4910e60",
+      "animated": false,
+      "placeholder": "{{archify:asset:topology-dark}}"
+    },
+    {
+      "id": "charge-light",
+      "view": "charge",
+      "theme": "light",
+      "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/charge-light.svg",
+      "bytes": 207066,
+      "sha256": "cf37f03382c59453572bfbbd1d2be8cf102868a03632a6537554a922fc980835",
+      "animated": false,
+      "placeholder": "{{archify:asset:charge-light}}"
+    },
+    {
+      "id": "charge-dark",
+      "view": "charge",
+      "theme": "dark",
+      "path": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/charge-dark.svg",
+      "bytes": 207302,
+      "sha256": "9228e5d39a42c21b61b3435fca68fe892333dd119f75e90c791b88b8cfafdb30",
+      "animated": false,
+      "placeholder": "{{archify:asset:charge-dark}}"
+    }
+  ],
+  "views": [
+    {
+      "id": "topology",
+      "title": "Charging topology",
+      "caption": "API publishes to the queue instead of calling billing synchronously; the new worker consumes and charges the gateway. The api -> billing call is removed in place.",
+      "type": "architecture",
+      "collapsed": false,
+      "storyOnly": false,
+      "input": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/pack/topology.architecture.json",
+      "snapshot": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/topology.json",
+      "html": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/topology.html",
+      "payloads": false,
+      "evidence": {
+        "declared": false,
+        "verified": false
+      },
+      "theme": "both",
+      "preset": "classic",
+      "svgs": {
+        "light": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/topology-light.svg",
+        "dark": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/topology-dark.svg"
+      }
+    },
+    {
+      "id": "charge",
+      "title": "Charge request sequence",
+      "caption": "Before: API calls billing.charge() synchronously. After: API publishes \"charge\" and returns accepted; the worker consumes the message and calls gateway.charge().",
+      "type": "sequence",
+      "collapsed": true,
+      "storyOnly": false,
+      "input": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/pack/charge.sequence.json",
+      "snapshot": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/charge.json",
+      "html": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/charge.html",
+      "payloads": false,
+      "evidence": {
+        "declared": false,
+        "verified": false
+      },
+      "theme": "both",
+      "preset": "classic",
+      "svgs": {
+        "light": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/charge-light.svg",
+        "dark": "/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/archify-pr/hermes/work/out/views/charge-dark.svg"
+      }
+    }
+  ]
+}

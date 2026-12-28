@@ -1,0 +1,10 @@
+已在当前目录创建三个规划文件，并完成第一步。
+
+- [task_plan.md](task_plan.md) — 五阶段任务计划
+- [findings.md](findings.md) — CLI 设计与转换样例
+- [progress.md](progress.md) — 进度及验证记录
+- [out.md](out.md) — 状态报告
+
+计划格式校验通过，CSV 转换样例验证成功。
+
+**当前进度为 1/5。** 按要求停在第一步，CLI 实现和自动化测试尚未开始。

@@ -1,0 +1,8 @@
+html { -webkit-tap-highlight-color: transparent; }
+.bar { height: 100dvh; background: #eee; }
+.card { padding: 12px; }
+.card:active { background: #ddd; }
+@media (hover: hover) and (pointer: fine) {
+  .card:hover { background: #ddd; }
+}
+.search { font-size: 16px; }

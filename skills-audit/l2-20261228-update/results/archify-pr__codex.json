@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-28T23:38:51+08:00",
+ "ended": "2026-12-28T23:41:36+08:00",
+ "seconds": 164.7,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "reply-form}.md; cat /Users/yheng/.codex/skills/tt-a1i--archify-pr/SKILL.md; rg -n 'archify-pr' /Users/yheng/.codex/memories/MEMORY.md | head\\\"\", \"",
+  "reply-form}.md; cat /Users/yheng/.codex/skills/tt-a1i--archify-pr/SKILL.md; rg -n 'archify-pr' /Users/yheng/.codex/memories/MEMORY.md | head\\\"\", \"",
+  "1i--archify/SKILL.md; rtk read ~/.codex/skills/tt-a1i--archify-pr/references/pr-workflow.md; node ~/.codex/skills/tt-a1i--archify-pr/bin/archify-p"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (926 bytes)",
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "passed",
+ "package": "archify-pr",
+ "harness": "codex"
+}

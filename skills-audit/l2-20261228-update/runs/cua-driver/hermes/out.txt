@@ -1,0 +1,3 @@
+只读查询已完成，结果已写入 `/Users/yheng/projects/agent-skills-worktrees/20261228-skills-update-l2/skills-audit/l2-20261228-update/runs/cua-driver/hermes/work/out.md`：当前有打开窗口的应用只有 Claude（2 个窗口）；最前窗口的标题为空字符串 `""`（window ID 117，z_index 1）。未点击或更改任何状态。
+
+未截图复核空标题；若存在 cua-driver 未列出的其他桌面或最小化窗口，结果可能不包含它们。

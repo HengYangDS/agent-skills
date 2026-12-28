@@ -1,0 +1,11 @@
+已渲染并核对改动后的界面。两个文件与 `out.md` 都写好，`out.md` 里补了实测记录。
+
+实测证据（Playwright Chromium，本地 HTTP 服务，2026-12-28）：
+- 390x844 窗口：`innerHeight` 844，`.bar` 计算高度 844px（跟随 dvh）；`.search` 计算字号 16px；`-webkit-tap-highlight-color` 为 `rgba(0,0,0,0)`；`.card` 的 `touch-action` 为 `manipulation`。
+- 1280x800 窗口：`.bar` 高度 800px，文字“Shop”无截断。
+- 鼠标悬停 `.card`：背景变为 `rgb(221,221,221)`；移开为默认的 `rgb(239,239,239)`。
+- 布局现象：`.bar` 占满首屏，按钮和搜索框落在首屏之下需滚动才能看到；这是原文件 100vh 全高 header 的设计，不是本次改动引入。
+
+未证实：真实 iOS Safari / Android Chrome 上的行为（工具栏收放、点击高亮、聚焦缩放）。另外，桌面 Chromium 里 `(hover: hover) and (pointer: fine)` 在 390px 宽度下仍为真，所以“悬停不残留”只在真实触屏设备上生效，此处无法实测。
+
+风险：若目标浏览器不支持 `dvh` 会回退到 `100vh`，即旧行为。

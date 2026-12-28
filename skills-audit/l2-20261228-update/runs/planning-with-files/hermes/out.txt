@@ -1,0 +1,7 @@
+Planning files are in place and validated (`check-complete.sh --validate`: "Plan format valid (4 phases)"). I completed Phase 1: recorded the requirements and design decisions in `findings.md` and `task_plan.md`, and wrote the status note to `out.md`.
+
+Files in the current directory: `task_plan.md`, `findings.md`, `progress.md`, `out.md`.
+
+Next step (Phase 2): write `csv2json.py` and `test_csv2json.py`, then run the tests.
+
+Skipped: didn't build the CLI or tests yet since you asked for the first step only — no code exists, so nothing is tested yet.

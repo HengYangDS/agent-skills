@@ -1,0 +1,14 @@
+{
+ "started": null,
+ "ended": "2026-12-28T23:43:42+08:00",
+ "skill_loaded": false,
+ "skill_evidence": [],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok"
+ ],
+ "verdict": "failed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/c80a4c67-8c3b-415c-949b-2a9f076e4c52/tasks/aee0182d4ccd72082.output",
+ "package": "improve-codebase-architecture",
+ "harness": "claude_code"
+}
