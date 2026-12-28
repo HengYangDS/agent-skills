@@ -120,24 +120,6 @@ class IntentEvaluation(unittest.TestCase):
         read = check.read_blocks("exception", ("package", "harness", "kind"), self.intent)
         self.assertEqual([e["package"] for e in read], ["p", "gone"])
 
-    def test_intent_imports_on_a_python_without_tomllib(self):
-        import builtins
-
-        real = builtins.__import__
-
-        def no_tomllib(name, *args, **kwargs):
-            if name == "tomllib":
-                raise ModuleNotFoundError(name)
-            return real(name, *args, **kwargs)
-
-        builtins.__import__ = no_tomllib
-        try:
-            module = check.load_tool("intent")
-        finally:
-            builtins.__import__ = real
-        self.assertIsNone(module.tomllib)
-        self.assertTrue(callable(module.evaluate))
-
     def test_reuses_intent_evaluate_on_this_checks_inputs(self):
         skills = [
             {"name": "p", "deployed_to": ["claude_code", "codex"]},

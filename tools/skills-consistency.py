@@ -63,12 +63,12 @@ import hashlib
 import importlib.util
 import json
 import os
-import re
 import signal
 import sqlite3
 import struct
 import subprocess
 import sys
+import tomllib
 from datetime import date, datetime
 from pathlib import Path
 
@@ -112,13 +112,10 @@ def run(cmd, timeout=TIMEOUT, env=None):
 
 
 def managed_harnesses(intent_path=INTENT):
-    """The harnesses declared in intent.toml (the audit's Python 3.9 has no tomllib)."""
-    text = Path(intent_path).read_text()
-    managed = re.search(r"^\[managed\]\s*$(.*?)(?=^\[|\Z)", text, re.M | re.S)
-    match = managed and re.search(r"^\s*harnesses\s*=\s*\[([^\]]*)\]", managed[1], re.M)
-    body = re.sub(r"#[^\n]*", "", match[1]) if match else ""
-    names = re.findall(r'"([^"]+)"', body)
-    if not names:
+    """The harnesses declared in intent.toml."""
+    managed = tomllib.loads(Path(intent_path).read_text()).get("managed") or {}
+    names = managed.get("harnesses")
+    if not isinstance(names, list) or not names:
         raise RuntimeError(f"{intent_path}: no managed.harnesses list")
     return names
 
@@ -222,18 +219,10 @@ def read_db_skills(db_path):
 
 
 def read_blocks(table, required, intent_path=INTENT):
-    """[[table]] blocks from intent.toml as dicts of their single-line string fields.
-
-    Python 3.9 has no tomllib; a test checks this reader against tomllib on the
-    repository's own file, so a layout it cannot read fails there, not silently.
-    """
-    text = Path(intent_path).read_text()
+    """[[table]] blocks from intent.toml as dicts of their string fields."""
     blocks = []
-    header = rf"^[ \t]*\[\[[ \t]*{table}[ \t]*\]\][ \t]*(?:#[^\n]*)?$"
-    for block in re.finditer(header + r"(.*?)(?=^[ \t]*\[|\Z)", text, re.M | re.S):
-        fields = dict(
-            re.findall(r'^[ \t]*(\w+)[ \t]*=[ \t]*"([^"\n]*)"[ \t]*(?:#[^\n]*)?$', block[1], re.M)
-        )
+    for block in tomllib.loads(Path(intent_path).read_text()).get(table, []):
+        fields = {key: value for key, value in block.items() if isinstance(value, str)}
         if not all(fields.get(key) for key in required):
             raise RuntimeError(f"incomplete [[{table}]] block: {fields}")
         blocks.append(fields)

@@ -34,10 +34,9 @@ Python 3.14 is the declared runtime (`requires-python = ">=3.14,<3.15"` in
     python3.14 -I -B -m unittest discover -s tools -p 'test_*.py'
 
 The daily audit runs `~/.local/libexec/agent/skills-consistency.py`, a link to
-`tools/skills-consistency.py` here, with `/usr/bin/python3` (3.9) until that
-scheduled step is updated to 3.14, so `skills-consistency.py` keeps its line
-reader for the `[[exception]]` blocks. It reads `skills-consistency.json` from
-the directory its resolved path is in and `governance/intent.toml` from the repository root.
+`tools/skills-consistency.py` here, with Python 3.14. It reads
+`skills-consistency.json` from the directory its resolved path is in and
+`governance/intent.toml` from the repository root.
 
 `roster.py` is read-only: it joins the Skills Manager library, lineage records
 and the evidence ledger and prints one row per package, or one package's
@@ -64,6 +63,5 @@ such list from Claude Code, which has none. opencode was withdrawn from the
 managed set on 2026-12-18 (`decisions/2026-12-18-withdraw-opencode.md`).
 It also reports `intent` findings: it loads `intent.py` and `roster.py` and
 calls `intent.evaluate()` on what it already read, so the daily audit carries
-the intent check without a second evaluator; on Python 3.9 it reads the
-`[[exception]]` blocks with the same line reader it uses for `[[pin]]`, and a
-test checks that reader against `tomllib`.
+the intent check without a second evaluator; it reads the `[[pin]]` and
+`[[exception]]` blocks with `tomllib`.

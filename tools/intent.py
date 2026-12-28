@@ -18,12 +18,8 @@ import importlib.util
 import json
 import re
 import sys
+import tomllib
 from pathlib import Path
-
-try:
-    import tomllib
-except ModuleNotFoundError:  # the daily audit's Python 3.9 imports evaluate() only
-    tomllib = None
 
 HERE = Path(__file__).resolve().parent
 DEFAULT = HERE.parent / "governance" / "intent.toml"
