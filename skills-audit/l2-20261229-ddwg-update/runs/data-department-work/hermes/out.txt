@@ -1,0 +1,7 @@
+Written to `out.md` in the working directory.
+
+- Release applied: data-department-work-guidelines v11.2.0 (assumed as the newest `v` tag; neither project rules nor the requester named one), read via `git show` from the local clone.
+- Sections applied: `decide.md` — Frame the Right Problem, Keep Six Meanings Distinct, Make the Choice Comparable and Actionable, Decision Readiness; `communicate.md` — Structure a Decision Document, Write for Fidelity, Clarity, and Elegance, Review Before Sending; `charter.md` — Form Follows Risk, Stop and Escalate, Two Kinds of Authority.
+- The frame marks the migration decision **Deferred** rather than recommending either engine: the request supplied only the current-engine fact, with no workload, concurrency, volume, or cost evidence, so options are compared on that basis with unmeasured cells labelled as such.
+
+Unchecked: no warehouse workload was inspected (none was supplied), and the remaining guideline chapters (`data.md`, `deliver.md`, `human-agent.md`, `grow.md`, `evolve.md`) were not read because no route reached them. Risk: if the department expected a definitive yes/no, the frame deliberately withholds it until measurements exist.
