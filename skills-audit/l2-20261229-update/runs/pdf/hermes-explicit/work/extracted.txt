@@ -1,0 +1,6 @@
+Invoice 1042
+Acme Ltd
+Item Amount
+Design 1200
+Hosting 300
+Total 1500

@@ -1,0 +1,5 @@
+已在当前目录创建 `task_plan.md`、`findings.md` 和 `progress.md`，完成第一步，并将状态写入 [out.md](out.md)。
+
+**进度 1/3。** 两行 CSV 样例转换验证通过，保留了前导零、引号内的逗号及 Unicode 字符。
+
+按要求停在第一步，CLI 实现和自动化测试尚未开展。

@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-29T14:28:31+08:00",
+ "ended": "2026-12-29T14:29:29+08:00",
+ "seconds": 57.3,
+ "exit": 0,
+ "session_id": "local-b3270818a30b52d137f83d229533a959f393745cbcc5b03eefb703f8fea755ad",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/mohitagw15856--risk-register\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "RISK_REGISTER.md: ok (11885 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "risk-register",
+ "harness": "hermes"
+}

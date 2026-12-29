@@ -1,0 +1,6 @@
+Rendered and inspected the changed surface at both widths:
+
+- Desktop (1280×900): page scroll width 1280 = viewport, diagram scales to 1200px. Visual review found no clipping, overlaps, or crossed connectors; labels and legend all readable.
+- Mobile (390×844): page scroll width 390 = viewport (no page-level overflow). The 960px SVG sits in the local `overflow-x: auto` wrapper — `clientWidth` 326 vs `scrollWidth` 960 — and programmatic scroll confirmed `scrollLeft` moves 0 → 300, so the diagram is reachable by horizontal scroll. Text/heading wrap cleanly with no overlap; the diagram is intentionally not shrunk below its 960px readable width, per the skill's output spec.
+
+No defects requiring a change were observed; the mobile "cut off" appearance in a static screenshot is the expected scroll container behavior.

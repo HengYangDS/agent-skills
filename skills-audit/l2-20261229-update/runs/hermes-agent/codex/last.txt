@@ -1,0 +1,6 @@
+已写入 [out.md](./out.md)，包含本机 Hermes Agent 1.0.8 的创建命令、完整示例和验证方法。
+
+默认保存路径为 `/Users/yheng/.hermes/skills/<技能名>/SKILL.md`。
+
+已只读核对本机安装源码和配置。未实际创建技能或运行对话测试，Hermes 保持不变。
+

@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-29T14:27:39+08:00",
+ "ended": "2026-12-29T14:29:43+08:00",
+ "seconds": 124.0,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "-form}.md; rtk read /Users/yheng/.codex/skills/remotion-dev--remotion-best-practices/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "-form}.md; rtk read /Users/yheng/.codex/skills/remotion-dev--remotion-best-practices/SKILL.md'\", \"aggregated_output\": \"/Users/yheng/projects/agent-skills-worktrees/2",
+  "/{AGENTS,repository-layout}.md ~/.codex/skills/remotion-dev--remotion-best-practices/remotion-{create,markup,interactivity,docs,render}/REFERENCE.md\\\"\", \"aggregated_"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3424 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "remotion-best-practices",
+ "harness": "codex"
+}

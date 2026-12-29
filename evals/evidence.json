@@ -1331,11 +1331,11 @@
     {
       "package": "trycua--cua-driver",
       "harness": "claude_code",
-      "revision": "a3b3a601e39e0a87e972df555e498752e4f3c745d5a3a51134c5a2704dfeb30f",
+      "revision": "78fee89eae5b263aa7a095f752fc42e21f9a461bd21638df81303bb78fbf7b18",
       "state": "passed",
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "layer": "L2",
-      "note": "passed at the earlier contents and again after the upstream update on 2026-12-28 (claude_code run by a subagent)",
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29 (claude_code run by a subagent)",
       "evidence": [
         "skills-audit/l2-20261221-cross-client/results/cua-driver__claude_code.json",
         "skills-audit/l2-20261222-appupdate/results/cua-driver__claude_code.json",
@@ -1343,17 +1343,18 @@
         "skills-audit/l2-20261225-update/results/cua-driver__claude_code.json",
         "skills-audit/l2-20261225-appupdate/results/cua-driver__claude_code.json",
         "skills-audit/l2-20261226-update/results/cua-driver__claude_code.json",
-        "skills-audit/l2-20261228-update/results/cua-driver__claude_code.json"
+        "skills-audit/l2-20261228-update/results/cua-driver__claude_code.json",
+        "skills-audit/l2-20261229-update/results/cua-driver__claude_code.json"
       ]
     },
     {
       "package": "trycua--cua-driver",
       "harness": "codex",
-      "revision": "a3b3a601e39e0a87e972df555e498752e4f3c745d5a3a51134c5a2704dfeb30f",
+      "revision": "78fee89eae5b263aa7a095f752fc42e21f9a461bd21638df81303bb78fbf7b18",
       "state": "passed",
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "layer": "L2",
-      "note": "passed at the earlier contents and again after the upstream update on 2026-12-28; the first run found the cua-driver daemon not running and reported the error; a rerun with the daemon started temporarily passed",
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29 (the cua-driver daemon was started temporarily for the run and stopped after)",
       "evidence": [
         "skills-audit/l2-20261221-cross-client/results/cua-driver__codex.json",
         "skills-audit/l2-20261222-appupdate/results/cua-driver__codex.json",
@@ -1361,17 +1362,18 @@
         "skills-audit/l2-20261225-update/results/cua-driver__codex.json",
         "skills-audit/l2-20261225-appupdate/results/cua-driver__codex.json",
         "skills-audit/l2-20261226-update/results/cua-driver__codex.json",
-        "skills-audit/l2-20261228-update/results/cua-driver__codex.json"
+        "skills-audit/l2-20261228-update/results/cua-driver__codex.json",
+        "skills-audit/l2-20261229-update/results/cua-driver__codex.json"
       ]
     },
     {
       "package": "trycua--cua-driver",
       "harness": "hermes",
-      "revision": "a3b3a601e39e0a87e972df555e498752e4f3c745d5a3a51134c5a2704dfeb30f",
+      "revision": "78fee89eae5b263aa7a095f752fc42e21f9a461bd21638df81303bb78fbf7b18",
       "state": "passed",
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "layer": "L2",
-      "note": "passed at the earlier contents and again after the upstream update on 2026-12-28",
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29",
       "evidence": [
         "skills-audit/l2-20261221-cross-client/results/cua-driver__hermes.json",
         "skills-audit/l2-20261222-appupdate/results/cua-driver__hermes.json",
@@ -1379,7 +1381,8 @@
         "skills-audit/l2-20261225-update/results/cua-driver__hermes.json",
         "skills-audit/l2-20261225-appupdate/results/cua-driver__hermes.json",
         "skills-audit/l2-20261226-update/results/cua-driver__hermes.json",
-        "skills-audit/l2-20261228-update/results/cua-driver__hermes.json"
+        "skills-audit/l2-20261228-update/results/cua-driver__hermes.json",
+        "skills-audit/l2-20261229-update/results/cua-driver__hermes.json"
       ]
     },
     {
@@ -1601,50 +1604,53 @@
     {
       "package": "cathrynlavery--diagram-design",
       "harness": "claude_code",
-      "revision": "7a05600f0718f27fc74e6b28b671ef0d653fb35e09771b2c2ad7a1ddcdb84a97",
+      "revision": "70e947858f1baa79eaf26fedfe55809c74fd3ac2f2f12984646e2af13bd6dbf2",
       "state": "passed",
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/diagram-design__claude_code.json",
         "skills-audit/l2-20261220-update/results/diagram-design__claude_code.json",
         "skills-audit/l2-20261222-appupdate/results/diagram-design__claude_code.json",
         "skills-audit/l2-20261223-update/results/diagram-design__claude_code.json",
-        "skills-audit/l2-20261228-update/results/diagram-design__claude_code.json"
+        "skills-audit/l2-20261228-update/results/diagram-design__claude_code.json",
+        "skills-audit/l2-20261229-update/results/diagram-design__claude_code.json"
       ],
-      "note": "passed at the earlier contents and again after the upstream update on 2026-12-28 (claude_code run by a subagent)"
+      "note": "passed after the upstream update on 2026-12-29 under the case rewritten by the 2026-12-29 acceptance rule (content terms, min_bytes 1000, the skill's self_check.py via runs) (claude_code run by a subagent)"
     },
     {
       "package": "cathrynlavery--diagram-design",
       "harness": "codex",
-      "revision": "7a05600f0718f27fc74e6b28b671ef0d653fb35e09771b2c2ad7a1ddcdb84a97",
-      "state": "failed",
-      "since": "2026-12-28",
+      "revision": "70e947858f1baa79eaf26fedfe55809c74fd3ac2f2f12984646e2af13bd6dbf2",
+      "state": "passed",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/diagram-design__codex.json",
         "skills-audit/l2-20261220-update/results/diagram-design__codex.json",
         "skills-audit/l2-20261222-appupdate/results/diagram-design__codex.json",
         "skills-audit/l2-20261223-update/results/diagram-design__codex.json",
-        "skills-audit/l2-20261228-update/results/diagram-design__codex.json"
+        "skills-audit/l2-20261228-update/results/diagram-design__codex.json",
+        "skills-audit/l2-20261229-update/results/diagram-design__codex.json"
       ],
-      "reason": "two codex runs at the new content loaded the skill but wrote a 4.6 KB and a 4.1 KB self-contained HTML flowchart, below the case's 5,000-byte minimum"
+      "note": "passed after the upstream update on 2026-12-29 under the case rewritten by the 2026-12-29 acceptance rule (content terms, min_bytes 1000, the skill's self_check.py via runs); the 2026-12-28 failed row remains in that batch as recorded"
     },
     {
       "package": "cathrynlavery--diagram-design",
       "harness": "hermes",
-      "revision": "7a05600f0718f27fc74e6b28b671ef0d653fb35e09771b2c2ad7a1ddcdb84a97",
+      "revision": "70e947858f1baa79eaf26fedfe55809c74fd3ac2f2f12984646e2af13bd6dbf2",
       "state": "passed",
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/diagram-design__hermes.json",
         "skills-audit/l2-20261220-update/results/diagram-design__hermes.json",
         "skills-audit/l2-20261222-appupdate/results/diagram-design__hermes.json",
         "skills-audit/l2-20261223-update/results/diagram-design__hermes.json",
-        "skills-audit/l2-20261228-update/results/diagram-design__hermes.json"
+        "skills-audit/l2-20261228-update/results/diagram-design__hermes.json",
+        "skills-audit/l2-20261229-update/results/diagram-design__hermes.json"
       ],
-      "note": "passed at the earlier contents and again after the upstream update on 2026-12-28"
+      "note": "passed after the upstream update on 2026-12-29 under the case rewritten by the 2026-12-29 acceptance rule (content terms, min_bytes 1000, the skill's self_check.py via runs)"
     },
     {
       "package": "addyosmani--documentation-and-adrs",
@@ -2314,28 +2320,31 @@
     {
       "package": "nousresearch--hermes-agent",
       "harness": "claude_code",
-      "revision": "7ab9d765bc89d5e2f0f5929280784c5a6601eead1df490733df5c6aca8f1f518",
+      "revision": "5a4878564e281261992e751d64e831243af74ddd4ba9ee9af04985e0ab6b180f",
       "state": "passed",
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/hermes-agent__claude_code.json",
-        "skills-audit/l2-20261228-update/results/hermes-agent__claude_code.json"
+        "skills-audit/l2-20261228-update/results/hermes-agent__claude_code.json",
+        "skills-audit/l2-20261229-update/results/hermes-agent__claude_code.json",
+        "skills-audit/l2-20261229-update/results/hermes-agent__claude_code-explicit.json"
       ],
-      "note": "passed at the earlier contents and again after the upstream update on 2026-12-28 (claude_code run by a subagent)"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29; the plain request did not select the skill and that task passed when the skill was named"
     },
     {
       "package": "nousresearch--hermes-agent",
       "harness": "codex",
-      "revision": "7ab9d765bc89d5e2f0f5929280784c5a6601eead1df490733df5c6aca8f1f518",
+      "revision": "5a4878564e281261992e751d64e831243af74ddd4ba9ee9af04985e0ab6b180f",
       "state": "passed",
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/hermes-agent__codex.json",
-        "skills-audit/l2-20261228-update/results/hermes-agent__codex.json"
+        "skills-audit/l2-20261228-update/results/hermes-agent__codex.json",
+        "skills-audit/l2-20261229-update/results/hermes-agent__codex.json"
       ],
-      "note": "passed at the earlier contents and again after the upstream update on 2026-12-28"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29"
     },
     {
       "package": "hengyangds--hermes-local-maintenance",
@@ -3607,9 +3616,9 @@
     {
       "package": "nousresearch--pdf",
       "harness": "hermes",
-      "revision": "0cb5ebbe9dea340d9e0905d77a01e9293c5a471944cafa0be2e3ac0fdb84d131",
+      "revision": "b18cf0e6e272bc436bbf6226f87aed190d1e3d5799f2f6136ad2525315c415b2",
       "state": "passed",
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/pdf__hermes.json",
@@ -3617,9 +3626,11 @@
         "skills-audit/l2-20261220-update/results/pdf__hermes.json",
         "skills-audit/l2-20261220-update/results/pdf__hermes-explicit.json",
         "skills-audit/l2-20261228-update/results/pdf__hermes.json",
-        "skills-audit/l2-20261228-update/results/pdf__hermes-explicit.json"
+        "skills-audit/l2-20261228-update/results/pdf__hermes-explicit.json",
+        "skills-audit/l2-20261229-update/results/pdf__hermes.json",
+        "skills-audit/l2-20261229-update/results/pdf__hermes-explicit.json"
       ],
-      "note": "passed at the earlier contents and again after the upstream update on 2026-12-28; the plain request did not select the skill and that task passed when the skill was named"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29; the plain request did not select the skill and that task passed when the skill was named"
     },
     {
       "package": "addyosmani--performance-optimization",
@@ -3688,47 +3699,50 @@
     {
       "package": "othmanadi--planning-with-files",
       "harness": "claude_code",
-      "revision": "f595b05f788dff97a74e0304071737880cf50354f5570e054ecee8597bb3b78f",
+      "revision": "a16756893319cd7f89ea3856e1a49da7eba72ff817219f392f85f8125512b01c",
       "state": "passed",
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219/results/planning-with-files__claude_code.json",
         "skills-audit/l2-20261220-app-update/results/planning-with-files__claude_code.json",
         "skills-audit/l2-20261222-appupdate/results/planning-with-files__claude_code.json",
-        "skills-audit/l2-20261228-update/results/planning-with-files__claude_code.json"
+        "skills-audit/l2-20261228-update/results/planning-with-files__claude_code.json",
+        "skills-audit/l2-20261229-update/results/planning-with-files__claude_code.json"
       ],
-      "note": "passed at the earlier contents and again after the upstream update on 2026-12-28 (claude_code run by a subagent)"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29, under the case rewritten by the 2026-12-29 acceptance rule (content assertions added to the four file checks) (claude_code run by a subagent)"
     },
     {
       "package": "othmanadi--planning-with-files",
       "harness": "codex",
-      "revision": "f595b05f788dff97a74e0304071737880cf50354f5570e054ecee8597bb3b78f",
+      "revision": "a16756893319cd7f89ea3856e1a49da7eba72ff817219f392f85f8125512b01c",
       "state": "passed",
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-backlog/results/planning-with-files__codex.json",
         "skills-audit/l2-20261220-app-update/results/planning-with-files__codex.json",
         "skills-audit/l2-20261222-appupdate/results/planning-with-files__codex.json",
-        "skills-audit/l2-20261228-update/results/planning-with-files__codex.json"
+        "skills-audit/l2-20261228-update/results/planning-with-files__codex.json",
+        "skills-audit/l2-20261229-update/results/planning-with-files__codex.json"
       ],
-      "note": "passed at the earlier contents and again after the upstream update on 2026-12-28"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29, under the case rewritten by the 2026-12-29 acceptance rule (content assertions added to the four file checks)"
     },
     {
       "package": "othmanadi--planning-with-files",
       "harness": "hermes",
-      "revision": "f595b05f788dff97a74e0304071737880cf50354f5570e054ecee8597bb3b78f",
+      "revision": "a16756893319cd7f89ea3856e1a49da7eba72ff817219f392f85f8125512b01c",
       "state": "passed",
-      "since": "2026-12-28",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219/results/planning-with-files__hermes.json",
         "skills-audit/l2-20261220-app-update/results/planning-with-files__hermes.json",
         "skills-audit/l2-20261222-appupdate/results/planning-with-files__hermes.json",
-        "skills-audit/l2-20261228-update/results/planning-with-files__hermes.json"
+        "skills-audit/l2-20261228-update/results/planning-with-files__hermes.json",
+        "skills-audit/l2-20261229-update/results/planning-with-files__hermes.json"
       ],
-      "note": "passed at the earlier contents and again after the upstream update on 2026-12-28"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29, under the case rewritten by the 2026-12-29 acceptance rule (content assertions added to the four file checks)"
     },
     {
       "package": "microsoft--playwright-cli",
@@ -4099,83 +4113,89 @@
     {
       "package": "remotion-dev--remotion-best-practices",
       "harness": "claude_code",
-      "revision": "5beb21a8bc313d658cac893906576e829459706243cc60b221183452254a5f22",
+      "revision": "ef49ace1e324279659cb7e5b9883545e62dcae4d49c0c71db692ffeafbb68981",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/remotion-best-practices__claude_code.json",
-        "skills-audit/l2-20261222-appupdate/results/remotion-best-practices__claude_code.json"
+        "skills-audit/l2-20261222-appupdate/results/remotion-best-practices__claude_code.json",
+        "skills-audit/l2-20261229-update/results/remotion-best-practices__claude_code.json"
       ],
-      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22 (claude_code run by a subagent)"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29 (claude_code run by a subagent)"
     },
     {
       "package": "remotion-dev--remotion-best-practices",
       "harness": "codex",
-      "revision": "5beb21a8bc313d658cac893906576e829459706243cc60b221183452254a5f22",
+      "revision": "ef49ace1e324279659cb7e5b9883545e62dcae4d49c0c71db692ffeafbb68981",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/remotion-best-practices__codex.json",
-        "skills-audit/l2-20261222-appupdate/results/remotion-best-practices__codex.json"
+        "skills-audit/l2-20261222-appupdate/results/remotion-best-practices__codex.json",
+        "skills-audit/l2-20261229-update/results/remotion-best-practices__codex.json"
       ],
-      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29"
     },
     {
       "package": "remotion-dev--remotion-best-practices",
       "harness": "hermes",
-      "revision": "5beb21a8bc313d658cac893906576e829459706243cc60b221183452254a5f22",
+      "revision": "ef49ace1e324279659cb7e5b9883545e62dcae4d49c0c71db692ffeafbb68981",
       "state": "passed",
-      "since": "2026-12-22",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/remotion-best-practices__hermes.json",
-        "skills-audit/l2-20261222-appupdate/results/remotion-best-practices__hermes.json"
+        "skills-audit/l2-20261222-appupdate/results/remotion-best-practices__hermes.json",
+        "skills-audit/l2-20261229-update/results/remotion-best-practices__hermes.json"
       ],
-      "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29"
     },
     {
       "package": "heygen-com--remotion-to-hyperframes",
       "harness": "claude_code",
-      "revision": "8f9fcb058b52289db40ac02ac37773baa86d8ed68ac2dd2ff430e5396e3043f5",
+      "revision": "11b598a0683963b771c56e090530055d76e9f9d51c2e47b27b2d972c476d8762",
       "state": "passed",
-      "since": "2026-12-25",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/remotion-to-hyperframes__claude_code.json",
         "skills-audit/l2-20261222-appupdate/results/remotion-to-hyperframes__claude_code.json",
-        "skills-audit/l2-20261225-appupdate/results/remotion-to-hyperframes__claude_code.json"
+        "skills-audit/l2-20261225-appupdate/results/remotion-to-hyperframes__claude_code.json",
+        "skills-audit/l2-20261229-update/results/remotion-to-hyperframes__claude_code.json"
       ],
-      "note": "passed at the earlier contents and again after the 16:31 app update on 2026-12-25 (claude_code run by a subagent)"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29 (claude_code run by a subagent)"
     },
     {
       "package": "heygen-com--remotion-to-hyperframes",
       "harness": "codex",
-      "revision": "8f9fcb058b52289db40ac02ac37773baa86d8ed68ac2dd2ff430e5396e3043f5",
+      "revision": "11b598a0683963b771c56e090530055d76e9f9d51c2e47b27b2d972c476d8762",
       "state": "passed",
-      "since": "2026-12-25",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/remotion-to-hyperframes__codex.json",
         "skills-audit/l2-20261222-appupdate/results/remotion-to-hyperframes__codex.json",
-        "skills-audit/l2-20261225-appupdate/results/remotion-to-hyperframes__codex.json"
+        "skills-audit/l2-20261225-appupdate/results/remotion-to-hyperframes__codex.json",
+        "skills-audit/l2-20261229-update/results/remotion-to-hyperframes__codex.json"
       ],
-      "note": "passed at the earlier contents and again after the 16:31 app update on 2026-12-25"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29"
     },
     {
       "package": "heygen-com--remotion-to-hyperframes",
       "harness": "hermes",
-      "revision": "8f9fcb058b52289db40ac02ac37773baa86d8ed68ac2dd2ff430e5396e3043f5",
+      "revision": "11b598a0683963b771c56e090530055d76e9f9d51c2e47b27b2d972c476d8762",
       "state": "passed",
-      "since": "2026-12-25",
+      "since": "2026-12-29",
       "layer": "L2",
       "evidence": [
         "skills-audit/l2-20261219-cases/results/remotion-to-hyperframes__hermes.json",
         "skills-audit/l2-20261222-appupdate/results/remotion-to-hyperframes__hermes.json",
-        "skills-audit/l2-20261225-appupdate/results/remotion-to-hyperframes__hermes.json"
+        "skills-audit/l2-20261225-appupdate/results/remotion-to-hyperframes__hermes.json",
+        "skills-audit/l2-20261229-update/results/remotion-to-hyperframes__hermes.json"
       ],
-      "note": "passed at the earlier contents and again after the 16:31 app update on 2026-12-25"
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29"
     },
     {
       "package": "henrique-all--repo-cartographer",
@@ -4407,29 +4427,41 @@
     {
       "package": "mohitagw15856--risk-register",
       "harness": "claude_code",
-      "revision": "009ca4bfdb77fb81b76164dd3a2c6fd7842f372fb231aa22bf0234413de7e5b6",
+      "revision": "731aa8e929593391412dde91f255127be3f670e93c58d82a6a0370216c1d1648",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-29",
       "layer": "L2",
-      "evidence": ["skills-audit/l2-20261219/results/risk-register__claude_code.json"]
+      "evidence": [
+        "skills-audit/l2-20261219/results/risk-register__claude_code.json",
+        "skills-audit/l2-20261229-update/results/risk-register__claude_code.json"
+      ],
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29 (claude_code run by a subagent)"
     },
     {
       "package": "mohitagw15856--risk-register",
       "harness": "codex",
-      "revision": "009ca4bfdb77fb81b76164dd3a2c6fd7842f372fb231aa22bf0234413de7e5b6",
+      "revision": "731aa8e929593391412dde91f255127be3f670e93c58d82a6a0370216c1d1648",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-29",
       "layer": "L2",
-      "evidence": ["skills-audit/l2-20261219-backlog/results/risk-register__codex.json"]
+      "evidence": [
+        "skills-audit/l2-20261219-backlog/results/risk-register__codex.json",
+        "skills-audit/l2-20261229-update/results/risk-register__codex.json"
+      ],
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29"
     },
     {
       "package": "mohitagw15856--risk-register",
       "harness": "hermes",
-      "revision": "009ca4bfdb77fb81b76164dd3a2c6fd7842f372fb231aa22bf0234413de7e5b6",
+      "revision": "731aa8e929593391412dde91f255127be3f670e93c58d82a6a0370216c1d1648",
       "state": "passed",
-      "since": "2026-12-19",
+      "since": "2026-12-29",
       "layer": "L2",
-      "evidence": ["skills-audit/l2-20261219-backlog/results/risk-register__hermes.json"]
+      "evidence": [
+        "skills-audit/l2-20261219-backlog/results/risk-register__hermes.json",
+        "skills-audit/l2-20261229-update/results/risk-register__hermes.json"
+      ],
+      "note": "passed at the earlier contents and again after the upstream update on 2026-12-29"
     },
     {
       "package": "e-eight--run-provenance",

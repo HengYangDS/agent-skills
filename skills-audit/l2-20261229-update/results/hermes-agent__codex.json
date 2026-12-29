@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-29T14:22:01+08:00",
+ "ended": "2026-12-29T14:24:55+08:00",
+ "seconds": 173.8,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "RY.md | head; wc -l /Users/yheng/.codex/skills/nousresearch--hermes-agent/SKILL.md; command -v hermes; ethos status --json | head -c 1500; ls -la\\\"\", \"agg",
+  "RY.md | head; wc -l /Users/yheng/.codex/skills/nousresearch--hermes-agent/SKILL.md; command -v hermes; ethos status --json | head -c 1500; ls -la\\\"\", \"agg",
+  "ules/rules/AGENTS.md; rtk read ~/.codex/skills/nousresearch--hermes-agent/SKILL.md; rtk read ~/.local/bin/hermes; rtk ls -ld ~/.hermes/{skills,active_prof"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2495 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "hermes-agent",
+ "harness": "codex"
+}

@@ -1,0 +1,6 @@
+我已将风险登记表写入：
+`/Users/yheng/projects/agent-skills-worktrees/20261229-skills-update-l2-review/skills-audit/l2-20261229-update/runs/risk-register/hermes/work/RISK_REGISTER.md`
+
+表中包含 13 项发布阶段风险，每项都列出可能性、影响、评分、负责人、缓解措施、触发条件和应急方案；另外还包含评分框架、热力图、优先处理的五项风险、风险关闭标准和假设清单。
+
+我未核对你们实际的 PSP、商店审核状态和业务阈值，因此这些内容都按假设标注，负责人也暂按岗位角色填写，后续需要确认对应的人名。

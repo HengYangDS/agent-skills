@@ -1,0 +1,7 @@
+完成：三个文件都在当前目录。
+
+- report.pdf：单页，标题 Invoice 1042，Acme Ltd，Design 1200、Hosting 300，合计 1500。机器上没装 PDF 生成库，用 macOS 自带的 cupsfilter 把排版好的文本转成 PDF。
+- extracted.txt：用 pdftotext -layout 从 report.pdf 抽出，标题、两条明细和合计都在；pdfinfo 确认只有 1 页。
+- out.md：记录了以上做法。
+
+没做的事：没装任何新软件，也没做样式（无 logo、无表格线以外的装饰）。风险：cupsfilter 输出是等宽纯文本版式，横幅放在打印纸上会显得朴素。

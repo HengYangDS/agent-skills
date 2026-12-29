@@ -1,0 +1,17 @@
+{
+ "started": null,
+ "ended": "2026-12-29T14:33:42+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(nousresearch--hermes-agent)",
+  "Skill(nousresearch--hermes-agent)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6273 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/c80a4c67-8c3b-415c-949b-2a9f076e4c52/tasks/aa8f38d6454d1d9e0.output",
+ "package": "hermes-agent",
+ "harness": "claude_code-explicit"
+}

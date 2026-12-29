@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-29T14:31:43+08:00",
+ "ended": "2026-12-29T14:32:14+08:00",
+ "seconds": 30.6,
+ "exit": 0,
+ "session_id": "local-114e05c455c6a9609595689ec55068f2e2d3a6b6cdccd3b635a0e53c85b177ea",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: {\"success\": true, \"name\": \"pdf\", \"description\": \"PDF files: create, read, merge, fill, OCR, edit text.\", \"tags\"",
+  "tool/skill_view: {\"success\": true, \"name\": \"pdf\", \"file\": \"scripts/pdf_create.py\", \"content\": \"#!/usr/bin/env python3\\n\\\"\\\"\\\"Cre"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "report.pdf: ok (1840 bytes)",
+  "extracted.txt: ok (69 bytes)",
+  "out.md: ok (562 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "pdf",
+ "harness": "hermes-explicit"
+}

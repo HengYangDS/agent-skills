@@ -1,0 +1,7 @@
+结果已写入 `out.md`（只调用了 `cua-driver list_windows`、`list_apps` 和只读窗口快照，没有点击或改动任何状态，也没有报错）。
+
+- 有窗口的应用：访达、skills-manager、Google Chrome、Claude、企业微信、Otty、Ollama、贝锐向日葵、闪连 VPN，以及 WindowManager、nsattributedstringagent、WebThumbnailExte、CursorUIViewService 四个系统辅助进程。
+- 前台应用是企业微信；按 z_index 最靠前的窗口 4137 标题为空（44 像素高的条状窗口），最靠前的有标题窗口是「企业微信」（窗口 1719）。
+- 当前 Space 上只有企业微信的窗口在屏幕上。
+
+跳过了截图和桌面状态检查；风险仅在于 4137 是辅助窗口，若你所说的“最前窗口”指主窗口，标题就是「企业微信」。

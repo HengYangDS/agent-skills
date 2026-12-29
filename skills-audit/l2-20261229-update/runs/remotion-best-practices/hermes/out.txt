@@ -1,0 +1,3 @@
+已写好 `out.md`（路径：`/Users/yheng/projects/agent-skills-worktrees/20261229-skills-update-l2-review/skills-audit/l2-20261229-update/runs/remotion-best-practices/hermes/work/out.md`）。文件内容来自本机 `remotion-best-practices` 技能（create / markup / render 和 compositions 参考），并参照 Remotion 官方文档核对了 `registerRoot`。覆盖了：`registerRoot`、`<Composition>`、帧数时长（5 秒 × 30fps = 150 帧，用 `useVideoConfig` 取 fps）、`npx remotion render <id> out/video.mp4`，以及标记、素材、动画和版式的最佳实践；附一段最小可用的 TitleCard 片段和渲染命令。
+
+未做：没有真的脚手架或跑一次渲染，所以示例代码未经实际运行验证。

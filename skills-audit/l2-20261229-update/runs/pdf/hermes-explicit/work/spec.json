@@ -1,0 +1,11 @@
+{
+  "title": "Invoice 1042",
+  "author": "Acme Ltd",
+  "page_size": "A4",
+  "page_numbers": false,
+  "elements": [
+    {"type": "heading", "text": "Invoice 1042", "level": 1},
+    {"type": "paragraph", "text": "Acme Ltd"},
+    {"type": "table", "header": true, "rows": [["Item", "Amount"], ["Design", "1200"], ["Hosting", "300"], ["Total", "1500"]]}
+  ]
+}

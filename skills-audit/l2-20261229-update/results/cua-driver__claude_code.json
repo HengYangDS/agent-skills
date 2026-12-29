@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-29T14:29:06+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(trycua--cua-driver)",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/trycua--cua-driver/RUNTIME.md\"}",
+  "Read: {\"file_path\": \"/Users/yheng/.claude/skills/trycua--cua-driver/RUNTIME.md\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5056 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/c80a4c67-8c3b-415c-949b-2a9f076e4c52/tasks/a5920f923c1b63808.output",
+ "package": "cua-driver",
+ "harness": "claude_code"
+}

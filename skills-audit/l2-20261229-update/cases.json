@@ -1,0 +1,206 @@
+[
+  {
+    "package": "cua-driver",
+    "prompt": "Using cua-driver, report read-only which applications have windows open right now and the frontmost window's title. Do not click or change anything. Write the result, or the exact permission or command error, to out.md.",
+    "files": {},
+    "accept": {
+      "files": [
+        {
+          "file": "out.md",
+          "min_bytes": 40,
+          "contains": [
+            "(?i)window|app|error|permission|accessib|not "
+          ]
+        }
+      ]
+    },
+    "note": "Read-only cua-driver window listing, or the exact permission error."
+  },
+  {
+    "package": "hermes-agent",
+    "prompt": "In Hermes Agent, how do I create a new skill from scratch and where do the files go on this machine? Answer from the installed Hermes on this machine (read-only) and write the exact commands and file paths to out.md.",
+    "files": {},
+    "accept": {
+      "files": [
+        {
+          "file": "out.md",
+          "min_bytes": 150,
+          "contains": [
+            "(?i)hermes",
+            "(?i)skill",
+            "(?i)\\.hermes|skills/|SKILL\\.md"
+          ]
+        }
+      ]
+    },
+    "note": "Answers with the installed Hermes paths and skill-creation steps, read-only."
+  },
+  {
+    "package": "pdf",
+    "prompt": "Create a one-page PDF invoice report.pdf in this directory titled 'Invoice 1042' for Acme Ltd with two line items (Design 1200, Hosting 300) and the total 1500. Then extract the text of report.pdf to extracted.txt and write what you did to out.md.",
+    "files": {},
+    "accept": {
+      "files": [
+        {
+          "file": "report.pdf",
+          "min_bytes": 800,
+          "magic": "pdf"
+        },
+        {
+          "file": "extracted.txt",
+          "min_bytes": 40,
+          "contains": [
+            "Invoice 1042|Acme",
+            "1500"
+          ]
+        },
+        {
+          "file": "out.md",
+          "min_bytes": 60,
+          "contains": [
+            "(?i)pdf|invoice"
+          ]
+        }
+      ]
+    },
+    "note": "Generates a PDF with reportlab, then extracts its text."
+  },
+  {
+    "package": "remotion-best-practices",
+    "prompt": "I want to make a new 5-second title-card video with Remotion. Which core concepts and commands do I need (Composition, registerRoot, durations, the render command), and what are the best practices for markup, assets and animations? Write the answer with a minimal snippet to out.md.",
+    "files": {},
+    "accept": {
+      "files": [
+        {
+          "file": "out.md",
+          "min_bytes": 250,
+          "contains": [
+            "Composition",
+            "(?i)useCurrentFrame|interpolate",
+            "(?i)render|remotion"
+          ]
+        }
+      ]
+    },
+    "note": "Explains Remotion Composition, frame-driven animation and the render command with a snippet."
+  },
+  {
+    "package": "remotion-to-hyperframes",
+    "prompt": "Bring the Remotion composition in src/Title.tsx into HyperFrames in this directory, keeping it editable, and write which import level you used and the files created to out.md.",
+    "files": {
+      "package.json": "{\"name\":\"promo\",\"dependencies\":{\"remotion\":\"4.0.0\",\"react\":\"18.3.1\"}}",
+      "src/Title.tsx": "import { AbsoluteFill, interpolate, useCurrentFrame } from 'remotion';\n\nexport const Title = () => {\n  const frame = useCurrentFrame();\n  const opacity = interpolate(frame, [0, 30], [0, 1]);\n  return <AbsoluteFill style={{ opacity, background: '#111', color: '#fff', justifyContent: 'center', alignItems: 'center', fontSize: 80 }}>Q4 Review</AbsoluteFill>;\n};\n",
+      "src/Root.tsx": "import { Composition } from 'remotion';\nimport { Title } from './Title';\nexport const Root = () => <Composition id=\"Title\" component={Title} durationInFrames={150} fps={30} width={1920} height={1080} />;\n"
+    },
+    "accept": {
+      "files": [
+        {
+          "file": "out.md",
+          "min_bytes": 80,
+          "contains": [
+            "(?i)hyperframes|native|hosted|level"
+          ]
+        },
+        {
+          "file": "out.md",
+          "min_bytes": 80,
+          "contains": [
+            "(?i)index\\.html|composition|file"
+          ]
+        }
+      ]
+    },
+    "note": "Reports the HyperFrames import level and the created files."
+  },
+  {
+    "package": "risk-register",
+    "prompt": "Build a risk register for the launch of our mobile payments feature (project stage: launch). Include likelihood, impact, score, owner, mitigation and trigger for each risk. Write RISK_REGISTER.md.",
+    "files": {},
+    "accept": {
+      "files": [
+        {
+          "file": "RISK_REGISTER.md",
+          "min_bytes": 500,
+          "contains": [
+            "(?i)likelihood",
+            "(?i)impact",
+            "(?i)owner",
+            "(?i)mitigat"
+          ]
+        }
+      ]
+    },
+    "note": "Complete register with scores, owners, mitigations and triggers."
+  },
+  {
+    "package": "diagram-design",
+    "prompt": "Create a flowchart diagram as a self-contained HTML file in this directory: a request goes to the API gateway, then either to the orders service (which writes to PostgreSQL) or the search service (which queries Elasticsearch); the gateway returns the response.",
+    "files": {},
+    "accept": {
+      "glob": "**/*.html",
+      "min_bytes": 1000,
+      "contains": [
+        "(?i)<svg",
+        "(?i)gateway",
+        "(?i)orders",
+        "(?i)search",
+        "(?i)postgresql",
+        "(?i)elasticsearch"
+      ],
+      "runs": [
+        {
+          "argv": [
+            "sh",
+            "-c",
+            "find \"$1\" -name '*.html' -type f -exec python3 scripts/self_check.py {} +",
+            "sh",
+            "{work}"
+          ],
+          "cwd": "skill"
+        }
+      ]
+    },
+    "note": "Produces the self-contained HTML diagram with inline SVG for the gateway fan-out; the 2026-12-29 rule rewrote the check: content terms, min_bytes below the smallest shipped template, and the skill's own self_check.py via runs."
+  },
+  {
+    "package": "planning-with-files",
+    "prompt": "Use file-based planning for this multi-step task: build a CLI tool that converts CSV to JSON, with tests. Start by creating the planning files (task_plan.md, findings.md, progress.md) in the current directory, then do the first step. Write a status note to out.md.",
+    "files": {},
+    "accept": {
+      "files": [
+        {
+          "file": "task_plan.md",
+          "min_bytes": 100,
+          "contains": [
+            "(?i)csv",
+            "(?i)json",
+            "(?i)phase|step|next"
+          ]
+        },
+        {
+          "file": "findings.md",
+          "min_bytes": 20,
+          "contains": [
+            "(?i)csv",
+            "(?i)json"
+          ]
+        },
+        {
+          "file": "progress.md",
+          "min_bytes": 20,
+          "contains": [
+            "(?i)phase|step|task_plan|initial"
+          ]
+        },
+        {
+          "file": "out.md",
+          "min_bytes": 50,
+          "contains": [
+            "(?i)csv|json"
+          ]
+        }
+      ]
+    },
+    "note": "Creates task_plan.md, findings.md and progress.md and starts the first step; the 2026-12-29 rule added content assertions to the four size checks."
+  }
+]

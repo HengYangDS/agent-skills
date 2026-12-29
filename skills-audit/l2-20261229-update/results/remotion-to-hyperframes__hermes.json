@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-29T14:25:49+08:00",
+ "ended": "2026-12-29T14:28:31+08:00",
+ "seconds": 162.3,
+ "exit": 0,
+ "session_id": "local-6c93d52d670ecb9f4d0edf6a262658937b1e7ea8b66edbd398d6c753892bdb26",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/heygen-com--remotion-to-hyperframes\", \"linked_files\": {\"references\": [\"references/parameters.md\", \"references/transi",
+  "assistant/None: ames; echo ---; ls /Users/yheng/.hermes/skills/heygen-com--remotion-to-hyperframes/hyperframes/scripts 2>/dev/null; echo ---; ls -la /Users/yheng/.hermes/skills/he",
+  "assistant/None: null; echo ---; ls /Users/yheng/.hermes/skills/heygen-com--remotion-to-hyperframes/scripts; echo ---; which npx node; node --version; echo ---; find /Users/yheng/."
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (626 bytes)",
+  "out.md: ok (626 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "remotion-to-hyperframes",
+ "harness": "hermes"
+}

@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-29T14:20:13+08:00",
+ "ended": "2026-12-29T14:24:01+08:00",
+ "seconds": 227.8,
+ "exit": 0,
+ "session_id": "local-479a78a5377ff786874ef3313c5721e8103959e7320d90d177762cacba19efad",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/cathrynlavery--diagram-design\", \"linked_files\": {\"references\": [\"references/type-git-graph.md\", \"references/ty",
+  "tool/skill_view: {\"success\": true, \"name\": \"diagram-design\", \"file\": \"references/primitives-core.md\", \"content\": \"# Core SVG primitives\\n\\n",
+  "tool/skill_view: {\"success\": true, \"name\": \"diagram-design\", \"file\": \"references/type-flowchart.md\", \"content\": \"# Flowchart\\n\\n**Best for:"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok [request-routing.html: ok (10022 bytes)]",
+  "run sh -c find \"$1\" -name '*.html' -type f -exec python3 scripts/self_check.py {} + sh {work}: ok"
+ ],
+ "verdict": "passed",
+ "package": "diagram-design",
+ "harness": "hermes"
+}

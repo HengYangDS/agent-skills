@@ -1,0 +1,3 @@
+任务已完成：`report.pdf` 是单页 A4，标题为 “Invoice 1042”，正文是作者为 Acme Ltd 的表格，包含 Design 1200、Hosting 300、Total 1500；我已用 `pdf_read.py --meta` 确认页数为 1，并用 `--text` 抽取文本写入 `extracted.txt`，同时将过程记录在 `out.md`。中间文件 `spec.json` 保留，临时输出 `text.json` 已删除。
+
+未做：没有对页面做视觉渲染检查（版面简单，元数据和文本抽取已核实）。风险：当前环境 pypdf 为 6.21.4，低于 skill 提到的 7.2，但只用于本地生成与抽取，未处理不受信 PDF。

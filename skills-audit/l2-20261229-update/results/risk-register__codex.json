@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-29T14:34:20+08:00",
+ "ended": "2026-12-29T14:36:12+08:00",
+ "seconds": 111.9,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "-form}.md; rtk read /Users/yheng/.codex/skills/mohitagw15856--risk-register/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "-form}.md; rtk read /Users/yheng/.codex/skills/mohitagw15856--risk-register/SKILL.md'\", \"aggregated_output\": \"/Users/yheng/projects/agent-skills-worktrees/2"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "RISK_REGISTER.md: ok (8311 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "risk-register",
+ "harness": "codex"
+}

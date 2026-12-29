@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-29T14:19:36+08:00",
+ "ended": "2026-12-29T14:22:01+08:00",
+ "seconds": 145.6,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "s/rules/{AGENTS,reply-form}.md ~/.codex/skills/cathrynlavery--diagram-design/SKILL.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"",
+  "s/rules/{AGENTS,reply-form}.md ~/.codex/skills/cathrynlavery--diagram-design/SKILL.md\\\"\", \"aggregated_output\": \"/Users/yheng/projects/agent-skills-worktrees/",
+  "lication Support/skills-manager/library/skills/cathrynlavery--diagram-design/scripts/export_png.py\\\", line 12, in <module>\\n    from playwright.sync_api impo"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok [api-flow.html: ok (4835 bytes)]",
+  "run sh -c find \"$1\" -name '*.html' -type f -exec python3 scripts/self_check.py {} + sh {work}: ok"
+ ],
+ "verdict": "passed",
+ "package": "diagram-design",
+ "harness": "codex"
+}

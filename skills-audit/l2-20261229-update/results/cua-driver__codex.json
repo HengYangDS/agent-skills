@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-29T14:18:32+08:00",
+ "ended": "2026-12-29T14:19:36+08:00",
+ "seconds": 63.8,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "-form}.md; rtk read /Users/yheng/.codex/skills/trycua--cua-driver/SKILL.md; rtk ls -la; command -v cua-driver'\", \"aggregated_output\": \"\", \"exit_co",
+  "-form}.md; rtk read /Users/yheng/.codex/skills/trycua--cua-driver/SKILL.md; rtk ls -la; command -v cua-driver'\", \"aggregated_output\": \"/Users/yhen"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (536 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cua-driver",
+ "harness": "codex"
+}

@@ -1,0 +1,11 @@
+已按 **Native（原生可编辑）** 级别导入 HyperFrames，保留原有的 1920×1080、30 fps、5 秒时长和首秒淡入效果。
+
+新增文件：
+
+- [index.html](index.html) — HyperFrames 入口
+- [compositions/title.html](compositions/title.html) — 可编辑标题、样式及动画
+- [out.md](out.md) — 导入级别、文件清单及验证结果
+
+原始 Remotion 文件未改动。全部 150 帧的透明度计算验证通过。
+
+**未证实**：npm 缓存写入受限，未能验证 Studio 播放及逐帧画面一致性。

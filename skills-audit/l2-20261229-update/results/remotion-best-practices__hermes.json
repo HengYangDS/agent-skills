@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-29T14:25:04+08:00",
+ "ended": "2026-12-29T14:25:49+08:00",
+ "seconds": 44.8,
+ "exit": 0,
+ "session_id": "local-d22c4c8b26e08d4aed061fd6b52d35e21d347b39245e5183bfd0b381d14cf9eb",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/remotion-dev--remotion-best-practices\", \"linked_files\": {\"assets\": [\"assets/remotion-icon.svg\"]}, \"usage_hint\": \"To vi",
+  "tool/skill_view: {\"success\": true, \"name\": \"remotion-best-practices\", \"file\": \"remotion-create/REFERENCE.md\", \"content\": \"---\\nname: remotion-create",
+  "tool/skill_view: {\"success\": true, \"name\": \"remotion-best-practices\", \"file\": \"remotion-markup/REFERENCE.md\", \"content\": \"---\\nname: remotion-markup"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (5041 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "remotion-best-practices",
+ "harness": "hermes"
+}

@@ -1,0 +1,12 @@
+Created the planning files and finished the plan's first step in the current directory:
+
+- task_plan.md — 5 phases; Phase 1 complete, Phase 2 in_progress; Next Step set
+- findings.md — requirements, short research notes, resources
+- progress.md — session log, test-results/error tables, checkpoint
+- out.md — status note
+
+Validated the plan: `check-complete.sh --validate task_plan.md` returned "Plan format valid (5 phases)", exit 0.
+
+Next step in the plan is Phase 2 (define the approach: Python stdlib csv/json/argparse + unittest); the converter and tests themselves are not built yet, since the request asked only for the files and the first step.
+
+Skipped: no `tools/survey` run and no `todo_list`/OMH plan declaration — this is a scratch audit directory with an empty plan, not repo code. Risk: the plan's Phase 2 decisions are still blank, so whoever continues must fill them before coding.
