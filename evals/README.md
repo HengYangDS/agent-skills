@@ -81,3 +81,15 @@ A check that proved too literal for an output that met its request is
 corrected for every harness and the reason is recorded in the case's
 `judge_changes`; it is never loosened to accept an output that does not meet
 the request.
+
+From 2026-12-29 a case asserts completeness by content, never by size alone.
+The protected outcome is a deliverable that holds what the request asks for;
+`contains` (or `xml_contains` inside a zip) names that content, and where the
+skill ships a validator for the deliverable, the case runs it through `runs`
+(`{"argv": [...], "cwd": "work" | "skill"}`, `{work}` standing for the work
+directory; exit 0 passes) and its verdict is the primary criterion.
+`min_bytes` guards only the narrower outcome "not an empty or stub file": it
+never stands as the sole completeness criterion, and it does not exceed the
+smallest template the skill ships for that deliverable. A unit test in
+`tools/test_l2_runner.py` checks both rules on every committed `cases.json`
+in a batch dated 2026-12-29 or later; earlier batches stay as recorded.

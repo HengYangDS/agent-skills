@@ -119,9 +119,15 @@ def check_file(w, spec):
         return False, f"{spec['file']}: not a Parquet file"
     if spec.get("magic") == "pdf" and not data.startswith(b"%PDF"):
         return False, f"{spec['file']}: not a PDF"
-    for pat in spec.get("contains", []):
-        if not re.search(pat, text, re.I if pat.startswith("(?i)") else 0):
-            return False, f"{spec['file']}: missing /{pat}/"
+    missing = [
+        pat
+        for pat in spec.get("contains", [])
+        if not re.search(pat, text, re.I if pat.startswith("(?i)") else 0)
+    ]
+    if missing:
+        return False, f"{spec['file']}: {len(data)} bytes; missing " + ", ".join(
+            f"/{pat}/" for pat in missing
+        )
     for pat in spec.get("not_contains", []):
         if re.search(pat, text):
             return False, f"{spec['file']}: still contains /{pat}/"
@@ -155,21 +161,30 @@ def check_accept(pkg, harness):
                 for f in glob.glob(os.path.join(w, spec["glob"]), recursive=True)
                 if os.path.isfile(f)
             ]
-        good_files = []
+        good_files, notes = [], []
+        floor = spec.get("min_bytes", 0)
         for f in files:
             with open(f, "rb") as handle:
                 data = handle.read()
             text = data.decode("utf-8", errors="replace")
-            if len(data) >= spec.get("min_bytes", 0) and all(
-                re.search(p, text) for p in spec.get("contains", [])
-            ):
+            missing = [p for p in spec.get("contains", []) if not re.search(p, text)]
+            rel = os.path.relpath(f, w)
+            if len(data) >= floor and not missing:
                 good_files.append(f)
+                notes.append(f"{rel}: ok ({len(data)} bytes)")
+                continue
+            why = []
+            if len(data) < floor:
+                why.append(f"{len(data)} bytes < {floor}")
+            if missing:
+                why.append("missing " + ", ".join(f"/{p}/" for p in missing))
+            notes.append(f"{rel}: {'; '.join(why)}")
         need = spec.get("min_count", 1)
         good = len(good_files) >= need
         ok = ok and good
         details.append(
             f"glob {spec['glob']}: {len(good_files)}/{len(files)} good (need {need}) "
-            f"{'ok' if good else 'FAIL'}"
+            f"{'ok' if good else 'FAIL'}" + (f" [{'; '.join(notes)}]" if notes else "")
         )
     if "zip" in spec:
         p = os.path.join(w, spec["zip"])
@@ -222,7 +237,48 @@ def check_accept(pkg, harness):
                 details.append(f"git: {a} was committed")
         details.append(f"git commits={n} {'ok' if good else 'FAIL'}")
         ok = ok and good
+    for run in spec.get("runs", []):
+        argv = [a.replace("{work}", w) for a in run["argv"]]
+        cwd = w if run.get("cwd", "work") == "work" else skill_dir(pkg)
+        label = " ".join(run["argv"])
+        if cwd is None:
+            ok = False
+            details.append(f"run {label}: skill directory not found")
+            continue
+        try:
+            p = subprocess.run(
+                argv,
+                cwd=cwd,
+                capture_output=True,
+                text=True,
+                errors="replace",
+                timeout=run.get("timeout", 120),
+            )
+            good = p.returncode == 0
+            tail = (p.stdout + p.stderr).strip().splitlines()[-1:]
+            details.append(
+                f"run {label}: {'ok' if good else f'exit {p.returncode}'}"
+                + (f" ({tail[0][:200]})" if tail and not good else "")
+            )
+        except Exception as e:
+            good = False
+            details.append(f"run {label}: {e}")
+        ok = ok and good
     return ok, details
+
+
+LIBRARY_ROOT = os.path.expanduser("~/Library/Application Support/skills-manager/library/skills")
+
+
+def skill_dir(pkg):
+    root = LIBRARY_ROOT
+    names = {pkg, ALIAS.get(pkg, pkg), DIRS.get(pkg, pkg)}
+    if not os.path.isdir(root):
+        return None
+    for n in sorted(os.listdir(root)):
+        if n in names or n.rsplit("--", 1)[-1] in names:
+            return os.path.join(root, n)
+    return None
 
 
 def skill_names(pkg):
