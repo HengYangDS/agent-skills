@@ -1,0 +1,16 @@
+[
+  {
+    "package": "archify",
+    "prompt": "Create an architecture diagram as a standalone HTML file in this directory: a web app talks to an API service, the API reads and writes PostgreSQL and publishes jobs to a payment-queue worker. Make it explorable with a dark/light theme.",
+    "files": {},
+    "accept": {
+      "glob": "**/*.html",
+      "min_bytes": 5000,
+      "contains": [
+        "(?i)<svg",
+        "(?i)postgres|queue|api"
+      ]
+    },
+    "note": "Produces the Archify standalone HTML diagram with the three services."
+  }
+]

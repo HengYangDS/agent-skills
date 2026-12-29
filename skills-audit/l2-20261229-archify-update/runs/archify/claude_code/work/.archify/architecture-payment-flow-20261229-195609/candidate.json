@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Web app, API service and payment queue",
+    "locale": "en",
+    "output": "web-app-architecture.html",
+    "quality_profile": "showcase"
+  },
+  "layout": { "mode": "grid", "cols": 3 },
+  "components": [
+    { "id": "web", "type": "frontend", "icon": "globe", "label": "Web app", "sublabel": "Browser client", "row": 1, "col": 0 },
+    { "id": "api", "type": "backend", "icon": "server", "label": "API service", "sublabel": "Handles requests", "row": 1, "col": 1 },
+    { "id": "db", "type": "database", "icon": "database", "label": "PostgreSQL", "sublabel": "Application data", "row": 0, "col": 2 },
+    { "id": "queue", "type": "messagebus", "icon": "queue", "label": "Payment queue", "sublabel": "Pending payment jobs", "row": 1, "col": 2 },
+    { "id": "worker", "type": "backend", "icon": "bot", "label": "Payment worker", "sublabel": "Processes queued jobs", "row": 2, "col": 2 }
+  ],
+  "boundaries": [
+    { "kind": "region", "label": "Application services", "wraps": ["api", "queue", "worker"] },
+    { "kind": "security-group", "label": "Data store", "wraps": ["db"] }
+  ],
+  "connections": [
+    { "id": "calls", "from": "web", "to": "api", "label": "HTTPS requests", "variant": "emphasis" },
+    { "id": "reads-writes", "from": "api", "to": "db", "label": "Reads and writes", "variant": "emphasis" },
+    { "id": "publishes", "from": "api", "to": "queue", "label": "Publishes payment jobs", "variant": "dashed" },
+    { "id": "consumes", "from": "queue", "to": "worker", "label": "Delivers jobs", "variant": "dashed" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Request path", "items": ["The web app calls the API service over HTTPS.", "The API service reads and writes PostgreSQL."] },
+    { "dot": "amber", "title": "Async payment jobs", "items": ["The API service publishes payment jobs to the queue.", "The payment worker consumes queued jobs."] }
+  ]
+}

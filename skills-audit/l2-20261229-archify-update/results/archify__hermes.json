@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-29T19:54:39+08:00",
+ "ended": "2026-12-29T19:55:39+08:00",
+ "seconds": 60.6,
+ "exit": 0,
+ "session_id": "local-018a1461d73d9456a8f8216123443c18d880cadcef84243811bcd2ba9aea2d5c",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/tt-a1i--archify\", \"linked_files\": {\"references\": [\"references/authoring-contract.md\", \"reference"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok [architecture-payments.html: ok (865381 bytes)]"
+ ],
+ "verdict": "passed",
+ "package": "archify",
+ "harness": "hermes"
+}

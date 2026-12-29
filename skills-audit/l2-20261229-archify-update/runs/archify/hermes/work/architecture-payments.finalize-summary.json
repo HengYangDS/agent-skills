@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/hermes/work/candidate.json",
+    "sha256": "a5249ad152848f159422c715c347f49597b518f5b981c818aa778496cad01d32",
+    "bytes": 1714
+  },
+  "artifact": {
+    "path": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/hermes/work/architecture-payments.html",
+    "sha256": "7d8d859ee2d6335902813355cb63653c493d3227921a7271af6224872c302b9a",
+    "bytes": 865381
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/hermes/work/architecture-payments.finalize.json",
+    "summaryReceipt": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/hermes/work/architecture-payments.finalize-summary.json",
+    "browserCheckReceipt": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/hermes/work/architecture-payments.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.5.0",
+    "availableVersion": "3.5.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-29T11:55:26.646Z",
+    "source": "network",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 3182,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

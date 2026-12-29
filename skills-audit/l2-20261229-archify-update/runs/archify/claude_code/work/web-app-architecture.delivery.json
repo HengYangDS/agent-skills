@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "9f41a2b3-ee3d-4800-bd28-a2d66ccb19d4",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/claude_code/work/.archify/architecture-payment-flow-20261229-195609/candidate.json",
+  "output": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/claude_code/work/web-app-architecture.html",
+  "specification": {
+    "sha256": "951b5417c76b8df486767cf0b30281c199e3e4ff10c86fba3d487283e2aea188",
+    "bytes": 1960
+  },
+  "artifact": {
+    "sha256": "c28e96467a3b7392a7f200bee9006899cab53f30de3853379951d60bc3072a33",
+    "bytes": 866335
+  }
+}

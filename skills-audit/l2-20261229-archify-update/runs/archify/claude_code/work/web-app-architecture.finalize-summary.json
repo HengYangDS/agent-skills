@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/claude_code/work/.archify/architecture-payment-flow-20261229-195609/candidate.json",
+    "sha256": "951b5417c76b8df486767cf0b30281c199e3e4ff10c86fba3d487283e2aea188",
+    "bytes": 1960
+  },
+  "artifact": {
+    "path": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/claude_code/work/web-app-architecture.html",
+    "sha256": "c28e96467a3b7392a7f200bee9006899cab53f30de3853379951d60bc3072a33",
+    "bytes": 866335
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/claude_code/work/web-app-architecture.finalize.json",
+    "summaryReceipt": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/claude_code/work/web-app-architecture.finalize-summary.json",
+    "browserCheckReceipt": "/Users/yheng/projects/agent-skills-worktrees/20261229-archify-l2-review/skills-audit/l2-20261229-archify-update/runs/archify/claude_code/work/web-app-architecture.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.5.0",
+    "availableVersion": "3.5.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-29T11:55:26.646Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 1884,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}
