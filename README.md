@@ -20,3 +20,7 @@ and the managed harnesses. It owns no skill package and no live deployment state
 Use `mise install --locked`, then `mise run test` for the unit suite. `python3 -I -B tools/intent.py
 --evaluate --check` and `python3 -I tools/skills-consistency.py` are the two read-only checks;
 [AGENTS.md](AGENTS.md) describes every command.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

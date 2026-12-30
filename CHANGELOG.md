@@ -4,6 +4,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/), and versions
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-30
+
+### Added
+
+- License the repository under MIT (`LICENSE`, declared in `pyproject.toml` and linked from the README).
+- Declare the release policy in `.ethos/release.toml`: protected branches `main` and `dev`, protected tags `v*`, and the `spdx-2.3-json` attestation format.
+- Declare the version once in `VERSION`; `pyproject.toml` reads it dynamically.
+
 ### Changed
 
 - Lock ETHOS `0.3.0-beta.3` instead of `0.3.0-beta.2` and rebind the hook runtime to it. No

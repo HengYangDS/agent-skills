@@ -1,9 +1,15 @@
 [project]
 name = "agent-skills"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Workstation agent-Skill governance: the standard, the deployment intent and the read-only checks over them."
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.14,<3.15"
 dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
 [dependency-groups]
 dev = [
@@ -14,3 +20,8 @@ dev = [
 
 [tool.uv]
 package = false
+
+# VERSION is the only version source, as ETHOS requires of a repository that tags releases.
+[tool.hatch.version]
+path = "VERSION"
+pattern = "^(?P<version>\\S+)$"

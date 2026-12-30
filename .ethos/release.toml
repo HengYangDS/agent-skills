@@ -1,7 +1,4 @@
 # Publication peer for `ethos publish`; the GitHub remote is the repository's only remote.
-[protected_refs]
-branches = ["main", "dev"]
-
 [[publication.peers]]
 id = "github"
 provider = "github"
@@ -11,3 +8,10 @@ capabilities = ["repository", "publication"]
 
 [release]
 mirror = "accepted_ff"
+
+[protected_refs]
+branches = ["main", "dev"]
+tags = ["v*"]
+
+[attestation]
+formats = ["spdx-2.3-json"]
