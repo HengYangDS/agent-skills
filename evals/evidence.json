@@ -177,37 +177,6 @@
       "evidence": ["skills-audit/l2-20261219-cases/results/analysis-memo-writer__hermes.json"]
     },
     {
-      "package": "emilkowalski--animate",
-      "harness": "claude_code",
-      "revision": "12e7dd724465c490444ce0c4bab340752cc074c35e366c813de0d689f988c7d5",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": ["skills-audit/l2-20261219-cases/results/animate__claude_code.json"]
-    },
-    {
-      "package": "emilkowalski--animate",
-      "harness": "codex",
-      "revision": "12e7dd724465c490444ce0c4bab340752cc074c35e366c813de0d689f988c7d5",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": ["skills-audit/l2-20261219-cases/results/animate__codex.json"]
-    },
-    {
-      "package": "emilkowalski--animate",
-      "harness": "hermes",
-      "revision": "12e7dd724465c490444ce0c4bab340752cc074c35e366c813de0d689f988c7d5",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/animate__hermes.json",
-        "skills-audit/l2-20261219-cases/results/animate__hermes-explicit.json"
-      ],
-      "note": "the plain request did not select the skill; the task passed when the skill was named"
-    },
-    {
       "package": "emilkowalski--animate-expo",
       "harness": "claude_code",
       "revision": "53d7f68e9744a69c5b2b3d2ecce4373b2b844590d4650fd5ea34e83f2f97c412",
@@ -1953,39 +1922,6 @@
         "skills-audit/l2-20261222-appupdate/results/figma__hermes.json"
       ],
       "note": "passed at the earlier contents and again after the 14:03 app update on 2026-12-22"
-    },
-    {
-      "package": "emilkowalski--find-animation-opportunities",
-      "harness": "claude_code",
-      "revision": "581d62355143b0db37032807e70bfaa3ab4c31c28f2a614581d47a57b53bc6e2",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/find-animation-opportunities__claude_code.json"
-      ]
-    },
-    {
-      "package": "emilkowalski--find-animation-opportunities",
-      "harness": "codex",
-      "revision": "581d62355143b0db37032807e70bfaa3ab4c31c28f2a614581d47a57b53bc6e2",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/find-animation-opportunities__codex.json"
-      ]
-    },
-    {
-      "package": "emilkowalski--find-animation-opportunities",
-      "harness": "hermes",
-      "revision": "581d62355143b0db37032807e70bfaa3ab4c31c28f2a614581d47a57b53bc6e2",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": [
-        "skills-audit/l2-20261219-cases/results/find-animation-opportunities__hermes.json"
-      ]
     },
     {
       "package": "vercel-labs--find-skills",
@@ -4366,33 +4302,6 @@
         "skills-audit/l2-20261219-update/results/reverse-engineer-anything__hermes.json"
       ],
       "note": "passed at the earlier content on 2026-12-19 and again after the update to rea 7.2.0"
-    },
-    {
-      "package": "emilkowalski--review-animations",
-      "harness": "claude_code",
-      "revision": "5e8151b4d45d93e13d433abdec7cf783e5bfa3ad5950cc4ab85c751e18da1e78",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": ["skills-audit/l2-20261219-backlog/results/review-animations__claude_code.json"]
-    },
-    {
-      "package": "emilkowalski--review-animations",
-      "harness": "codex",
-      "revision": "5e8151b4d45d93e13d433abdec7cf783e5bfa3ad5950cc4ab85c751e18da1e78",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": ["skills-audit/l2-20261219-backlog/results/review-animations__codex.json"]
-    },
-    {
-      "package": "emilkowalski--review-animations",
-      "harness": "hermes",
-      "revision": "5e8151b4d45d93e13d433abdec7cf783e5bfa3ad5950cc4ab85c751e18da1e78",
-      "state": "passed",
-      "since": "2026-12-19",
-      "layer": "L2",
-      "evidence": ["skills-audit/l2-20261219/results/review-animations__hermes.json"]
     },
     {
       "package": "hengyangds--review-router",
