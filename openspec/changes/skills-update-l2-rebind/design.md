@@ -29,6 +29,10 @@ deployed; the other five have 14 rows (hermes-agent 2, the other four 3 each).
   subagent judged with `claude_skill`, codex and hermes through `l2_runner.py`.
 - Rebind each row to the new content hash, `since` 2026-12-30, with the new
   batch result path appended to `evidence`.
+- Record the three `source_gone` packages as accepted findings
+  (`update:emilkowalski--<name>@*`) with the owner's 2026-12-28 word
+  「都先保留」 and the upstream merge as the reason, so the daily check stops
+  reporting them while the packages stay in the library.
 
 ## Risks / Trade-offs
 

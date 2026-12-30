@@ -40,6 +40,18 @@
     {
       "finding": "unmanaged:hermes:symphron-*",
       "reason": "Product-bundled Skill folder written by the symphron installer (symphron install --apply) into each harness root; symphron owns it and the library neither duplicates nor deploys it (STANDARD.md channels). Accepted 2026-12-25."
+    },
+    {
+      "finding": "update:emilkowalski--animate@*",
+      "reason": "Owner kept the three source_gone packages on 2026-12-28 (「都先保留」). Upstream commit 4d18fa4f08 on 2026-12-25 merged them: animate into emil-design-eng; review-animations and find-animation-opportunities into improve-animations (both in the library, L2 passed 2026-12-28). Kept at the owner's word; see records/2026-12-30-update.md."
+    },
+    {
+      "finding": "update:emilkowalski--find-animation-opportunities@*",
+      "reason": "Owner kept the three source_gone packages on 2026-12-28 (「都先保留」). Upstream commit 4d18fa4f08 on 2026-12-25 merged them: animate into emil-design-eng; review-animations and find-animation-opportunities into improve-animations (both in the library, L2 passed 2026-12-28). Kept at the owner's word; see records/2026-12-30-update.md."
+    },
+    {
+      "finding": "update:emilkowalski--review-animations@*",
+      "reason": "Owner kept the three source_gone packages on 2026-12-28 (「都先保留」). Upstream commit 4d18fa4f08 on 2026-12-25 merged them: animate into emil-design-eng; review-animations and find-animation-opportunities into improve-animations (both in the library, L2 passed 2026-12-28). Kept at the owner's word; see records/2026-12-30-update.md."
     }
   ]
 }

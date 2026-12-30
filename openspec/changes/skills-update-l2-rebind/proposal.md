@@ -19,6 +19,11 @@ the owner said 「都先保留」 on 2026-12-28.
 - Rebind the 14 L2 rows in `evals/evidence.json` to the new content hashes,
   `since` 2026-12-30, and record the rerun results.
 - Add `records/2026-12-30-update.md`.
+- Add three `accepted` entries to `tools/skills-consistency.json` for the
+  `source_gone` findings of `emilkowalski--animate`,
+  `emilkowalski--find-animation-opportunities` and
+  `emilkowalski--review-animations`, recording the owner's 2026-12-28
+  「都先保留」 and the upstream merge (`4d18fa4f08`, 2026-12-25).
 
 **BREAKING**: none. No standard or intent requirement changes; `.openspec.yaml`
 sets `skip_specs: true`.
@@ -36,4 +41,4 @@ None.
 ## Impact
 
 `evals/evidence.json`, `skills-audit/l2-20261230-update/`,
-`records/2026-12-30-update.md`.
+`records/2026-12-30-update.md`, `tools/skills-consistency.json`.
