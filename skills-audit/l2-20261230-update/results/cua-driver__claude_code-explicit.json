@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-30T10:40:53+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(trycua--cua-driver)",
+  "Bash: {\"command\": \"ls /Users/yheng/.claude/skills/trycua--cua-driver/; wc -l /Users/yheng/.claude/skills/trycua--cua-driver/*.md\", \"description\": \"List skill referenc",
+  "Bash: {\"command\": \"ls /Users/yheng/.claude/skills/trycua--cua-driver/; wc -l /Users/yheng/.claude/skills/trycua--cua-driver/*.md\", \"description\": \"List skill referenc"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6333 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/72c0182d-4c57-4ea3-969e-808c4702e6c5/tasks/aff5f4e50c934a57c.output",
+ "package": "cua-driver",
+ "harness": "claude_code-explicit"
+}

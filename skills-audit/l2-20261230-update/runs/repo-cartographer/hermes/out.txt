@@ -1,0 +1,8 @@
+I mapped the checkout flow and wrote two deliverables in the workspace root:
+
+- `out.md` — handoff with entry point (`app/routes.py:post_checkout`), flow (route → `services.checkout` → `db.get_cart` / `db.save_order` → `ORDERS` dict → returned order), dependencies, and explicit uncertainties.
+- `.code-map/INDEX.md`, `.code-map/graph.json`, `.code-map/handshake.json` — code map cache.
+
+Key uncertainties: the HTTP binding (`POST /checkout`), request shape, and the "database" (module-level in-memory `ORDERS` dict, always written at key `1`) are inferred/confirmed stubs, not real infrastructure.
+
+Skipped: running the flow (no framework or test harness present). Risk: route and persistence assumptions come only from names and stub code.

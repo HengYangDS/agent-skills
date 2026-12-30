@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API gateway request flow</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #f5f5f5; color: #2d3142; font-family: Geist, system-ui, sans-serif }
+  main { max-width: 864px; margin: auto; padding: 32px 20px }
+  p, .label { font: 500 11px 'Geist Mono', ui-monospace, monospace; letter-spacing: .14em; color: #4f5d75; fill: #4f5d75 }
+  p { margin: 0 0 8px }
+  h1 { font: 400 32px 'Instrument Serif', 'Noto Serif', serif; letter-spacing: -.02em; margin: 0 }
+  .diagram-container { overflow-x: auto }
+  svg { display: block; width: 100%; min-width: 672px; text-anchor: middle }
+  text { font-size: 14px; font-weight: 600; fill: #2d3142 }
+  .flow { fill: none; stroke: #4f5d75; stroke-width: 1.6; marker-end: url(#arrow) }
+  .steps { fill: #f5f5f5; stroke: #2d3142; stroke-width: 1.4 }
+  @media print { .diagram-container { overflow-x: visible } svg { min-width: 0 } }
+</style>
+</head>
+<body>
+<main>
+  <p>FLOWCHART</p>
+  <h1>API gateway request flow</h1>
+  <div class="diagram-container" tabindex="0" role="region" aria-label="Request routing diagram">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 608" role="img" aria-labelledby="request-flow-title request-flow-desc">
+      <title id="request-flow-title">API gateway request flow</title>
+      <desc id="request-flow-desc">The API gateway routes each request to either the orders service, which writes to PostgreSQL, or the search service, which queries Elasticsearch, then returns the response to the caller.</desc>
+      <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+          <polygon points="0,0 8,3 0,6" fill="#4f5d75"/>
+        </marker>
+      </defs>
+      <rect width="672" height="608" fill="#f5f5f5"/>
+      <g class="flow">
+        <line x1="336" y1="80" x2="336" y2="118"/>
+        <line x1="336" y1="168" x2="336" y2="206"/>
+        <path d="M232 256 H160 Q152 256 152 264 V318"/>
+        <path d="M440 256 H512 Q520 256 520 264 V318"/>
+        <line x1="152" y1="368" x2="152" y2="406"/>
+        <line x1="520" y1="368" x2="520" y2="406"/>
+        <path d="M152 456 V484 Q152 492 160 492 H331"/>
+        <path d="M520 456 V484 Q520 492 512 492 H341"/>
+        <line x1="336" y1="496" x2="336" y2="526"/>
+      </g>
+      <rect x="156" y="228" width="72" height="20" fill="#f5f5f5"/>
+      <rect x="444" y="228" width="72" height="20" fill="#f5f5f5"/>
+      <g class="label">
+        <text class="label" x="192" y="242">ORDERS</text>
+        <text class="label" x="480" y="242">SEARCH</text>
+      </g>
+      <g class="steps">
+        <rect x="264" y="40" width="144" height="40" rx="20"/>
+        <rect x="224" y="120" width="224" height="48" rx="6" fill="#ececec"/>
+        <polygon points="336,208 440,256 336,304 232,256" fill="#f5e7e4" stroke="#bf4520" stroke-width="2"/>
+        <rect x="40" y="320" width="224" height="48" rx="6" fill="#ececec"/>
+        <rect x="408" y="320" width="224" height="48" rx="6" fill="#ececec"/>
+        <rect x="40" y="408" width="224" height="48" rx="6"/>
+        <rect x="408" y="408" width="224" height="48" rx="6"/>
+        <rect x="192" y="528" width="288" height="40" rx="20"/>
+      </g>
+      <circle cx="336" cy="492" r="4" fill="#2d3142"/>
+      <text x="336" y="65">Request</text>
+      <text x="336" y="149">API gateway</text>
+      <text x="336" y="261" style="fill:#bf4520">Which service?</text>
+      <text x="152" y="349">Orders service</text>
+      <text x="520" y="349">Search service</text>
+      <text x="152" y="437">Write to PostgreSQL</text>
+      <text x="520" y="437">Query Elasticsearch</text>
+      <text x="336" y="553">API gateway returns the response</text>
+    </svg>
+  </div>
+</main>
+</body>
+</html>

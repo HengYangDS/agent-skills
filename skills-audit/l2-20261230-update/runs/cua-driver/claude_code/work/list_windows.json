@@ -1,0 +1,639 @@
+{
+  "current_space_id": 232,
+  "windows": [
+    {
+      "app_name": "CursorUIViewService",
+      "bounds": {
+        "height": 64.0,
+        "width": 64.0,
+        "x": 514.0,
+        "y": 1054.0
+      },
+      "current_space_id": null,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": null,
+      "pid": 1858,
+      "space_ids": null,
+      "title": "",
+      "window_id": 7240,
+      "z_index": null
+    },
+    {
+      "app_name": "Otty",
+      "bounds": {
+        "height": 32.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 36273,
+      "space_ids": [
+        226
+      ],
+      "title": "",
+      "window_id": 7119,
+      "z_index": null
+    },
+    {
+      "app_name": "Otty",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 36273,
+      "space_ids": [
+        226
+      ],
+      "title": "yheng@yheng-macbook-pro:~",
+      "window_id": 7113,
+      "z_index": null
+    },
+    {
+      "app_name": "Google Chrome",
+      "bounds": {
+        "height": 378.0,
+        "width": 1512.0,
+        "x": 99.0,
+        "y": 59.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 28480,
+      "space_ids": [
+        221
+      ],
+      "title": "",
+      "window_id": 7079,
+      "z_index": null
+    },
+    {
+      "app_name": "Google Chrome",
+      "bounds": {
+        "height": 124.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 28480,
+      "space_ids": [
+        221
+      ],
+      "title": "",
+      "window_id": 6965,
+      "z_index": null
+    },
+    {
+      "app_name": "Google Chrome",
+      "bounds": {
+        "height": 41.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 28480,
+      "space_ids": [
+        221
+      ],
+      "title": "",
+      "window_id": 6954,
+      "z_index": null
+    },
+    {
+      "app_name": "Google Chrome",
+      "bounds": {
+        "height": 47.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 74.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 28480,
+      "space_ids": [
+        221
+      ],
+      "title": "",
+      "window_id": 6953,
+      "z_index": null
+    },
+    {
+      "app_name": "Google Chrome",
+      "bounds": {
+        "height": 996.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 121.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 28480,
+      "space_ids": [
+        221
+      ],
+      "title": "Created by me · Issues",
+      "window_id": 6952,
+      "z_index": null
+    },
+    {
+      "app_name": "访达",
+      "bounds": {
+        "height": 52.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 867,
+      "space_ids": [
+        216
+      ],
+      "title": "",
+      "window_id": 6538,
+      "z_index": null
+    },
+    {
+      "app_name": "访达",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 867,
+      "space_ids": [
+        216
+      ],
+      "title": "/Users/yheng/projects/data-department-recruitment",
+      "window_id": 6531,
+      "z_index": null
+    },
+    {
+      "app_name": "WebThumbnailExte",
+      "bounds": {
+        "height": 0.0,
+        "width": 0.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "current_space_id": null,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": null,
+      "pid": 41884,
+      "space_ids": null,
+      "title": "",
+      "window_id": 6101,
+      "z_index": null
+    },
+    {
+      "app_name": "nsattributedstringagent",
+      "bounds": {
+        "height": 0.0,
+        "width": 0.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "current_space_id": null,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": null,
+      "pid": 88844,
+      "space_ids": null,
+      "title": "",
+      "window_id": 6039,
+      "z_index": null
+    },
+    {
+      "app_name": "WindowManager",
+      "bounds": {
+        "height": 1071.0,
+        "width": 1684.0,
+        "x": 5.0,
+        "y": 38.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 850,
+      "space_ids": [
+        1
+      ],
+      "title": "Gesture Blocking Overlay",
+      "window_id": 4994,
+      "z_index": null
+    },
+    {
+      "app_name": "贝锐向日葵",
+      "bounds": {
+        "height": 40.0,
+        "width": 280.0,
+        "x": 1424.0,
+        "y": 53.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 8,
+      "on_current_space": false,
+      "pid": 1016,
+      "space_ids": [
+        1
+      ],
+      "title": "",
+      "window_id": 5290,
+      "z_index": null
+    },
+    {
+      "app_name": "访达",
+      "bounds": {
+        "height": 88.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 867,
+      "space_ids": [
+        30
+      ],
+      "title": "",
+      "window_id": 4230,
+      "z_index": null
+    },
+    {
+      "app_name": "访达",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 867,
+      "space_ids": [
+        30
+      ],
+      "title": "/Users/yheng/projects/architecture-publications",
+      "window_id": 4229,
+      "z_index": null
+    },
+    {
+      "app_name": "WindowManager",
+      "bounds": {
+        "height": 97.0,
+        "width": 68.0,
+        "x": 15.0,
+        "y": 463.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 850,
+      "space_ids": [
+        1
+      ],
+      "title": "Gesture Blocking Overlay",
+      "window_id": 4979,
+      "z_index": null
+    },
+    {
+      "app_name": "WindowManager",
+      "bounds": {
+        "height": 162.0,
+        "width": 159.0,
+        "x": 15.0,
+        "y": 616.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 850,
+      "space_ids": [
+        1
+      ],
+      "title": "Gesture Blocking Overlay",
+      "window_id": 3574,
+      "z_index": null
+    },
+    {
+      "app_name": "访达",
+      "bounds": {
+        "height": 52.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 867,
+      "space_ids": [
+        131
+      ],
+      "title": "",
+      "window_id": 4557,
+      "z_index": null
+    },
+    {
+      "app_name": "访达",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 867,
+      "space_ids": [
+        131
+      ],
+      "title": "/Users/yheng/Documents",
+      "window_id": 4552,
+      "z_index": null
+    },
+    {
+      "app_name": "Ollama",
+      "bounds": {
+        "height": 1020.0,
+        "width": 1510.0,
+        "x": 218.0,
+        "y": 73.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 13314,
+      "space_ids": [
+        1
+      ],
+      "title": "Ollama",
+      "window_id": 3135,
+      "z_index": null
+    },
+    {
+      "app_name": "访达",
+      "bounds": {
+        "height": 52.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 867,
+      "space_ids": [
+        82
+      ],
+      "title": "",
+      "window_id": 2094,
+      "z_index": null
+    },
+    {
+      "app_name": "访达",
+      "bounds": {
+        "height": 52.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 867,
+      "space_ids": [
+        73
+      ],
+      "title": "",
+      "window_id": 1878,
+      "z_index": null
+    },
+    {
+      "app_name": "贝锐向日葵",
+      "bounds": {
+        "height": 500.0,
+        "width": 500.0,
+        "x": 0.0,
+        "y": 617.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 1016,
+      "space_ids": [
+        1
+      ],
+      "title": "",
+      "window_id": 91,
+      "z_index": null
+    },
+    {
+      "app_name": "贝锐向日葵",
+      "bounds": {
+        "height": 640.0,
+        "width": 1000.0,
+        "x": 364.0,
+        "y": 255.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 1016,
+      "space_ids": [
+        1
+      ],
+      "title": "向日葵远程控制",
+      "window_id": 88,
+      "z_index": null
+    },
+    {
+      "app_name": "Claude",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": true,
+      "layer": 0,
+      "on_current_space": true,
+      "pid": 59492,
+      "space_ids": [
+        232
+      ],
+      "title": "Claude",
+      "window_id": 7171,
+      "z_index": 0
+    },
+    {
+      "app_name": "闪连 VPN",
+      "bounds": {
+        "height": 600.0,
+        "width": 551.0,
+        "x": 588.0,
+        "y": 275.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 1084,
+      "space_ids": [
+        1
+      ],
+      "title": "闪连 VPN",
+      "window_id": 37,
+      "z_index": null
+    },
+    {
+      "app_name": "Claude",
+      "bounds": {
+        "height": 32.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": true,
+      "layer": 0,
+      "on_current_space": true,
+      "pid": 59492,
+      "space_ids": [
+        232
+      ],
+      "title": "",
+      "window_id": 7179,
+      "z_index": 1
+    },
+    {
+      "app_name": "访达",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 867,
+      "space_ids": [
+        82
+      ],
+      "title": "/Users/yheng/projects/architecture-publications",
+      "window_id": 2088,
+      "z_index": null
+    },
+    {
+      "app_name": "WindowManager",
+      "bounds": {
+        "height": 498.0,
+        "width": 500.0,
+        "x": 0.0,
+        "y": 616.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 850,
+      "space_ids": [
+        1
+      ],
+      "title": "Gesture Blocking Overlay",
+      "window_id": 53,
+      "z_index": null
+    },
+    {
+      "app_name": "WindowManager",
+      "bounds": {
+        "height": 421.0,
+        "width": 654.0,
+        "x": 184.0,
+        "y": 86.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 850,
+      "space_ids": [
+        1
+      ],
+      "title": "Gesture Blocking Overlay",
+      "window_id": 604,
+      "z_index": null
+    },
+    {
+      "app_name": "访达",
+      "bounds": {
+        "height": 1084.0,
+        "width": 1728.0,
+        "x": 0.0,
+        "y": 33.0
+      },
+      "current_space_id": 232,
+      "is_on_screen": false,
+      "layer": 0,
+      "on_current_space": false,
+      "pid": 867,
+      "space_ids": [
+        73
+      ],
+      "title": "/Users/yheng/projects/dmgr",
+      "window_id": 1872,
+      "z_index": null
+    }
+  ]
+}

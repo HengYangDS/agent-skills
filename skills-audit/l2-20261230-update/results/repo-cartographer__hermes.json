@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-30T10:31:53+08:00",
+ "ended": "2026-12-30T10:32:22+08:00",
+ "seconds": 29.1,
+ "exit": 0,
+ "session_id": "local-70cca4dc0442df61866e41ec08d4716442f622500153ac875c1db9dd9ea256e6",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/henrique-all--repo-cartographer\", \"linked_files\": {\"templates\": [\"templates/graph.template.json\"], \"scripts\": [\""
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2214 bytes)",
+  "files .code-map/**: 4"
+ ],
+ "verdict": "passed",
+ "package": "repo-cartographer",
+ "harness": "hermes"
+}

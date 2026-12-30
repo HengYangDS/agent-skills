@@ -1,0 +1,5 @@
+已创建 [request-flow.html](./request-flow.html)，可直接在浏览器中离线打开。
+
+流程图完整展示了 API 网关的两条分支、PostgreSQL 写入、Elasticsearch 查询，以及网关返回响应的过程。
+
+采用默认浅色样式，离线检查和几何检查均已通过。受浏览器运行权限限制，尚未完成视觉复核。

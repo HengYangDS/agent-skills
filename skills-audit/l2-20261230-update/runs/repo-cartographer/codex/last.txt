@@ -1,0 +1,9 @@
+已完成结账流程映射和交接文档。
+
+- [out.md](out.md) — 入口、调用链、返回路径、依赖和未确认事项。
+- [.code-map/INDEX.md](.code-map/INDEX.md) — 快速索引。
+- [.code-map/graph.json](.code-map/graph.json) — 包含文件哈希和调用关系的缓存。
+
+已验证 `post_checkout → checkout → get_cart → save_order`。连续两次调用确认，订单保存在内存字典中，每次都会覆盖上一笔订单。
+
+**未证实**：仓库没有提供 HTTP 路由注册或持久化数据库实现。未修改应用源码，也未变更现有工作区租约。

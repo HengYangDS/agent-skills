@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2026-12-30T10:22:29+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Bash: {\"command\": \"cd ~/.claude/skills/henrique-all--repo-cartographer && find . -type f | head -30 && wc -l SKILL.md && cat SKILL.md\", \"description\": \"Read repo-cart",
+  "Bash: {\"command\": \"cd ~/.claude/skills/henrique-all--repo-cartographer && grep -nE \\\"\\\\.py|python|EXT|extensions\\\" scripts/cartographer.js | head -20; cat schemas/gra",
+  "Bash: {\"command\": \"cd ~/.claude/skills/henrique-all--repo-cartographer && sed -n 60,200p schemas/graph.schema.json; echo ----; cat schemas/handshake.schema.json\", \"de"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4345 bytes)",
+  "files .code-map/**: 4"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/72c0182d-4c57-4ea3-969e-808c4702e6c5/tasks/a9976373e11855bd0.output",
+ "package": "repo-cartographer",
+ "harness": "claude_code"
+}

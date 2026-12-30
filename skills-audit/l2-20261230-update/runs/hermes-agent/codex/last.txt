@@ -1,0 +1,5 @@
+已写入 [out.md](./out.md)，包含创建命令、完整的 `SKILL.md` 示例、文件路径和验证方法。
+
+本机 Hermes Agent v1.0.8 的技能目录是 `/Users/yheng/.hermes/skills/`。
+
+我只读核查了本机安装和配置，未实际创建技能或修改 Hermes。

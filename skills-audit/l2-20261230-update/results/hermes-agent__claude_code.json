@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2026-12-30T10:25:40+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Bash: {\"command\": \"ls -la ~/.hermes/hermes-agent/ | head -40; ls ~/.hermes/skills/hermes-agent/ 2>/dev/null; ls ~/.hermes/skills/hermes-agent/* 2>/dev/null | head -40",
+  "Bash: {\"command\": \"ls -la ~/.hermes/hermes-agent/ | head -40; ls ~/.hermes/skills/hermes-agent/ 2>/dev/null; ls ~/.hermes/skills/hermes-agent/* 2>/dev/null | head -40",
+  "Bash: {\"command\": \"ls -la ~/.hermes/skills/hermes-agent/; find ~/.hermes/skills/hermes-agent -maxdepth 3 | head -50\", \"description\": \"List hermes-agent bundled skill "
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4173 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/72c0182d-4c57-4ea3-969e-808c4702e6c5/tasks/aa7ef9ae6bc18167c.output",
+ "package": "hermes-agent",
+ "harness": "claude_code"
+}

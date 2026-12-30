@@ -1,0 +1,11 @@
+**第一步已完成。** 已在当前目录创建 `task_plan.md`、`findings.md`、`progress.md`，并将状态写入 [out.md](./out.md)。
+
+CSV 转 JSON 命令行工具已可运行：
+
+```bash
+python3.14 csv_to_json.py input.csv > output.json
+```
+
+测试通过 **1/1**，覆盖带逗号的字段、中文和前导零。
+
+按要求停在第一步。仅含表头的文件、格式错误和文件读取失败的测试留待第二步。

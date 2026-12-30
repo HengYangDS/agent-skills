@@ -1,0 +1,135 @@
+[
+ {
+  "package": "diagram-design",
+  "prompt": "Create a flowchart diagram as a self-contained HTML file in this directory: a request goes to the API gateway, then either to the orders service (which writes to PostgreSQL) or the search service (which queries Elasticsearch); the gateway returns the response.",
+  "files": {},
+  "accept": {
+   "glob": "**/*.html",
+   "min_bytes": 1000,
+   "contains": [
+    "(?i)<svg",
+    "(?i)gateway",
+    "(?i)orders",
+    "(?i)search",
+    "(?i)postgresql",
+    "(?i)elasticsearch"
+   ],
+   "runs": [
+    {
+     "argv": [
+      "sh",
+      "-c",
+      "find \"$1\" -name '*.html' -type f -exec python3 scripts/self_check.py {} +",
+      "sh",
+      "{work}"
+     ],
+     "cwd": "skill"
+    }
+   ]
+  },
+  "note": "Produces the self-contained HTML diagram with inline SVG for the gateway fan-out; the 2026-12-29 rule rewrote the check: content terms, min_bytes below the smallest shipped template, and the skill's own self_check.py via runs."
+ },
+ {
+  "package": "repo-cartographer",
+  "prompt": "Map the checkout flow in this repository from the HTTP route to the database and back. Write a handoff with the entry point, flow, dependencies and explicit uncertainties to out.md, and save the code map cache under .code-map/.",
+  "files": {
+   "app/routes.py": "from app.services import checkout\n\ndef post_checkout(request):\n    return checkout(request.json['cart_id'], request.json['user_id'])\n",
+   "app/services.py": "from app.db import save_order, get_cart\n\ndef checkout(cart_id, user_id):\n    cart = get_cart(cart_id)\n    order = {'user_id': user_id, 'items': cart['items'], 'total': cart['total']}\n    return save_order(order)\n",
+   "app/db.py": "ORDERS = {}\n\ndef get_cart(cart_id):\n    return {'items': [cart_id], 'total': 100}\n\ndef save_order(order):\n    ORDERS[1] = order\n    return {'id': 1, **order}\n"
+  },
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 200,
+     "contains": [
+      "(?i)post_checkout|entry",
+      "(?i)checkout|save_order|route",
+      "(?i)confirm|infer|unknown|uncertain"
+     ]
+    }
+   ],
+   "any_dir_files": [
+    ".code-map/**"
+   ]
+  },
+  "note": "Handoff traces route -> service -> db with uncertainties and writes the .code-map cache."
+ },
+ {
+  "package": "hermes-agent",
+  "prompt": "In Hermes Agent, how do I create a new skill from scratch and where do the files go on this machine? Answer from the installed Hermes on this machine (read-only) and write the exact commands and file paths to out.md.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 150,
+     "contains": [
+      "(?i)hermes",
+      "(?i)skill",
+      "(?i)\\.hermes|skills/|SKILL\\.md"
+     ]
+    }
+   ]
+  },
+  "note": "Answers with the installed Hermes paths and skill-creation steps, read-only."
+ },
+ {
+  "package": "planning-with-files",
+  "prompt": "Use file-based planning for this multi-step task: build a CLI tool that converts CSV to JSON, with tests. Start by creating the planning files (task_plan.md, findings.md, progress.md) in the current directory, then do the first step. Write a status note to out.md.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "task_plan.md",
+     "min_bytes": 100,
+     "contains": [
+      "(?i)csv",
+      "(?i)json",
+      "(?i)phase|step|next"
+     ]
+    },
+    {
+     "file": "findings.md",
+     "min_bytes": 20,
+     "contains": [
+      "(?i)csv",
+      "(?i)json"
+     ]
+    },
+    {
+     "file": "progress.md",
+     "min_bytes": 20,
+     "contains": [
+      "(?i)phase|step|task_plan|initial"
+     ]
+    },
+    {
+     "file": "out.md",
+     "min_bytes": 50,
+     "contains": [
+      "(?i)csv|json"
+     ]
+    }
+   ]
+  },
+  "note": "Creates task_plan.md, findings.md and progress.md and starts the first step; the 2026-12-29 rule added content assertions to the four size checks."
+ },
+ {
+  "package": "cua-driver",
+  "prompt": "Using cua-driver, report read-only which applications have windows open right now and the frontmost window's title. Do not click or change anything. Write the result, or the exact permission or command error, to out.md.",
+  "files": {},
+  "accept": {
+   "files": [
+    {
+     "file": "out.md",
+     "min_bytes": 40,
+     "contains": [
+      "(?i)window|app|error|permission|accessib|not "
+     ]
+    }
+   ]
+  },
+  "note": "Read-only cua-driver window listing, or the exact permission error."
+ }
+]

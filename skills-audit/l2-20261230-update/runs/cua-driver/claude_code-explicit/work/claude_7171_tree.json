@@ -1,0 +1,34 @@
+{
+  "app_name": "Claude",
+  "coordinate_frame": "window",
+  "element_count": 500,
+  "elements_complete": true,
+  "filtered_element_count": 13,
+  "pid": 59492,
+  "returned_element_count": 13,
+  "snapshot_id": "s00000001",
+  "timeout_ms": 1000,
+  "timings_ms": {
+    "ax_launch_wait": 0,
+    "ax_walk": 102,
+    "capture_attempts": [],
+    "capture_total": 0,
+    "encode": 0,
+    "preflight": 0,
+    "revalidation": 0,
+    "total": 103
+  },
+  "total_element_count": 500,
+  "tree_format": "markdown",
+  "tree_markdown": "- [0] AXWindow \"Claude\" [actions=[raise]]\n  - AXGroup \"Claude\"\n    - [1] AXWebArea \"技能管理 - Claude Code\"\n      - [2] AXHeading \"Claude Code\"\n      - AXGroup \"Sidebar\"\n        - [7] AXRadioGroup \"Mode\"\n          - [8] AXRadioButton \"Claude\" [actions=[press]]\n      - [249] AXGroup \"Primary pane\" [actions=[press]]\n        - [256] AXGroup \"Session\" [actions=[press]]\n          - [257] AXGroup \"Chat messages\" [actions=[press]]\n            - AXGroup \"Message 47\"\n              - [264] AXHeading \"Claude responded: 回一条给「Hindsight 每日审计」会话，说明我的车道只动哪些路径，避免相撞。\"\n        - [458] AXPopUpButton \"Model: Suhe.AI · Claude Opus 5.6 · CC Extra\" [actions=[press]]\n        - [464] AXStaticText = \"Claude can modify or delete files without asking\"\n- [491] AXMenuBar [actions=[cancel]] (menus collapsed: closed menus are not read; run an item with invoke_menu path, which lists a level's items when a segment is not found)\n  - [493] AXMenuBarItem \"Claude\" [actions=[cancel,press,pick]]\n",
+  "truncated": false,
+  "ui_tree_revision": 1798598303208132,
+  "window_bounds": {
+    "height": 1084.0,
+    "width": 1728.0,
+    "x": 0.0,
+    "y": 33.0
+  },
+  "window_id": 7171,
+  "window_title": "Claude"
+}

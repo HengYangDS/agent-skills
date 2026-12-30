@@ -1,0 +1,113 @@
+{
+  "version": "1.0.0",
+  "createdAt": "2026-12-30T02:21:18Z",
+  "updatedAt": "2026-12-30T02:21:18Z",
+  "metadata": {
+    "generator": "repo-cartographer (manual; bundled scanner supports only .ts/.tsx/.js/.jsx/.json, not .py)",
+    "description": "Checkout flow: HTTP handler -> service -> in-memory store and back.",
+    "flow": "checkout"
+  },
+  "nodes": [
+    {
+      "id": "api:post_checkout",
+      "path": "app/routes.py",
+      "type": "api",
+      "layer": 3,
+      "hash": "c4a01378f1992f57dde649ceaf46f99cf6d4c929eccda10597c3312df39a4f31",
+      "mtime": 1798597176,
+      "lastIndexed": "2026-12-30T02:21:18Z",
+      "metadata": {
+        "symbol": "post_checkout",
+        "kind": "route handler (no framework binding in repo)",
+        "reads": ["request.json['cart_id']", "request.json['user_id']"],
+        "returns": "result of services.checkout"
+      }
+    },
+    {
+      "id": "backend:services.checkout",
+      "path": "app/services.py",
+      "type": "backend",
+      "layer": 4,
+      "hash": "21160b8450f75f77201fd51b7b3d24c93767eddd528d10b16fc9ea11b8eb5d6f",
+      "mtime": 1798597176,
+      "lastIndexed": "2026-12-30T02:21:18Z",
+      "metadata": {
+        "symbol": "checkout",
+        "builds": "{'user_id', 'items', 'total'}"
+      }
+    },
+    {
+      "id": "database:get_cart",
+      "path": "app/db.py",
+      "type": "database",
+      "layer": 5,
+      "hash": "fe927477cfa6db7bbe09daf5abbe188c878d9d879b806d603780c71c6f919fe9",
+      "mtime": 1798597176,
+      "lastIndexed": "2026-12-30T02:21:18Z",
+      "metadata": {
+        "symbol": "get_cart",
+        "kind": "stub reader; returns {'items': [cart_id], 'total': 100} for any cart_id"
+      }
+    },
+    {
+      "id": "database:save_order",
+      "path": "app/db.py",
+      "type": "database",
+      "layer": 5,
+      "hash": "fe927477cfa6db7bbe09daf5abbe188c878d9d879b806d603780c71c6f919fe9",
+      "mtime": 1798597176,
+      "lastIndexed": "2026-12-30T02:21:18Z",
+      "metadata": {
+        "symbol": "save_order",
+        "kind": "in-memory dict ORDERS; writes ORDERS[1] = order (id hard-coded); returns {'id': 1, **order}"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "api:post_checkout",
+      "target": "backend:services.checkout",
+      "relation": "calls checkout(request.json['cart_id'], request.json['user_id'])",
+      "status": "confirmed"
+    },
+    {
+      "source": "backend:services.checkout",
+      "target": "database:get_cart",
+      "relation": "calls get_cart(cart_id)",
+      "status": "confirmed"
+    },
+    {
+      "source": "backend:services.checkout",
+      "target": "database:save_order",
+      "relation": "calls save_order(order) and returns its result",
+      "status": "confirmed"
+    },
+    {
+      "source": "database:save_order",
+      "target": "api:post_checkout",
+      "relation": "return value {'id': 1, 'user_id', 'items', 'total'} propagated unchanged through checkout to the caller",
+      "status": "confirmed"
+    },
+    {
+      "source": "api:post_checkout",
+      "target": "HTTP route binding",
+      "relation": "no framework, decorator, path or HTTP method declared in repository",
+      "status": "unknown",
+      "reason": "Only a plain function named post_checkout exists; router registration is absent."
+    },
+    {
+      "source": "database:get_cart",
+      "target": "real cart store",
+      "relation": "cart lookup",
+      "status": "unknown",
+      "reason": "get_cart is a stub returning a fixed cart for every cart_id."
+    },
+    {
+      "source": "database:save_order",
+      "target": "persistent orders table",
+      "relation": "order persistence",
+      "status": "unknown",
+      "reason": "ORDERS is a module-level in-memory dict; no ORM, schema or migration exists."
+    }
+  ]
+}

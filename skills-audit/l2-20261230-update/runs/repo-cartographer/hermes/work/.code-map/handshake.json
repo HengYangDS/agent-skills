@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "timestamp": "2026-12-30T02:35:00.000Z",
+  "task": "Map the checkout flow from HTTP route to database and back",
+  "mode": "EXPLORE",
+  "entrypoint": {
+    "type": "route",
+    "value": "/checkout",
+    "resolvedPath": "app/routes.py"
+  },
+  "impact": {
+    "ui": [],
+    "state": [],
+    "api": ["POST /checkout"],
+    "backend": ["app/routes.py", "app/services.py"],
+    "database": ["app/db.py:get_cart", "app/db.py:save_order", "app/db.py:ORDERS"],
+    "infrastructure": []
+  },
+  "confidence": {
+    "api": 0.5,
+    "backend": 0.95,
+    "database": 0.8,
+    "infrastructure": 0.5
+  },
+  "unknowns": [
+    {"relation": "post_checkout -> HTTP route", "status": "inferred", "reason": "No framework decorator or router wiring; route inferred from function name."},
+    {"relation": "save_order -> database", "status": "inferred", "reason": "Writes to in-memory ORDERS dict, key hardcoded to 1."},
+    {"relation": "get_cart -> cart store", "status": "unknown", "reason": "Returns hardcoded stub {'items': [cart_id], 'total': 100}."}
+  ],
+  "suggestedRoute": null
+}

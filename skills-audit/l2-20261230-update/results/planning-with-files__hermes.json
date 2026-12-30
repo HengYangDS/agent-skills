@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-30T10:31:06+08:00",
+ "ended": "2026-12-30T10:31:53+08:00",
+ "seconds": 47.1,
+ "exit": 0,
+ "session_id": "local-89f88edc25c6722a79a89e34c7d943ee7b7a370fd6f4ef1df318e8daeaff64c1",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: OME:-}\\\\\\\" ]; then SH=\\\\\\\"$HOME/.claude/skills/planning-with-files/scripts/skill-hook.sh\\\\\\\"; [ -f \\\\\\\"$SH\\\\\\\" ] || SH=\\\\\\\"$HOME/.claude/plugins/ma"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "task_plan.md: ok (923 bytes)",
+  "findings.md: ok (585 bytes)",
+  "progress.md: ok (825 bytes)",
+  "out.md: ok (516 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "planning-with-files",
+ "harness": "hermes"
+}

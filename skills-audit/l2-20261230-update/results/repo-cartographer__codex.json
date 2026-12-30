@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-30T10:28:26+08:00",
+ "ended": "2026-12-30T10:29:50+08:00",
+ "seconds": 83.1,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "GENTS,reply-form}.md; rtk read ~/.codex/skills/henrique-all--repo-cartographer/SKILL.md; pwd; rtk ls -la'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status",
+  "GENTS,reply-form}.md; rtk read ~/.codex/skills/henrique-all--repo-cartographer/SKILL.md; pwd; rtk ls -la'\", \"aggregated_output\": \"---\\ntrigger: always_on\\n---\\",
+  "y-layout.md; /bin/ls -la . app ~/.codex/skills/henrique-all--repo-cartographer/scripts; git rev-parse --show-toplevel; /bin/ls ~/.local/bin/ethos /opt/homebrew"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2123 bytes)",
+  "files .code-map/**: 3"
+ ],
+ "verdict": "passed",
+ "package": "repo-cartographer",
+ "harness": "codex"
+}

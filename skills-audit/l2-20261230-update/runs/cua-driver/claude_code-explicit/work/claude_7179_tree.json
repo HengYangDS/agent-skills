@@ -1,0 +1,72 @@
+{
+  "app_name": "Claude",
+  "ax_enumeration": {
+    "ax_window_count": 1,
+    "children_count": 2,
+    "mapped_window_count": 1,
+    "union_count": 2,
+    "windows_count": 1
+  },
+  "background_input": {
+    "exact_window": {
+      "pid": 59492,
+      "status": "ax_unresolved",
+      "window_id": 7179
+    },
+    "observation": {
+      "frame_freshness": "unknown",
+      "one_shot_capture": "unavailable"
+    },
+    "routes": [
+      {
+        "reason": "off_space_or_ax_unresolved",
+        "route": "accessibility",
+        "status": "refused"
+      },
+      {
+        "reason": "off_space_or_ax_unresolved",
+        "route": "window_pointer",
+        "status": "refused"
+      },
+      {
+        "reason": "off_space_or_ax_unresolved",
+        "route": "pid_keyboard",
+        "status": "refused"
+      }
+    ]
+  },
+  "coordinate_frame": "window",
+  "degraded": true,
+  "degraded_reason": "ax_window_unresolved: the app has this window, but none of its 1 accessibility window(s) has this id. Rows of its other windows are left out",
+  "element_count": 0,
+  "elements_complete": true,
+  "escalation": {
+    "reason": "background input could reach another window of the app, so it is refused: read the window again, or act with delivery_mode:\"foreground\"",
+    "recommended": "foreground"
+  },
+  "pid": 59492,
+  "returned_element_count": 0,
+  "timeout_ms": 1000,
+  "timings_ms": {
+    "ax_launch_wait": 0,
+    "ax_walk": 60,
+    "capture_attempts": [],
+    "capture_total": 0,
+    "encode": 0,
+    "preflight": 0,
+    "revalidation": 1,
+    "total": 66
+  },
+  "total_element_count": 0,
+  "tree_format": "markdown",
+  "tree_markdown": "",
+  "truncated": false,
+  "ui_tree_revision": 1798598295433978,
+  "window_bounds": {
+    "height": 32.0,
+    "width": 1728.0,
+    "x": 0.0,
+    "y": 33.0
+  },
+  "window_id": 7179
+}

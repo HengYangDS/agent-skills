@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "timestamp": "2026-12-30T02:21:18Z",
+  "task": "Map the checkout flow from the HTTP route to the database and back; write handoff to out.md and cache under .code-map/.",
+  "mode": "EXPLORE",
+  "entrypoint": {
+    "type": "route",
+    "value": "post_checkout (no HTTP path declared)",
+    "resolvedPath": "app/routes.py"
+  },
+  "impact": {
+    "ui": [],
+    "state": [],
+    "api": ["app/routes.py:post_checkout (POST semantics by name only; path unknown)"],
+    "backend": ["app/services.py:checkout"],
+    "database": ["app/db.py:get_cart (stub)", "app/db.py:save_order (in-memory ORDERS dict)"],
+    "infrastructure": []
+  },
+  "confidence": {
+    "ui": 0.0,
+    "state": 0.0,
+    "api": 0.5,
+    "backend": 0.95,
+    "database": 0.5,
+    "infrastructure": 0.0
+  },
+  "unknowns": [
+    {
+      "relation": "HTTP router -> post_checkout",
+      "item": "app/routes.py",
+      "status": "unknown",
+      "reason": "No framework, decorator, URL path or HTTP method appears anywhere in the repository."
+    },
+    {
+      "relation": "request -> {cart_id, user_id}",
+      "item": "request.json payload schema",
+      "status": "inferred",
+      "reason": "Keys are read directly from request.json with no validation or DTO."
+    },
+    {
+      "relation": "get_cart -> cart storage",
+      "item": "app/db.py:get_cart",
+      "status": "unknown",
+      "reason": "Stub returns {'items': [cart_id], 'total': 100} for any cart_id; no real store."
+    },
+    {
+      "relation": "save_order -> persistent orders table",
+      "item": "app/db.py:ORDERS",
+      "status": "unknown",
+      "reason": "In-memory dict, lost on restart; no ORM, schema or migration. Writes always to key 1."
+    },
+    {
+      "relation": "save_order id generation",
+      "item": "ORDERS[1]",
+      "status": "unknown",
+      "reason": "Order id is hard-coded to 1, so every checkout overwrites the previous order; intent not stated."
+    },
+    {
+      "relation": "post_checkout -> HTTP response",
+      "item": "return value",
+      "status": "unknown",
+      "reason": "Returns a plain dict; status code, serialization and error responses are not defined."
+    }
+  ]
+}

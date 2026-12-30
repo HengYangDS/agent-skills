@@ -1,0 +1,8 @@
+Rendered the final HTML in Chromium at two sizes and reviewed the screenshots (`~/.hermes/cache/scratch/diagram-preview/desktop.png`, `mobile-left.png`, `mobile-right.png`).
+
+- Desktop, 1400×1100: document and body both stay 1400 wide; the diagram container has `clientWidth = scrollWidth = 1200`; the SVG renders at 1200×750. No clipped or overlapping text, labels sit centered on their connectors, and the legend is evenly spaced.
+- Mobile, 390×844: document and body both stay 390 wide, so there is no page-level horizontal overflow. The diagram container has `clientWidth = 326` and `scrollWidth = 960`; the SVG holds its 960×600 readable size inside the local horizontal scroller, and `scrollLeft` reaches 634 (the end) with the scrollbar thumb visible. Left view shows Orders Service and PostgreSQL; after scrolling right, Search Service and Elasticsearch are readable. Node labels and legend entries do not overlap; the clipping at the viewport edge is scroll-window cropping, not lost content.
+- Interaction: the page contains 0 links, buttons, inputs, or other interactive elements; it is a static diagram, so there are no hover, click, or focus states to exercise.
+- Automated checks still pass: `self_check.py --offline` OK and `verify_geometry.py` 0 findings.
+
+Skipped: touch gestures and print rendering. Risk: on a 390px viewport the 960px-wide flow scrolls horizontally, so the whole diagram and legend are not visible at once.

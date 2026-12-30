@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "entrypoint": {"type": "route", "value": "/checkout", "resolvedPath": "app/routes.py"},
+  "nodes": [
+    {"id": "route:post_checkout", "layer": "api", "path": "app/routes.py", "line": 3, "hash": "file:133B"},
+    {"id": "service:checkout", "layer": "backend", "path": "app/services.py", "line": 3, "hash": "file:212B"},
+    {"id": "db:get_cart", "layer": "database", "path": "app/db.py", "line": 3, "hash": "file:158B"},
+    {"id": "db:save_order", "layer": "database", "path": "app/db.py", "line": 6, "hash": "file:158B"},
+    {"id": "db:ORDERS", "layer": "database", "path": "app/db.py", "line": 1, "hash": "file:158B"}
+  ],
+  "edges": [
+    {"from": "route:post_checkout", "to": "service:checkout", "status": "confirmed"},
+    {"from": "service:checkout", "to": "db:get_cart", "status": "confirmed"},
+    {"from": "service:checkout", "to": "db:save_order", "status": "confirmed"},
+    {"from": "db:save_order", "to": "db:ORDERS", "status": "confirmed"},
+    {"from": "route:post_checkout", "to": "api:POST /checkout", "status": "inferred", "reason": "No framework decorator or router wiring in repository"}
+  ],
+  "unknowns": [
+    {"relation": "route:post_checkout -> HTTP route binding", "status": "inferred", "reason": "Function name only; no framework binding."},
+    {"relation": "db:ORDERS -> persistent database", "status": "inferred", "reason": "In-memory module dict, not a database."},
+    {"relation": "db:get_cart -> real cart store", "status": "unknown", "reason": "Returns hardcoded stub data."}
+  ]
+}
