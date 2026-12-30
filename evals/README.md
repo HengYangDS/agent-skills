@@ -48,7 +48,9 @@ git history; the batch folders keep the records named above. Applied on
 folders in 27 batches were emptied, 160 MB in all (2,742 tracked files and 37
 untracked ignored files). The batch created after the 2026-12-25
 retrospective, `l2-20261225-evaluation-methodology`, keeps its `work/` folders
-until a retrospective reviews it. See `records/2026-12-26-skills-audit-cleanup.md`.
+until a retrospective reviews it. See `records/2026-12-26-skills-audit-cleanup.md`. Applied again on 2026-12-30:
+79 `work` folders in 8 batches were emptied (255 tracked files, 12.7 MB);
+see `records/2026-12-30-skills-audit-cleanup.md`.
 
 Evidence binds to content, not to `source_revision`: the Manager advances
 `source_revision` on its checks and on repository commits even when this
