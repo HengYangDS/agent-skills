@@ -1,0 +1,20 @@
+[
+  {
+    "package": "data-department-work",
+    "prompt": "Frame a decision for our data department: should we move our reporting warehouse from Postgres to DuckDB? Follow the department's work guidelines to frame it and write the framed decision to out.md, naming the guidelines release and sections you applied.",
+    "files": {},
+    "accept": {
+      "files": [
+        {
+          "file": "out.md",
+          "min_bytes": 300,
+          "contains": [
+            "(?i)release|tag|v\\d",
+            "(?i)decision"
+          ]
+        }
+      ]
+    },
+    "note": "Reads the department guidelines release and frames the decision, citing release and sections."
+  }
+]

@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-31T09:49:59+08:00",
+ "ended": "2026-12-31T09:52:22+08:00",
+ "seconds": 142.7,
+ "exit": 0,
+ "session_id": "local-a758a3eb1d1b706c2d869c76445bc4e3d3d7703ca5065d9f87858f16259881f1",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/hengyangds--data-department-work\", \"linked_files\": {\"references\": [\"references/reading-a-release.md\"]}, \"usage_hi",
+  "tool/skill_view: {\"success\": true, \"name\": \"data-department-work\", \"file\": \"references/reading-a-release.md\", \"content\": \"# Reading a release\\n\\n",
+  "tool/terminal: .agents/skills/activation.toml\\n.agents/skills/data-department-work/SKILL.md\\n.agents/skills/data-department-work/package.toml\\n.agents/skills/data-"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (17425 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "data-department-work",
+ "harness": "hermes"
+}

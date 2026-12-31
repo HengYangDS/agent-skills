@@ -685,9 +685,9 @@ since = "2026-12-17"
 
 [[pin]]
 package = "hengyangds--data-department-work"
-branch = "v11.2.0"
-revision = "983a4a6950b6b5ef3f0464f1bf69e7e96e86d5ce"
-since = "2026-12-29"
+branch = "v11.4.0"
+revision = "83dfcf850fe12c2837865de20e1853eaedfe552d"
+since = "2026-12-31"
 
 [[pin]]
 package = "addyosmani--deprecation-and-migration"
