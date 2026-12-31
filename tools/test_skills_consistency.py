@@ -326,6 +326,90 @@ class Parsers(unittest.TestCase):
                 ],
             )
 
+    def _db(self, tmp):
+        db = Path(tmp) / "skills-manager.db"
+        conn = sqlite3.connect(db)
+        conn.execute(
+            "create table skills(name, central_path, content_hash, source_branch,"
+            " source_revision, remote_revision, update_status)"
+        )
+        for name in ("a", "b", "c"):
+            conn.execute(
+                "insert into skills values (?, '/x/' || ?, 'h', null, 'r1', 'r1', 'up_to_date')",
+                (name, name),
+            )
+        conn.commit()
+        conn.close()
+        return str(db)
+
+    DNS = "failed to resolve address for github.com: nodename nor servname provided; class=Net (12)"
+
+    def test_transient_network_error_clears_after_one_forced_retry(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            calls = []
+            first = [
+                {"name": "a", "update_status": "error", "last_check_error": self.DNS},
+                {"name": "b", "update_status": "up_to_date"},
+                {"name": "c", "update_status": "up_to_date"},
+            ]
+            second = [
+                {"name": "a", "update_status": "up_to_date"},
+            ]
+
+            def run(cmd, timeout=None, env=None):
+                calls.append(cmd)
+                return json.dumps(second if "--force" in cmd else first)
+
+            rows = check.read_updates(run, self._db(tmp), sleep=lambda _: None)
+            self.assertEqual(len(calls), 2)
+            self.assertIn("--force", calls[1])
+            self.assertEqual(calls[1][-1], "a")
+            self.assertEqual(rows[0], ("a", "up_to_date", "r1", None))
+
+    def test_persistent_network_errors_collapse_into_one_network_finding(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            first = [
+                {"name": "a", "update_status": "error", "last_check_error": self.DNS},
+                {"name": "b", "update_status": "error", "last_check_error": self.DNS},
+                {"name": "c", "update_status": "up_to_date"},
+            ]
+
+            def run(cmd, timeout=None, env=None):
+                return json.dumps(first)
+
+            rows = check.read_updates(run, self._db(tmp), sleep=lambda _: None)
+            self.assertEqual(
+                rows,
+                [
+                    ("c", "up_to_date", "r1", None),
+                    ("network", "error", None, f"2 skills: {self.DNS}"),
+                ],
+            )
+
+    def test_non_network_error_stays_per_skill_and_is_not_retried(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            calls = []
+            rows = [
+                {"name": "a", "update_status": "error", "last_check_error": "clone failed"},
+                {"name": "b", "update_status": "error", "last_check_error": self.DNS},
+                {"name": "c", "update_status": "up_to_date"},
+            ]
+
+            def run(cmd, timeout=None, env=None):
+                calls.append(cmd)
+                return json.dumps(rows)
+
+            got = check.read_updates(run, self._db(tmp), sleep=lambda _: None)
+            self.assertEqual(calls[1][-1], "b")
+            self.assertEqual(
+                got,
+                [
+                    ("a", "error", "r1", "clone failed"),
+                    ("b", "error", "r1", self.DNS),
+                    ("c", "up_to_date", "r1", None),
+                ],
+            )
+
 
 class ExitCodes(unittest.TestCase):
     """main's exit codes drive the daily audit's alerting."""
