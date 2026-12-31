@@ -47,7 +47,7 @@ What happened in the span (this session unless marked):
   agentic-workstation-notes (`98c5d03`) and dmgr (`afb13135f`) caught up to
   dev with one receipt each.
 - 12-30 16:00–16:25 「全仓检查 main 同步情况」: read-only survey of 24
-  repositories; fixed 4 (guidelines `bada581`, ethos-film `2b82241`,
+  repositories; fixed 4 (guidelines `bada581`, `ethos-film` `2b82241`,
   toolchain-management `81dff55`, architecture-publisher `2944cb4`);
   identified the recruitment fork and 3 repositories with local main behind.
 - 12-30 16:43–18:35 「按重建处理」「推进理想终态」「本地跟上远端」:
@@ -60,7 +60,7 @@ What happened in the span (this session unless marked):
   of 405 rebuilt commits, 345 were rewritten (11 blobs, 7 lines in 5
   commits), re-signed through `ethos lane repair-signature` (attestation
   `eb885cad…`), proven (ticket 27329, attestation `d597ed1f…`), and pushed
-  to github and gitlab dev and main at `1c2a25bc`, with the pre-push hook
+  to GitHub and GitLab dev and main at `1c2a25bc`, with the pre-push hook
   bypassed and the GitLab protection temporarily opened and restored.
 - 12-30 23:05–23:57 「做现在能做的」: GitHub CI failed on `1c2a25bc` with
   `docs_metadata_invalid:docs/_meta/taxonomy.toml:retained_origin`; the
@@ -102,14 +102,14 @@ What happened in the span (this session unless marked):
 
 ## 3. Failures and repeated work, by root cause
 
-| What went wrong                                                                                                                                               | Root cause                                                                                                                                                        | Correction                                                                                 |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| ETHOS rebuild path refused the recruitment repository                                                                                                         | A rebuild record needs an id tie (`CI_PROJECT_ID=<digits>`) that the history does not contain; publish admits only a fast-forward or a signature-only replacement | One-time bypass for this repository on the owner's word; no general change                 |
-| GitHub CI failed after the rewrite                                                                                                                            | `taxonomy.toml` retained origin pointed at a pre-redaction commit                                                                                                 | Pointed at the rewritten counterpart; landed as `4d9223e9`                                 |
-| One extra proof ticket                                                                                                                                        | The content change was proved before `archive-change`, so the archive commit needed its own proof                                                                 | Archive first, then prove once                                                             |
-| GitLab `peer-identity` failed twice on dev (pipelines 27964, 27976)                                                                                           | The runner downloads mise tools at about 20 kB/s and the job hits the 20-minute limit before the check runs                                                       | None in the repository; main's job passed (871.8 s) and later pipelines 27984/28005 passed |
-| `ddwg` pin drift (new today)                                                                                                                                  | The library copy was updated to v11.4.0 at 00:57 without moving the pin or rerunning L2                                                                           | Move the pin to v11.4.0 and rerun 3 L2 rows (§8)                                           |
-| Remote main behind dev in agentic-workstation-notes (4463002 vs 98c5d03, 7 commits), ethos-film (1ade9db vs 5132106, 3), local-models (509185d vs 2569912, 3) | Later landings published dev only; remote main follows only when a publish receipt names both refs                                                                | Their sessions publish both refs, or the survey reports it                                 |
+| What went wrong                                                                                                                                                 | Root cause                                                                                                                                                        | Correction                                                                                 |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| ETHOS rebuild path refused the recruitment repository                                                                                                           | A rebuild record needs an id tie (`CI_PROJECT_ID=<digits>`) that the history does not contain; publish admits only a fast-forward or a signature-only replacement | One-time bypass for this repository on the owner's word; no general change                 |
+| GitHub CI failed after the rewrite                                                                                                                              | `taxonomy.toml` retained origin pointed at a pre-redaction commit                                                                                                 | Pointed at the rewritten counterpart; landed as `4d9223e9`                                 |
+| One extra proof ticket                                                                                                                                          | The content change was proved before `archive-change`, so the archive commit needed its own proof                                                                 | Archive first, then prove once                                                             |
+| GitLab `peer-identity` failed twice on dev (pipelines 27964, 27976)                                                                                             | The runner downloads mise tools at about 20 kB/s and the job hits the 20-minute limit before the check runs                                                       | None in the repository; main's job passed (871.8 s) and later pipelines 27984/28005 passed |
+| `ddwg` pin drift (new today)                                                                                                                                    | The library copy was updated to v11.4.0 at 00:57 without moving the pin or rerunning L2                                                                           | Move the pin to v11.4.0 and rerun 3 L2 rows (§8)                                           |
+| Remote main behind dev in agentic-workstation-notes (4463002 vs 98c5d03, 7 commits), `ethos-film` (1ade9db vs 5132106, 3), local-models (509185d vs 2569912, 3) | Later landings published dev only; remote main follows only when a publish receipt names both refs                                                                | Their sessions publish both refs, or the survey reports it                                 |
 
 ## 4. Decisions taken under delegation
 
@@ -155,7 +155,7 @@ What happened in the span (this session unless marked):
    rerun its 3 L2 rows on content `849402cf0eb0`, and rebind them in
    `evals/evidence.json`.
 2. Keep dual-ref publish (dev and main) for every landing in agent-skills;
-   tell the notes, ethos-film and local-models sessions that their remote
+   tell the notes, `ethos-film` and local-models sessions that their remote
    main is behind dev.
 3. Recruitment: that session lands the two proven Changes after
    `refresh-base`, then decides the trial record.
