@@ -1,0 +1,245 @@
+{
+  "evalId": "eval-YuJ-2027-01-01T03:54:14",
+  "results": {
+    "version": 3,
+    "timestamp": "2027-01-01T03:54:14.447Z",
+    "prompts": [
+      {
+        "id": "d0c774ed39e12aa944edc53c0a0003601c949b76df494b4ebf4df345b756b018",
+        "raw": "{{greeting}}",
+        "label": "{{greeting}}",
+        "provider": "echo",
+        "metrics": {
+          "score": 1,
+          "testPassCount": 1,
+          "testFailCount": 0,
+          "testErrorCount": 0,
+          "testCacheHitCount": 0,
+          "assertPassCount": 1,
+          "assertFailCount": 0,
+          "totalLatencyMs": 1,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      }
+    ],
+    "results": [
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "Hello"
+              }
+            }
+          ]
+        },
+        "id": "c8265e4e-e43f-44af-bb12-cdb9a64c43b0",
+        "latencyMs": 1,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Say hello",
+          "label": "{{greeting}}",
+          "config": {}
+        },
+        "promptId": "d0c774ed39e12aa944edc53c0a0003601c949b76df494b4ebf4df345b756b018",
+        "promptIdx": 0,
+        "provider": {
+          "id": "echo",
+          "label": ""
+        },
+        "response": {
+          "output": "Hello world"
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "vars": {
+            "greeting": "Say hello"
+          },
+          "assert": [
+            {
+              "type": "contains",
+              "value": "Hello"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "total": 0,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "greeting": "Say hello"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      }
+    ],
+    "stats": {
+      "successes": 1,
+      "failures": 0,
+      "errors": 0,
+      "tokenUsage": {
+        "prompt": 0,
+        "completion": 0,
+        "cached": 0,
+        "total": 0,
+        "numRequests": 1,
+        "completionDetails": {
+          "reasoning": 0,
+          "acceptedPrediction": 0,
+          "rejectedPrediction": 0,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0
+        },
+        "assertions": {
+          "total": 0,
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          }
+        }
+      },
+      "durationMs": 15,
+      "evaluationDurationMs": 15
+    }
+  },
+  "config": {
+    "tags": {},
+    "description": "Does a greeting contain 'Hello'?",
+    "prompts": [
+      "{{greeting}}"
+    ],
+    "providers": [
+      {
+        "id": "file://provider.js"
+      }
+    ],
+    "tests": [
+      {
+        "vars": {
+          "greeting": "Say hello"
+        },
+        "assert": [
+          {
+            "type": "contains",
+            "value": "Hello"
+          }
+        ]
+      }
+    ],
+    "env": {},
+    "outputPath": [
+      "out.json"
+    ],
+    "extensions": [],
+    "metadata": {},
+    "evaluateOptions": {},
+    "defaultTest": {
+      "vars": {}
+    },
+    "basePath": "/Users/yheng/projects/agent-skills/skills-audit/l2-20270101-update/runs/promptfoo-evals/hermes/work"
+  },
+  "shareableUrl": null,
+  "metadata": {
+    "promptfooVersion": "0.128.0",
+    "nodeVersion": "v26.15.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "exportedAt": "2027-01-01T03:54:14.478Z",
+    "evaluationCreatedAt": "2027-01-01T03:54:14.447Z"
+  },
+  "vars": [
+    "greeting"
+  ],
+  "runtimeOptions": {
+    "eventSource": "cli",
+    "showProgressBar": true,
+    "repeat": 1,
+    "maxConcurrency": 4,
+    "cache": false,
+    "providerSelectorMode": "runtime-first"
+  }
+}

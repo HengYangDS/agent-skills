@@ -1,0 +1,20 @@
+{
+ "started": "2027-01-01T11:41:06+08:00",
+ "ended": "2027-01-01T11:42:38+08:00",
+ "seconds": 92.4,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "reply-form}.md; cat /Users/yheng/.codex/skills/promptfoo-evals/SKILL.md; ethos status --json | python3 -c 'import json,sys; d=json.load(sys.std",
+  "reply-form}.md; cat /Users/yheng/.codex/skills/promptfoo-evals/SKILL.md; ethos status --json | python3 -c 'import json,sys; d=json.load(sys.std"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "eval.yaml: ok (249 bytes)",
+  "out.md: ok (708 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "promptfoo-evals",
+ "harness": "codex"
+}

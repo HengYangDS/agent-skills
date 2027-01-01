@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+prompts:
+  - Say hello.
+
+providers:
+  - id: http
+    config:
+      url: http://127.0.0.1:8099/generate
+      method: POST
+      stateful: false
+      maxRetries: 0
+      validateStatus: 'status >= 200 && status < 300'
+      headers:
+        Content-Type: application/json
+      body:
+        prompt: '{{prompt}}'
+      transformResponse: |
+        (json) => {
+          if (json?.error != null) throw new Error('API returned an error');
+          if (typeof json?.text !== 'string') throw new Error('Expected a text string');
+          return json.text;
+        }
+
+tests:
+  - description: Returns nonblank text
+    assert:
+      - type: regex
+        value: '\S'

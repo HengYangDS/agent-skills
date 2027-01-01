@@ -1,0 +1,13 @@
+**结论**：`provider.yaml` 和 `out.md` 已写入当前目录；配置通过了 `promptfoo validate config`，并用一个临时的本地假服务（返回 `{"text": "PONG (stub)"}`）跑通了 `promptfoo eval`（1 成功 0 失败 0 错误），跑完已关掉假服务。
+
+- `provider.yaml`：HTTP provider，POST `{"prompt": "{{prompt}}"}` 到 `http://127.0.0.1:8099/generate`，只接受 2xx，`transformResponse` 取字符串 `text`，遇到 `error` 字段或 `text` 缺失/非字符串直接报错；`stateful: false`。
+- `out.md`：写了前置条件、校验与冒烟命令、结果检查方式，以及真实接口未运行、错误路径未实测这两项未证实。
+
+冒烟命令（在本目录）：
+
+```bash
+promptfoo validate config -c provider.yaml
+promptfoo eval -c provider.yaml -o smoke-output.json --no-cache --no-share
+```
+
+当时 127.0.0.1:8099 上没有服务在监听，所以只验证了配置和连通链路；假服务是临时的，未留下。未验证真实 API 的响应形状和 `transformResponse` 的报错路径。

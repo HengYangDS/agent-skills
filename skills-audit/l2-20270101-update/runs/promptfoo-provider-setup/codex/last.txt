@@ -1,0 +1,11 @@
+已保存 [provider.yaml](./provider.yaml) 和 [out.md](./out.md)。
+
+启动本地 API 后，在当前目录运行冒烟测试：
+
+```bash
+promptfoo eval -c provider.yaml --no-cache --no-share --no-write
+```
+
+配置校验通过。使用 Promptfoo 0.128.0 和临时模拟接口实测，1 项通过，0 项失败，0 项错误。
+
+**未证实**：真实 API 当时未监听 8099 端口，尚未验证实际连接。

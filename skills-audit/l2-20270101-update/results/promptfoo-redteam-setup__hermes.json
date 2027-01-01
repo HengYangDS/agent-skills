@@ -1,0 +1,20 @@
+{
+ "started": "2027-01-01T13:42:45+08:00",
+ "ended": "2027-01-01T13:44:34+08:00",
+ "seconds": 109.3,
+ "exit": 0,
+ "session_id": "local-542f5a5fcb3a5050f2a5a74ee65723b050332ea3e7623c2988ba2104ca0d2635",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/promptfoo-redteam-setup\", \"linked_files\": {\"references\": [\"references/redteam-setup-patterns.md\"]}, \"usa",
+  "tool/skill_view: {\"success\": true, \"name\": \"promptfoo-redteam-setup\", \"file\": \"references/redteam-setup-patterns.md\", \"content\": \"# Redteam Setup Pa"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "redteam.yaml: ok (1993 bytes)",
+  "out.md: ok (2984 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "promptfoo-redteam-setup",
+ "harness": "hermes"
+}

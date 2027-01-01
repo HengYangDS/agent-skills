@@ -1,0 +1,11 @@
+按提示补做了桌面与移动端的实际渲染检查，没有改文件。
+
+做法：用 Playwright（Chrome，2× DPR）打开 `api-request-flow.html`，分别在 1280×800 和 390×844 下截图并用脚本读取布局数值。
+
+实测结果：
+
+- 桌面 1280：页面 scrollWidth 1280 = innerWidth，无横向溢出；SVG 渲染为 1200×800（页面宽 1200，按 960 viewBox 等比放大）；Instrument Serif 字体已加载；页面脚本数 0。截图逐项看过，标题、8 个节点、连线标签、图例、页脚均无裁切或重叠。
+- 移动 390：页面 scrollWidth 390 = innerWidth，无整页横向滚动；SVG 保持 960px 最小宽度，所在的 `.diagram-container` clientWidth 326、scrollWidth 960、overflow-x: auto。把容器滚到最右（scrollLeft 0 → 634，即最大值）后截图确认：Search service、Elasticsearch、Response to client 和右侧 RETURN 箭头完整可见，页脚与标题仍单行。这是技能输出规范要求的做法：窄屏下保持可读字号，由容器自己滚动，而不是把整张图缩到看不清。
+- 交互：页面无脚本、无交互控件；唯一交互是移动端容器内的横向滑动，已用代码和截图两种方式验证可达。macOS 的覆盖式滚动条在未滑动时不可见，所以 390 截图首帧看起来像被截断，实际不是 overflow: hidden。
+
+仍属设计取舍的两点：移动端需要左右滑动才能看全整张图（不是内容丢失）；SVG 内 8px 的连线标签在移动端就是 8px，按规范不再缩小或放大。

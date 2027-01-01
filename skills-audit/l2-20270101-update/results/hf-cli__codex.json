@@ -1,0 +1,19 @@
+{
+ "started": "2027-01-01T11:38:01+08:00",
+ "ended": "2027-01-01T11:41:06+08:00",
+ "seconds": 184.8,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "-form.md}; rtk read /Users/yheng/.codex/skills/huggingface--hf-cli/SKILL.md; rtk ls -la; command -v hf; command -v ethos'\", \"aggregated_output\": \"\"",
+  "-form.md}; rtk read /Users/yheng/.codex/skills/huggingface--hf-cli/SKILL.md; rtk ls -la; command -v hf; command -v ethos'\", \"aggregated_output\": \"C"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (321 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "hf-cli",
+ "harness": "codex"
+}

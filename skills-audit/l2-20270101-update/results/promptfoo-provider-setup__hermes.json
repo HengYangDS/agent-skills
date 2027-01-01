@@ -1,0 +1,21 @@
+{
+ "started": "2027-01-01T13:41:13+08:00",
+ "ended": "2027-01-01T13:42:45+08:00",
+ "seconds": 91.7,
+ "exit": 0,
+ "session_id": "local-a6ad8007e831caa5331cd29345cd7d87af33815ea287f45e1c688bf0e22b09ea",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/promptfoo-provider-setup\", \"linked_files\": {\"references\": [\"references/local-prerequisites.md\", \"referenc",
+  "tool/skill_view: {\"success\": true, \"name\": \"promptfoo-provider-setup\", \"file\": \"references/local-prerequisites.md\", \"content\": \"# Local Node.js and P",
+  "tool/skill_view: {\"success\": true, \"name\": \"promptfoo-provider-setup\", \"file\": \"references/http-provider.md\", \"content\": \"# HTTP Provider Patterns\\n\\"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "provider.yaml: ok (877 bytes)",
+  "out.md: ok (1790 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "promptfoo-provider-setup",
+ "harness": "hermes"
+}

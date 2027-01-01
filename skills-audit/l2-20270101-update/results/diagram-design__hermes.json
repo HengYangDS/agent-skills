@@ -1,0 +1,21 @@
+{
+ "started": "2027-01-01T11:35:41+08:00",
+ "ended": "2027-01-01T11:48:23+08:00",
+ "seconds": 761.9,
+ "exit": 0,
+ "session_id": "local-a9c15c18808667a303eb906673f95a7ff4a3bc0256d573a9c672139ea50449e3",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/cathrynlavery--diagram-design\", \"linked_files\": {\"references\": [\"references/type-git-graph.md\", \"references/ty",
+  "tool/skill_view: {\"success\": true, \"name\": \"diagram-design\", \"file\": \"references/style-guide.md\", \"content\": \"# Style Guide\\n\\n**The single",
+  "tool/skill_view: {\"success\": true, \"name\": \"diagram-design\", \"file\": \"references/drawing-checklist.md\", \"content\": \"## 4. Universal Anti-pa"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "glob **/*.html: 1/1 good (need 1) ok [api-request-flow.html: ok (11816 bytes)]",
+  "run sh -c find \"$1\" -name '*.html' -type f -exec python3 scripts/self_check.py {} + sh {work}: ok"
+ ],
+ "verdict": "passed",
+ "package": "diagram-design",
+ "harness": "hermes"
+}

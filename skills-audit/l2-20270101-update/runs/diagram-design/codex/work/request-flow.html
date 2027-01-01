@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API request routing</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #f5f5f5;   /* white-smoke */
+      --color-ink:     #2d3142;   /* jet-black */
+      --color-muted:   #4f5d75;   /* blue-slate */
+      --color-accent:  #bf4520;   /* burnt-tangerine */
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { min-width: 0; text-align: center; max-width: 1120px; width: 100%; }
+    /* The SVG holds its readable width (min-width == the viewBox width, so the
+       type ramp is never silently scaled down). This wrapper lets a narrow
+       screen scroll the diagram instead of the whole page. */
+    .diagram-container { width: 100%; overflow-x: auto; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    svg { width: 100%; min-width: 960px; display: block; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart</p>
+    <h1>API request routing</h1>
+
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="request-flow-title request-flow-desc">
+        <title id="request-flow-title">API request routing</title>
+        <desc id="request-flow-desc">The API gateway routes a request to either the orders service, which writes to PostgreSQL, or the search service, which queries Elasticsearch, then returns the response.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+        </defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+        <g fill="none" stroke="#4f5d75" stroke-width="1.2">
+          <path d="M480 88 V120" marker-end="url(#arrow)"/>
+          <path d="M480 168 V200" marker-end="url(#arrow)"/>
+          <path d="M384 248 H288 Q280 248 280 256 V320" marker-end="url(#arrow)"/>
+          <path d="M576 248 H672 Q680 248 680 256 V320" marker-end="url(#arrow)"/>
+          <path d="M200 352 H152" marker-end="url(#arrow)"/>
+          <path d="M760 352 H808" marker-end="url(#arrow)"/>
+          <path d="M280 384 V424 Q280 432 288 432 H476" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+          <path d="M680 384 V424 Q680 432 672 432 H484" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+          <path d="M480 436 V480" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+        </g>
+        <circle cx="480" cy="432" r="4" fill="#2d3142"/>
+        <g text-anchor="middle" font-family="'Geist Mono',ui-monospace,monospace" font-size="8" letter-spacing=".06em" fill="#4f5d75">
+          <rect x="312" y="228" width="48" height="12" fill="#f5f5f5"/>
+          <text x="336" y="237">ORDERS</text>
+          <rect x="600" y="228" width="48" height="12" fill="#f5f5f5"/>
+          <text x="624" y="237">SEARCH</text>
+          <rect x="156" y="332" width="40" height="12" fill="#f5f5f5"/>
+          <text x="176" y="341">WRITES</text>
+          <rect x="764" y="332" width="40" height="12" fill="#f5f5f5"/>
+          <text x="784" y="341">QUERIES</text>
+        </g>
+        <rect x="400" y="40" width="160" height="48" rx="20" fill="#e4e6e8" stroke="#5a6580"/>
+        <rect x="380" y="120" width="200" height="48" rx="6" fill="#fff" stroke="#2d3142"/>
+        <polygon points="480,200 576,248 480,296 384,248" fill="rgba(191,69,32,.08)" stroke="#bf4520" stroke-width="1.2"/>
+        <rect x="200" y="320" width="160" height="64" rx="6" fill="#fff" stroke="#2d3142"/>
+        <rect x="600" y="320" width="160" height="64" rx="6" fill="#fff" stroke="#2d3142"/>
+        <rect x="40" y="328" width="112" height="48" rx="6" fill="#ebebec" stroke="#4f5d75"/>
+        <rect x="808" y="328" width="112" height="48" rx="6" fill="#ebebec" stroke="#4f5d75"/>
+        <rect x="360" y="480" width="240" height="48" rx="20" fill="#e4e6e8" stroke="#5a6580"/>
+        <g fill="#2d3142" font-size="12" font-weight="600" text-anchor="middle">
+          <text x="480" y="68">Incoming request</text>
+          <text x="480" y="148">API gateway</text>
+          <text x="480" y="252">Which service?</text>
+          <text x="280" y="356">Orders service</text>
+          <text x="680" y="356">Search service</text>
+          <text x="96" y="356">PostgreSQL</text>
+          <text x="864" y="356">Elasticsearch</text>
+          <text x="480" y="508">API gateway returns the response</text>
+        </g>
+        <line x1="40" y1="548" x2="920" y2="548" stroke="#bfc0c0"/>
+        <g fill="#4f5d75" font-size="11">
+          <line x1="340" y1="572" x2="376" y2="572" stroke="#4f5d75" marker-end="url(#arrow)"/>
+          <text x="388" y="576">Request or operation</text>
+          <line x1="520" y1="572" x2="556" y2="572" stroke="#4f5d75" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+          <text x="568" y="576">Response</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

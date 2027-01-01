@@ -1,0 +1,8 @@
+评测完成，问题「问候语是否包含 'Hello'」的答案为是：输出 `Hello world`，断言 `contains: Hello` 通过，得分 1，1 通过 / 0 失败 / 0 错误（Promptfoo 0.128.0，配置已 validate）。
+
+文件都在工作目录：
+- `eval.yaml`：用现成的 `provider.js` 作 provider，单条测试断言含 `Hello`
+- `output.json`：完整运行结果
+- `out.md`：结果与得分
+
+跳过了对 `provider.js` 的改写（沿用它返回 `Hello world`），也没另写 echo 断言预检；风险无，`contains` 已由实际输出验证。

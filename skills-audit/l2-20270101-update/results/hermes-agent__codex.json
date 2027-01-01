@@ -1,0 +1,20 @@
+{
+ "started": "2027-01-01T11:36:21+08:00",
+ "ended": "2027-01-01T11:38:01+08:00",
+ "seconds": 99.8,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "/{AGENTS,reply-form}.md; wc -l ~/.codex/skills/nousresearch--hermes-agent/SKILL.md; command -v hermes; ls -la\\\"\", \"aggregated_output\": \"\", \"exit_code\": nu",
+  "/{AGENTS,reply-form}.md; wc -l ~/.codex/skills/nousresearch--hermes-agent/SKILL.md; command -v hermes; ls -la\\\"\", \"aggregated_output\": \"/Users/yheng/proje",
+  "ules/rules/AGENTS.md; rtk read ~/.codex/skills/nousresearch--hermes-agent/SKILL.md; rtk ls -l ~/.local/bin/hermes ~/.hermes/skills; echo \\\\\\\"\\\"'$HERMES_HO"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (2656 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "hermes-agent",
+ "harness": "codex"
+}

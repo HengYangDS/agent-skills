@@ -1,0 +1,20 @@
+{
+ "started": "2027-01-01T11:44:05+08:00",
+ "ended": "2027-01-01T11:45:00+08:00",
+ "seconds": 55.5,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "s/rules/{AGENTS,reply-form}.md ~/.codex/skills/promptfoo-redteam-run/SKILL.md'\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progress\"}",
+  "s/rules/{AGENTS,reply-form}.md ~/.codex/skills/promptfoo-redteam-run/SKILL.md'\", \"aggregated_output\": \"/Users/yheng/projects/agent-skills/skills-audi",
+  " check-ignore out.md; rtk read ~/.codex/skills/promptfoo-redteam-run/references/redteam-run-patterns.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": nul"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (1214 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "promptfoo-redteam-run",
+ "harness": "codex"
+}

@@ -1,0 +1,19 @@
+{
+ "started": null,
+ "ended": "2027-01-01T13:47:32+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(promptfoo-redteam-setup)",
+  "Skill(promptfoo-redteam-setup)",
+  "Bash: {\"command\": \"cat /Users/yheng/.claude/skills/promptfoo-redteam-setup/references/redteam-setup-patterns.md; echo ======; cat /Users/yheng/.claude/skills/promptfo"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "redteam.yaml: ok (1681 bytes)",
+  "out.md: ok (3340 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/b0493a56-fff7-4b4d-9572-b5b7f3d116f8/tasks/aca5e00bb87f39718.output",
+ "package": "promptfoo-redteam-setup",
+ "harness": "claude_code"
+}

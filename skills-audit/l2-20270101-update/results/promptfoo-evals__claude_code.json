@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2027-01-01T11:36:38+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(promptfoo-evals)",
+  "Skill(promptfoo-evals)"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "eval.yaml: ok (262 bytes)",
+  "out.md: ok (440 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/b0493a56-fff7-4b4d-9572-b5b7f3d116f8/tasks/a735a2328cce0aabe.output",
+ "package": "promptfoo-evals",
+ "harness": "claude_code"
+}

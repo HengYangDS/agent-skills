@@ -1,0 +1,20 @@
+{
+ "started": "2027-01-01T11:33:56+08:00",
+ "ended": "2027-01-01T11:34:45+08:00",
+ "seconds": 48.5,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "GENTS,reply-form}.md; rtk read ~/.codex/skills/trycua--cua-driver/SKILL.md; pwd; rtk ls -la; command -v cua-driver'\", \"aggregated_output\": \"\", \"ex",
+  "GENTS,reply-form}.md; rtk read ~/.codex/skills/trycua--cua-driver/SKILL.md; pwd; rtk ls -la; command -v cua-driver'\", \"aggregated_output\": \"---\\nt",
+  "cua-driver --version; head -35 ~/.codex/skills/trycua--cua-driver/RUNTIME.md\\\"\", \"aggregated_output\": \"\", \"exit_code\": null, \"status\": \"in_progres"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (247 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cua-driver",
+ "harness": "codex"
+}

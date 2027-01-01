@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2027-01-01T11:39:46+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(remotion-dev--remotion-best-practices)",
+  "Skill(remotion-dev--remotion-best-practices)",
+  "Bash: {\"command\": \"cat \\\"/Users/yheng/.claude/skills/remotion-dev--remotion-best-practices/remotion-create/REFERENCE.md\\\"\", \"description\": \"Read Remotion create refer"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (6633 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/b0493a56-fff7-4b4d-9572-b5b7f3d116f8/tasks/a22a470d69490ab95.output",
+ "package": "remotion-best-practices",
+ "harness": "claude_code"
+}

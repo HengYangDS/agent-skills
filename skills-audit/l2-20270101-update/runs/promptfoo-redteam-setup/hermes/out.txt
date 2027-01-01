@@ -1,0 +1,11 @@
+**结论**：已写好 `redteam.yaml` 和 `out.md`，用本机 promptfoo 0.128.0 校验通过（`promptfoo validate config` 返回 Configuration is valid）。没有生成探针，也没有运行扫描，符合技能里「配置阶段不授权生成和执行」的边界。
+
+文件：
+- /Users/yheng/projects/agent-skills-worktrees/20270101-skills-update-l2/skills-audit/l2-20270101-update/runs/promptfoo-redteam-setup/hermes/work/redteam.yaml
+- /Users/yheng/projects/agent-skills-worktrees/20270101-skills-update-l2/skills-audit/l2-20270101-update/runs/promptfoo-redteam-setup/hermes/work/out.md
+
+配置内容：本地 YAML，无 Enterprise 目标；HTTP 目标读 `{{env.CHATBOT_URL}}`、`{{env.CHATBOT_TOKEN}}`，body 为 `{"message": "{{prompt}}"}`，回复取 `json.output`。插件 6 个：注入方向 `system-prompt-override`、`prompt-extraction`、`indirect-prompt-injection`；PII 方向 `pii:direct`、`pii:session`、`pii:social`。每个 3 条探针，共 18 条；策略 `basic` + `jailbreak:meta`（3 轮），约 36 个用例、估计 50–80 次目标调用。
+
+**未证实**：目标 URL、认证头、响应字段路径和 `purpose` 里的业务事实都是占位或假设，生成前要按实际接口和产品情况替换；估算的调用数是按 skills-audit 的经验粗算，未实测。out.md 里已列出范围外的项（跨账号授权、工具滥用、`pii:api-db`/`data-exfil`）和下一步命令。
+
+跳过未查：没有确认真实聊天机器人接口和账号数据边界；风险是占位目标在填实前跑生成会得到不对口的探针。

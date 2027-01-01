@@ -1,0 +1,18 @@
+{
+ "started": null,
+ "ended": "2027-01-01T11:41:15+08:00",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "Skill(promptfoo-redteam-run)",
+  "Skill(promptfoo-redteam-run)",
+  "Bash: {\"command\": \"cat /Users/yheng/.claude/skills/promptfoo-redteam-run/references/redteam-run-patterns.md\", \"description\": \"Read redteam run patterns reference\"}"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (4305 bytes)"
+ ],
+ "verdict": "passed",
+ "transcript": "/private/tmp/claude-501/-Users-yheng/b0493a56-fff7-4b4d-9572-b5b7f3d116f8/tasks/a804f1f1cbf74c91f.output",
+ "package": "promptfoo-redteam-run",
+ "harness": "claude_code"
+}

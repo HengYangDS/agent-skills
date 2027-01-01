@@ -1,0 +1,9 @@
+完成了。我写了 `eval.yaml`，运行后 PASS，得分 1.0。
+
+- `eval.yaml`：包含一个 prompt、`file://provider.js`（它返回 `Hello world`），以及一条断言 `contains: Hello`
+- 运行 `promptfoo eval -c eval.yaml --output out.json --no-cache` 后，结果为评测通过（1 条测试，PASS）
+- `out.md` 中记录了输出、断言、结果和分数（1.0）
+
+文件位于 `/Users/yheng/projects/agent-skills/skills-audit/l2-20270101-update/runs/promptfoo-evals/hermes/work/`。
+
+我跳过了额外的评测用例和多个产品问题的设计，只覆盖了你提出的一条；风险是这次运行依赖本机已安装的 promptfoo 0.128.0 和 Node 26；如果在别的机器上重新运行，就需要先安装好这些环境。

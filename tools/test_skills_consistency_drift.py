@@ -4,7 +4,10 @@
 """
 
 import importlib.util
+import sqlite3
+import tempfile
 import unittest
+import unittest.mock
 from pathlib import Path
 
 SPEC = importlib.util.spec_from_file_location(
@@ -187,6 +190,32 @@ class Drift(unittest.TestCase):
             today="2026-12-21",
         )
         self.assertEqual(got, {("candidate_overdue", "idea-refine")})
+
+
+class UnreachableGithub(unittest.TestCase):
+    def test_unreachable_github_skips_the_manager_check(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db = Path(tmp) / "skills-manager.db"
+            conn = sqlite3.connect(db)
+            conn.execute(
+                "create table skills(name, central_path, content_hash, source_branch,"
+                " source_revision, remote_revision, update_status)"
+            )
+            conn.commit()
+            conn.close()
+            calls = []
+
+            def run(cmd, timeout=None, env=None):
+                calls.append(cmd)
+                return "[]"
+
+            with unittest.mock.patch.object(
+                check.urllib.request, "urlopen", side_effect=OSError("unreachable")
+            ):
+                with self.assertRaises(RuntimeError) as caught:
+                    check.read_updates(run, str(db))
+            self.assertEqual(calls, [])
+            self.assertIn("github.com HTTPS unreachable", str(caught.exception))
 
 
 if __name__ == "__main__":

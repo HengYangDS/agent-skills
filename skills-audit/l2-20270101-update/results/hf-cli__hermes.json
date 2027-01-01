@@ -1,0 +1,18 @@
+{
+ "started": "2027-01-01T11:48:23+08:00",
+ "ended": "2027-01-01T11:53:54+08:00",
+ "seconds": 331.4,
+ "exit": 0,
+ "session_id": "local-6737a8f06a99cf21b35b865252cf923f745925d44c1bb34aa2af2e5ac2304805",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/huggingface--hf-cli\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (794 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "hf-cli",
+ "harness": "hermes"
+}

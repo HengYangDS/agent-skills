@@ -1,0 +1,21 @@
+{
+ "started": "2027-01-01T13:39:27+08:00",
+ "ended": "2027-01-01T13:41:13+08:00",
+ "seconds": 106.7,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "ules/{AGENTS.md,reply-form.md} ~/.codex/skills/promptfoo-provider-setup/SKILL.md; ls -la; command -v promptfoo; ethos status --json | python3 -c 'import",
+  "ules/{AGENTS.md,reply-form.md} ~/.codex/skills/promptfoo-provider-setup/SKILL.md; ls -la; command -v promptfoo; ethos status --json | python3 -c 'import",
+  "ules/rules/AGENTS.md; rtk read ~/.codex/skills/promptfoo-provider-setup/references/{http-provider,local-prerequisites}.md; which tool-survey; git check-"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "provider.yaml: ok (736 bytes)",
+  "out.md: ok (811 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "promptfoo-provider-setup",
+ "harness": "codex"
+}

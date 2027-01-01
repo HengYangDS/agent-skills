@@ -1,0 +1,3 @@
+Reported in `out.md`: only Claude has open windows. Its frontmost window has an empty title (`window_id` 79); the other window is titled “Claude”.
+
+Did not capture screenshots or click anything; no risk identified.

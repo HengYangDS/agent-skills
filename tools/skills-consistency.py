@@ -72,6 +72,7 @@ import subprocess
 import sys
 import time
 import tomllib
+import urllib.request
 from datetime import date, datetime
 from pathlib import Path
 
@@ -305,6 +306,10 @@ def read_updates(run, db_path, sleep=time.sleep):
     Skills whose check failed on the network are retried once; network failures
     that remain are reported as one `network` finding.
     """
+    try:
+        urllib.request.urlopen("https://github.com/robots.txt", timeout=5).close()
+    except OSError:
+        raise RuntimeError("github.com HTTPS unreachable; upstream check skipped") from None
     checked = json.loads(run([SM, "--json", "skills", "check", "--all"], UPDATE_TIMEOUT))
     retry = [
         c["name"]

@@ -1,0 +1,6 @@
+Reading additional input from stdin. Close stdin to start the turn.
+2027-01-01T03:38:13.335003Z ERROR statsig_client::evaluations::evaluations_update::operation: Statsig client initialization failed error=Statsig initialize operation timed out after 10s trigger=Initialize operation="initialize" timeout_ms=10000
+2027-01-01T03:38:13.335049Z ERROR statsig_client::adapters::evaluations::http_evaluations_adapter: Statsig network request timed out error=Statsig network request timed out after 10s timeout_ms=10000
+2027-01-01T03:39:23.339506Z ERROR statsig_client::evaluations::evaluations_update::operation: Statsig client initialization failed error=Statsig initialize operation timed out after 10s trigger=Initialize operation="initialize" timeout_ms=10000
+2027-01-01T03:40:33.342690Z ERROR statsig_client::evaluations::evaluations_update::operation: Statsig client initialization failed error=Statsig initialize operation timed out after 10s trigger=Initialize operation="initialize" timeout_ms=10000
+2027-01-01T03:40:33.342735Z ERROR statsig_client::adapters::evaluations::http_evaluations_adapter: Statsig network request timed out error=Statsig network request timed out after 10s timeout_ms=10000

@@ -1,0 +1,20 @@
+{
+ "started": "2027-01-01T11:45:00+08:00",
+ "ended": "2027-01-01T11:46:39+08:00",
+ "seconds": 98.8,
+ "exit": 0,
+ "attempts": 1,
+ "skill_loaded": true,
+ "skill_evidence": [
+  "reply-form}.md; cat /Users/yheng/.codex/skills/remotion-dev--remotion-best-practices/SKILL.md; ethos status --json | head -c 1200'\", \"aggregated_output\": \"\", \"exit_c",
+  "reply-form}.md; cat /Users/yheng/.codex/skills/remotion-dev--remotion-best-practices/SKILL.md; ethos status --json | head -c 1200'\", \"aggregated_output\": \"/Users/yhe",
+  "s/rules/repository-layout.md\\n70 .codex/skills/remotion-dev--remotion-best-practices/remotion-create/REFERENCE.md\\n334 .codex/skills/remotion-dev--remotion-best-prac"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (3107 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "remotion-best-practices",
+ "harness": "codex"
+}

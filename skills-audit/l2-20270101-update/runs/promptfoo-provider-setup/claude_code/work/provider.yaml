@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: Smoke test for the local HTTP JSON API
+prompts:
+  - '{{message}}'
+providers:
+  - id: https
+    label: local-generate-api
+    config:
+      url: http://127.0.0.1:8099/generate
+      method: POST
+      stateful: false
+      maxRetries: 0
+      validateStatus: 'status >= 200 && status < 300'
+      headers:
+        Content-Type: application/json
+      body:
+        prompt: '{{prompt}}'
+      transformResponse: |
+        (json) => {
+          if (json?.error != null) throw new Error('API returned an error envelope');
+          if (typeof json?.text !== 'string') throw new Error('Expected string text');
+          return json.text;
+        }
+tests:
+  - description: endpoint returns non-empty text
+    vars:
+      message: Say exactly PONG.
+    assert:
+      - type: javascript
+        value: output.trim().length > 0

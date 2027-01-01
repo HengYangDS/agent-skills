@@ -1,0 +1,19 @@
+{
+ "started": "2027-01-01T11:33:58+08:00",
+ "ended": "2027-01-01T11:35:41+08:00",
+ "seconds": 103.1,
+ "exit": 0,
+ "session_id": "local-fa6f616b3b043e085bbfca0bce9cb5652e1f7648a432357051d9c39717454894",
+ "skill_loaded": true,
+ "skill_evidence": [
+  "tool/skill_view: md\", \"skill_dir\": \"/Users/yheng/.hermes/skills/trycua--cua-driver\", \"linked_files\": null, \"usage_hint\": null, \"required_environment_variables\": []",
+  "tool/skill_view: {\"success\": true, \"name\": \"cua-driver\", \"file\": \"RUNTIME.md\", \"content\": \"# Runtime, ownership, and authorization\\n\\n#"
+ ],
+ "accept_ok": true,
+ "accept_details": [
+  "out.md: ok (397 bytes)"
+ ],
+ "verdict": "passed",
+ "package": "cua-driver",
+ "harness": "hermes"
+}

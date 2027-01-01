@@ -1,0 +1,6 @@
+评测通过。`Hello world` 包含 `Hello`，**得分 1/1（100%）**。
+
+- [eval.yaml](./eval.yaml) — 已验证的 Promptfoo 配置。
+- [out.md](./out.md) — 实测结果、评分及复现命令。
+
+实际运行 1 项，通过 1 项，失败 0 项，错误 0 项。仅测试本地 JavaScript 固定响应，未调用外部模型。
