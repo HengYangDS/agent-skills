@@ -20,9 +20,7 @@ Kinds:
   hermes_hub     `hermes skills check` reports a hub skill not up to date
   update         the Manager's upstream check finds a newer revision
                  (keyed name@revision, so a later revision is new again)
-  check_error    the Manager's upstream check failed for a skill; network
-                 failures are retried once and, when more than one remains,
-                 reported as one `network` finding
+  check_error    the Manager's upstream check failed for a skill
   content_changed a library package's files or executable bits no longer hash
                  to the content_hash the Manager recorded; the recorded hash
                  stays as it was, so the finding repeats until someone reviews
@@ -70,7 +68,6 @@ import sqlite3
 import struct
 import subprocess
 import sys
-import time
 import tomllib
 import urllib.request
 from datetime import date, datetime
@@ -86,19 +83,6 @@ TIMEOUT = 60
 # packages) and passed 1120 s on 2026-12-25. The other reads take ~6 s, leaving
 # ~80 s before the outer bound.
 UPDATE_TIMEOUT = 2320
-# One retry for skills whose check failed on the network (2026-12-31: 71 skills
-# reported the same DNS failure in two bursts). Bounded so the outer audit
-# timeout still covers it.
-RETRY_TIMEOUT = 300
-RETRY_PAUSE = 2
-NETWORK_ERROR_MARKERS = (
-    "failed to resolve address",
-    "nodename nor servname",
-    "class=Net",
-    "Could not resolve host",
-    "Network is unreachable",
-    "timed out",
-)
 DEPTH = 3  # Hermes keeps skills in category folders, e.g. mlops/inference/llama-cpp
 # The Manager's content_hash scope: same names, same walk, same byte stream.
 IGNORED = {".git", ".DS_Store", "Thumbs.db", ".gitignore", "__pycache__"}
@@ -295,39 +279,18 @@ def read_evidence(path=EVIDENCE):
     return data.get("rows", []), data.get("candidates", [])
 
 
-def is_network_error(error):
-    return bool(error) and any(marker in error for marker in NETWORK_ERROR_MARKERS)
-
-
-def read_updates(run, db_path, sleep=time.sleep):
+def read_updates(run, db_path):
     """The Manager's upstream check, with the remote revision from its own database.
 
     A local source has no remote revision; `local` stands in, so the finding names it.
-    Skills whose check failed on the network are retried once; network failures
-    that remain are reported as one `network` finding.
     """
     try:
         urllib.request.urlopen("https://github.com/robots.txt", timeout=5).close()
     except OSError:
         raise RuntimeError("github.com HTTPS unreachable; upstream check skipped") from None
     checked = json.loads(run([SM, "--json", "skills", "check", "--all"], UPDATE_TIMEOUT))
-    retry = [
-        c["name"]
-        for c in checked
-        if not c.get("skipped") and is_network_error(c.get("last_check_error"))
-    ]
-    if retry:
-        sleep(RETRY_PAUSE)
-        try:
-            again = json.loads(
-                run([SM, "--json", "skills", "check", "--force", *retry], RETRY_TIMEOUT)
-            )
-        except Exception:  # noqa: BLE001 -- the first check's rows still stand
-            again = []
-        by_name = {c["name"]: c for c in again}
-        checked = [by_name.get(c["name"], c) if c["name"] in retry else c for c in checked]
     revisions = {name: row["remote_revision"] for name, row in read_db_skills(db_path).items()}
-    rows = [
+    return [
         (
             c["name"],
             c.get("update_status"),
@@ -336,12 +299,6 @@ def read_updates(run, db_path, sleep=time.sleep):
         )
         for c in checked
         if not c.get("skipped")
-    ]
-    network = [row for row in rows if is_network_error(row[3])]
-    if len(network) < 2:
-        return rows
-    return [row for row in rows if not is_network_error(row[3])] + [
-        ("network", "error", None, f"{len(network)} skills: {network[0][3]}")
     ]
 
 
